@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Presets, macros and the Mutator are quick; the routing page, Performers and wavetable editing go deep."
 first_release: "2019-06"
 first_release_confidence: medium
-last_update: "2026-10"
-last_update_note: "Massive XL launched 27 Oct 2026 (MusicRadar) as the successor to Massive X (2019), which NI retired; v2.0.1 in NI's macOS 27 table (read 7 Dec 2026)"
+last_update: "2026-12"
+last_update_note: "v2.1.0 (17 Dec 2026, NI's official update-status page): MPE with per-note pitch bend, travel and pressure, Upper/Lower MPE zones, VST3 Note Expression, Discover tab for expansions, Generate up to 2x faster with stereo input · Massive XL launched 27 Oct 2026 (MusicRadar) as the successor to Massive X"
 added: 2026-12-07
 keywords:
   - k: evolving
@@ -91,6 +91,11 @@ mentions:
     title: "Native Instruments Massive XL: Massive X Gets King-Sized"
     url: https://www.gearnews.com/native-instruments-massive-xl-synth/
     note: "Launch news."
+  - outlet: "Synthtopia"
+    title: "Native Instruments Massive XL 2.1 Adds MPE And Per-Note Expression"
+    url: https://www.synthtopia.com/content/2026/12/19/native-instruments-massive-xl-2-1-mpe-support/
+    date: "2026-12"
+    note: "Update news: per-note MPE, Discover tab, faster stereo Generate."
   - outlet: "Sound On Sound"
     title: "Native Instruments Massive X"
     url: https://www.soundonsound.com/reviews/native-instruments-massive-x

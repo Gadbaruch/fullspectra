@@ -14741,6 +14741,662 @@
    "score": 1,
    "status": "queued",
    "added": "2026-12-19"
+  },
+  {
+   "name": "Mewlure",
+   "developer": "Cat Psychedelia",
+   "url": "https://catpsychedelia.gumroad.com/l/mewlure",
+   "why": "first release (free one-knob ambient reverb, macOS AU/VST3) covered by Synthtopia 2026-12-18",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/18/mewlure-is-a-free-one-knob-ambient-reverb-plug-in/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "COVEN",
+   "developer": "Red Mirror Audio",
+   "url": "https://redmirroraudio.com/coven",
+   "why": "announced by Synthtopia 2026-12-18: seven-engine modular synth; release scheduled January 2027 — list only once it is out",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Sirocco Rack",
+   "developer": "Slate Digital",
+   "url": "https://slatedigital.com/sirocco-rack/",
+   "why": "new release (pedalboard-style multi-effect, 15 modules) covered by Synthtopia 2026-12-18",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "It's mono, yo!",
+   "developer": "Jarl Lyng",
+   "url": "https://apps.apple.com/us/app/its-mono-yo/id6758866918?mt=12",
+   "why": "new macOS utility (batch stereo-to-mono for hardware samplers, open source) covered by Synthtopia 2026-12-18",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/18/its-mono-yo-converts-sample-packs-to-mono-for-hardware-samplers/",
+    "https://github.com/JarlLyng/It-s-mono-yo-"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "FFOSSO",
+   "developer": "Orchestral Tools",
+   "url": "https://www.ffosso.com/",
+   "why": "patchable instrument named by CDM 2026-12-18 among new modular environments (free to try)",
+   "sources": [
+    "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "One",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "discovery: Effects / Mastering, named by 3 outlet(s), 22 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/50-Mastering-/13232-One",
+    "https://www.soundonsound.com/news/ik-multimedia-launch-tonex-one",
+    "https://www.gearnews.com/ik-multimedia-tonex-one/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Nave",
+   "developer": "Waldorf",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 6 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/12435-Nave",
+    "https://bedroomproducersblog.com/2015/07/08/waldorf-nave-review/",
+    "https://www.synthtopia.com/content/2015/05/26/waldorf-nave-now-available-as-a-plugin-vst-au-aax/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "TRK-01",
+   "developer": "Native Instruments",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 5 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8006-TRK-01",
+    "https://www.musicradar.com/how-to/how-to-create-a-kickgliding-bass-combo-using-native-instruments-trk-01",
+    "https://www.gearnews.com/trk-01-play-and-other-christmas-treats-from-native-instruments/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "JV-1080",
+   "developer": "Roland",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 3 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15268-JV-1080",
+    "https://www.musicradar.com/news/great-synth-showdown-roland-jv-1080",
+    "https://www.musicradar.com/news/blast-from-the-past-roland-jv-1080"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Hats",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "discovery: Instruments / Drum Machine, named by 2 outlet(s), 3 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/2220-Hats",
+    "https://www.musicradar.com/reviews/tech/audiothing-hats-639370",
+    "https://www.gearnews.com/audiothing-releases-hats-hi-hat-cymbal-synth/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Eos 2",
+   "developer": "Audio Damage",
+   "url": "",
+   "why": "discovery: Effects / Reverb, named by 2 outlet(s), 3 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/4630-Eos-2",
+    "https://www.synthtopia.com/content/2017/06/28/audio-damage-brings-eos-2-to-ios/",
+    "https://www.synthtopia.com/content/2017/05/09/audio-damage-eos-2-algorithmic-reverb-now-available-for-mac-windows/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Air",
+   "developer": "Sound Particles",
+   "url": "",
+   "why": "discovery: Effects / Multi-Effect, named by 2 outlet(s), 3 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/6557-Air",
+    "https://www.soundonsound.com/news/sound-particles-release-air-music-edition",
+    "https://bedroomproducersblog.com/2022/11/10/sound-particles-air/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "RESO",
+   "developer": "Mastering The Mix",
+   "url": "",
+   "why": "discovery: Effects / Dynamics Processor, named by 2 outlet(s), 3 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/8320-RESO",
+    "https://www.musicradar.com/reviews/mastering-the-mix-reso-review",
+    "https://www.musicradar.com/news/mastering-the-mix-reso-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "XV-5080",
+   "developer": "Roland",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15297-XV-5080",
+    "https://www.synthtopia.com/content/2019/12/12/roland-cloud-introduces-xv-5080-swiss-army-knife/",
+    "https://www.gearnews.com/roland-cloud-puts-the-xv-5080-universe-of-sound-online/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "TAL-J-8",
+   "developer": "TAL",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/9674-TAL-J-8",
+    "https://www.gearnews.com/tal-j-8-rolands-jupiter-8-captured-in-a-new-emulation/",
+    "https://www.musicradar.com/news/togu-audio-line-challenges-arturia-and-roland-with-the-tal-j-8-jupiter-8-synth-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Pipa",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8715-Pipa",
+    "https://www.soundonsound.com/reviews/klevgrand-pipa",
+    "https://www.gearnews.com/klevgrand-pipa-youve-found-your-voice-with-this-singing-synthesizer/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "DUST",
+   "developer": "SoundMorph",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10541-DUST",
+    "https://www.soundonsound.com/reviews/soundmorph-dust",
+    "https://www.musicradar.com/reviews/soundmorph-dust"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Pads",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/3360-Pads",
+    "https://www.gearnews.com/pads-lush-pad-synthesizer-klevgrand/",
+    "https://www.synthtopia.com/content/2016/12/16/klevgrand-intros-pads-synth-for-ios-mac-windows/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Boom",
+   "developer": "AIR Music Technology",
+   "url": "",
+   "why": "discovery: Instruments / Drum Machine, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/3889-Boom",
+    "https://www.gearnews.com/air-sets-off-boom-drum-machine-stand-alone-plug/",
+    "https://www.musicradar.com/news/boom-air-music-technologys-drum-machine-breaks-out-of-pro-tools-as-a-vstau-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "DRUM",
+   "developer": "Loopcloud Plugins",
+   "url": "",
+   "why": "discovery: Instruments / Virtual Instruments, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8319-DRUM",
+    "https://www.musicradar.com/reviews/loopmasters-loopcloud-drum-and-play",
+    "https://www.attackmagazine.com/technique/video-tutorials/beat-dissected-5-4-drum-and-bass-inspired-by-machinedrum-using-loopcloud/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "RP-EQ",
+   "developer": "Rob Papen",
+   "url": "",
+   "why": "discovery: Effects / EQ, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/1826-RP-EQ",
+    "https://www.soundonsound.com/reviews/rob-papen-rp-eq",
+    "https://www.synthtopia.com/content/2015/09/28/rob-papen-rp-eq-not-a-bread-and-butter-equalizer/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Dawn",
+   "developer": "Wave Alchemy",
+   "url": "",
+   "why": "discovery: Effects / Reverb, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/12155-Dawn",
+    "https://www.gearnews.com/alphatheta-omnis-duo-and-wave-eight-a-new-dawn-for-pioneer-dj/",
+    "https://www.soundonsound.com/news/dawn-reverb-plug-wave-alchemy"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Tupe",
+   "developer": "Goodhertz",
+   "url": "",
+   "why": "discovery: Effects / Tape Emulation, named by 2 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/18131-Tupe",
+    "https://www.soundonsound.com/reviews/goodhertz-tupe",
+    "https://www.gearnews.com/goodhertz-tupe-hybrid-tube-and-tape-saturation-plug-in-takes-off-at-last/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "LOW",
+   "developer": "BEATSURFING",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16473-LOW",
+    "https://www.gearnews.com/beatsurfing-low-bass-synth-plugin/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "RES-09",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/14622-RES-09",
+    "https://www.gearnews.com/audiothing-res-09-synth/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "RAW-2",
+   "developer": "Rob Papen",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/14512-RAW-2",
+    "https://www.synthtopia.com/content/2025/03/11/rob-papen-explorer-10-now-available-includes-raw-2-and-synfex-and-more/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "SGX-2",
+   "developer": "KORG",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16096-SGX-2",
+    "https://www.synthtopia.com/content/2025/10/28/korg-collection-6-adds-trinity-ps-3300-sgx-2-virtual-instruments/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "DRUW",
+   "developer": "BEATSURFING",
+   "url": "",
+   "why": "discovery: Instruments / Virtual Instruments, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18376-DRUW",
+    "https://www.gearnews.com/beatsurfing-druw-synths/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "NEON",
+   "developer": "UJAM",
+   "url": "",
+   "why": "discovery: Instruments / Virtual Instruments, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/17694-NEON",
+    "https://www.soundonsound.com/news/ujam-introduce-virtual-drummer-neon"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "PUSH",
+   "developer": "KERN Audio",
+   "url": "",
+   "why": "discovery: Effects / Compressor, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/17610-PUSH",
+    "https://bedroomproducersblog.com/2026/05/20/kern-audio-push/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "VCME",
+   "developer": "Goodhertz",
+   "url": "",
+   "why": "discovery: Effects / Compressor, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18142-VCME",
+    "https://www.soundonsound.com/reviews/goodhertz-vcme-3"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "AL-1",
+   "developer": "Naturl Audio",
+   "url": "",
+   "why": "discovery: Effects / Limiter, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/9-Limiter/18388-AL-1",
+    "https://www.soundonsound.com/reviews/naturl-audio-al-1"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Mesa",
+   "developer": "Venomode",
+   "url": "",
+   "why": "discovery: Effects / Limiter, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/9-Limiter/16307-Mesa",
+    "https://bedroomproducersblog.com/2025/11/17/venomode-mesa-lite/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Haze",
+   "developer": "Lunacy",
+   "url": "",
+   "why": "discovery: Effects / Chorus, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/11-Chorus/15265-Haze",
+    "https://bedroomproducersblog.com/2025/07/07/lunacy-audio-haze-filter/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Pana",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "discovery: Effects / Stereo Width, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/8714-Pana",
+    "https://www.gearnews.com/klevgrand-pana-natural-panning-plug-in-does-the-ol-l-r-justice/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "DJFX",
+   "developer": "W. A. Production",
+   "url": "",
+   "why": "discovery: Effects / Multi-Effect, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/15045-DJFX",
+    "https://bedroomproducersblog.com/2025/06/06/w-a-production-djfx/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "DIAL",
+   "developer": "Thenatan Audio",
+   "url": "",
+   "why": "discovery: Effects / Multi-Effect, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17962-DIAL",
+    "https://bedroomproducersblog.com/2026/09/25/thenatan-dial-radio-free/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Onde",
+   "developer": "MNTRA Instruments",
+   "url": "",
+   "why": "discovery: Instruments / Virtual Instruments, named by 1 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/16528-Onde",
+    "https://www.synthtopia.com/content/2018/10/15/la-voix-du-luthier-onde-pyramid-speakers-bring-acoustic-resonances-to-electronic-instruments/",
+    "https://www.synthtopia.com/content/2018/05/09/la-voix-du-luthier-onde-speaker-for-electronic-instruments/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Glow",
+   "developer": "Wave Alchemy",
+   "url": "",
+   "why": "discovery: Effects / Reverb, named by 1 outlet(s), 2 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/12153-Glow",
+    "https://www.soundonsound.com/reviews/wave-alchemy-glow",
+    "https://www.soundonsound.com/news/wave-alchemy-reveal-glow"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "SOLO",
+   "developer": "TAQS.IM",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16573-SOLO",
+    "https://www.gearnews.com/taqs-im-solo-synth-authentic-world-and-middle-eastern-sounds/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "F.’em",
+   "developer": "Tracktion",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8142-F-em",
+    "https://www.synthtopia.com/content/2021/06/01/tracktion-intros-face-melting-11-operator-fm-synth-f-em/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "BIT-2",
+   "developer": "Rob Papen",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10494-BIT-2",
+    "https://www.synthtopia.com/content/2023/04/28/rob-papen-instruments-intros-bit-2-virtual-analog-synthesizer/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "HALO-2",
+   "developer": "DHPlugins",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10397-HALO-2",
+    "https://bedroomproducersblog.com/2023/07/22/dhplugins-halo-2-lite/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Helm",
+   "developer": "Matt Tytel",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/17914-Helm",
+    "https://bedroomproducersblog.com/2015/08/08/matt-tytel-helm-vst/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "HX-20",
+   "developer": "UVI",
+   "url": "",
+   "why": "discovery: Instruments / Synth, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/17916-HX-20",
+    "https://www.synthtopia.com/content/2023/12/07/uvi-intros-hx-20-software-synth-inspired-by-classic-korg-ms-20/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Cozy",
+   "developer": "UJAM",
+   "url": "",
+   "why": "discovery: Instruments / Drum Machine, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/15009-Cozy",
+    "https://www.soundonsound.com/reviews/ujam-beatmaker-cozy"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Trax",
+   "developer": "Thenatan Audio",
+   "url": "",
+   "why": "discovery: Instruments / Drum Machine, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/15980-Trax",
+    "https://www.musicradar.com/reviews/thenatan-trax"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-19",
+   "new_maker": true
+  },
+  {
+   "name": "Ting",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "discovery: Instruments / Virtual Instruments, named by 1 outlet(s), 1 mentions",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8734-Ting",
+    "https://www.soundonsound.com/news/klevgrand-unveil-ting"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
   }
  ]
 }

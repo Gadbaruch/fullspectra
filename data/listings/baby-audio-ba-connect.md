@@ -80,6 +80,11 @@ mentions:
     url: https://musictech.com/news/gear/ba-connect-baby-audio/
     date: 2026-12
     note: Launch news with a quote from the founder.
+  - outlet: CDM
+    title: "Baby Audio made an open grid for connecting their DSP, and it's free now"
+    url: https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/
+    date: 2026-12
+    note: Places it among this month's new modular environments and likens it to Bitwig's Grid.
 used_by: []
 risk_label: none
 reality_confidence: high
