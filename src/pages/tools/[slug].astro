@@ -364,10 +364,10 @@ const jsonLd = {
   .why dt { min-width: 0; }
   .why dd { margin: 0; padding-top: 2px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
 
-  .facts { display: grid; grid-template-columns: 130px 1fr; margin: 0; font-size: 15px; line-height: 1.5; }
+  .facts { display: grid; grid-template-columns: 130px minmax(0, 1fr); margin: 0; font-size: 15px; line-height: 1.5; }
   .facts dt, .facts dd { margin: 0; padding: 11px 0; border-top: 1px solid var(--hair); }
   .facts dt { color: var(--text-3b); }
-  .facts dd { color: var(--text); }
+  .facts dd { color: var(--text); overflow-wrap: anywhere; }
   .cap::first-letter { text-transform: uppercase; }
   .cap { display: block; }
   .note { display: block; margin-top: 3px; font-size: 14px; line-height: 1.5; color: var(--text-2b); }

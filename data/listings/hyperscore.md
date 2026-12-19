@@ -10,7 +10,7 @@ platforms_note: "Hyperscore 5 runs in Chrome 120+, Firefox 116+, Edge 120+ and S
 formats: [Standalone]
 price_usd: 0
 price_model: subscription
-price_note: "Free Starter account (5 scores, 4 melody and percussion windows, 1 sketch window, orchestra sounds, MP3 export) · Basic $3.99/month · Premium $9.99/month ($8/month yearly) · Supreme $14.99/month ($12/month yearly) · Classroom $199 plus $2 per seat a year, free for schools and districts (newharmonyline.org/hyperscore/purchase, read 19 Dec 2026)"
+price_note: "Free Starter account (5 scores, 4 melody and percussion windows, 1 sketch window, orchestra sounds, MP3 export) · Basic $3.99/month · Premium $9.99/month ($8/month yearly) · Supreme $14.99/month ($12/month yearly) · Classroom $199 plus $2 per seat a year, free for schools and districts (purchase page, read 19 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Made for children and adults with no musical training: draw motives in small windows, then draw lines to arrange them."
 first_release: "2000"
