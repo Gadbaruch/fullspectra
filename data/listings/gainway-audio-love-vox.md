@@ -52,6 +52,7 @@ demos: []
 mentions: []
 used_by: []
 used_by_note: "Gainway announced it as 'GAINWAY x Drew Love', a collaboration, so Drew Love isn't counted as independent use."
+peers_checked: 2026-12-19
 ---
 
 ## Summary

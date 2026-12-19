@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.0.2 on CRQL's downloads page (checked 9 Dec 2026); its release date isn't shown."
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: detailed
     why: "Several ways to set the cepstral cutoff (resolution, the formant/harmonic split) for fine control over what is shifted."

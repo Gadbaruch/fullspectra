@@ -7214,3 +7214,29 @@ ramzoid:
   about: Producer and YouTuber who sells his own plug-ins (zoidclip, DIG, 808 Cooker) and drum kits.
   checked: false
   source: https://www.ramzoid.com/
+
+aloboi:
+  name: Aloboi
+  site: https://aloboi.gumroad.com/
+  kind: indie
+  based: Berlin, Germany
+  about: Berlin producer whose Alobend Synth retunes chords to just intonation as you play; developed with Maximilian Aebersold and Andrew Curiano.
+  checked: false
+  source: https://aloboi.gumroad.com/l/alobend-synth
+
+new-harmony-line:
+  name: New Harmony Line
+  site: https://newharmonyline.org/
+  kind: research
+  founded: 2019
+  about: US nonprofit that develops Hyperscore, the graphical composition tool that began at the MIT Media Lab in 2000.
+  checked: false
+  source: https://newharmonyline.org/hyperscore/
+
+pssst-instruments:
+  name: Pssst! Instruments
+  site: https://pssst-instruments.com/
+  kind: indie
+  about: Records prepared and unusual acoustic instruments; newer releases are native plug-ins, older ones Kontakt libraries.
+  checked: false
+  source: https://pssst-instruments.com/

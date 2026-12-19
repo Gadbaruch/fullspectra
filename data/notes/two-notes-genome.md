@@ -29,3 +29,4 @@ For data/listings/two-notes-genome.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
 - 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Feedback Emulator (guitar feedback synthesiser, no amp model): all still hold.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tiny-heat: still hold; `peers_checked` updated (Claude, social finds round).

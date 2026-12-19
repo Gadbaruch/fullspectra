@@ -23,7 +23,7 @@ differentiators:
   - text: "PPG-style wavetable engine, with a modulation matrix of 16 free and 9 fixed routings plus four maths 'modifiers'."
   - text: "16-part multimode with its own MIDI channel, velocity and key zone per part."
   - text: "Doubles as an editor for Blofeld hardware."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: cold
     why: "Edgy, bell-like digital wavetable timbres."

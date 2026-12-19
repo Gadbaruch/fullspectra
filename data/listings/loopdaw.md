@@ -22,7 +22,7 @@ differentiators:
   - text: "A simple browser DAW for arranging pre-made loops, aimed at non-musicians."
   - text: "Built for loop libraries such as Music Maker packs."
   - text: "Also downloadable for Windows, Linux and Android."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: loop-based
     why: "Arrange loops."

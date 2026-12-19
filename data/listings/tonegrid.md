@@ -83,7 +83,7 @@ community:
   sentiment: "No reviews or forum threads found; Reddit not reachable from this session. One YouTube commenter notes the app copies imported NAM and IR files into its own folder."
 used_by: []
 used_by_note: "None found."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 ---
 
 ## Summary

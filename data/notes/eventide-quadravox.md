@@ -13,3 +13,4 @@ For data/listings/eventide-quadravox.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal: "4 Voice Diatonic Pitch Shifter" (product page).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-depop, blok-tune: still hold; `peers_checked` updated (Claude, social finds round).

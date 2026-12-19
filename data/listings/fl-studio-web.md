@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Image-Line's browser FL Studio with interactive lessons built in."
   - text: "Projects open later in desktop FL Studio."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: []
 industry_use: none found
 risk_label: none

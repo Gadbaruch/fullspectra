@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Ensoniq SQ-80: sampled waves through analog filters."
   - text: "15 modern effects added."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Models the late-1980s Ensoniq."

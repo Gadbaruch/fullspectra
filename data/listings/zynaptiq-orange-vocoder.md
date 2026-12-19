@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2023-05"
 last_update_note: "Version IV, successor to the Prosoniq Orange Vocoder"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "24 vocoder algorithms, from analog models to speech, LPC, wavelet and ICA methods, with formant shifting."
   - text: "A 64-voice synth to use as the carrier, with a preset generator."

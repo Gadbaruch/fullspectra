@@ -64,7 +64,7 @@ mentions:
     date: "2026-12"
     note: "Sponsored sale post; notes it shifts perceived distance but isn't a de-reverb tool."
 used_by: []
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 ---
 
 ## Summary

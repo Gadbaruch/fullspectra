@@ -31,7 +31,7 @@ differentiators:
   - text: "Includes tempo-synced loop performances by Mickey Hart, Greg Ellis and Chalo Eduardo alongside the single hits."
   - text: "Built from Mickey Hart's and Remo's private collections: a 12 ft redwood branch, gourd marimba, deer hooves and antique clock shops."
   - text: "Five mic positions, including a Vintage set of RCA ribbon mics."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: []
 industry_use: none found
 risk_label: none

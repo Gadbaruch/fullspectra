@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A MIDI editor rather than a full DAW: piano roll, SoundFont playback and Web MIDI."
   - text: "Installable as an app."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: [open-source]
 industry_use: none found
 risk_label: none

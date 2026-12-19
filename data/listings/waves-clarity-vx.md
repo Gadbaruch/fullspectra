@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "AI noise removal for voice with one main control."
   - text: "For music, podcasts and video."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: [ai]
 industry_use: "none found"
 risk_label: none

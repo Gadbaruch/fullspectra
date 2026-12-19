@@ -16,3 +16,4 @@ For data/listings/time-off-audio-dime-ms.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under effects/stereo-imaging from the product page: mid-side processor
 - 2026-12-16 differentiators compared with the live listings in effects/stereo-imaging
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).

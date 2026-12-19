@@ -14,3 +14,4 @@ For data/listings/eva-instruments-upsizer-fx.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging & placement: EVA calls it a "perceived size plugin" and pairs it with Virtual Stage FX and Nearizer FX for placing sounds in a mix.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).

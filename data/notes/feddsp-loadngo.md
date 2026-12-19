@@ -18,3 +18,4 @@ For data/listings/feddsp-loadngo.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`odeholm-audio-slam-amp`): no claim broken (agent loop).
 - 2026-12-18 differentiators re-checked against new tools in this category (`neuralrack`, `ratatouille`): no claim broken (agent loop).
 - 2026-12-18 new shelf peer Feedback Emulator also has no amp, so "the only tool in this category with no amp in it" became "the only cabinet-only tool in this category"; others still hold.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tiny-heat: still hold; `peers_checked` updated (Claude, social finds round).

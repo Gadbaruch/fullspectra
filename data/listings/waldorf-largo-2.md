@@ -21,7 +21,7 @@ differentiators:
   - text: "Three oscillators per voice with 68 wavetables from Waldorf's Microwave, Wave, Q and Blofeld."
   - text: "Up to four layers per sound, two filters including formant (vowel) types, and a 16-slot mod matrix."
   - text: "Rebuilt with a scalable interface; loads Largo 1 sounds."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Wavetables from classic Waldorf synths."

@@ -21,3 +21,4 @@ For data/listings/fl-studio-web.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (draum-1040, loopdaw); still hold, `vs` updated (Claude).
 - 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).

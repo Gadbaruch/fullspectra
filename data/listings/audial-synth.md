@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: "1.0.2 (3 Dec 2026, GitHub): sign in with an Audial account instead of an API key"
 added: 2026-12-15
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 differentiators:
   - text: "Adds a Resynth panel to Vital's open-source synth: drop in one sound of up to 20 seconds and a hosted AI engine returns an editable patch."
   - text: The patch it makes is a normal .vital preset on your disk, with every oscillator, envelope and effect open to edit, and it also opens in Vital itself.

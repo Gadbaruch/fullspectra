@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
 how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity, Noise Repellent and KeySpike are free."
-updated: 2026-12-17
+updated: 2026-12-19
 sections:
   - heading: Hiss, hum and rumble
     picks:
@@ -24,8 +24,8 @@ sections:
     picks:
       - tool: waves-clarity-vx
         why: "A neural network separates the voice from background noise, with one main control for how much to remove. For vocals, podcasts and video."
-      - tool: waves-ns1-noise-suppressor
-        why: "One fader that reduces background noise between and under words in real time. Made for dialogue, podcast and broadcast clean-up."
+      - tool: blok-depop
+        why: "For mouth clicks and pops on a vocal: raise one Sensitivity control from zero until they go, and use Removed listen to hear only what it takes out."
       - tool: waves-clarity-vx-dereverb
         why: "Takes the room out of voice recorded in an untreated space, for a vocal or interview recorded somewhere that echoes."
   - heading: Room

@@ -22,3 +22,4 @@ For data/listings/amped-studio.md. Never shown on the site.
 - 2026-12-13 audit re-check: price, platforms, formats, last update unchanged; free Starter plan visible on ampedstudio.com ("Get started for free") and on /pricing (Premium $6.99, Pro $12.99/month list, shown discounted to $5.99/$9.99) (Claude)
 - 2026-12-14 differentiators re-checked against new shelf peer `online-sequencer`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Up to eight harmony voices from one vocal, following key or MIDI."
   - text: "Per-voice pitch, formant, panning, delay and filtering."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Up to eight harmony voices from one vocal."

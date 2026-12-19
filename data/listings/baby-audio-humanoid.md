@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Turns sung takes into robotic vocals with FFT retuning, resynthesis and freeze."
   - text: "Play new melodies and chords from one take via MIDI; also runs as AUv3 on iOS."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: cold
     why: "Robotic, hyper-synthetic vocals by design."

@@ -1,0 +1,17 @@
+# ENHANCE: curator notes
+
+For data/listings/blok-enhance.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Shelf: BLOK files it under Enhancer, Mastering, Saturation and Stereo Width; filed in Multi-FX because it combines saturation, resonance smoothing, peak shaping and widening. Saturation & distortion is the alternative.
+- No YouTube demos, press mentions, Reddit threads (reddit.com is blocked to our search) or famous-use evidence found; searches on 19 Dec 2026 for BLOK and the product name only returned other products (Devious Machines Duck, [BLOK] by Zephod).
+- No official social channels or community places found: the site footer has only a support email.
+- Not sold individually anywhere we found: the FAQ says BOINK is the only plug-in a free account can download, and every plan includes the full catalogue.
+- No independent coverage yet; the catalogue is very new (first plug-ins Sept–Oct 2026). Publisher: ESTRELA RECORDS (French SAS, Volx), per the BLOK legal centre.
+- Release dates come from BLOK's public catalogue data (first_published_at and the signed release payload), not from a changelog page.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under Multi-FX: BLOK catalogue categories "Enhancer · Mastering · Saturation · Stereo Width" and a description that combines four processes. Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.

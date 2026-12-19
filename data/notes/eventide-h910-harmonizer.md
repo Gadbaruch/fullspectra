@@ -15,3 +15,4 @@ For data/listings/eventide-h910-harmonizer.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Pitch & vocal: a pitch shifter first, with delay and modulation. All Sound On Sound, MusicRadar and Eventide used-by pages read on 2026-12-15.
 - 2026-12-15 checked against new shelf peers (gainway-audio-love-vox): differentiators still hold, no change.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-depop, blok-tune: still hold; `peers_checked` updated (Claude, social finds round).

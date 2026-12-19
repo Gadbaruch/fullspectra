@@ -18,3 +18,4 @@ For data/listings/air-music-technology-tape-double-track.md. Never shown on the 
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging with the other double-tracking tools: AIR describes it as a recreation of a classic double-tracking effect.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 audit: re-verified on AIR's page (no version or price shown, 10-day trial, macOS 14+ / Windows 10-11); platforms_note now mentions Force standalone and MPC desktop 3.6+
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).

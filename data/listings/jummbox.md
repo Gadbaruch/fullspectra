@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "A BeepBox mod with more instruments, effects and modulation channels."
   - text: "Keeps the song-in-the-link sharing."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: [open-source]
 industry_use: none found
 risk_label: none

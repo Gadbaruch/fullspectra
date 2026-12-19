@@ -1,0 +1,17 @@
+# STASIS: curator notes
+
+For data/listings/blok-stasis.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Windows: BLOK's catalogue lists macOS and Windows for every plug-in and the site says Windows 11 VST3 in general, but STASIS's own compatibility line names only macOS (Apple Silicon, macOS 11 or later). Filed as macOS only; recheck.
+- No YouTube demos, press mentions, Reddit threads (reddit.com is blocked to our search) or famous-use evidence found; searches on 19 Dec 2026 for BLOK and the product name only returned other products (Devious Machines Duck, [BLOK] by Zephod).
+- No official social channels or community places found: the site footer has only a support email.
+- Not sold individually anywhere we found: the FAQ says BOINK is the only plug-in a free account can download, and every plan includes the full catalogue.
+- No independent coverage yet; the catalogue is very new (first plug-ins Sept–Oct 2026). Publisher: ESTRELA RECORDS (French SAS, Volx), per the BLOK legal centre.
+- Release dates come from BLOK's public catalogue data (first_published_at and the signed release payload), not from a changelog page.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under Reverb: BLOK catalogue category "Reverb" and the description "from a quiet halo to a long, moving wash". Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.

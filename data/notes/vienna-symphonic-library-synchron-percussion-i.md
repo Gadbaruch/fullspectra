@@ -19,3 +19,4 @@ For data/listings/vienna-symphonic-library-synchron-percussion-i.md. Never shown
 - 2026-12-13 audit: image added (official product page, vsl.co.at) (Claude)
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).

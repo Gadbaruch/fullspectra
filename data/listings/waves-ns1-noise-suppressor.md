@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One fader for noise reduction on speech."
   - text: "Reduces noise between and under words in real time."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Suppresses background noise around speech."

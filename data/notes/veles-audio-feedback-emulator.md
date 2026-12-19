@@ -13,3 +13,4 @@ For data/listings/veles-audio-feedback-emulator.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent (listings loop) from the scout queue (BPB, Dec 2026). Filed under Effects › Amp & cab sims: the developer calls it a "guitar feedback plugin" that goes on the DI track before the amp sim. Facts from veles.audio (product page, FAQ, changelog) read 18 Dec 2026.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tiny-heat: still hold; `peers_checked` updated (Claude, social finds round).

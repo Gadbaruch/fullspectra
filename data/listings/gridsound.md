@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Built directly on the Web Audio API by a two-person team, developed in the open since 2016."
   - text: "A wavetable synth, slicer and automation on a pattern timeline."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: [open-source]
 industry_use: none found
 risk_label: none

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Cleans hiss, hum, traffic and wind from dialogue."
   - text: "Aimed at video editors."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Cleans dialogue without hurting the voice."

@@ -30,7 +30,7 @@ differentiators:
   - text: "A free instrument devoted to one tuned steel tongue drum with a three-octave range, rather than a percussion collection."
   - text: "Its Cycle x3 option stretches each note's round robin from 4 to 12 samples, and Double plays different samples on the left and right channels."
   - text: "Has had no update since its 2017 v1.01 release; its Mac requirements still name Intel Macs and OS X 10.7."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

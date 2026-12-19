@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "1.2.0 on the App Store (23 Oct 2024): six new instruments, half/double time, resizable window; desktop page lists v1.2.1 (updated authorisation)"
 added: 2026-12-14
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "Made only for shakers and similar hand percussion: 18 sampled instruments, from egg and tambourine to caxixi, ghungroos, seeds and a match box."
   - text: "Its own sequencer knows where each sample's accent falls and tracks in- and out-shakes, so patterns sound played rather than looped."

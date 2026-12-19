@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 1.1.7 on the product page (15 Dec 2026); public launch 8 Dec 2026 after a Patreon release in July
 added: 2026-12-15
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 differentiators:
   - text: Up to 110 voices per note, each with its own pitch, phase, waveform and movement, instead of stacked copies of one oscillator.
   - text: The free mode generates, plays and saves new presets without limit; a licence is needed to edit them.

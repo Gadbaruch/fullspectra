@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "Fewer knobs, fewer decisions, more finished songs."
 how_picked: "Each one replaces a long chain or a fiddly setup with one knob, a few faders or an assistant that gives you a starting point. Two are free."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Sounds and drums
     picks:
@@ -32,8 +32,8 @@ sections:
         why: "Sidechain-style pumping in time with the track from one knob, with no sidechain routing to set up."
       - tool: tim-exile-finalist
         why: "Drop in a song's stems, flip through genre presets and set how hard each group is worked. It mixes and masters in one go, and trying ideas is free; exporting is paid."
-      - tool: scaler-music-liquify
-        why: "Five mixing stages in one window, including one that boosts in-key frequencies and tames out-of-key ones."
+      - tool: blok-enhance
+        why: "One Depth knob runs tube saturation, resonance smoothing, peak shaping and stereo widening together, for a single track, a bus or a quick finish before mastering."
   - heading: Master
     picks:
       - tool: brainworx-bx-masterdesk
