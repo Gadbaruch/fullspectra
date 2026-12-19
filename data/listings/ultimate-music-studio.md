@@ -15,7 +15,7 @@ formats:
 price_usd: 0
 price_model: open-source
 price_note: Free download from GitHub (17 Dec 2026); some optional cloud models run through OpenRouter
-licence: "App: MIT · Models have their own licences: YuE2 is CC BY-NC 4.0 with a permission for individual creators (companies need a licence), and the SheetSage2 model used for covers is CC BY-NC 4.0 without it · ACE-Step 1.5 is MIT; MiniMax Music 3 has its own community licence with commercial terms · check any other model before commercial use"
+licence: "App: MIT · Models have their own licences: YuE2 is CC BY-NC 4.0 with a permission for individual creators (companies need a licence), and the SheetSage2 model used for covers is CC BY-NC 4.0 without it · ACE-Step 1.5 is MIT; ACE Music V1 Flash (added in 6.0) has its own community licence: commercial use is allowed, but offering it as a service needs a separate licence; MiniMax Music 3 has its own community licence with commercial terms · check any other model before commercial use"
 difficulty: intermediate
 difficulty_reason: A style and lyrics are enough for a first song; choosing models, editing scores and training take more learning.
 first_release: 2026-09
@@ -30,9 +30,9 @@ keywords:
   - k: high-level
     why: You describe the song; the model writes and performs it.
   - k: automatic
-    why: Picks a model set for your graphics card and starts the engine itself.
+    why: Arranges and sings a whole song from a text description; you steer with words, not playing.
 differentiators:
-  - text: Runs song models such as YuE2, ACE-Step and MiniMax Music 3 on your own computer from one app, and compares takes made with different ones.
+  - text: Runs song models such as YuE2, ACE Music V1 Flash, ACE-Step and MiniMax Music 3 on your own computer from one app, and compares takes made with different ones.
   - text: "With YuE2, a song comes with its score: change notes, chords or key and render it again."
   - text: Turns a finished song, stem or take into multi-instrument MIDI, and exports an Ableton Live project with stems.
   - text: Trains your own LoRA styles and singing voices on an NVIDIA card.

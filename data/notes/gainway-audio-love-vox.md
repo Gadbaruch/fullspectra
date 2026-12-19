@@ -7,10 +7,11 @@ For data/listings/gainway-audio-love-vox.md. Never shown on the site.
 
 ## Missing / to check
 - Sources: gainwayaudio.com blocks ClaudeBot and anthropic-ai in robots.txt, so it was not fetched. Product facts come from the page text Gad pasted on 15 Dec 2026; dates and the Instagram account come from Bing result snippets.
-- Images: none. Searched Bing Images and the web on 15 Dec 2026; no third-party page shows the interface. Add a screenshot when Gad or Gainway sends one.
+- Images: none. 19 Dec 2026: gainwayaudio.com still disallows ClaudeBot and anthropic-ai in robots.txt, so its images can't be taken by Claude. A curl fetch before the robots.txt check showed Love Vox now has its own page (https://gainwayaudio.com/love-vox) with interface screenshots (main, pad, Tune, Advanced); nothing from it was used. Gad can add one by hand or ask Gainway; the `url` could also point to that page.
 - Demos, mentions, Equipboard, Reddit: nothing found (KVR, BPB, rekkerd, Synthtopia, Gearnews, MusicRadar, Plugin Boutique and YouTube searched). Gainway's demos are Instagram reels.
 - New maker (company launch post indexed 21 Nov 2026); code signing not checked.
 - Product page address not confirmed; `url` points to the plug-in library on Gainway's home page, where Love Vox is listed. Swap in the product page when known.
 
 ## History
 - 2026-12-15 created and published by Claude from a link Gad sent (seen on Instagram). Filed under Pitch & vocal: Gainway calls it a "vocal processor", with tuning built in.
+- 2026-12-19 audit: no image added; gainwayaudio.com blocks Claude in robots.txt (Love Vox now has its own page with interface screenshots Gad could add).

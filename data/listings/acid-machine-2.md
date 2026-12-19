@@ -6,11 +6,11 @@ developer: Errozero
 developer_note: "Errozero (errozero.co.uk) is a one-person studio; the app's About page credits code, design and concept to Errozero, 2016–2018"
 category: workstations/grooveboxes
 platforms: [Web]
-platforms_note: "Runs in the browser; the developer recommends Chrome. The page at errozero.co.uk/acid-machine/ embeds the app from an http address, so if it stays blank, open the https app link · a desktop app was offered, but its download page showed no download on 13 Dec 2026"
+platforms_note: "Runs in the browser; the developer recommends Chrome. The page at errozero.co.uk/acid-machine/ embeds the app from an http address, so if it stays blank, open the https app link · a desktop app was offered, but its download page showed no download on 19 Dec 2026"
 formats: [Standalone]
 price_usd: 0
 price_model: free
-price_note: "Free in the browser, no account (checked 13 Dec 2026)"
+price_note: "Free in the browser, no account (checked 19 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "Randomize gives a running acid line in seconds, but writing your own lines with accents and slides in the piano roll and chaining patterns into a song takes some 303-style know-how."
 first_release: "2016"

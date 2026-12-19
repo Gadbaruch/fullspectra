@@ -22,3 +22,4 @@ For data/listings/acon-digital-acoustica-8.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (fxchainplayer); still hold, `vs` updated (Claude).
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 audit: last update → Acoustica 8.1 (free update, announced 15 Dec 2026 on Acon's blog); list prices $149 / $299 / $449 and system requirements unchanged; sale note updated (25% off until 4 Jan 2027) (agent loop).

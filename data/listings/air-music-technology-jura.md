@@ -7,15 +7,15 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows]
 platforms_note: "macOS 12–15 · Windows 10 or 11 · 4 GB RAM (8 GB recommended) · also VST2 · runs standalone on Akai MPC (2.12.2+) and Force (3.2.4+) hardware and in MPC desktop software (2.11+) · internet needed to authorise"
 formats: [VST3, AU, AAX]
-price_usd: 149.99
+price_usd: 149
 price_model: paid
-price_note: "$149.99 list (launch coverage, Rekkerd, May 2023; launched at $74.99 until 13 Jun 2023) · often discounted · AIR's page sells it without showing the list price during its Dec 2026 sale · 10-day trial from AIR's page"
+price_note: "$149 list (KVR Marketplace, checked 19 Dec 2026; $149.99 at launch per Rekkerd, May 2023, with a $74.99 intro price until 13 Jun 2023) · often discounted · AIR's page sells it without showing the list price during its Dec 2026 sale · 10-day trial from AIR's page"
 difficulty: beginner
 difficulty_reason: "A classic one-oscillator panel of sliders with presets; the modern view adds only a few extra controls."
 first_release: "2023-05"
 first_release_confidence: high
 last_update: "2023-05"
-last_update_note: "release date; AIR's page shows no version or later update date"
+last_update_note: "release date; AIR's page now offers the v1.2.0.8 installer and KVR lists v1.2.1.14, but neither gives an update date (checked 19 Dec 2026)"
 added: 2026-12-14
 peers_checked: 2026-12-18
 tags: [emulation]

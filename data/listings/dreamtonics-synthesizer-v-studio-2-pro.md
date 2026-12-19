@@ -51,6 +51,11 @@ links:
     url: https://dreamtonics.com/download-free-trials/
   - label: Plugins and DAW integration (help)
     url: https://resource.dreamtonics.com/help-ara-en
+images:
+  - src: /images/tools/dreamtonics-synthesizer-v-studio-2-pro/ui-1.webp
+    alt: "Synthesizer V Studio 2 Pro editor: arrangement with Lead and Octave tracks, piano roll with lyric notes, phonemes and pitch curves, and side panels for expression, AI retakes, voice, language and vocal modes"
+    source: "Image: Plugin Boutique"
+    permission: "third-party, no official image found: Plugin Boutique product page main image, https://www.pluginboutique.com/products/17506-Synthesizer-V-Studio-2-Pro, downloaded 2026-12-19; dreamtonics.com and store.dreamtonics.com refuse automated requests (HTTP 403), so official pages could not be checked"
 demos:
   - title: "Dreamtonics Synthesizer V Studio 2 Pro | Review"
     youtube_id: "d41H-r7bwGw"

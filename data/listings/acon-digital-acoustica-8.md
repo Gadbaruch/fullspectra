@@ -13,13 +13,13 @@ prices:
   - { label: "Premium", usd: 299, note: "up to 7.1.2; tools also as DAW plugins; Drum Production Suite, Extract:Dialogue 2, Restoration Suite 3" }
   - { label: "Ultimate", usd: 449, note: "up to 9.1.6; adds DeVerberate 3, DeFilter and Verberate Immersive 2" }
 price_model: paid
-price_note: "One-time perpetual licence, no subscription · 30-day full trial, no credit card · festive sale on 9 Dec 2026: $112 / $224 / $337 (list prices in the table) · VAT included where applicable"
+price_note: "One-time perpetual licence, no subscription · 30-day full trial, no credit card · 25% off until 4 Jan 2027: $112 / $224 / $337 (list prices in the table; checked 19 Dec 2026) · VAT included where applicable"
 difficulty: intermediate
 difficulty_reason: "Editing and one-click repair (Analyse in Restoration Suite 3) are quick to learn; spectral repair and immersive mastering take practice."
 first_release: "2000"
 first_release_confidence: low
-last_update: "2026-09"
-last_update_note: "Acoustica 8 released 10 Sept 2026: machine-learning DeNoise 3 and DeHum 3, Restoration Suite 3, AudioFill, redesigned interface, up to 9.1.6"
+last_update: "2026-12"
+last_update_note: "Acoustica 8.1, free update announced 15 Dec 2026 (Acon Digital blog): Music Release project type with DDP export, Spectral Clone Stamp, per-clip gain, up to 64 channels in Ultimate. Acoustica 8 released 10 Sept 2026: machine-learning DeNoise 3 and DeHum 3, Restoration Suite 3, AudioFill, redesigned interface, up to 9.1.6"
 added: 2026-12-09
 peers_checked: 2026-12-15
 keywords:

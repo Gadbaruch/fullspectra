@@ -47,7 +47,11 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.orchestraltools.com/tom-holkenborgs-percussion
-images: []
+images:
+  - src: /images/tools/orchestral-tools-tom-holkenborgs-percussion/ui-1.webp
+    alt: "SINE player Library page with Tom Holkenborg's Percussion open: folders for Performance kit, Bass Drums, Surdos, Tupans, Concert Toms, Taye Toms, Marching Band Drums and Custom Drums, the articulation list and the keyboard"
+    source: "Image: Epicomposer"
+    permission: "third-party, no official image found: Epicomposer review, https://epicomposer.com/orchestral-tools-tom-holkenborgs-percussion-review/, downloaded 2026-12-19; 2021 screenshot, layout matches the SINE player in Orchestral Tools' 2026 videos"
 demos:
   - title: "Tom Holkenborg's Percussion: Walkthrough"
     youtube_id: "lIxp22GjUBs"

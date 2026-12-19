@@ -15,7 +15,7 @@ difficulty_reason: "One oscillator, an envelope, six effects and 20 presets."
 first_release: "2026-11"
 first_release_confidence: low
 last_update: "2026-11"
-last_update_note: "Version 1.0.0 is the file on itch.io (read 16 Dec 2026; no date shown)"
+last_update_note: "Version 1.0.0 is the file on itch.io (checked 19 Dec 2026; no date shown)"
 added: 2026-12-09
 differentiators:
   - text: "A single-oscillator pad synth for dungeon synth, fantasy and ambient music."

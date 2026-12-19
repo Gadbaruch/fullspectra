@@ -9,13 +9,13 @@ platforms_note: "Windows x64 · macOS 13.4 or later on Apple Silicon only (no In
 formats: [Standalone]
 price_usd: 0
 price_model: free
-price_note: "Free download for Mac and PC from the Acustica Audio product page (read 14 Dec 2026); no account needed (Bedroom Producers Blog, 4 Dec 2026)"
+price_note: "Free download for Mac and PC from the Acustica Audio product page (checked 19 Dec 2026); no account needed (Bedroom Producers Blog, 4 Dec 2026)"
 difficulty: advanced
 difficulty_reason: "Easy mode gives quick measurements, but its main use (Expert mode, sweeps, Hammerstein and IMD analysis) needs measurement know-how."
 first_release: "2026-12"
 first_release_confidence: high
 last_update: "2026-12"
-last_update_note: "Version 0.2.9; Windows and macOS builds updated 10 Dec 2026 with native Core Audio on macOS (Acustica's KVR announcement thread)"
+last_update_note: "Version 0.2.9; Windows and macOS builds updated again 15 Dec 2026, bringing full Core Audio measurement to macOS (after native Core Audio on 10 Dec) (Acustica's KVR announcement thread, checked 19 Dec 2026)"
 added: 2026-12-14
 peers_checked: 2026-12-17
 keywords:

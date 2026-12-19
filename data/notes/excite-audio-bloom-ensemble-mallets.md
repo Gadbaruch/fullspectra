@@ -8,7 +8,7 @@ For data/listings/excite-audio-bloom-ensemble-mallets.md. Never shown on the sit
 
 ## Missing / to check
 - Shelf: filed under Sample-based › Samplers, not Real instruments › Percussion as suggested. The developer describes it as turning "loops, one-shots and phrases into a mallet instrument" with lo-fi macros and a sequencer, not as a realistic mallet instrument; by the v12 rule (phrase and chop tools go to Samplers) it sits next to Output Arcade. `instrument: [mallets, piano]` is set so the Instrument filter still finds it.
-- Images: none. The product page's interface screenshots (Play, Banks, Edit, Sequencer, FX) are hosted on images.squarespace-cdn.com, which is not reachable from this session. Add one when that host is allowed.
+- Images: done 19 Dec 2026 (Play and Banks screenshots from the product page). Edit, Sequencer and FX screenshots are on the same page if more are wanted.
 - Price: the product page has no price (Buy Now goes to Plugin Boutique, which was not reachable); $59 regular and $39 intro come from search results (DubSpot, The Beat Community). Lite edition price differs between sources ($19 vs $3 with a coupon).
 - Plugin Boutique videos are marked not official: Excite Audio's relation to Plugin Boutique (its store) was not confirmed from a page read here. "How to Sound Like Bonobo" links the plugin in its description per search results; check how much of it shows the plugin.
 - Mention titles are taken from search results; the pages were not read (hosts not reachable).
@@ -27,3 +27,4 @@ For data/listings/excite-audio-bloom-ensemble-mallets.md. Never shown on the sit
 - 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change
 - 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).
 - 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).
+- 2026-12-19 audit: added interface images (Play, Banks) from excite-audio.com.

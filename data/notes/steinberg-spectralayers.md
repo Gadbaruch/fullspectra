@@ -7,7 +7,7 @@ For data/listings/steinberg-spectralayers.md. Never shown on the site.
 - repair / restoration → function, not a Feel
 
 ## Missing / to check
-- Images: none. Steinberg's product page (read 17 Dec 2026) has studio photos of people, and its one clean screenshot shows SpectraLayers Pro 11, not the current 13. Try frames from the official version 13 videos.
+- Images: done 19 Dec 2026 (still from the official version 13 video). The product page's own screenshots are from April 2024 (Pro 11), so they weren't used.
 - Prices: Steinberg's shop data loads by JavaScript; $89.99 / $359.99 come from search results quoting Steinberg pages and Plugin Boutique. Check on steinberg.net.
 - Last update: release notes list 13.0.10 to 13.0.40 without dates; set to year only.
 - First release: July 2012 (Sony SpectraLayers Pro) from Wikipedia via search results; ownership went Sony → Magix (Pro 4, Dec 2016) → Steinberg (Pro 6, July 2019) per secondary sources.
@@ -20,3 +20,4 @@ For data/listings/steinberg-spectralayers.md. Never shown on the site.
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Stem separation: Steinberg's page describes automatic unmixing of tracks into stems as a core AI process ("Automatically unmix tracks into stems, and stems into component parts"). Facts from steinberg.net/spectralayers/, /compare-editions/ and /release-notes/13/; prices and history from search results. Demos checked with YouTube oEmbed (7).
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).
+- 2026-12-19 audit: added interface image (SpectraLayers Pro 13 still from Steinberg's official YouTube video).

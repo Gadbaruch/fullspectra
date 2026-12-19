@@ -17,3 +17,4 @@ For data/listings/airwindows-consolidated.md. Never shown on the site.
 - 2026-12-17 filed under effects/multi-fx: one plug-in holding many kinds of processor (developer page)
 - 2026-12-17 first release from the page date and launch video, 6 May 2024
 - 2026-12-17 comparative claims (only, few, unlike) checked against the new zam-plugins: still true (agent loop).
+- 2026-12-19 audit: re-verified; desktop build still 13 Dec 2026 (GitHub DAWPlugin), free with no account; iOS AUv3 free, v1.0.11 (17 Dec 2026); no changes

@@ -13,13 +13,14 @@ price_note: "$249 (US list price on spitfireaudio.com, 7 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "Preset-led instrument with a simple main page; deeper controls are optional."
 first_release: "2022-11"
-first_release_confidence: medium
+first_release_confidence: high
 last_update: "2022-11"
-last_update_note: "no dated update found"
+last_update_note: "Launch, 24 Nov 2022 (Sound On Sound news); no dated update found"
 added: 2026-12-07
 differentiators:
   - text: "An orchestra resampled through 200 cassette players, in the spirit of the Mellotron."
-  - text: "Dynamics and player count on one control."
+  - text: "Dynamics and player count on one control: the Aperture fader goes from section leaders to full symphonic sections."
+  - text: "Seven sections (high and low strings, winds and brass, plus percussion), with Worn variants that add more tape artefacts."
 peers_checked: 2026-12-17
 keywords:
   - k: lo-fi
@@ -65,7 +66,12 @@ demos:
     youtube_id: "jaJxcpRJ1E4"
     source: "Implied Music (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: "Sound On Sound"
+    title: "Spitfire Audio announce Aperture: Cassette Symphony"
+    url: https://www.soundonsound.com/news/spitfire-audio-announce-aperture-cassette-symphony
+    date: "2022-11"
+    note: "Launch news: a full orchestra recorded through 200 cassette players, first given away in Spitfire's Black Weekend sale."
 used_by: []
 used_by_note: "No sourced use found (searched 7 Dec 2026). Spitfire collaborators who helped make the library are not counted as users."
 ---

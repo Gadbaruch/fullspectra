@@ -7,7 +7,7 @@ category: effects/stereo-imaging
 platforms:
 - macOS
 - Windows
-platforms_note: macOS 14+ · Windows 10 (21H2) or 11 · also VST2 · runs standalone on Akai MPC hardware (MPC 3.5 or later) · internet needed to authorise
+platforms_note: macOS 14+ · Windows 10 (21H2) or 11 · also VST2 · runs standalone on Akai MPC and Force hardware (3.5 or later) · in MPC desktop software 3.6 or later · internet needed to authorise
 formats:
 - VST3
 - AU

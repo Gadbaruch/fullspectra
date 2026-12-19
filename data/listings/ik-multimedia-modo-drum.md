@@ -43,7 +43,15 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.ikmultimedia.com/
-images: []
+images:
+  - src: /images/tools/ik-multimedia-modo-drum/ui-1.webp
+    alt: "MODO DRUM Model page with the Reference kit selected: a blue drum kit on stage under the kit browser and Model, Customize, Play Style, Room, Mixer, Grooves and Mapping tabs"
+    source: "Image: Plugin Boutique"
+    permission: "third-party, no official image found: Plugin Boutique MODO DRUM 1.5 product page, https://www.pluginboutique.com/products/12455-MODO-DRUM-1-5, downloaded 2026-12-19; ikmultimedia.com answered HTTP 429 to every request, so its page could not be checked"
+  - src: /images/tools/ik-multimedia-modo-drum/ui-2.webp
+    alt: "MODO DRUM Customize page for a snare: head, shell, snare wires and size selectors with volume, tuning, damping, diameter, depth and tension dials"
+    source: "Image: Plugin Boutique"
+    permission: "third-party, no official image found: Plugin Boutique MODO DRUM 1.5 product page, https://www.pluginboutique.com/products/12455-MODO-DRUM-1-5, downloaded 2026-12-19"
 demos:
   - title: "IK Multimedia | MODO Drum | Demo & Review"
     youtube_id: "nNNyIm3gEdQ"

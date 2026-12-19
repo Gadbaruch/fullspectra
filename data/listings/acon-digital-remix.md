@@ -10,7 +10,7 @@ platforms_note: "Windows 10/11 · macOS 10.13 or later, native on Apple Silicon 
 formats: [VST3, AU, AAX]
 price_usd: 49
 price_model: paid
-price_note: "$49 one-time (no subscription) · $25 in the festive sale on 8 Dec 2026 · bundle with Remix:Drums $79 ($55 in the sale) · free trial, no credit card · launched at $49.90 in Sept 2023 (acondigital.com)"
+price_note: "$49 one-time (no subscription) · $25 in the festive sale (still on, checked 19 Dec 2026) · bundle with Remix:Drums $79 ($55 in the sale) · free trial, no credit card · launched at $49.90 in Sept 2023 (acondigital.com)"
 difficulty: beginner
 difficulty_reason: "Five faders and five sensitivity knobs: insert it on a track, then turn stems up, down or solo."
 first_release: "2023-09"

@@ -20,7 +20,7 @@ difficulty_reason: Threshold and ceiling are dragged against the waveform, and f
 first_release: 2022-07
 first_release_confidence: high
 last_update: 2022-07
-last_update_note: Launch, July 2022 (Gearnews); no later version date found
+last_update_note: "Launch, July 2022 (Gearnews); updated since: KVR lists version 1.3.2, with no release date found"
 keywords:
   - k: transparent
     why: Its default aim is more level without a change in tone.

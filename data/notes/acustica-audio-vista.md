@@ -29,3 +29,4 @@ For data/listings/acustica-audio-vista.md. Never shown on the site.
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
 - 2026-12-16 scout: Synthtopia mention added.
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): "the only free tool" no longer true, reworded.
+- 2026-12-19 audit: re-verified; still free, Windows x64 and macOS Apple Silicon; version still 0.2.9, builds updated again 15 Dec 2026 (full Core Audio measurement on macOS, KVR thread); last-update note refreshed (agent loop).

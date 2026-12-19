@@ -8,7 +8,7 @@ For data/listings/emastered.md. Never shown on the site.
 
 ## Missing / to check
 - Prices: see price_note; current USD prices not read (pricing page is script-rendered, help.emastered.com behind a Cloudflare check). The $9 figure is approximate.
-- Images: the home page hero is an abstract background, not the interface; no interface screenshot or press kit found on emastered.com (images on new-cdn.emastered.com not checked further).
+- Images: none. Rechecked 19 Dec 2026: emastered.com home page still shows only an abstract hero image and press logos; the only third-party screenshots found (Music Industry How To review) date from 2020 and don't show the current app. Needs a current screenshot.
 - Demo 1 is from the channel "eMastered Mastering" (@emasteredmastering7993); not confirmed as eMastered's own channel, so marked unofficial.
 - "Made by Grammy-winning engineers" is the developer's own claim; who they are (search results name Smith Carlson and founder/CEO Collin McLoughlin) was not confirmed on a page read here.
 - Official social channels not found in the readable page text.
@@ -25,3 +25,4 @@ For data/listings/emastered.md. Never shown on the site.
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `trummerschlunk-master-me`: still hold (agent loop).
+- 2026-12-19 audit: image search repeated (emastered.com, web search for reviews); only 2020 screenshots found, none added.

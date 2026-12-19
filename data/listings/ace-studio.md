@@ -8,15 +8,15 @@ category: instruments/real-instruments/voices
 platforms: [macOS, Windows]
 platforms_note: "Desktop app for macOS 13 Ventura to 26 Tahoe and Windows 10+ · ACE Bridge 2 plug-in (VST3, AU, AAX) and an ARA link connect it to your DAW · voices render in the cloud, so an internet connection is needed (Sound On Sound, 2024)"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 199
+price_usd: 20.73
 price_model: subscription
-price_note: "Rent-to-own: Artist $16.58/month and Artist Pro $22/month, billed annually (≈ $199 and $264 a year), becoming a lifetime licence after 2 years · lifetime Artist $497 and Artist Pro $660 · 7-day money-back guarantee (Sound On Sound, March 2026). Current prices on acestudio.ai not readable (JavaScript-only site)."
+price_note: "Rent-to-own, billed yearly, becoming a lifetime licence after 2 years: Artist $20.73/month and Artist Pro $27.50/month list, $16.58 and $22 in the 20% holiday sale (acestudio.ai/pricing, checked 19 Dec 2026) · lifetime Artist $497 and Artist Pro $660 (Sound On Sound, March 2026; not shown on the pricing page) · 7-day money-back guarantee"
 difficulty: beginner
 difficulty_reason: "Draw notes, type lyrics and pick a voice; generative tools can suggest parts. Fine control of expression takes longer."
 first_release: "2024"
 first_release_confidence: low
-last_update: "2026-03"
-last_update_note: "2.0.7 on 20 Mar 2026 added Video Composer (KVR news via search). ACE Studio 2.0 was announced 8 Dec 2025."
+last_update: "2026-10"
+last_update_note: "2.1.9 (reported 27 Oct 2026 by Rekkerd) added speech and sound generators and Audio Warp in the audio editor; the official download page links a 2.1.x installer. ACE Studio 2.0 was announced 8 Dec 2025."
 added: 2026-12-08
 differentiators:
   - text: Besides singers, it plays AI violin, cello, trumpet and saxophone parts from MIDI.
@@ -48,7 +48,15 @@ stores: []
 links:
   - label: "Developer"
     url: https://acestudio.ai/
-images: []
+images:
+  - src: /images/tools/ace-studio/ui-1.webp
+    alt: "ACE Studio clip editor: a piano roll with yellow notes carrying lyric words and phonemes, a vocal parameter curve below and Power, Soft, Breathy and Chest style buttons, over a dimmed arrangement"
+    source: "Image: ACE Studio (Timedomain)"
+    permission: "official docs, https://docs.acestudio.ai/getting-started/tour-the-interface (Clip Editor.png), downloaded 2026-12-19"
+  - src: /images/tools/ace-studio/ui-2.webp
+    alt: "ACE Studio canvas: coloured vocal clips with lyrics on several tracks and an audio track, with the transport at the top and tool buttons and ACE Bridge at the bottom"
+    source: "Image: ACE Studio (Timedomain)"
+    permission: "official docs, https://docs.acestudio.ai/getting-started/tour-the-interface (Canvas.png), downloaded 2026-12-19"
 demos:
   - title: "ACE Studio Beginner Tutorial"
     youtube_id: "f20XcvPf1RE"

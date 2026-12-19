@@ -14,7 +14,7 @@ formats:
 - AAX
 price_usd: 0
 price_model: free
-price_note: Free full version from Acon Digital’s page, read 15 Dec 2026
+price_note: Free full version from Acon Digital’s page, checked 19 Dec 2026
 difficulty: beginner
 difficulty_reason: One window with labelled knobs, and 80 presets to start from.
 first_release: '2014'

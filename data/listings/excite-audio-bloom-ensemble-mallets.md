@@ -48,7 +48,15 @@ links:
     url: https://www.excite-audio.com/bloomensemblemallets
   - label: "User manual (PDF)"
     url: https://www.excite-audio.com/s/Bloom-Ensemble-Mallets-User-Manual.pdf
-images: []
+images:
+  - src: /images/tools/excite-audio-bloom-ensemble-mallets/ui-1.webp
+    alt: "Bloom Ensemble Mallets Play page: generative circles in the centre, four macro dials either side and the row of triangle note pads with A to E scene buttons along the bottom"
+    source: "Image: Excite Audio"
+    permission: "official site: product page interface screenshot (Play), https://www.excite-audio.com/bloomensemblemallets, downloaded 2026-12-19"
+  - src: /images/tools/excite-audio-bloom-ensemble-mallets/ui-2.webp
+    alt: "Bloom Ensemble Mallets Banks page: eight rows of triangle sample pads for Organic & FX, Organic, Bells, Glockenspiel, Marimba, Vibraphone and Piano banks"
+    source: "Image: Excite Audio"
+    permission: "official site: product page interface screenshot (Banks), https://www.excite-audio.com/bloomensemblemallets, downloaded 2026-12-19"
 demos:
   - title: "Introducing Bloom Ensemble Mallets by Excite Audio"
     youtube_id: "1wVKVWgbQrQ"

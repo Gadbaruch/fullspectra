@@ -10,7 +10,7 @@ platforms_note: "Windows x64 (VST3, AAX Native) · macOS on Apple Silicon and In
 formats: [VST3, AU, AAX]
 price_usd: 0
 price_model: donation
-price_note: "Name your price on the developer's page: free to use (enter 0, with an email and first name), donations welcome. Read 14 Dec 2026."
+price_note: "Name your price on the developer's page: free to use (enter 0, with an email and first name), donations welcome (checked 19 Dec 2026)."
 difficulty: intermediate
 difficulty_reason: "A conventional synth layout, but with three synthesis types, flexible filter routing, a mod matrix and sequencers to learn."
 first_release: "2026-11"

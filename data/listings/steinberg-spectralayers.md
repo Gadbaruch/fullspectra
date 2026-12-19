@@ -50,7 +50,11 @@ links:
     url: https://www.steinberg.net/spectralayers/release-notes/13/
   - label: "Learn"
     url: https://www.steinberg.net/spectralayers/learn/
-images: []
+images:
+  - src: /images/tools/steinberg-spectralayers/ui-1.webp
+    alt: "SpectraLayers Pro 13 main window: a stereo spectrogram in magenta, the tool bar on the left, and on the right the Modules list (Unmix, DeNoise, DeReverb and more) above the Layers panel with vocals, drums, bass, guitar, piano, sax & brass and other stems"
+    source: "Image: Steinberg"
+    permission: "frame from the official Steinberg video \"Workflow and User Interface Improvements | New Features in SpectraLayers 13\", https://www.youtube.com/watch?v=xjH6Tt9eW0k (YouTube still), downloaded 2026-12-19; title bar reads SpectraLayers Pro 13"
 demos:
   - title: "New Features In SpectraLayers 13 | Highlights Overview"
     youtube_id: "p959-8ipOHQ"
