@@ -1,0 +1,73 @@
+---
+schema_version: 14
+name: "HEAT"
+slug: blok-heat
+developer: "BLOK Audio"
+category: effects/saturation-distortion
+platforms: [macOS, Windows]
+platforms_note: "macOS 13.5 or later on Apple Silicon (AU, VST3) · Windows 11 x64 (VST3; BLOK's catalogue lists Windows 10 22H2 as an experimental beta) · installed with the BLOK Manager app and a BLOK account · needs internet to authorise one computer per account, then works offline for up to 7 days"
+formats: [VST3, AU]
+prices:
+  - { label: "Solo, monthly", eur: 8, note: "1 account, before tax" }
+  - { label: "Solo, yearly", eur: 80, note: "1 account, before tax" }
+  - { label: "Duo, monthly", eur: 12.5, note: "2 accounts, before tax" }
+  - { label: "Duo, yearly", eur: 125, note: "2 accounts, before tax" }
+price_model: subscription
+price_note: "Subscription only, read on blokaudio.com 19 Dec 2026: every BLOK plug-in comes in one plan, Solo (1 account) €8/month or €80/year, Duo (2 accounts) €12.50/month or €125/year, prices before tax · 7-day free trial for eligible accounts (card required) · not sold individually"
+difficulty: beginner
+difficulty_reason: "Choose one of five characters and turn one Amount knob."
+first_release: "2026-10"
+first_release_confidence: high
+last_update: "2026-10"
+last_update_note: "Version 0.1.11 dated 13 Oct 2026 in BLOK's catalogue; the web player showed 0.1.12 on 19 Dec 2026 (date not shown)."
+added: 2026-12-19
+keywords:
+  - k: warm
+    why: "Tube, Tape and Valve characters add warmth."
+  - k: gritty
+    why: "Crush pushes it into grit."
+  - k: minimal
+    why: "One knob and five buttons."
+differentiators:
+  - text: "Five saturation characters (Tube, Tape, Valve, Desk and Crush) chosen with buttons, driven by a single Amount knob."
+  - text: "An illustrated, cartoon-style interface with a bypass switch for quick comparison."
+  - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
+tags: []
+industry_use: none found
+risk_label: none
+reality_confidence: high
+status: approved
+backfill_review: none
+curator: Gad
+approved_by: [claude]
+approved_on: 2026-12-19
+url: https://blokaudio.com/plugins#plugin-heat
+stores: []
+links:
+  - label: "Developer"
+    url: https://blokaudio.com/plugins#plugin-heat
+  - label: "Web player with sound demo"
+    url: https://blokaudio.com/#player/heat
+  - label: "BLOK plans and 7-day trial"
+    url: https://blokaudio.com/trial
+  - label: "BLOK plug-in catalogue"
+    url: https://blokaudio.com/plugins
+images:
+  - src: /images/tools/blok-heat/ui.webp
+    alt: "HEAT: an illustrated pedal with a cartoon hot dog and sun, one large Heat knob and buttons for Tube, Tape, Valve, Desk and Crush plus a bypass switch"
+    source: "Image: BLOK Audio"
+    permission: "official site: BLOK web player interface still, https://blokaudio.com/#player/heat, downloaded 2026-12-19"
+demos: []
+mentions: []
+community:
+  places:
+    - type: Discord
+      status: none-found
+    - type: Forum
+      status: none-found
+  channels: []
+used_by: []
+---
+
+## Summary
+HEAT is a one-knob saturation plug-in by BLOK Audio. You pick one of five characters (Tube, Tape, Valve, Desk or Crush), turn Amount to set how much colour or grit it adds, and compare with bypass. It's aimed at producers who want fast warmth or crunch on drums, bass, vocals or buses without a deep menu of settings.

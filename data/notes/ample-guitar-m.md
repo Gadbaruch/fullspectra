@@ -17,3 +17,4 @@ For data/listings/ample-guitar-m.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `ik-multimedia-modo-bass-2` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).

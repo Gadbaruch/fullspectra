@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-17
+updated: 2026-12-19
 sections:
   - heading: Sample and chop
     picks:
@@ -14,8 +14,8 @@ sections:
         why: "Record or load anything on a phone, chop it onto 64 pads and sequence a beat. Shabaka Hutchings calls it his favourite sampler for beatmaking (MusicRadar)."
       - tool: arturia-emulator-ii-v
         why: "A model of E-mu's 1980s 8-bit sampler with analog filters. Load your own samples to get its dusty, lo-fi grain."
-      - tool: native-instruments-battery
-        why: "A drum sampler with seven sample modes, including classic sampler and groovebox emulations, plus tape saturation and Transient Master on every cell."
+      - tool: ramzoid-dig
+        why: "Pulls a random real record by country, era and style into the DAW, chopped onto seven pads and split into stems, locked to your tempo. The samples aren't cleared; that's up to you."
       - tool: vmpc2000xl
         why: "A free recreation of Akai’s MPC2000XL: the same screens, 16 pads and sequencer, as an app or a plugin. It copies the workflow, not the sound of the hardware."
   - heading: Vinyl and old-sampler colour

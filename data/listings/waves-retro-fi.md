@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Cassette, vinyl and vintage sampler textures in one chain."
   - text: "Aimed at lofi beat producers."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Cassette, vinyl and sampler textures."

@@ -1,0 +1,17 @@
+# zoidclip: curator notes
+
+For data/listings/ramzoid-zoidclip.md. Never shown on the site.
+
+## Pending keywords
+- loud → suggest: aggressive
+
+## Missing / to check
+- Release date not published. The earliest independent video found (Seigehimself review) was posted 23 Oct 2026, and the store's zoidclip interface images were uploaded 16 Sep 2026 (Webflow asset ID timestamp), so first_release is 2026-09 with low confidence.
+- List price: the store shows $50 struck through (holiday sale $25), read 19 Dec 2026.
+- The page says "700+ producers already use it": not a sourced "used by"; not listed.
+- No press coverage found (KVR, Rekkerd, BPB, general search, 19 Dec 2026). Reddit not searchable by the search tool.
+- Filed under Dynamics (clipper) like bx_clipper; it also has a master EQ and density stage, so Multi-FX is a possible alternative.
+- Ramzoid is not yet in data/developers.yaml (channels written in the listing).
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: developer describes a soft-clipper master chain ending in a hard clip ceiling.

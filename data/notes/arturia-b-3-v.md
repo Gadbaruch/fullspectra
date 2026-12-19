@@ -35,3 +35,4 @@ For data/listings/arturia-b-3-v.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
 - 2026-12-16 audit: re-verified against the product and downloads pages (price, version, formats, OS); nothing to change. (agent loop)
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Every basic control on one screen, with a ducker built in."
   - text: "14 tone effects for the repeats; also runs as AUv3 on iOS."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Analog-flavoured, tape-style delays."

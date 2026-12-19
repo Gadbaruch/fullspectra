@@ -34,3 +34,4 @@ For data/listings/arturia-delay-tape-201.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-tapeoplex`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-qdelay`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer numerical-audio-re-1 (RE-1 Tape Machine); all still hold.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-boink, blok-slap: still hold; `peers_checked` updated (Claude, social finds round).

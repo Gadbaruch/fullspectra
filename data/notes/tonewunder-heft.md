@@ -1,0 +1,17 @@
+# Heft: curator notes
+
+For data/listings/tonewunder-heft.md. Never shown on the site.
+
+## Pending keywords
+- punchy / weight → suggest: new (closest: aggressive)
+
+## Missing / to check
+- Category is a judgement call: the developer never names the processing (saturation, transient shaping, compression or EQ). Filed under Saturation & distortion because an engineer quote on the page describes "tubby saturation" and it adds weight/body like a bass enhancer; Dynamics (transient shaping, "Bite / Click") is the alternative. Re-file if the developer describes it.
+- Release date unknown (no date on site; guide PDF last modified 19 Dec 2026; site updated 11 Dec 2026). No press found (19 Dec 2026).
+- No OS minimums published. Windows "coming in the next few weeks".
+- No YouTube demos found; the product page has self-hosted clips of engineers trying it.
+- Used by: none found. Engineer testimonials on the product page (e.g. Tyler Harris, Brandon Rogers) are reactions, not sourced use.
+- Tonewunder is not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Saturation & distortion (see Missing: developer gives no effect type).

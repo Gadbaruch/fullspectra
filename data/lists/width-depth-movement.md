@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
 how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Width
     picks:
@@ -24,8 +24,8 @@ sections:
         why: "A detailed early-reflections simulator with a distance control: set how far from the listener a sound stands in the room."
       - tool: spitfire-audio-air-studios-reverb
         why: "A convolution reverb of AIR's Lyndhurst Hall where you place and aim a sound anywhere in the room, then blend up to eight mic signals."
-      - tool: valhalla-room
-        why: "Rooms and halls that sit naturally in a mix, with separate early and late controls. Designed around how we hear space rather than a physical room."
+      - tool: tonewunder-far-away
+        why: "Built to set how far back a sound sits: Depth pushes it away with reverb and delay that react to the input, and Tone colours the distance from warm and close to dark. Mac only for now."
       - tool: eva-instruments-virtual-stage-fx
         why: "Drag a dot around a drawing of a room: forward or back for distance, left or right for position. Early reflections, width and room sound follow."
   - heading: Movement

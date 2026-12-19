@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2026-09
 last_update_note: Version 1.2.3, 16 Sep 2026 (GitHub releases)
 added: 2026-12-17
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: hands-on
     why: Delay, tone, saturation and ducking knobs share one window.

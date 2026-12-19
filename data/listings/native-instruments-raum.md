@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free: it comes with NI's Komplete Start, so it needs a Native Instruments account."
   - text: "Three modes, Grounded, Airy and Cosmic, with pre-delay feedback and Freeze."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: spacey
     why: "Huge Cosmic-mode washes and an infinite Freeze."

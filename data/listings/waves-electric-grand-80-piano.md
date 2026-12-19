@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled 'Electric Grand 80', the chiming electric/acoustic grand of 80s pop."
   - text: "Effects to shape the sound."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "The electric grand sound of 1980s records."

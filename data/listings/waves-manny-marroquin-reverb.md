@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six reverbs with three room sizes each, plus EQ, compression, phaser and distortion."
   - text: "Mixer Manny Marroquin's complete reverb chain."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Big, polished reverbs."

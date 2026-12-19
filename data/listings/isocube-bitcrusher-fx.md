@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "Steam release 2 Jan 2026 (version 1.0 in the screenshots); no later updates found"
 added: 2026-12-09
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: "An offline Windows app rather than a plugin: open a 16-bit, 44.1 kHz WAV, set the chain and save the crushed file."
   - text: "One fixed chain: compressor, drive, low-pass, bitcrusher with an LFO on bit depth, low-pass, then random stutter and glitch dropouts."

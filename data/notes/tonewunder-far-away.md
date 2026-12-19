@@ -1,0 +1,18 @@
+# Far Away: curator notes
+
+For data/listings/tonewunder-far-away.md. Never shown on the site.
+
+## Pending keywords
+- depth / distance → suggest: new (or spacey)
+
+## Missing / to check
+- Release date unknown: the developer gives none; the quick guide PDF was created 17 Nov 2026 and the site updated 11 Dec 2026. No press found (KVR, Rekkerd, BPB, Gearnews and general search, 19 Dec 2026).
+- No OS minimums published. Quick guide mentions a Windows installer, but the product page and FAQ say Windows is coming "in the next few weeks"; listing says Mac only. Update when Windows ships.
+- No demo videos on YouTube found. The product page has short clips of engineers trying it (self-hosted), not used.
+- Image is the official product render from the home page; check it matches the current UI once screenshots appear.
+- Used by: none found. The product page shows engineers (Tyler Scott, Shawn Holmes and others) reacting to it on video; those are testimonials, not sourced use, so not listed.
+- Filed under Reverb: it's a reverb-and-delay send chain for depth; could be argued for Delay.
+- Tonewunder is not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Reverb: developer describes a send chain of reverb and delay that places sounds at a distance.

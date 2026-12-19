@@ -28,8 +28,8 @@ sections:
         why: "Evens out only what sits below a frequency you set, then adds harmonics so the 808 is heard on small speakers. Solo Low lets you listen to just that band."
       - tool: future-audio-workshop-sublab
         why: "Built only for 808 subs: synth, sampler and a psychoacoustic sub oscillator layered, with distortion and compression built in."
-      - tool: rob-papen-subboombass-2
-        why: "A synth made for bass, with analog-style and string waveforms, an x/y pad and a pattern sequencer."
+      - tool: ramzoid-808-cooker
+        why: "Made only for 808s: 99 starting points sorted clean, dirty and weird, or your own sample, then a waveshaping distortion in up to three bands, and glide and envelope from long subs to short bounces."
       - tool: migamo-home-bass
         why: "An 808 sampler that finds the root note of any 808 you drop in, so it plays in tune, plus a line writer for 1, 2 or 4-bar 808 lines with slides in your key."
   - heading: Vocals

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A convolution reverb of AIR Studios' Lyndhurst Hall: place and aim a sound anywhere in the room."
   - text: "Blend up to eight true-stereo mic signals."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Convolution of AIR’s Lyndhurst Hall, a big scoring room."

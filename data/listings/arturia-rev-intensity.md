@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "An original algorithmic reverb where almost every parameter can be modulated."
   - text: "Light on CPU."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: experimental
     why: "Modulate practically any parameter."

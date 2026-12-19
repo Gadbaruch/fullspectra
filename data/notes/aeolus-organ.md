@@ -15,3 +15,4 @@ For data/listings/aeolus-organ.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/real-instruments/keys: “Pipe organ emulator using additive synthesis” (README)
 - 2026-12-19 audit: re-verified; latest release still v0.3.0 (31 May 2025, GitHub), GPL-3.0, free downloads linked from the project page; no changes
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).

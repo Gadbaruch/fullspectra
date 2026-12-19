@@ -25,3 +25,4 @@ For data/listings/waves-bass-fingers.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer (ik-multimedia-modo-bass-2); rewrote "the only fingerstyle electric bass here" (MODO BASS 2 also plays fingerstyle) to a plain trait, `vs` updated (Claude, agent loop).
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).

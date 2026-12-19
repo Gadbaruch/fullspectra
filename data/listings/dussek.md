@@ -24,7 +24,7 @@ differentiators:
   - text: "41 modelled instruments (grands, uprights, harpsichords, clavichord, harps, guitars) with no samples."
   - text: "Hammers, stiff strings, soundboard, dampers and pedals are simulated in real time."
   - text: "Parameters measured from freely licensed recordings; download is about 100 MB."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: realistic
     why: "Modelled acoustic instruments."

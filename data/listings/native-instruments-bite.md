@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the bit and sample-rate reduction of 1980s samplers."
   - text: "Jitter, saturation, dither and filters around the crusher."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Sample-rate and bit reduction in the style of 1980s samplers."

@@ -21,3 +21,4 @@ For data/listings/aas-strum-gs-2.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 14 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 audit re-check: last_update_note changelog wording corrected to the installers page (v2.4.6, 19 Jan 2026: VST3 MIDI program changes, reverb at high sample rates); price ($199 list, $99 holiday sale), platforms, formats unchanged (Claude)
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).

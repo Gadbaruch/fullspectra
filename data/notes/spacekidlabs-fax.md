@@ -14,3 +14,4 @@ For data/listings/spacekidlabs-fax.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent loop (listings) from the scout queue (Synthtopia, 17 Dec 2026). Facts from the developer page, GitHub releases (first release v0.1.0, 9 Dec 2026) and the Synthtopia launch news. Filed under Lo-fi & degrade: the developer calls it a fax line effect that degrades sound to 1-bit. Image: official developer-site screenshot. Peers on its shelf read for exclusive claims; none affected.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bitboy, blok-speakr: still hold; `peers_checked` updated (Claude, social finds round).

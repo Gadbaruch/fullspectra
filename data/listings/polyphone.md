@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.7.4, 14 Dec 2026 (GitHub releases)"
 added: 2026-12-16
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: detailed
     why: "Every parameter of every sample, instrument and preset is in editable tables."

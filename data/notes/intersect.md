@@ -16,3 +16,4 @@ For data/listings/intersect.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/sample-based/samplers: “sample slicer instrument plugin” (developer site)
 - 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).

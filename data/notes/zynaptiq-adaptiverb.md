@@ -16,3 +16,4 @@ For data/listings/zynaptiq-adaptiverb.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (izotope-neoverb, cherry-audio-galactic-reverb, ik-multimedia-fame-studio-reverb, d16-spacerek): differentiators still hold, no change.
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
 - 2026-12-15 differentiators checked against the new Walls (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).

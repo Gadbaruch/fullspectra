@@ -1,0 +1,18 @@
+# Filter Blender: curator notes
+
+For data/listings/ub-dsp-filter-blender.md. Never shown on the site.
+
+## Pending keywords
+- morphing → suggest: evolving
+
+## Missing / to check
+- No version number on the developer page; exact release day from Rekkerd (8 Oct 2026). KVR news not read in full.
+- Owner's upgrade price (for Grit Blender / Vowel Blender owners) is not shown publicly.
+- The developer page credits the first demo to "Folia Soundstudio"; the YouTube channel name is Warsaw Wave. A beesic (Japanese) news video linked by the developer was left out: its title is about another product.
+- Reddit not searchable by the search tool; no sentiment recorded.
+- Used by: none found (Sound On Sound / MusicRadar / Equipboard search for UB DSP products, 19 Dec 2026).
+- UB DSP is not yet in data/developers.yaml (community channels are written in the listing; `npm run tidy -- --developers` can move them).
+- No Discord or forum on the developer site; KVR hosts a developer thread for Grit Blender.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under EQ & filter: developer calls it a filter plugin.

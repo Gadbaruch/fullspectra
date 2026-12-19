@@ -21,3 +21,4 @@ For data/listings/aas-lounge-lizard-ep-5.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
 - 2026-12-17 audit: last update 2025-11 → v5.1.4, 26 Oct 2026, from the resources page; OS minimums and VST2 added (agent loop).
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).

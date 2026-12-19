@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Farfisa combo organ in this category."
   - text: "Tone tabs and modelled effects as on the original."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Models a 1960s combo organ."

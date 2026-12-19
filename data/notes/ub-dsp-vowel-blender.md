@@ -1,0 +1,19 @@
+# Vowel Blender: curator notes
+
+For data/listings/ub-dsp-vowel-blender.md. Never shown on the site.
+
+## Pending keywords
+- talking / vocal → suggest: playful (or new: vocal)
+
+## Missing / to check
+- Release month: developer FAQ says May 2026; Rekkerd (1 Jun 2026) and Bedroom Producers Blog (2 Jun 2026) report the release in June. Listing uses 2026-06, medium confidence.
+- Production Expert's article date shows as "06.03.26"; read as 3 June 2026 (the plugin was not out in March).
+- Version 1.4.1 date says "out November 1" with no year; assumed 2026.
+- Owner's upgrade price not shown publicly.
+- Reddit not searchable by the search tool; no sentiment recorded.
+- Used by: none found (search 19 Dec 2026).
+- Left out: Paul Marx's German news video (covers several products) and the MixbusTv short (it is about Grit Blender).
+- UB DSP is not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under EQ & filter: developer calls it a formant filter plugin; not Pitch & vocal because it filters any sound rather than processing vocals.

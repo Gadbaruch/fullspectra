@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Still sold; on sale Nov 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "A reverb with no reflections: it resynthesises the input's harmonics into a smooth tail that follows the notes."
   - text: "Harmonic filtering keeps the tail in the key of the input or a set of notes you choose."

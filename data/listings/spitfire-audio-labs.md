@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free instruments, now inside Splice INSTRUMENT."
   - text: "Dozens of soft pianos, strings, choirs and textures."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Soft strings, pads and textures."

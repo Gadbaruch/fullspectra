@@ -28,3 +28,4 @@ For data/listings/audiomodern-loopmix.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: no change
 - 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).
 - 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).

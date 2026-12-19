@@ -15,3 +15,4 @@ For data/listings/tal-sampler.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Samplers: TAL calls it "a full featured analog modeled synthesizer with a sampler engine as sound source" and Plugin Boutique sells it as a sampler.
 - 2026-12-16 differentiators re-checked against the new Decent Sampler, sfizz, Polyphone: the Linux and CLAP line removed, Decent Sampler has the same formats
 - 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).

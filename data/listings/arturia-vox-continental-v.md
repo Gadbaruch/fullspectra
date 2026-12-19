@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Vox Continental here, a dual-manual transistor organ."
   - text: "More drawbars than the original, and access to the circuit."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Models the 1960s Vox organ."

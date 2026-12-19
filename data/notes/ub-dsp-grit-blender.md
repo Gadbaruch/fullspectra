@@ -1,0 +1,19 @@
+# Grit Blender: curator notes
+
+For data/listings/ub-dsp-grit-blender.md. Never shown on the site.
+
+## Pending keywords
+- (none)
+
+## Missing / to check
+- Release month from the developer FAQ ("February 2026"); no dated release news read (Gearspace announcement blocked to fetch).
+- Version 1.3.2 "out November 14" with no year; assumed 2026.
+- KVR community `places` type "KVR forum thread" is free text; check it renders well.
+- Only one demo found (a MixbusTv short); the developer's own presentation video is self-hosted, not on YouTube.
+- The developer page quotes Sound On Sound and two user testimonials; only the SOS review was read.
+- Reddit not searchable by the search tool.
+- Used by: none found (search 19 Dec 2026).
+- UB DSP is not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Saturation & distortion: developer calls it a saturation plugin.

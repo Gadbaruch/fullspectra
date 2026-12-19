@@ -16,3 +16,4 @@ For data/listings/just-a-sample.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under instruments/sample-based/samplers: “modern audio sampler” (developer site)
+- 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).

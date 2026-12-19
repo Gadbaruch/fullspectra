@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2024-01"
 last_update_note: "Plug-ins 1.2.3, 15 Jan 2024 (GitHub releases); the library code was still being changed in Dec 2026"
 added: 2026-12-16
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lightweight
     why: "Streams samples from disk and frees the ones no longer in use."

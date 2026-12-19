@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Sold on ModeAudio’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "A stereo delay sandwiched between two convolution modules: Colour before it and Space after it."
   - text: "Over 450 impulse responses, from real rooms to objects and gear, and any IR can go in either slot."

@@ -18,3 +18,4 @@ For data/listings/d16-spacerek.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Effects › Reverb: D16 lists it under Effects as a "Virtual Space Reverb".
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
 - 2026-12-15 differentiators checked against the new Walls (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).

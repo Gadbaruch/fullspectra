@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Tape, BBD, digital, pitch and reverse modes, plus originals like Ghost."
   - text: "A diffusion section smears echoes into reverb."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Tape, BBD and 1980s digital models with wow, flutter and noise."

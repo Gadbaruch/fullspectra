@@ -7178,3 +7178,39 @@ kumo-kenka:
   about: Music and visuals studio of an electronic artist; made the Foldwild melody toy.
   checked: false
   source: https://kumokenka-studio.kumokenka.chatgpt.site/foldwild
+
+blok-audio:
+  name: BLOK Audio
+  site: https://blokaudio.com/
+  kind: company
+  based: Volx, France
+  size: small
+  about: Subscription plug-in catalogue (instruments, effects, mixing tools) installed through its BLOK Manager app; a trading name of Estrela Records SAS.
+  checked: false
+  source: https://blokaudio.com/plugins
+
+ub-dsp:
+  name: UB DSP
+  site: https://ubdsp.com/
+  kind: indie
+  about: Makes the Blender plug-ins (filter, vowel and saturation morphing) and the Sample Kit Builder app.
+  checked: false
+  source: https://ubdsp.com/
+
+tonewunder:
+  name: Tonewunder
+  site: https://tonewunder.com/
+  kind: indie
+  based: Los Angeles, USA
+  about: Plug-in maker that started at the Just For The Record studio; makes Far Away and Heft.
+  checked: false
+  source: https://tonewunder.com/
+
+ramzoid:
+  name: Ramzoid
+  site: https://www.ramzoid.com/
+  kind: indie
+  size: solo
+  about: Producer and YouTuber who sells his own plug-ins (zoidclip, DIG, 808 Cooker) and drum kits.
+  checked: false
+  source: https://www.ramzoid.com/

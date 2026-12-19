@@ -16,3 +16,4 @@ For data/listings/nefoxya-resonant-grand.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: "A physically modelled concert grand for your keyboard and your DAW" (README). Risk label set because the Mac build is not notarized and the maker is new.
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).

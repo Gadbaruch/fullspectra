@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, where most plugins in this category are paid."
   - text: "Based on the NES console's delta-modulation channel, for chiptune crunch."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Modelled on the NES console's sample channel."

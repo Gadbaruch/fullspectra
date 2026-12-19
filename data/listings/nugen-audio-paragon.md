@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2021-10"
 last_update_note: "Musical update with tempo-synced modulation (Oct 2021)"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "A convolution reverb whose impulse responses can be reshaped: change size, decay and brightness like an algorithmic reverb."
   - text: "Works from mono to 7.1.2 and Dolby Atmos beds, with control over crosstalk between channels."

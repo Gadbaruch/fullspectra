@@ -19,3 +19,4 @@ For data/listings/cherry-audio-galactic-reverb.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new XenoVerb (agent loop).
 - 2026-12-15 differentiators checked against the new Walls (agent loop).
 - 2026-12-19 critic: fresh-eye review against cherryaudio.com ($19 with no sale mark, formats, 35 s decay, ducker, MIDI mapping, 30-day demo): no errors found.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).

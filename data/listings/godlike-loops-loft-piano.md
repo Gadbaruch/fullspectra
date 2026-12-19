@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.0; product page published 30 Nov 2026 (godlikeloops.com)"
 added: 2026-12-14
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 instrument: [piano]
 differentiators:
   - text: "A free sampled upright with three sampled pianos and 25 presets, installed with no activation key."

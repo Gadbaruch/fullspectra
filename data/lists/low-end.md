@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
 how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, five dedicated bass synths and a kick designer."
-updated: 2026-12-09
+updated: 2026-12-19
 sections:
   - heading: Make room
     picks:
@@ -44,6 +44,6 @@ sections:
         why: "A software Novation Bass Station made with Novation: the 1993 analogue bass synth, extended with a sub oscillator and more voices."
       - tool: future-audio-workshop-sublab
         why: "A sub-bass instrument for 808s that layers a synth, a sampler and X-Sub, a sub oscillator meant to stay audible on any speaker."
-      - tool: uvi-rumble
-        why: "A bass synth split into three bands (Body, Character, Air), each a full engine with its own oscillator, shaper and effect, then a compressor split along the same bands."
+      - tool: blok-subr
+        why: "A mono sine sub-bass with Glide and 808-style envelopes, and a sidechain input so the kick ducks it inside the instrument, with no separate compressor."
 ---
