@@ -31,3 +31,4 @@ For data/listings/brainworx-bx-aura.md. Never shown on the site.
 - 2026-12-19 differentiators checked against the new FutzVerb (agent loop): still hold, no change.
 - 2026-12-19 differentiators checked against the new Sunset Sound Studio Reverb II (agent loop): still hold, no change.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).
+- 2026-12-19 peers checked against Mewlure (cat-psychedelia-mewlure): no change

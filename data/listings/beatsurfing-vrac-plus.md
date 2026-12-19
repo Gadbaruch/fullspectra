@@ -23,6 +23,7 @@ first_release_confidence: medium
 last_update: 2026-07
 last_update_note: Launch month; the changelog is only shown inside the plug-in
 added: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: playful
     why: Any noise you feed it comes back as drums, and a button jumps to a random slice.

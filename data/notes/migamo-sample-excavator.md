@@ -15,3 +15,4 @@ For data/listings/migamo-sample-excavator.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Sample management: developer leads with "Dig for records without leaving your DAW".
+- 2026-12-19 peers checked against It's mono, yo! (jarl-lyng-its-mono-yo): no change

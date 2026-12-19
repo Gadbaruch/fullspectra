@@ -17,3 +17,4 @@ For data/listings/samplescience-kaleodoscopic-sounds.md. Never shown on the site
 - 2026-12-17 filed under instruments/hybrid from the sampled synths shaped with an envelope, filter, LFO and effects
 - 2026-12-17 differentiators compared with the live listings in instruments/hybrid
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 peers checked against FFOSSO (orchestral-tools-ffosso): no change

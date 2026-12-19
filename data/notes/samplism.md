@@ -19,3 +19,4 @@ For data/listings/samplism.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `basehead` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tabs-labs-yoink, vibseek-studio); still hold, `vs` updated (agent, batch 14).
 - 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).
+- 2026-12-19 peers checked against It's mono, yo! (jarl-lyng-its-mono-yo): no change

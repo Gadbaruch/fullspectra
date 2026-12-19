@@ -16,3 +16,4 @@ For data/listings/zya-granular-sampler.md. Never shown on the site.
 - 2026-12-14 created and published by agent from the scout queue (browser instruments for /browser/, Gad 11 Dec 2026). Filed under Instruments › Sample-based › Granular: the developer calls it a granular synthesiser/sampler that plays grains from a loaded sample. Differentiators checked against all 14 Granular listings (none runs in the browser). Facts from zya.github.io/granular (page and live app), GitHub zya/granular (README, commits, MIT licence) and Experiments with Google.
 - 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-mosaic: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 peers checked against DUST (soundmorph-dust): no change

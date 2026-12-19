@@ -14752,8 +14752,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "cat-psychedelia-mewlure"
   },
   {
    "name": "COVEN",
@@ -14777,8 +14778,9 @@
     "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "slate-digital-sirocco-rack"
   },
   {
    "name": "It's mono, yo!",
@@ -14791,8 +14793,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "jarl-lyng-its-mono-yo"
   },
   {
    "name": "FFOSSO",
@@ -14803,8 +14806,9 @@
     "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "orchestral-tools-ffosso"
   },
   {
    "name": "One",
@@ -14971,9 +14975,10 @@
     "https://www.musicradar.com/reviews/soundmorph-dust"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soundmorph-dust"
   },
   {
    "name": "Pads",
@@ -15014,9 +15019,10 @@
     "https://www.attackmagazine.com/technique/video-tutorials/beat-dissected-5-4-drum-and-bass-inspired-by-machinedrum-using-loopcloud/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "loopmasters-loopcloud-drum"
   },
   {
    "name": "RP-EQ",

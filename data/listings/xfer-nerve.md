@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Slices loops with groove extraction, and resynthesises sounds offline with no CPU cost."
   - text: "Per-pad pattern lengths for polyrhythms."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: loop-based
     why: "Slices REX and WAV loops across a pad and pulls their groove onto other parts."

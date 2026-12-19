@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "First release, announced with First Circuit 0.18.9 and First Circuit Pro on 16 Dec 2026 (developer's KVR forum post); no FX Rack version number published"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Tape, Vinyl, Degrade and a bucket-brigade chorus are a big part of the 18 effects."

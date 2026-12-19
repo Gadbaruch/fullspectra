@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2023"
 last_update_note: "Spectrasonics calls RMX a legacy instrument that still gets maintenance updates. Native Apple silicon and VST3 came in a free update in June 2021 (Synthtopia, via search results); build 1.10.4d was current in a July 2023 review and KVR lists 1.10.6d (both via search results), but release dates for the 1.10.x builds were not found, so the year is the latest one confirmed."
 added: 2026-12-09
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 differentiators:
   - text: "Built around sliced audio loops: Time Designer changes a playing loop's meter, feel and pattern, so a 4/4 groove can play in 9/8."
   - text: "Chaos Designer varies a loop's pattern, timing, pitch and dynamics as it plays, and Capture exports the result as a MIDI file."

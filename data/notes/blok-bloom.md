@@ -17,3 +17,4 @@ For data/listings/blok-bloom.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from blokaudio.com/plugins, /trial, /boink, the terms of use (v2026-11-18), BLOK's public catalogue JSON (/api/v1/catalog/platform: categories, versions, dates, keywords) and the web player at blokaudio.com/#player/bloom. Prices from /api/v1/billing/offers (EUR, tax exclusive). Image: BLOK web player still. Filed under effects/reverb: developer category Reverb. Shelf peers' differentiators not re-checked (left for the later pass, per the batch brief).
 - 2026-12-19 differentiators checked against the new Sunset Sound Studio Reverb II (agent loop): still hold, no change.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).
+- 2026-12-19 peers checked against Mewlure (cat-psychedelia-mewlure): no change

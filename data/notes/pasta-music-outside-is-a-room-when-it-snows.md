@@ -13,3 +13,4 @@ For data/listings/pasta-music-outside-is-a-room-when-it-snows.md. Never shown on
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Granular: the developer calls it a "granular sampler". Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-mosaic: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 peers checked against DUST (soundmorph-dust): no change

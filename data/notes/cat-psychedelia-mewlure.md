@@ -1,0 +1,23 @@
+# Mewlure: curator notes
+
+For data/listings/cat-psychedelia-mewlure.md. Never shown on the site.
+
+## Pending keywords
+- ambient → suggest: spacey (already used)
+- wobble / seasick sway → suggest: new ("wobbly"), or leave under lo-fi
+- dream pop / shoegaze (developer's own use cases) → suggest: lush
+- gated, ducked → features, not Feels
+
+## Missing / to check
+- **Developer entry:** Cat Psychedelia has no entry in data/developers.yaml yet (not added in this run). Facts from the Gumroad page: one-person plug-in brand in Japan run by "Purrchief"; other products Mother Mewlure (paid), Purrdict (free loudness meter), Purrigee (free drone reverb). Site: https://catpsychedelia.gumroad.com/
+- First release: Rekkerd's launch news is dated 23 Oct 2026 and v1.0.1 is dated 27 Oct 2026 on Gumroad, so 2026-10; exact 1.0 date not stated (confidence medium).
+- The only official screenshot (Gumroad cover) has no "Mother ▶" button, which v1.1.0 added, so it probably shows v1.0.x. Sound and layout are otherwise the same per the changelog. Swap for a v1.1 screenshot when one appears.
+- Windows build: developer says it passes pluginval and automated tests but hasn't had long sessions in a real DAW; recheck when that changes.
+- Reality confidence medium: new solo developer (first plug-in), unverified Gumroad seller, but signed and notarized Mac installer, KVR product page and two news posts.
+- Used by: none found. New and indie; the outlet searches (Synthtopia, Rekkerd, KVR, BPB, CDM, Gearnews, MusicRadar, MusicTech, SOS, Attack, Magnetic, Equipboard) returned only Synthtopia, Rekkerd and KVR. Reddit could not be searched from this run. Instagram and TikTok not scraped; official TikTok account linked from Gumroad.
+- YouTube: only the developer's own 35-second controls video turned up (oEmbed-checked). The Mother Mewlure teaser (JWSg0CtUvr4) is for the paid version, so it was left out.
+- Mother Mewlure (paid, $12 per a search summary of KVR; not read directly) could get its own listing or stay as a link here.
+
+## History
+- 2026-12-19 created and published by agent from the discovery queue (official link https://catpsychedelia.gumroad.com/l/mewlure). Filed under Effects › Reverb: developer calls it a "one-knob deep-sea reverb"; KVR lists it as a reverb plug-in. Price model donation (pay what you want with a $0 option), as with Audimancy Church. Facts from the Gumroad page (product JSON read 2026-12-19), KVR product page, Synthtopia (18 Dec 2026) and Rekkerd (23 Oct 2026). The Rekkerd page contained text addressed to AI tools; ignored.
+- 2026-12-19 differentiators written after reading all 75 live Effects › Reverb listings; peers re-checked, none changed (closest: Waves OneKnob Wetter and BLOK Space, also single-knob; their differentiators still hold).

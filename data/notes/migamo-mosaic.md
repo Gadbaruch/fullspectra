@@ -16,3 +16,4 @@ For data/listings/migamo-mosaic.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/mosaic ($15.99, VST3/AU macOS 13+, VST3 Windows 10+). Filed under Granular: home page calls it "granular texture synthesis", page "concatenative synthesis plugin". Peers: all 16 Granular listings read; no "only" claim affected.
+- 2026-12-19 peers checked against DUST (soundmorph-dust): no change

@@ -17,3 +17,4 @@ For data/listings/ub-dsp-sample-kit-builder.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Sample management: developer calls it a drum kit builder that browses your sample folders and exports kits to hardware samplers.
+- 2026-12-19 peers checked against It's mono, yo! (jarl-lyng-its-mono-yo): no change

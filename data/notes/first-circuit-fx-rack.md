@@ -15,3 +15,4 @@ For data/listings/first-circuit-fx-rack.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from site suggestion form; filed under Multi-FX: the developer describes it as an effects rack plug-in with a chain of up to ten effects (developer page).
+- 2026-12-19 peers checked against Sirocco Rack: no change (agent loop)

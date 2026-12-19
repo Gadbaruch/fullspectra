@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A grid of colour-coded cells with seven sample modes, including sampler emulations."
   - text: "NI's Solid EQ, Transient Master and other effects on cells and buses."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: gritty
     why: "Tape saturation, LoFi and bus compression on cells and groups."

@@ -30,3 +30,4 @@ For data/listings/borderlands-granular.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `zya-granular-sampler`: still hold; `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-mosaic: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 peers checked against DUST (soundmorph-dust): no change

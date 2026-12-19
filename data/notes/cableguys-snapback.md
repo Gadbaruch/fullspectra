@@ -19,3 +19,4 @@ For data/listings/cableguys-snapback.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue; named by Synthtopia, MusicRadar, Sound on Sound). Filed under Drum samplers (see Missing): developer describes a drum layering effect that triggers samples from detected hits.
 - 2026-12-15 differentiators checked against the new eMOTION: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `beatsurfing-vrac-plus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change

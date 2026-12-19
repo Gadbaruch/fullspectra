@@ -21,3 +21,4 @@ For data/listings/algonaut-atlas-2.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit re-check: price ($99 list, $49 sale, $19 upgrade), last update (2.6.2 latest in changelist, undated) unchanged; platforms/formats not shown on the pages fetched, kept as listed (Claude)
 - 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).
+- 2026-12-19 peers checked against It's mono, yo! (jarl-lyng-its-mono-yo): no change

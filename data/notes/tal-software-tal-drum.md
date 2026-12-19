@@ -23,3 +23,4 @@ For data/listings/tal-software-tal-drum.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (cableguys-snapback): differentiators still hold, no change.
 - 2026-12-15 differentiators checked against the new eMOTION: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `beatsurfing-vrac-plus`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change

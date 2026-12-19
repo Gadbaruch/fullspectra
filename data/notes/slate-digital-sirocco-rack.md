@@ -1,0 +1,22 @@
+# Sirocco Rack: curator notes
+
+For data/listings/slate-digital-sirocco-rack.md. Never shown on the site.
+
+## Pending keywords
+- pedalboard → hardware-like
+- motion / modulation → lush (covered); no separate Feel needed
+
+## Missing / to check
+- Sources read: slatedigital.com/sirocco-rack/ (via WebFetch: $49 list, $24.50 launch offer, Complete Access $19.99/month or $199.99/year with 14-day trial, serial/parallel routing, MIDI Learn, preset browser, Sirocco Keys preset carry-over, hero GUI image), the official GUI image (module names in its FX Library), Audiofanzine news (15 Dec 2026, full module list, Split control), Synthtopia (18 Dec 2026), Magnetic (15 Dec 2026), Rekkerd (16 Dec 2026, Windows/macOS, VST/VST3/AU/AAX, offer until 29 Dec), Sonicstate (15 Dec 2026), Plugin Boutique product page (system requirements, iLok account), YouTube oEmbed for jRLHSyYmBHk (SlateDigitalTV).
+- System requirements come from Plugin Boutique; the Slate product page served to our fetch tool shows none. Rekkerd also says "VST" (VST2?); Plugin Boutique lists only AU, VST3, AAX.
+- Launch offer end date differs: Rekkerd and Plugin Boutique say 29 Dec 2026, Magnetic says 15 Jan 2027.
+- Number of rack slots isn't stated in text; the GUI image shows two rows of five.
+- Sirocco Keys is announced, not released; recheck the presets differentiator once it ships.
+- Synthtopia says more modules are planned: update the module count when they arrive.
+- No independent video demos, reviews or Reddit threads yet (released 15 Dec 2026; Reddit not reachable from our search tool). Plugin Boutique also sells it (pluginboutique.com/products/18492-Sirocco-Rack); not added as a store, matching the other Slate listings.
+- used_by: Slate's page quotes Thomas Warren and David Bottrill praising it; endorsements, not sourced use on a record. Famous-use search (Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack, Equipboard): nothing. industry_use: none found.
+- Community: inherits Slate Digital's developer entry (official Complete Access Discord, YouTube); no product-specific community.
+
+## History
+- 2026-12-19 created and published by agent (listings run, from the scout queue); filed under effects/multi-fx: Slate calls it a creative effects rack built like a pedalboard, Plugin Boutique files it under Multi-Effect, and it combines 15 effect types in one plug-in.
+- 2026-12-19 peers checked: all 76 effects/multi-fx listings read; no peer's differentiator is broken by this tool (no peer claims to be the only pedalboard, rotary or two-lane rack); `peers_checked` set on each.

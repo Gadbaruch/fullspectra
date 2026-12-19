@@ -22,3 +22,4 @@ For data/listings/adsr-sample-manager.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 13 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit re-check: version 1.9.8 added to last_update_note (product page); price ($39.99), platforms, formats (VST3/AU/AAX/CLAP/Standalone), credits pricing unchanged (Claude)
 - 2026-12-19 differentiators re-checked against new shelf peer Digital Digger (Tomasz Bread); all hold (agent loop).
+- 2026-12-19 peers checked against It's mono, yo! (jarl-lyng-its-mono-yo): no change

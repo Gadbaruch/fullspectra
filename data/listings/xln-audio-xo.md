@@ -21,7 +21,7 @@ differentiators:
   - text: Scans all your drum samples and lays them out on a map by sound similarity, so you browse by clicking near a sound you like.
   - text: Its sequencer shapes a beat's feel with an Accentuator, groove templates and Nudge timing controls.
   - text: Comes with 8,700+ one-shots and 240+ beat presets, and exports beats as audio stems or MIDI.
-peers_checked: 2026-12-16
+peers_checked: 2026-12-19
 keywords:
   - k: visual
     why: "Samples appear as dots on a coloured map grouped by how they sound."
