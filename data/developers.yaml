@@ -7286,3 +7286,13 @@ digital-brain-instruments:
   about: "A small company making audio software for sound designers, musicians and engineers (Oscar, Multiplex Vocoder, Talkie Box, Transformer, Batch Pro, DSP Manager), with a focus on procedural audio, synthesis and convolution."
   checked: false
   source: https://www.digitalbrain-instruments.com/contact
+
+harvest-plugins:
+  name: Harvest Plugins
+  site: https://harvestplugins.com/
+  kind: indie
+  based: "California, USA"
+  size: small
+  about: "A two-person team making MIDI generators: Harvest, Forager and free Mini versions of both."
+  checked: false
+  source: https://harvestplugins.com/about/

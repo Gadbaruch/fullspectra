@@ -18,3 +18,4 @@ For data/listings/youyu-wav-compare.md. Never shown on the site.
 - 2026-12-17 differentiators compared with the live listings in utilities/metering-analysis
 - 2026-12-17 removed the link to the paid batch tool: its page returns 404
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).

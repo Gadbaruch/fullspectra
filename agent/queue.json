@@ -3313,10 +3313,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "utilities/plugin-managers",
-   "reason": "rechecked 9 Dec 2026: no product screenshot found"
+   "reason": "rechecked 9 Dec 2026: no product screenshot found",
+   "slug": "waves-central"
   },
   {
    "name": "Arturia Software Center",
@@ -3325,10 +3326,11 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
    "shelf": "utilities/plugin-managers",
-   "reason": "rechecked 9 Dec 2026: JavaScript-only page"
+   "reason": "rechecked 9 Dec 2026: JavaScript-only page",
+   "slug": "arturia-software-center"
   },
   {
    "name": "iZotope Product Portal",
@@ -3337,10 +3339,10 @@
    "why": "fills utilities/plugin-managers (empty/thin on scorecard 2026-12-08); official page to find",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-08",
    "shelf": "utilities/plugin-managers",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "19 Dec 2026: being retired after the Boris FX acquisition (KVR forum, Nov–Dec 2026); iZotope download pages no longer use it"
   },
   {
    "name": "StudioRack",
@@ -3601,9 +3603,10 @@
     "https://www.synthtopia.com/content/2025/07/29/sifu-audio-intros-mix-dojo-reference-mixing-tool/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 17 Dec 2026: site still rate-limited (429)"
+   "reason": "rechecked 17 Dec 2026: site still rate-limited (429)",
+   "slug": "mastering-the-mix-reference-3"
   },
   {
    "name": "SH-MAX",
@@ -3721,9 +3724,10 @@
     "https://bedroomproducersblog.com/2024/12/19/denise-audio-perfect-room-2/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "reason": "rechecked 9 Dec 2026: no product image found"
+   "reason": "rechecked 9 Dec 2026: no product image found",
+   "slug": "denise-perfect-room-2"
   },
   {
    "name": "VANIX",
@@ -5299,9 +5303,10 @@
     "https://www.musicradar.com/news/introducing-shamans-harvest-drummer-adam-zemanek"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "checked 16 Dec 2026: official page is https://harvestplugins.com/harvest/; VST2/AU only, macOS up to 12, last update 2021, price not shown on the page. Find the price before listing"
+   "reason": "checked 16 Dec 2026: official page is https://harvestplugins.com/harvest/; VST2/AU only, macOS up to 12, last update 2021, price not shown on the page. Find the price before listing",
+   "slug": "harvest-plugins-harvest"
   },
   {
    "name": "ZENOLOGY PRO",
@@ -14681,6 +14686,18 @@
     "https://www.gearnews.com/softube-bus-processor-670-studio/"
    ],
    "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Boris FX Hub",
+   "developer": "Boris FX",
+   "url": "https://borisfx.com/boris-fx-hub",
+   "why": "successor to iZotope Product Portal (retired); installs/activates Boris FX and new iZotope subscriptions; fills utilities/plugin-managers",
+   "sources": [
+    "https://borisfx.com/boris-fx-hub"
+   ],
+   "score": 3,
    "status": "queued",
    "added": "2026-12-19"
   }

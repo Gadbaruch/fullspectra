@@ -25,3 +25,4 @@ For data/listings/dystopian-waves-krusis.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.
 - 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`harvest-plugins-harvest`): no claim broken (agent loop).

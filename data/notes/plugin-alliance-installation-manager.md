@@ -16,3 +16,4 @@ For data/listings/plugin-alliance-installation-manager.md. Never shown on the si
 ## History
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Plugin managers: Plugin Alliance calls it "the fastest way to download, install, and manage your plugins". Facts from plugin-alliance.com/pages/installation-manager and the how-to blog post (read 2026-12-10).
 - 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).

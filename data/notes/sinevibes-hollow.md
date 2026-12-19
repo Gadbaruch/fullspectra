@@ -19,3 +19,4 @@ For data/listings/sinevibes-hollow.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bloom, blok-space, tonewunder-far-away: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators checked against the new FutzVerb (agent loop): still hold, no change.
 - 2026-12-19 differentiators checked against the new Sunset Sound Studio Reverb II (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).

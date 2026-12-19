@@ -20,3 +20,4 @@ For data/listings/owlplug.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 10 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): the Linux-only claim no longer holds (StudioRack runs on Linux too) and was rewritten (agent loop).
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).

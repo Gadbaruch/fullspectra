@@ -16,3 +16,4 @@ For data/listings/studiorack.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-16 filed under utilities/plugin-managers: the site calls it "An open-source audio plugin manager"
 - 2026-12-16 differentiators compared with the live listings in utilities/plugin-managers; OwlPlug's Linux claim rewritten
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).

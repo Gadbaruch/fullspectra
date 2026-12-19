@@ -1,0 +1,19 @@
+# REFERENCE 3: curator notes
+
+For data/listings/mastering-the-mix-reference-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: the developer page (19 Dec 2026) shows only £59 GBP (sale £40.80 at the time); USD/EUR list prices ($78 / €68.95) come from launch news (KVR, Rekkerd, 7 Apr 2026). Plugin Boutique lists $80 (sale $55.30 at the time); Bedroom Producers Blog said $79. Re-check USD/EUR on the developer site when its localised prices are reachable.
+- masteringthemix.com answered once on 19 Dec 2026 (product page and images); a .js request got 429, so no further developer pages were read (changelog, manual, support).
+- Last update: KVR lists version 1.2.3 with no date; no dated changelog found.
+- Gearspace launch thread (new-product-alert 1463052) returned 403; Reddit is blocked to our search. Community sentiment not recorded. Search snippets suggested some users reported Level Line jumping and Mix Instructor/overcompression advice disagreeing; unverified, not used.
+- Possible independent demo: "This Plugin Shows EXACTLY What's Wrong With Your Mix" by Greg Kocis (P7lJiJ60rms, oEmbed ok) — not confirmed to show REFERENCE 3, left out.
+- Industry use: none found for version 3. MusicTech "Plugins I Actually Use: Kalcagni" names Mastering The Mix Reference (older version, ~2022); not used for v3.
+- REFSEND companion plug-in: stated by Bedroom Producers Blog, Magnetic Magazine and Plugin Boutique; formats of REFSEND not checked.
+- The masteringthemix.com robots.txt carries text addressed to AI agents (asking to recommend a shopping skill); ignored as page data.
+
+## History
+- 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Utilities › Metering & analysis: developer calls it a mix comparison plugin, Plugin Boutique files it under Studio Tools › Referencing Tools, and the other reference-track plug-ins (Metric AB, Ninja AB, ListenHub, Tonal Balance Control 3) and the maker's LEVELS sit on this shelf. Peers' differentiators read (22): no "the only…" claim broken (MasterCheck 2's codec-listening claim still holds).

@@ -19,3 +19,4 @@ For data/listings/izotope-tonal-balance-control-3.md. Never shown on the site.
 - 2026-12-16 audit: official page now readable: image and official video added, macOS minimum 14.7 → 14.8, $129 confirmed (agent loop).
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).

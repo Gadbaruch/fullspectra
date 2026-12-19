@@ -31,3 +31,4 @@ For data/listings/acustica-audio-vista.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): "the only free tool" no longer true, reworded.
 - 2026-12-19 audit: re-verified; still free, Windows x64 and macOS Apple Silicon; version still 0.2.9, builds updated again 15 Dec 2026 (full Core Audio measurement on macOS, KVR thread); last-update note refreshed (agent loop).
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).

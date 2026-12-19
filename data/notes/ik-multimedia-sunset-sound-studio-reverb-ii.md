@@ -18,3 +18,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 
 ## History
 - 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Reverb: Plugin Boutique files it under Reverb and every source (KVR, Mix, Sound On Sound) describes it as a reverb plug-in. Differentiators written against the 73 reverb peers, incl. other studio-room reverbs (IK FAME Studio Reverb, Spitfire AIR Studios Reverb, Eventide Tverb, UA Ocean Way Studios, Waves Abbey Road Chambers), so no "only" claims; no peer "only…" claim is broken by it.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).

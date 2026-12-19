@@ -30,6 +30,7 @@ differentiators:
   - text: "Panels of up to 10 one-click fixed frequencies per oscillator, playable from a MIDI controller or computer keys."
   - text: "Records its output straight to WAV or AIFF at up to 192 kHz / 32-bit."
 tags: []
+peers_checked: 2026-12-19
 industry_use: "none found"
 risk_label: none
 reality_confidence: high

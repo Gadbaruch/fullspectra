@@ -13,3 +13,4 @@ For data/listings/the-him-ninja-ab.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Metering & analysis: the maker calls it "a reference and metering plugin".
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).

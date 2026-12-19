@@ -22,3 +22,4 @@ For data/listings/mcdsp-futzverb.md. Never shown on the site.
 - 2026-12-19 filed under Effects > Reverb: McDSP's plug-in index puts it in its "Reverb & Delay" section, and the launch press release (3 Nov 2025) calls it "a new reverb plug-in" building on FutzBox; the product page describes it as "a filter, distortion, lo-fi effect, sub octave generator, device simulator, reverberator, and more", which also points at Multi-FX (see Missing).
 - 2026-12-19 differentiators checked against all 68 reverb listings: no other has device simulations, bit reduction/downsampling, or a sub-octave generator (distortion exists in MangledVerb, bx_aura, RP-Verb 2 and Manny Marroquin Reverb, so not claimed as unique).
 - 2026-12-19 differentiators checked against the new Sunset Sound Studio Reverb II (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).

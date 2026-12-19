@@ -1,0 +1,20 @@
+# Perfect Room 2: curator notes
+
+For data/listings/denise-perfect-room-2.md. Never shown on the site.
+
+## Pending keywords
+- natural → suggest: realistic (used)
+- clean → suggest: transparent (used)
+
+## Missing / to check
+- Price: deniseaudio.com says "Get Perfect Room 2 for $79" (also shows $29, likely a sale); Plugin Boutique's manufacturer page and Mix's March 2026 review give $69. Recheck the list price.
+- Plugin Boutique lists Windows 7 / macOS 10.7 minimums; the developer and Sound On Sound say Windows 10 / macOS 10.11. Used the developer's.
+- No version number or dated update found after the Dec 2024 launch; the online manual link wasn't captured.
+- Used by: the developer page quotes Eric J (Flume, Odesza) and John Nathaniel (OneRepublic, Kygo); developer testimonials only, so not listed. Searched SOS, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard: no independent use found. Mix with the Masters / Pensado / Tape Notes not searched.
+- Reddit could not be searched (search tool blocked); no sentiment recorded.
+- Venus Theory's video (aLrou6g3Vdg) on the product page reviews version 1, so it isn't listed as a demo.
+- MusicTech launch news (musictech.com/news/gear/denise-audio-perfect-room-2/) returned 403; not used.
+- Community links copied from My Crush (same developer, shared Baby Audio Discord); `npm run tidy -- --developers` can move them to the developer entry.
+
+## History
+- 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Reverb: developer tags it "Reverb" and calls it "a new approach to reverb"; Plugin Boutique files it under Effects > Reverb. Image: official product page UI image (the earlier run missed it; it's an .avif on the Webflow CDN).

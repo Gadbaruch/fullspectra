@@ -31,6 +31,7 @@ differentiators:
   - text: "The same registry lists free apps, presets and projects next to plugins."
   - text: "Gives plugin developers templates that build for Windows, Mac and Linux on GitHub."
 tags: [open-source]
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium

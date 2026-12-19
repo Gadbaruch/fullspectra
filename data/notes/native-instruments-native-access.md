@@ -22,3 +22,4 @@ For data/listings/native-instruments-native-access.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers `midifex-plugoff`, `owlplug`, `plugindex`, `pluginfo`, `pluginhub`, `plugpane`, `softube-central`, `sonic-republic-pluginize`, `ujam-app`, `wide-blue-sound-audio-plugin-uninstaller` after merging main: still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).

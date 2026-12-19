@@ -25,3 +25,4 @@ For data/listings/waves-vu-meter.md. Never shown on the site.
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).

@@ -31,6 +31,7 @@ keywords:
     why: "Rooms, chambers, an AKG BX20 spring and vintage console paths (API/DeMedio, Neve 8880) of a Hollywood studio."
   - k: detailed
     why: "Up to 27 positions per room and 336 impulse responses to choose from."
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high
