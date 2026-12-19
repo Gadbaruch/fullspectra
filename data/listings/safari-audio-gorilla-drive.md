@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "V2 (rebuilt engine, transient shaper, Lows and Highs drive, Ape Mode); Thomann lists it from October 2026; no public changelog found"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Built around a germanium-style overdrive for smooth analog warmth."

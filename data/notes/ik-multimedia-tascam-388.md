@@ -1,0 +1,20 @@
+# TASCAM 388: curator notes
+
+For data/listings/ik-multimedia-tascam-388.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- ikmultimedia.com was not fetched: its robots.txt disallows ClaudeBot and anthropic-ai. The `url` (https://www.ikmultimedia.com/products/trtascam388) and the collection page (/products/trtascam/) come from search results and a YouTube description. Facts come from Plugin Boutique, KVR, Gearnews, MusicRadar, Bedroom Producers Blog and Production Expert. Re-check IK's page in a browser (copy, EU price, trial).
+- Tape speed: sources disagree. Plugin Boutique's copy lists 15 or 30 ips; KVR says "7.5 and 15 ips, or 15 and 30 ips, depending on the machine"; Bedroom Producers Blog says the 388 has no tape speed control, and IK's interface render shows no speed selector. The differentiator follows the interface and BPB; confirm on IK's page or the manual.
+- EU price not recorded (only the 2021 launch regular $/€99.99 excl. VAT from Gearnews); IK's EU store not checked.
+- Tape width of the hardware (1/4-inch) not stated by any source read; left out.
+- Formats: Plugin Boutique and KVR list AU/VST2/VST3/AAX; inherits the developer's platforms_note (VST2, T-RackS 6 app, macOS 10.15+, Windows 10+), which matches Plugin Boutique's requirements.
+- Image is IK's own interface render taken from Plugin Boutique (official IK reseller), since IK's site is off-limits by robots.txt.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack and Equipboard (an Equipboard page exists, https://equipboard.com/items/ik-multimedia-tascam-388, seen in search only, not read). Nothing sourced.
+- Reddit not searched (time budget). Two YouTube titles (Studio Life, Fuzz City Records) are critical in tone; not watched.
+
+## History
+- 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Saturation & distortion: Plugin Boutique files it under Tape Emulation, and IK's Tape Machine 24/80/99/440 and other tape emulations already sit on this shelf. Differentiators written against every saturation-distortion peer; the "no tape speed selector" claim names IK's other four tape models only. No peer "only…" claim is broken; ik-multimedia-tape-machine-99's "no play LF EQ, unlike IK's 80, 24 and 440" still holds (it names those models only).
+- 2026-12-19 lead review: dropped the "no tape speed selector" part of differentiator 3 (sources disagree; see Missing).

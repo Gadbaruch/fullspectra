@@ -15,3 +15,4 @@ For data/listings/blok-limit.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under Dynamics: BLOK catalogue category "Dynamics" and description "three limiter characters". Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

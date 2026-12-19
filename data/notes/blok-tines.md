@@ -14,3 +14,4 @@ For data/listings/blok-tines.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from blokaudio.com/plugins, /trial, /boink, the terms of use (v2026-11-18), BLOK's public catalogue JSON (/api/v1/catalog/platform: categories, versions, dates, keywords) and the web player at blokaudio.com/#player/tines. Prices from /api/v1/billing/offers (EUR, tax exclusive). Image: BLOK web player still. Filed under instruments/real-instruments/keys: developer: 'An expressive MK1 electric piano', catalogue keywords 'Rhodes MK1', 'sampled instrument'; reproduces a real electric piano, so Real instruments › Keys. Shelf peers' differentiators not re-checked (left for the later pass, per the batch brief).
+- 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold, no change.

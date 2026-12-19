@@ -34,3 +34,4 @@ For data/listings/arturia-mellotron-v.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology; "the only Mellotron here" dropped, because M-Tron Pro IV and M-Tron MkII are in the same category (agent loop).
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold, no change.

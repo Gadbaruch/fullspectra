@@ -17,3 +17,4 @@ For data/listings/nefoxya-resonant-grand.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against Clav Pro and Pianology: still true (agent loop).
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold, no change.

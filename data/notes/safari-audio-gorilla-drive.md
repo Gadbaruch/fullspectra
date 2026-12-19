@@ -20,3 +20,4 @@ For data/listings/safari-audio-gorilla-drive.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings run) from scout queue. Filed under Effects > Saturation & distortion: the developer calls it "warm analog saturation in a plugin" and a germanium overdrive; Plugin Boutique files it under Saturation. Amp sims was considered (stompbox look) but it is aimed at any source, not guitar amps or pedalboards. Listed as V2 (the current product at the developer URL); V1 is no longer sold by the developer. Differentiators checked against all 74 listings in this category (no other mentions germanium, battery emulation or a built-in transient shaper knob; Softube Harmonics has transient restoration and Eventide CrushStation has power Sag, so neither is claimed as unique).
+- 2026-12-19 differentiators checked against the new TASCAM 388 (agent loop): still hold, no change.

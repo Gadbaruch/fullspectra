@@ -22,3 +22,4 @@ For data/listings/twistedwave-audio-editor.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-10 differentiator reworded after GoldWave joined the shelf (its browser app GoldWave Infinity runs on iPhone and iPad): now says "native" (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators checked against the new Mastering Console 2 (agent loop): still hold, no change.

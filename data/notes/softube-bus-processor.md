@@ -1,0 +1,19 @@
+# Bus Processor: curator notes
+
+For data/listings/softube-bus-processor.md. Never shown on the site.
+
+## Pending keywords
+- glue → suggest: transparent / warm (no "glue" Feel; Softube's main pitch is "a glue compressor")
+
+## Missing / to check
+- Not to be confused with **Bus Processor 670** (Fairchild-style variable-mu, released 29 May 2026), a separate Softube product; the Gearnews lead (gearnews.com/softube-bus-processor-670-studio/) is about the 670, so it isn't used here. The 670 could get its own listing.
+- Console 1 / UAD check: Softube's page says it is a normal native plug-in (AU, VST, VST3, AAX) that can also run inside Console 1; UAD isn't mentioned. In scope.
+- VST2 is listed by Softube but is not a filter value; covered by the developer's platforms_note.
+- Last update: no Bus Processor-specific version found; the 2026-04 date is a Softube 2.6.34 release-note fix for Bus Processor inside Flow Mastering Suite. The product page lists macOS 27 support.
+- Reddit sentiment: reddit.com blocks our crawler; not checked. Gearspace launch thread (gearspace.com/threads/softube-releases-bus-processor.1402346) only seen in search snippets, not read.
+- Equipboard: no Bus Processor item page found (only Softube brand page).
+- Famous use: SOS and MusicTech/MusicRadar searches found no artist use beyond Softube's two endorser quotes (Greg Wells, Iain Cook). Mix with the Masters / Pensado not searched separately.
+- Tempo Sync, LUFS/true-peak metering and the Gain Difference meter come from the SOS review/news, not Softube's product page.
+
+## History
+- 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Dynamics: Softube calls it "a glue compressor" / bus compressor and saturator, and Plugin Boutique files it under Compressor; its saturation and stereo sections are secondary to the compressor (Channel strips not chosen: no EQ or preamp).

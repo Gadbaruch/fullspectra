@@ -14,3 +14,4 @@ For data/listings/rhodes-pianology.md. Never shown on the site.
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under Real instruments › Keys: three "meticulously sampled pianos" with "acoustic realism" controls (product page).
 - 2026-12-17 differentiators checked against the new Aeolus: still true (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold (Anthology shares the V8 Pro amps and separate presets, but is electric pianos only; Pianology is the acoustic and electric grands).

@@ -15,3 +15,4 @@ For data/listings/boris-fx-sound-forge.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Audio editors: Boris FX calls it audio editing software and says it is not a DAW.
+- 2026-12-19 differentiators checked against the new Mastering Console 2 (agent loop): still hold, no change.

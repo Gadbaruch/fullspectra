@@ -16,3 +16,4 @@ For data/listings/tonewunder-far-away.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Reverb: developer describes a send chain of reverb and delay that places sounds at a distance.
+- 2026-12-19 differentiators checked against the new Sunset Sound Studio Reverb II (agent loop): still hold, no change.

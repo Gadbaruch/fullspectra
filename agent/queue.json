@@ -13291,8 +13291,9 @@
     "https://www.soundonsound.com/reviews/ik-multimedia-sunset-sound-studio-reverb"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "ik-multimedia-sunset-sound-studio-reverb-ii"
   },
   {
    "name": "Iconic",
@@ -13334,8 +13335,9 @@
     "https://www.soundonsound.com/reviews/fiedler-audio-mastering-console-gravitas-mds"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "fiedler-audio-mastering-console-2"
   },
   {
    "name": "PUNCH",
@@ -13665,8 +13667,9 @@
     "https://www.soundonsound.com/reviews/softube-bus-processor"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "softube-bus-processor"
   },
   {
    "name": "Smasher",
@@ -13709,8 +13712,9 @@
     "https://www.soundonsound.com/news/tascam-and-ik-multimedia-t-racks-giveaway"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "ik-multimedia-tascam-388"
   },
   {
    "name": "Droplet v2",
@@ -13781,9 +13785,10 @@
     "https://www.musicradar.com/music-tech/plugins/the-long-and-winding-history-of-rhodes-new-anthology-plugin-leads-classic-electric-pianos-to-your-daw"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rhodes-anthology"
   },
   {
    "name": "Oscar",
@@ -13796,9 +13801,10 @@
     "https://www.gearnews.com/digital-brain-instruments-oscar-a-creative-oscillator-and-noise-generator-plug-in/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "digital-brain-instruments-oscar"
   },
   {
    "name": "Drum Designer",
@@ -14665,6 +14671,18 @@
    "status": "listed",
    "added": "2026-12-19",
    "slug": "foldwild"
+  },
+  {
+   "name": "Bus Processor 670",
+   "developer": "Softube",
+   "url": "",
+   "why": "found while listing softube-bus-processor: Fairchild-style compressor, released 29 May 2026 (Gearnews)",
+   "sources": [
+    "https://www.gearnews.com/softube-bus-processor-670-studio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
   }
  ]
 }

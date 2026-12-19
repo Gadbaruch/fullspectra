@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "3.0.8 on 1 Dec 2026 (App Store); Hokusai 3 and the Mac app launched 14 Sep 2026"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: lightweight
     why: "A phone-sized editor for quick trims, fades and fixes on the go."

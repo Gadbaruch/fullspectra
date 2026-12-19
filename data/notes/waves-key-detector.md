@@ -25,3 +25,4 @@ For data/listings/waves-key-detector.md. Never shown on the site.
 - 2026-12-15 differentiator reworded during a peer check: TONIC 2 also detects keys.
 - 2026-12-15 differentiators read against new tools in this category (the-him-ninja-ab); still true.
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.
+- 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.

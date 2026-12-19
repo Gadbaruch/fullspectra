@@ -17,3 +17,4 @@ For data/listings/zl-compressor.md. Never shown on the site.
 - 2026-12-17 differentiators compared with the live listings in effects/dynamics
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

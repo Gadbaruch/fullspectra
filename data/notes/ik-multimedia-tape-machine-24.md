@@ -30,3 +30,4 @@ For data/listings/ik-multimedia-tape-machine-24.md. Never shown on the site.
 - 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new peer `safari-audio-gorilla-drive` (Gorilla Drive V2): still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators checked against the new TASCAM 388 (agent loop): still hold, no change.

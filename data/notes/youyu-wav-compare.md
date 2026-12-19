@@ -17,3 +17,4 @@ For data/listings/youyu-wav-compare.md. Never shown on the site.
 - 2026-12-17 filed under utilities/metering-analysis: file analysis and A/B listening; it does not edit, so not audio-editors
 - 2026-12-17 differentiators compared with the live listings in utilities/metering-analysis
 - 2026-12-17 removed the link to the paid batch tool: its page returns 404
+- 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.

@@ -21,6 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.1.28 (beta), published 27 Oct 2026 (BLOK catalogue data)"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: minimal
     why: "Input, Output and a choice of three characters."

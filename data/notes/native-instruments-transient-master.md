@@ -33,3 +33,4 @@ For data/listings/native-instruments-transient-master.md. Never shown on the sit
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

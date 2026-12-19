@@ -33,3 +33,4 @@ For data/listings/brainworx-bx-clipper.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: "the only dedicated clipper" no longer true (MIGAMO CLIPPER is also a clipper here), rewritten as "A dedicated clipper"; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

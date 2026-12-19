@@ -15,3 +15,4 @@ For data/listings/migamo-fl-reclaimer.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: developer catalogue labels it "LOUDENER" and the page leads with "Loud, clipped and still punching".
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

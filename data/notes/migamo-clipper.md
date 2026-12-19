@@ -14,3 +14,4 @@ For data/listings/migamo-clipper.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: a clipper with true-peak ceiling and loudness meters (developer FL Pack page).
+- 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.

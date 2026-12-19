@@ -21,7 +21,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Acoustica 8.1, free update announced 15 Dec 2026 (Acon Digital blog): Music Release project type with DDP export, Spectral Clone Stamp, per-clip gain, up to 64 channels in Ultimate. Acoustica 8 released 10 Sept 2026: machine-learning DeNoise 3 and DeHum 3, Restoration Suite 3, AudioFill, redesigned interface, up to 9.1.6"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: detailed
     why: "A spectral editor with time and frequency feathering for removing single noises such as a cough or a siren."

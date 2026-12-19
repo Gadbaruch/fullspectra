@@ -1,0 +1,20 @@
+# Sunset Sound Studio Reverb II: curator notes
+
+For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- ikmultimedia.com was not fetched: its robots.txt disallows ClaudeBot and anthropic-ai. The `url` (https://www.ikmultimedia.com/products/sunsetsound2/) comes from search results and YouTube video descriptions; facts come from Plugin Boutique, KVR news, Mix and Sound On Sound. Re-check copy, price and EU price on IK's page in a browser.
+- EU price: €149.99 is the launch price quoted by KVR ($/€149.99) and Sound On Sound (€149.99 incl. VAT); IK's EU store not checked.
+- Standalone app: KVR news says it works "as a dedicated application or within any DAW"; Plugin Boutique's format list shows only AU/VST3/AAX (and no VST2). VST2 not listed anywhere read, so the developer's "also VST2 · runs in T-RackS 6" note is overridden in `platforms_note`. A KVR forum thread (from search results, not read) says it doesn't appear in the T-RackS Custom Shop.
+- Images are IK's own interface renders, taken from Plugin Boutique (an official IK reseller) because IK's site is off-limits by robots.txt. Swap for images from IK's page if it is read later.
+- Last update: no update after the Feb 2026 launch found.
+- Original version (T-RackS Sunset Sound Studio Reverb, page https://www.ikmultimedia.com/products/trsunsetsound/ per search results; launched around NAMM 2020 per a MusicTech search-result title) is **not** listed on Fullspectra, so this is a new listing, not a duplicate. Sound On Sound says the non-room reverb types are largely unchanged from v1.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack and Equipboard. Equipboard has a page for the original T-RackS version listing producers (e.g. Steve Lillywhite, Gareth Jones) — not read, and about v1, so not counted. Nothing found for v2.
+- Reddit not searched (time budget); community sentiment not recorded.
+- Sonicstate news "The Sound Of Sunset" (2026-02-27) and MusicTech launch news seen in search only, not read.
+
+## History
+- 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Reverb: Plugin Boutique files it under Reverb and every source (KVR, Mix, Sound On Sound) describes it as a reverb plug-in. Differentiators written against the 73 reverb peers, incl. other studio-room reverbs (IK FAME Studio Reverb, Spitfire AIR Studios Reverb, Eventide Tverb, UA Ocean Way Studios, Waves Abbey Road Chambers), so no "only" claims; no peer "only…" claim is broken by it.

@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Version 1.3.2, 14 Nov (developer page)"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: gritty
     why: "Twelve saturation types from tape and tube to fuzz, rectifier and wavefolder."

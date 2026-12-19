@@ -17,9 +17,9 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "A signal generator rather than a meter, for testing and ringing out systems."
+  - text: "A signal generator that runs as a plug-in (VST3, AU, AAX) inside a DAW or mixer, for testing and ringing out systems."
   - text: "Works alone or inside the eMotion LV1 mixer."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: minimal
     why: "One job."

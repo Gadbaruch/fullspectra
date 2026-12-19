@@ -1,0 +1,24 @@
+# Oscar: curator notes
+
+For data/listings/digital-brain-instruments-oscar.md. Never shown on the site.
+
+## Pending keywords
+- test tones / signal generator → suggest: none (a function, not a Feel)
+- Chladni patterns, science demos → suggest: educational (left out: the developer names it as a use, but the tool itself teaches nothing)
+- binaural beats → mapped to meditative
+
+## Missing / to check
+- Waveform names: the developer lists "Sine, Triangle, Raw & Square"; the interface icon for "Raw" looks like a ramp/sawtooth, so the listing says ramp. Confirm in the user guide.
+- Noise types: the interface shows Off / Pink / White; the developer only says "adjustable noise type".
+- ReWire (the developer's route into a DAW) was discontinued by Reason Studios; whether it still works on current macOS/Windows is not checked. Recording to file and multi-output routing do not depend on it.
+- Gearnews headlines it a "plug-in", but the developer, KVR, Sonicstate and Plugin Boutique all say standalone only; no plug-in format found.
+- Current version: KVR lists v1.4 (Sep 2022); no later update found. The developer's page still sells it ($59, demo) and lists Apple Silicon support, so treated as current.
+- The developer site shows a site-wide "XMAS SALE UP TO 75%" banner, but the Oscar page and Plugin Boutique both show $59 with no sale mark; taken as list price.
+- Developer location, founding year and size not found (contact page: "a small company").
+- Reddit not reachable from the research tools; Instagram/TikTok: nothing found. No community sentiment recorded.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op and Equipboard. Equipboard's generator-plugins category lists Oscar with no artists; the item page blocked fetch (403). None found.
+- A third YouTube result (XmCf55qu1cw, "updates Oscar ... to v1.4") failed the oEmbed check, so it's left out.
+- Developer's own store link is a Payhip cart behind the "BUY - DEMO" button; no direct product URL found, so the store row points to the Oscar page.
+
+## History
+- 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Utilities › Metering & analysis: the developer says it "has been conceived for analysing and testing purposes" (tone and noise generator, standalone), the same shelf as Waves eMo Generator (signal generator); Plugin Boutique files it under Instruments › Generator, noted as the alternative. Not the OSC OSCar hardware synth reissue. Facts from the developer's Oscar page, contact page and user guide, KVR (product page, launch, v1.2 and v1.4 news), Sonicstate, Gearnews and Plugin Boutique. Differentiators written against the 21 metering & analysis peers (incl. eMo Generator, VISTA, EarPark); no "only" claims.

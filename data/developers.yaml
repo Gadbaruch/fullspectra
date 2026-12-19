@@ -7277,3 +7277,12 @@ safari-audio:
   about: "Formerly Safari Pedals: plug-ins styled after guitar stompboxes and studio hardware with wild-animal designs (Gorilla Drive, Time Machine, Flamingo Verb, Bull Sub Machine), founded by mixing and mastering engineer Noah Levinberg."
   checked: false
   source: https://www.soundonsound.com/reviews/safari-pedals-zebra-clipper-bull-sub-machine
+
+digital-brain-instruments:
+  name: Digital Brain Instruments
+  site: https://www.digitalbrain-instruments.com/
+  kind: company
+  size: small
+  about: "A small company making audio software for sound designers, musicians and engineers (Oscar, Multiplex Vocoder, Talkie Box, Transformer, Batch Pro, DSP Manager), with a focus on procedural audio, synthesis and convolution."
+  checked: false
+  source: https://www.digitalbrain-instruments.com/contact

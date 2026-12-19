@@ -20,3 +20,4 @@ For data/listings/izotope-rx.md. Never shown on the site.
 - 2026-12-09 peer re-check (Steam round): photosounder joined the shelf; differentiators still hold, added to `vs`.
 - 2026-12-15 agent loop: developer note said iZotope is part of Native Instruments; Boris FX bought it in July 2026, so the listing now uses the updated developer entry.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators checked against the new Mastering Console 2 (agent loop): still hold, no change.
