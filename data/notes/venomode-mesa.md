@@ -1,0 +1,15 @@
+# Mesa: curator notes
+
+For data/listings/venomode-mesa.md. Never shown on the site.
+
+## Pending keywords
+- loudness → suggest: none (a function, not a Feel)
+
+## Missing / to check
+- Maker sells in GBP only (£49); the $64 is Plugin Boutique's price, read in the browser 2026-12-19.
+- Mentions: KVR news and BPB's Mesa Lite post (2025-11-17) exist but both block our fetches (403 / bot check); not added unread.
+- Exact date of v1.1.0 unknown; the 19 Jun 2026 news post covers interface updates to all plug-ins.
+- Reddit, Instagram, TikTok: not searched this run. Used by: none found.
+
+## History
+- 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery, "Effects / Limiter"). Filed under Dynamics: the maker calls it a "Loudness Clipper", and the other clippers (bx_clipper, Migamo Clipper, ZoidClip) are on this shelf. Peers on effects/dynamics re-checked: no claim affected (Evil Otto's Linux + iOS claim still holds; Mesa has no iOS build).

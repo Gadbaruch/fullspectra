@@ -7402,3 +7402,20 @@ naturl-audio:
   about: "Makes the AL-1 mastering limiter."
   checked: false
   source: https://naturl.audio/
+
+venomode:
+  name: Venomode
+  site: https://venomode.com/
+  kind: indie
+  based: England
+  about: "Makes audio and MIDI plug-ins, including loudness, mixing and MIDI tools, for Mac, Windows and Linux."
+  checked: false
+  source: https://venomode.com/plugins/mesa
+
+dhplugins:
+  name: DHPlugins
+  site: https://dhplugins.com/
+  kind: indie
+  about: "Makes the HALO hybrid synth, its HALO FX plug-in and expansions, and the LFO-EQ and BASS-FACE plug-ins."
+  checked: false
+  source: https://dhplugins.com/halo-2/

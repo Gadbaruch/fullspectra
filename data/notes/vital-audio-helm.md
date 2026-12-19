@@ -1,0 +1,17 @@
+# Helm: curator notes
+
+For data/listings/vital-audio-helm.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Filed under Analog-style as the closest shelf for a plain subtractive synth (the shelf text says "modelled on classic analog hardware"; Helm isn't). Alternative: Instruments › Hybrid, where Surge XT sits.
+- Developer: filed under Vital Audio (Matt Tytel's company); Helm itself is published on tytel.org under his own name.
+- Last release v0.9.0 (Jul 2017); repo last pushed Sep 2022. Not maintained; check it still runs on current macOS before recommending in lists.
+- First release: MusicRadar reports the beta in Jul 2015; GitHub repo created Jan 2015.
+- Reddit, Instagram, TikTok: not searched this run. Equipboard has an item page (equipboard.com/items/matt-tytel-helm), no sourced users read.
+- Used by: none found (no dedicated famous-use search beyond the general one).
+
+## History
+- 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery). Facts from tytel.org/helm, GitHub API (licence GPL-3.0, releases), MusicRadar Jul 2015. Videos checked with YouTube oEmbed. Peers on instruments/synths/analog-style re-checked: no claim affected.

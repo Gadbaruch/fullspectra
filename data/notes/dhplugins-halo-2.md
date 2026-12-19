@@ -1,0 +1,17 @@
+# HALO-2: curator notes
+
+For data/listings/dhplugins-halo-2.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- The maker's page sells in GBP (Lite £19, HALO-2 £99, Total £149, with a sale on 2026-12-19); USD from Plugin Boutique.
+- Images: dhplugins.com shows only a composite (HALO logo, MusicTech award badge, stacked panels); the clean interface shots are from Plugin Boutique's product gallery (labelled "DH Plugins HALO 2 - UI 1/2"). Swap if the maker publishes a plain screenshot.
+- First release: April 2023 per KVR news headline and search summary; KVR blocks our fetches, so medium confidence. v2.0.3 date not found.
+- Walkthrough videos are posted by the DC Breaks channel and embedded on dhplugins.com, so marked official; the maker's relation to DC Breaks isn't stated on the page I read.
+- Developer page quotes artists (DirtyPhonics, Rene La Vice and others) about the original HALO; these are endorsements on the maker's site, not sourced use of HALO-2, so used_by stays empty.
+- Reddit, Instagram, TikTok: not searched this run.
+
+## History
+- 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery). Filed under Hybrid: the maker calls it a "Hybrid Sampler, ROMpler & Synthesiser". Peers on instruments/hybrid re-checked: no claim affected.
