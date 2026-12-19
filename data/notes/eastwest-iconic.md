@@ -22,3 +22,4 @@ For data/listings/eastwest-iconic.md. Never shown on the site.
 - 2026-12-19 filed under instruments/synths/analog-style: EastWest sells it under "Synth and Effects", and KVR calls it a "Synthesizer Collection"; it samples classic synth hardware (rule: synth emulations stay in Synths)
 - 2026-12-19 differentiators compared with all live listings in instruments/synths/analog-style; no peer claim was broken
 - 2026-12-19 image: interface screenshot from soundsonline.com; the studio collage on the same page was skipped (people and rooms)
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

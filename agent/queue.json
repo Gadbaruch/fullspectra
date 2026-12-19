@@ -14767,7 +14767,8 @@
    "score": 4,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "checked 19 Dec 2026: release scheduled for January 2027; list once it is out"
   },
   {
    "name": "Sirocco Rack",
@@ -14821,8 +14822,9 @@
     "https://www.gearnews.com/ik-multimedia-tonex-one/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "checked 19 Dec 2026: ikmultimedia.com robots.txt blocks ClaudeBot; sources also mix it up with the TONEX ONE pedal"
   },
   {
    "name": "Nave",
@@ -15076,9 +15078,10 @@
     "https://www.gearnews.com/beatsurfing-low-bass-synth-plugin/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "beatsurfing-low"
   },
   {
    "name": "RES-09",
@@ -15156,9 +15159,10 @@
     "https://bedroomproducersblog.com/2026/05/20/kern-audio-push/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "kern-audio-push"
   },
   {
    "name": "VCME",
@@ -15183,9 +15187,10 @@
     "https://www.soundonsound.com/reviews/naturl-audio-al-1"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "naturl-audio-al-1"
   },
   {
    "name": "Mesa",

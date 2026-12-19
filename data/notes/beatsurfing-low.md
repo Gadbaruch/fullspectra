@@ -1,0 +1,18 @@
+# LØW: curator notes
+
+For data/listings/beatsurfing-low.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Shelf: filed with the other bass synths in Synths › Analog-style; its engines run "from analog to digital", so Hybrid or a future bass shelf could fit too.
+- USD price: Plugin Boutique's $149 was seen only in search results; the maker's page shows euros.
+- Last update date is estimated from a BEATSURFING YouTube Short (~300 days old) and an image dated 2026-02 on the maker's site; KVR lists v1.1.2 (search result only).
+- Used by: the maker's page has testimonials (Black Sun Empire, Graphyt, Audio Anthem) but they praise rather than say it was used on a release; not added. No Sound On Sound / MusicTech / MusicRadar mention found.
+- Reddit and Equipboard not checked.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under instruments/synths/analog-style: developer calls it "a bass synth plugin"; the other dedicated bass synths (Pure SUB, Lowdown, SubBoomBass 2, Mariana) sit on this shelf
+- 2026-12-19 differentiators compared with the live listings in instruments/synths/analog-style

@@ -18,3 +18,4 @@ For data/listings/harmonicore.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/harmonicore ($24.99, macOS 11+ VST3/AU/standalone, Windows VST3/standalone, 934 presets, 419 tunings; v1.0.9 visible in screenshots). Filed under Analog-style: "VA SYNTH" in the developer's headline. Peers: 117 Analog-style listings scanned for overlapping and "only" claims (tunings, filter models, pattern generators); none affected.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) cherry-audio-mercury-8, cherry-audio-mercury-4: still hold; `peers_checked` updated (agent loop, listings).
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

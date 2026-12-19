@@ -17,3 +17,4 @@ For data/listings/ramzoid-zoidclip.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: developer describes a soft-clipper master chain ending in a hard clip ceiling.
 - 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.
 - 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against PUSH (kern-audio-push) and AL-1 (naturl-audio-al-1): no change

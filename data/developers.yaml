@@ -7384,3 +7384,21 @@ gantasmo:
   about: "Music project run by GitHub users danieljtrujillo and StarskreamEXE (per its GitHub profile), maker of the free AI workstation theDAW and a Windows/Linux port of Magenta RealTime 2."
   checked: false
   source: https://github.com/gantasmo
+
+kern-audio:
+  name: KERN Audio
+  site: https://kernaudio.io/
+  kind: indie
+  based: Copenhagen, Denmark
+  size: solo
+  about: "One developer's mixing plug-ins, each built around one problem, sold without iLok."
+  checked: false
+  source: https://kernaudio.io/press
+
+naturl-audio:
+  name: Naturl Audio
+  site: https://naturl.audio/
+  kind: indie
+  about: "Makes the AL-1 mastering limiter."
+  checked: false
+  source: https://naturl.audio/

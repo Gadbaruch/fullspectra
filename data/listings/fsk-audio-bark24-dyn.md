@@ -26,7 +26,7 @@ keywords:
   - k: experimental
     why: "The developer pitches it from surgical correction to mangled sound design."
 differentiators:
-  - text: "The most bands in this category: 24 fixed bands spaced on the Bark scale, which follows the critical bands of human hearing."
+  - text: "24 fixed bands spaced on the Bark scale, which follows the critical bands of human hearing, each with its own threshold and gain."
   - text: "One mode for all bands, picked at the top (limit, gate, expand or upward compression), with a threshold and up to ±48 dB of gain on every band."
   - text: "Linear-phase band filters with three slopes, and a wet/dry mix for the whole plugin."
 tags: []

@@ -1,0 +1,19 @@
+# PUSH: curator notes
+
+For data/listings/kern-audio-push.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Demos: no PUSH demo video found on YouTube; the maker's channel (@kernaudioio) has explainer videos on audio topics, none about PUSH in its latest uploads.
+- Mentions: Bedroom Producers Blog (2026-05-20) and KVR news covered the launch; BPB answered with a bot check and KVR with a challenge page, so neither is cited.
+- Formats: launched as VST3/AU; AAX was added later in 2026 (changelog). Standalone is listed on the product page.
+- The maker's site and press page say KERN is a one-person company in Copenhagen; not used in the listing.
+- Used by: none found (Sound On Sound, MusicTech, MusicRadar not searched in depth for a May 2026 indie release).
+- Reddit and Equipboard not checked.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under effects/dynamics: developer calls it "three compression characters" and sells it as a compressor stage
+- 2026-12-19 differentiators compared with the live listings in effects/dynamics; FSK Audio Bark24 Dyn's "most bands" claim rewritten (PUSH has 40)

@@ -28,8 +28,8 @@ sections:
     picks:
       - tool: fabfilter-pro-l
         why: "Eight limiting algorithms, up to 32x oversampling and full loudness metering. Unity-gain monitoring lets you hear the limiting without the jump in level."
-      - tool: waves-l2-ultramaximizer
-        why: "Look-ahead brickwall limiting with high-resolution dither and very few controls: a software version of Waves' L2 hardware."
+      - tool: naturl-audio-al-1
+        why: "Limits without look-ahead or a clipper, so peaks keep their shape; a separate true-peak stage catches the overs and an optimizer lifts quiet parts."
       - tool: waves-l4-ultramaximizer
         why: "Adaptive clipping and release aim to keep low end, punch and dynamics as it gets louder, with true-peak limiting and LUFS metering built in."
       - tool: brainworx-bx-limiter-true-peak

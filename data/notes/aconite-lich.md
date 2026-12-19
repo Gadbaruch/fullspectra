@@ -31,3 +31,4 @@ For data/listings/aconite-lich.md. Never shown on the site.
 - 2026-12-19 audit: re-verified on itch.io; name your own price, Windows and macOS, files still 1.0.0 (no date shown); page doesn't name plugin formats, VST3/AU kept; no changes (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

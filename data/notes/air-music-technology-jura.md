@@ -25,3 +25,4 @@ For data/listings/air-music-technology-jura.md. Never shown on the site.
 - 2026-12-19 audit: AIR's page now offers the v1.2.0.8 installer (KVR lists v1.2.1.14, no dates); list price corrected to $149 (KVR Marketplace, was $149.99 launch price); requirements unchanged
 - 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

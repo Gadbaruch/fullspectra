@@ -1,0 +1,19 @@
+# AL-1: curator notes
+
+For data/listings/naturl-audio-al-1.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: March 2026 is from a search summary only; the maker's site gives no date. Mix reviewed it in Nov 2026.
+- Version: Production Expert reports v1.1 (Sep 2026); a SonicState search result mentions a "Version 2" adding Engine 2 (not read: page did not load). The maker's page now shows two engines.
+- SonicState also reported $299 in a search result; the maker's page shows $229.
+- The AL-1 has no product page of its own: naturl.audio's home page is the product page.
+- Used by: one quote from the developer's site (Dale Becker). Other names on the testimonials list (Hardwell and more) were not read as quotes; check them for sourced use.
+- Reddit and Equipboard not checked.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under effects/dynamics: developer calls it "a premium limiter"; limiters live on the Dynamics shelf
+- 2026-12-19 differentiators compared with the live listings in effects/dynamics

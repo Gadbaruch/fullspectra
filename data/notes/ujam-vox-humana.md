@@ -29,3 +29,4 @@ For data/listings/ujam-vox-humana.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)
 - 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

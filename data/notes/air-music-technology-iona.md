@@ -37,3 +37,4 @@ For data/listings/air-music-technology-iona.md. Never shown on the site.
 - 2026-12-19 audit: re-verified on AIR's page; v1.0.0.30, macOS 13+ / Windows 10-11, 10-day trial, no price shown (sale); no changes
 - 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against LØW (beatsurfing-low): no change

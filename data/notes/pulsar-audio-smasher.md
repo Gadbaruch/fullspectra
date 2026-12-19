@@ -17,3 +17,4 @@ For data/listings/pulsar-audio-smasher.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by Claude (agent loop) from the queue (Plugin Boutique Effects / Compressor, Bedroom Producers Blog); filed under Dynamics: Pulsar calls it an extreme dynamic processor / compressor and Plugin Boutique files it under Compressor.
+- 2026-12-19 peers checked against PUSH (kern-audio-push) and AL-1 (naturl-audio-al-1): no change

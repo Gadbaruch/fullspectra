@@ -22,3 +22,4 @@ For data/listings/slate-digital-mo-tt.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against the new Bark24 | Dyn: no change (agent loop)
 - 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.
 - 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 peers checked against PUSH (kern-audio-push) and AL-1 (naturl-audio-al-1): no change
