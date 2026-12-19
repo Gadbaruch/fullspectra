@@ -29,6 +29,7 @@ differentiators:
   - text: "Installs any Waves plugin without a licence; it runs in an unlimited demo mode with periodic mutes until a licence is activated."
   - text: "A Disconnected Devices list recovers licences from a lost or damaged computer or drive, once a year."
   - text: "Builds an offline installer of chosen products for a Mac or Windows computer with no internet, and opens older versions' offline installers."
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

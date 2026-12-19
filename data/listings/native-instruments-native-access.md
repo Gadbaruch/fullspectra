@@ -19,7 +19,7 @@ last_update: "2026-09"
 last_update_note: "3.26.0 (10 Sep 2026): browser-based login, dependency warnings before installs, better library search, Rosetta support removed, per NI's official update thread"
 added: 2026-12-09
 differentiators:
-  - text: "Installs, activates and updates one maker's catalogue (Native Instruments, plus iZotope and partner products it sells), not plugins in general."
+  - text: "Installs, activates and updates one maker's catalogue (Native Instruments and partner brands, plus iZotope subscriptions started before 24 Nov 2026), not plugins in general."
   - text: "A free standalone desktop app that runs outside your DAW and only works while online and signed in to a Native account."
   - text: "Library tab sorts your licences by type, genre and brand, with Repair, Forget and a chosen install folder for each kind of content."
 peers_checked: 2026-12-19
@@ -103,4 +103,4 @@ used_by: []
 ---
 
 ## Summary
-Native Instruments' free desktop app for downloading, installing, activating and updating NI software and content, and the products of brands NI sells through it, such as iZotope. You sign in with your Native account, add serials, and manage everything from a Library tab (filter, sort, install, repair), an Updates tab and a Subscriptions tab, with a Discover tab for new releases. It's needed by anyone who owns NI instruments, effects, Kontakt or Reaktor libraries, Traktor or Maschine software.
+Native Instruments' free desktop app for downloading, installing, activating and updating NI software and content, and partner brands' products; iZotope, part of Boris FX since July 2026, still installs here for subscriptions started before 24 Nov 2026. You sign in with your Native account, add serials, and manage everything from a Library tab (filter, sort, install, repair), an Updates tab and a Subscriptions tab, with a Discover tab for new releases. It's needed by anyone who owns NI instruments, effects, Kontakt or Reaktor libraries, Traktor or Maschine software.

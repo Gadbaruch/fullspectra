@@ -1,0 +1,21 @@
+# Hybrid Filter: curator notes
+
+For data/listings/minimal-audio-hybrid-filter.md. Never shown on the site.
+
+## Pending keywords
+- low end ("Made for low end" in the developer's page description; not on the Feels list)
+
+## Missing / to check
+- minimal.audio sits behind a Cloudflare bot check (403 to our fetcher); price ($49 list), All Access ($15/month, 4 months to own, 7-day trial), trial, changelog (v1.6.0) and manual link were read from the Wayback Machine copy of the official product page dated 18 Nov 2026 (then on a 50% Black Friday sale, $24.50). Feature list and filter-type count from the official manual and support article; formats and activation from Plugin Boutique.
+- Filter-type count: the developer markets "50+" / "50"; the manual's list counts 61 (17 basic, 9 morphing, 7 creative, 7 formant, 13 comb, 8 phaser), including the Morph 36/48 added in v1.6.0. Listing uses the manual count.
+- System requirements: Plugin Boutique says macOS 10.9+; BPB (May 2026) and the developer's other products say macOS 10.11+ with native Apple silicon. Used 10.11+ (developer default); not confirmed on the official page.
+- first_release: not found. The earliest Wayback capture of the product page is 29 Nov 2023 and Plugin Boutique's product image file is dated 10 Jan 2024, so "2023" is a guess (low confidence). Check KVR's timeline or Minimal Audio's YouTube.
+- Free status: not free. It was free for a limited time on Minimal Audio's site from 1 May 2026 (anniversary giveaway, BPB/CDM) and a gift with purchase at Plugin Boutique in March 2024; both ended. Plugin Boutique lists $49 (sale $29) on 2026-12-19.
+- No official Minimal Audio video for Hybrid Filter was found; demos are third-party.
+- The support article says it also exists as an "effect rack version" (likely inside Current's effect rack); not mentioned in the listing.
+- No LFO, per the manual (only the envelope follower).
+- Euro price not shown on the official page (BPB headline says €49).
+- Famous use: quick search only, none found.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop, listings) from the scout queue (Plugin Boutique Effects / Filter, BPB free notice 2026-05-01); filed under EQ & Filter.

@@ -17,3 +17,4 @@ For data/listings/softube-bus-processor.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Dynamics: Softube calls it "a glue compressor" / bus compressor and saturator, and Plugin Boutique files it under Compressor; its saturation and stereo sections are secondary to the compressor (Channel strips not chosen: no EQ or preamp).
+- 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).

@@ -32,6 +32,7 @@ differentiators:
   - text: "Listens to the mix and EQs it toward a genre target or a reference track you import, on five broad bands."
   - text: "Depth blends the correction in; optional Width corrects centre and sides separately, and Level match evens out comparisons."
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
+peers_checked: 2026-12-19
 tags: []
 industry_use: none found
 risk_label: none

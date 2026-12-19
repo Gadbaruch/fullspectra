@@ -22,3 +22,4 @@ For data/listings/fsk-audio-bark24-dyn.md. Never shown on the site.
 - 2026-12-19 created and published by agent loop (listings run) from scout queue. Filed under Effects > Dynamics: the developer calls it "a 24-band dynamics processor plug-in" (home page product card) and lists it as an Audio Effect; SOS and Rekkerd call it a psychoacoustic multiband dynamics processor. Tone-shaping is the pitch, but limit/gate/expand/upward-compression per band is the function. New developer: FSK Audio.
 - 2026-12-19 differentiators written against all 105 Dynamics listings; the largest band count found there was 16 (Waves L3-16), so "the most bands" holds. Waves L3-16's "most limiting bands" claim rewritten.
 - 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).

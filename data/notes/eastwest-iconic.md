@@ -1,0 +1,24 @@
+# ICONIC: curator notes
+
+For data/listings/eastwest-iconic.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: Plugin Boutique and KVR show $299 as the regular price (19 Dec 2026; both on a 70% sale at $89). Sound On Sound (Jan 2025) and Mix (Mar 2025) printed $199; MusicRadar (Apr 2025) printed $299 RRP. EastWest's own page doesn't show the single price to us. Check when readable.
+- OS minimum: EastWest's page and Sound On Sound say macOS 10.15+; Plugin Boutique says OS X 10.13. Kept the developer's.
+- Size: 138 GB per EastWest; Mix says 137 GB. Disk need of 160 GB is from Plugin Boutique only.
+- iLok / activation not stated on the ICONIC page; not added.
+- Last update: no dated ICONIC update found (KVR says v1.0). A search snippet said a later Opus update (1.6.7) added MIDI learn for all UI parameters; not read on an official page.
+- Difficulty: set beginner (preset-led, one page), like LO-FI; Mix called the Opus learning curve steep for newcomers. Could be intermediate.
+- Shelf: filed under Synths › Analog-style (sampled synth emulations stay in Synths, as with GForce VSM IV and DAWJunkie DSS-130SE). Alternative: Instruments › Hybrid, where EastWest's LO-FI (same Opus engine and XY pad) sits. The Synclavier II and Rhodes sources aren't analog synths.
+- Used by: searched Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard: none found. Anthony Marinelli and Greg Phillinganes made the sounds (developer/SOS), which isn't "used by".
+- Reddit not reachable to our search tool; sentiment not recorded. Equipboard page not found.
+- Dom Sigalas video is pictured on EastWest's product page, so it may be commissioned; marked non-official.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task) from the queue (Plugin Boutique Instruments / Virtual Instruments, plus MusicRadar coverage)
+- 2026-12-19 filed under instruments/synths/analog-style: EastWest sells it under "Synth and Effects", and KVR calls it a "Synthesizer Collection"; it samples classic synth hardware (rule: synth emulations stay in Synths)
+- 2026-12-19 differentiators compared with all live listings in instruments/synths/analog-style; no peer claim was broken
+- 2026-12-19 image: interface screenshot from soundsonline.com; the studio collage on the same page was skipped (people and rooms)

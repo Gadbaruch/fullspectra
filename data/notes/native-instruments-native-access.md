@@ -23,3 +23,5 @@ For data/listings/native-instruments-native-access.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `plugin-alliance-installation-manager` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer `boris-fx-hub`: first claim rewritten (iZotope part now limited to subscriptions started before 24 Nov 2026; new ones run in the Boris FX Hub); `peers_checked` updated (agent loop).
+- 2026-12-19 Summary: iZotope is no longer described as a brand NI sells (part of Boris FX since July 2026; new iZotope subscriptions go to Boris FX Hub) (agent loop).

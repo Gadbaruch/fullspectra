@@ -13311,8 +13311,9 @@
     "https://www.soundonsound.com/reviews/eastwest-iconic"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "eastwest-iconic"
   },
   {
    "name": "inDelay",
@@ -13325,9 +13326,10 @@
     "https://www.soundonsound.com/reviews/sound-particles-indelay"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "reason": "checked 19 Dec 2026: soundparticles.com pages are JavaScript-only for plain requests; use the browser"
+   "reason": "checked 19 Dec 2026: soundparticles.com pages are JavaScript-only for plain requests; use the browser",
+   "slug": "sound-particles-indelay"
   },
   {
    "name": "Mastering Console 2",
@@ -13687,8 +13689,9 @@
     "https://bedroomproducersblog.com/2023/04/06/pulsar-audio-smasher-free/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "pulsar-audio-smasher"
   },
   {
    "name": "Drum Flow",
@@ -13747,8 +13750,9 @@
     "https://bedroomproducersblog.com/2024/11/15/minimal-hybrid-filter-apd/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "minimal-audio-hybrid-filter"
   },
   {
    "name": "Array v4",
@@ -14698,8 +14702,9 @@
     "https://borisfx.com/boris-fx-hub"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "boris-fx-hub"
   }
  ]
 }

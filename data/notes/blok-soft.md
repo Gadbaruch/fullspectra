@@ -15,3 +15,4 @@ For data/listings/blok-soft.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under EQ & filter: BLOK catalogue categories "Dynamics · EQ · Mastering", description "Tame resonances and harshness"; resonance suppressors sit on this shelf. Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.
+- 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).

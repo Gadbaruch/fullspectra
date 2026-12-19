@@ -31,6 +31,7 @@ differentiators:
   - text: "A motion recorder loops a drawn path or a preset shape across the triangle in time with the host, alongside up to 16 modulators of nine types."
   - text: "A comb delay, phaser, vowel filter and ring modulator can run before or after the filter triangle."
   - text: "A LOWS split up to 500 Hz keeps the low end out of the filters."
+peers_checked: 2026-12-19
 tags: []
 industry_use: "none found"
 risk_label: none

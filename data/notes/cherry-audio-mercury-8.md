@@ -12,3 +12,4 @@ For data/listings/cherry-audio-mercury-8.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Synths › Analog-style: Cherry Audio describes it as a virtual analog model of the JP-8, like its other vintage synths on this shelf.
+- 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).

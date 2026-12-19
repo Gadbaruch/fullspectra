@@ -15,3 +15,4 @@ For data/listings/blok-levelr.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under Dynamics: BLOK catalogue categories "Dynamics · Mastering" and description "linked stereo compression". Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.
 - 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).

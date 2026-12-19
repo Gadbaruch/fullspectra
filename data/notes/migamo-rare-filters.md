@@ -15,3 +15,4 @@ For data/listings/migamo-rare-filters.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under EQ & filter: developer calls it "a stereo filter plugin with 40 models".
+- 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).

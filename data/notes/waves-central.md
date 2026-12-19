@@ -18,3 +18,4 @@ For data/listings/waves-central.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Plugin managers: Waves describes it as the app to "install and activate the latest version of Waves products" (download page and user guide), the same role as the Softube Central and Native Access peers.
+- 2026-12-19 differentiators re-checked against new shelf peer `boris-fx-hub`: still hold; `peers_checked` updated (agent loop).

@@ -14,3 +14,4 @@ For data/listings/audiokit-pro-synth-one-j6.md. Never shown on the site.
 ## History
 - 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Filed under Instruments › Synths › Analog-style: the developer calls it "inspired by classic Analog Synths" (Juno-106, Jupiter-8), same shelf as Super C80. Facts from audiokitpro.com/synthonej6/ and App Store lookup data (price, version 0.999.9, release 17 Jun 2025, iOS 15 minimum, screenshots), YouTube oEmbed.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).

@@ -16,3 +16,4 @@ For data/listings/arturia-software-center.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Plugin managers: Arturia's ASC page says it lets you install, activate and update Arturia software instruments (one-button install and update, activation on up to 5 computers). Peers on the shelf read: midifex-plugoff, native-instruments-native-access, owlplug, plugin-alliance-installation-manager, plugindex, pluginfo, pluginhub, plugpane, softube-central, sonic-republic-pluginize, studiorack, ujam-app, wide-blue-sound-audio-plugin-uninstaller.
+- 2026-12-19 differentiators re-checked against new shelf peer `boris-fx-hub`: still hold; `peers_checked` updated (agent loop).

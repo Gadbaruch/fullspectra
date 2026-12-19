@@ -29,6 +29,7 @@ differentiators:
   - text: "Manages only Arturia's own instruments, effects and hardware utilities, activating each licence on up to 5 computers through an Arturia account, with no iLok or dongle."
   - text: "Explore Products lists Arturia titles you don't own next to the ones you do, so their demo versions install from the same window."
   - text: "Offline activation swaps a request file from the offline computer for an activation file, uploaded and received through Arturia's website on an online one."
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

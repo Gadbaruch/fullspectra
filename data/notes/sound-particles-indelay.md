@@ -1,0 +1,25 @@
+# inDelay: curator notes
+
+For data/listings/sound-particles-indelay.md. Never shown on the site.
+
+## Pending keywords
+- spatial / 3D / surround / Atmos / Ambisonics → immersive
+- soundscape → spacey
+- Craziness ("reverb-like atmospheres", SOS news) → no Feel (feature)
+- random presets → no Feel (feature)
+
+## Missing / to check
+- Sources read: soundparticles.com/products/indelay in the built-in browser (a JavaScript app: copy, system requirements, release notes with dates and video IDs read from its own bundle js/indelay.1471deb0.js; price from its store endpoint /webapi/plans/stripe_id/indelay-perpetual: USD 199 / EUR 199 / GBP 159, plan created 3 Jan 2024), KVR release and v1.5 news, Sound On Sound launch news and review, Production Expert review, Plugin Boutique product page ($199), Equipboard item page, YouTube oEmbed for every demo.
+- Release: KVR news 25 Jul 2024 and SOS news 22 Jul 2024; the developer's first listed release note is 1.0.1 (29 Jul 2024). first_release 2024-07.
+- Requirements: the current product page says macOS 13.3+ and Windows 11+; at launch SOS gave macOS 10.15+ and Windows 10+ (older builds).
+- Formats: developer says AAX Native, AUv2 and VST3; Plugin Boutique also lists AUv3 and VST, not confirmed by the developer, so left out.
+- Official screenshots are feature images from the product page; the output-formats one shows "VST3 0.0.2" in its footer (pre-release build). The interface looks the same in 1.5 as far as the release notes say (1.5 added low/high-pass filters and link options), not checked against a 1.5 screenshot.
+- Production Expert date shown as "08.07.24", read as 7 Aug 2024 (after the 25 Jul launch); the article is labelled partner content.
+- used_by: none found. The developer's page carries testimonials from Yaron Fuchs, Nakul Abhyankar, Nathaniel Reichman and Roger Guérin, but none names a release made with inDelay; Production Expert's Guérin mentions an unnamed independent production. Equipboard item page has no artist entries. SOS / MusicTech / Mix searches found no credits. Mixonline reports an AMPS 2025 Excellence in Sound nomination for inDelay (not opened; an award nomination, not a use).
+- MusicTech news ("This might be the most customisable delay plugin ever released") returned 403, not read. Mixonline debut news not opened.
+- Reddit not searched (blocked domain for our tools); no sentiment recorded.
+- Shelf: the developer calls it "a modern delay plugin" and Plugin Boutique files it under Effects › Delay.
+- Guy Michelmore video "Is this the best DELAY plugin ever?" (YwnfYe1aCTY) came up in a search for inDelay but its title doesn't name the product; not checked, not listed.
+
+## History
+- 2026-12-19 created and published by agent (agent loop, from the scout queue); filed under effects/delay: developer product copy ("a modern delay plugin") and Plugin Boutique section Effects › Delay. Differentiators checked against all 48 live listings in effects/delay: none outputs surround or Ambisonics; the most taps elsewhere are 32 (Valhalla UberMod, Sinevibes Droplet).

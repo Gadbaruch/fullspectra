@@ -36,3 +36,4 @@ For data/listings/waves-l3-16-multimaximizer.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against the new Bark24 | Dyn (24 bands, with a Limit mode): "The most limiting bands in this category: 16" no longer holds; rewritten as a 16-band peak limiter (agent loop)
 - 2026-12-19 differentiators checked against the new Bus Processor (agent loop): still hold, no change.
+- 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).

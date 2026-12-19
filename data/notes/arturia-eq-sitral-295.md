@@ -38,3 +38,4 @@ For data/listings/arturia-eq-sitral-295.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against the new ZL Equalizer 2: no change
 - 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-filt-r`: still hold (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).

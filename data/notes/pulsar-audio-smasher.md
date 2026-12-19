@@ -1,0 +1,19 @@
+# Pulsar Smasher: curator notes
+
+For data/listings/pulsar-audio-smasher.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month: Feb 2020 from Bedroom Producers Blog launch news (8 Feb 2020, "has introduced"); not confirmed on an official page.
+- Latest version 1.5.16 (Pulsar page, KVR); exact date not found; set last_update to 2026 because a KVR review dated June 2026 used 1.5.11.
+- Free periods: BPB reports Pulsar's own limited free offers (launch to 11 Mar 2020, 2023, May 2026 via a survey on Pulsar's site); Computer Music issue 285 also bundled it. No official end dates read, so price_note says only "for limited periods".
+- Prices: Pulsar shows €49 (no USD); Plugin Boutique $49 list; KVR shows $44 "was" price, BPB 2020 said $54. Using $49.
+- Plugin Boutique lists older OS minimums (macOS 10.9, Windows 7) and 32-bit Windows; Pulsar's own page (macOS 10.11, Win 10/11, 64-bit only) used.
+- used_by: John Nathaniel's quote is truncated on the page; both are developer-page testimonials only.
+- Equipboard item page has no artist usage. SOS, MusicTech, Mix with the Masters, Pensado's Place not searched separately beyond one combined domain search (nothing found).
+- Reddit: not reachable by our search tool; sentiment not recorded. KVR user rating 3.75 from 4 reviews (one wanted attack/release controls).
+
+## History
+- 2026-12-19 created and published by Claude (agent loop) from the queue (Plugin Boutique Effects / Compressor, Bedroom Producers Blog); filed under Dynamics: Pulsar calls it an extreme dynamic processor / compressor and Plugin Boutique files it under Compressor.
