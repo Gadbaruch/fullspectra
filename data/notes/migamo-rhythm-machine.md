@@ -1,0 +1,17 @@
+# RHYTHM MACHINE: curator notes
+
+For data/listings/migamo-rhythm-machine.md. Never shown on the site.
+
+## Pending keywords
+- beatbox → suggest: new (or none; covered by the summary)
+- live coding / Tidal-style → suggest: none (a side feature)
+
+## Missing / to check
+- First release and version unknown (developer page read 19 Dec 2026). "2026" is an inference; it's described as Polymachine's drum machine as a plug-in (Polymachine 1.0 dated 3 Apr on the App Store, year not shown).
+- Filed under Drum synths (synthesised voices, plug-in). It could also be read as a groovebox (Workstations › Grooveboxes); kept here because it is a plug-in instrument, not a standalone production environment.
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Reddit not searchable with the search tool.
+- Used by: none found.
+- Developer name used "Migamo" (styled MIGAMO); not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Drum synths: developer page says "The 20 drums are synthesized" and calls it a drum machine.

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2024-06
 last_update_note: Launch, 5 June 2024 (Sound On Sound); no public changelog found
 added: 2026-12-15
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: The harmonics stay the same whatever the input level, so quiet and loud bass notes get the same treatment, unlike a saturator driven by level.
   - text: Three faders set the clean bass, the generated harmonics and everything above the crossover separately.

@@ -27,7 +27,7 @@ keywords:
     why: "Curves and modulators drawn over a spectrum."
   - k: evolving
     why: "Modulated bands keep moving."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

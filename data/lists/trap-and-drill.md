@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Booming 808s, rolling hats and tuned vocals."
 how_picked: "One or two tools for each layer: the drum machine itself, making the 808 heavy and audible on phones, tuning and bending vocals, and finishing the beat. Several have sourced use on rap records."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Drums and hats
     picks:
@@ -30,6 +30,8 @@ sections:
         why: "Built only for 808 subs: synth, sampler and a psychoacoustic sub oscillator layered, with distortion and compression built in."
       - tool: rob-papen-subboombass-2
         why: "A synth made for bass, with analog-style and string waveforms, an x/y pad and a pattern sequencer."
+      - tool: migamo-home-bass
+        why: "An 808 sampler that finds the root note of any 808 you drop in, so it plays in tune, plus a line writer for 1, 2 or 4-bar 808 lines with slides in your key."
   - heading: Vocals
     picks:
       - tool: waves-tune-real-time

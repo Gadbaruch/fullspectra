@@ -13,3 +13,4 @@ For data/listings/jimaudio-groove-rider-gr-16.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Still on sale next to its successor Groove Rider 2 (already listed), so it gets its own listing. Filed under Workstations › Grooveboxes: the developer calls it "a professional groove box, inspired by professional hardware drum machines". Facts from jimaudio.pro/grooverider, the App Store page and iTunes lookup data (description, price, version, release date, screenshots), YouTube oEmbed.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) polymachine: still hold; `peers_checked` updated (Claude, social finds round).

@@ -32,7 +32,7 @@ differentiators:
   - text: "Its distortion stage offers 19 models, and the reverb, delay, EQ, chorus and limiter after it can be put in any order."
   - text: "Besides the step sequencer, an arpeggiator plays from a riff template you draw, and finished patterns drag into the DAW as MIDI."
   - text: "A two-knob vibrato recreates the alternating-note slide trick some 303 players used, next to Devil Fish-style extra knobs such as sweep amount and accent decay."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 tags: []
 industry_use: used by notable artists
 risk_label: none

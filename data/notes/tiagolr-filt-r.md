@@ -15,3 +15,4 @@ For data/listings/tiagolr-filt-r.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under effects/eq-filter from the README: "a cross-platform filter modulator"
 - 2026-12-17 differentiators compared with the live listings in effects/eq-filter
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).

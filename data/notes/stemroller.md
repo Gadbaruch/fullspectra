@@ -16,3 +16,4 @@ For data/listings/stemroller.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16, thin shelves), requested by Gad; filed under Stem separation: the site says it splits songs "into four stems: vocals, drums, bass, and everything else". Facts from stemroller.com, the README, package.json, LICENSE and main-src code on raw.githubusercontent.com (read 2026-12-10).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).

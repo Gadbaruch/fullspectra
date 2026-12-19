@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A six-band paragraphic EQ with vintage-style curves and variable filter types."
   - text: "A real-time analyser built in."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Vintage-sounding curves."

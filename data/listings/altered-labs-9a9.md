@@ -20,7 +20,7 @@ differentiators:
   - text: "A eleven-voice drum machine with its own synthesis engine, inspired by the Roland TR-909, and seven kinds of drive on every voice."
   - text: "Hats and cymbals recorded from the maker's own 909; the drums are synthesised."
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: aggressive
     why: "Drive on every voice."

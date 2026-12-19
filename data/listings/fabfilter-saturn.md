@@ -22,7 +22,7 @@ differentiators:
   - text: "28 styles, from tape and tube warmth to guitar amps, rectifiers and bit crushing."
   - text: "Up to six bands, each with its own style, drive, dynamics and feedback."
   - text: "Modulate almost anything by drag and drop; also runs as AUv3 on iPad."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Subtle tube, tape and transformer styles for mixing and mastering."

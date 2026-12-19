@@ -16,3 +16,4 @@ For data/listings/karanyi-sounds-cloudmax-3.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Spectral & granular: the developer calls it a texture resonator with a granular core; Sound On Sound calls it a hybrid of reverb and granular.
 - 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.
 - 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).

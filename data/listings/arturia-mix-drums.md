@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Made for the drum bus: analog-style compression, dual-engine saturation and EQ together."
   - text: "Aimed at getting drums finished quickly."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Saturation for weight."

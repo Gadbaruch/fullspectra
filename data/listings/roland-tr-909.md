@@ -23,7 +23,7 @@ differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1983 TR-909, analogue drums plus sampled cymbals."
   - text: "TR-REC sequencer with a lane per drum, flams, sub-steps, soft hits, and per-lane last step and shuffle."
   - text: "Per-instrument gain overdrives the modelled circuits; patterns drag into the DAW as audio or MIDI."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "A model of the 1983 drum machine behind house and techno."

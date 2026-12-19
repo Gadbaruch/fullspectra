@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source, with Linux packages (deb, RPM, OBS) alongside Mac and Windows."
   - text: "Two layers of three oscillators from 12 types, with MPE, microtuning and OSC built in."
   - text: "Ships with 2,800+ patches; also CLAP and LV2."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: cold
     why: "Openly digital in character: the team calls it a digital synth that makes no bones about it."

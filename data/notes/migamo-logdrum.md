@@ -1,0 +1,18 @@
+# LOGDRUM: curator notes
+
+For data/listings/migamo-logdrum.md. Never shown on the site.
+
+## Pending keywords
+- amapiano → suggest: new (genre; covered by the summary)
+- log drum → suggest: none (it's the instrument)
+
+## Missing / to check
+- First release and version unknown: the developer page gives neither (read 19 Dec 2026). "2026" is an inference.
+- macOS / Windows minimum versions not stated on the page.
+- No independent mentions, reviews or YouTube demos found (web search for "migamo" and product names, 19 Dec 2026). Reddit not searchable with the search tool.
+- The page says the line writer is "learned from real log drum patterns"; unclear whether that is machine learning, so no `ai` tag.
+- Used by: none found (no outlet or video coverage at all yet).
+- No Discord or forum; channels are Mike Gao's Instagram, TikTok, X and SoundCloud from the site footer. Developer not yet in data/developers.yaml; name used "Migamo" (styled MIGAMO on the site).
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Drum synths: developer calls it an FM log drum where "every hit is synthesized".

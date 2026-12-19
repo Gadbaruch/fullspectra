@@ -1,0 +1,17 @@
+# RARE FILTERS: curator notes
+
+For data/listings/migamo-rare-filters.md. Never shown on the site.
+
+## Pending keywords
+- p-lock / parameter locks → suggest: none (feature, in differentiators)
+- neural → suggest: tag `ai` (set)
+
+## Missing / to check
+- First release and version unknown (developer page read 19 Dec 2026).
+- Which hardware the analog models were measured from is not named on the page ("brand and model names shown in the plugin"); `emulation` tag set from "measured on rare hardware".
+- Zero latency at 44.1 and 48 kHz per the developer; other rates not stated.
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Used by: none found.
+- Developer name used "Migamo" (styled MIGAMO); not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under EQ & filter: developer calls it "a stereo filter plugin with 40 models".

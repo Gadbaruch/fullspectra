@@ -18,3 +18,4 @@ For data/listings/zl-equalizer-2.md. Never shown on the site.
 - 2026-12-17 filed under effects/eq-filter: the developer calls it a dynamic equalizer
 - 2026-12-17 differentiators compared with the live listings in effects/eq-filter
 - 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-filt-r`: still hold (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).

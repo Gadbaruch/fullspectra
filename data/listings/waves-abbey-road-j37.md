@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the Studer J37 used at Abbey Road in the 1960s, developed with the studio."
   - text: "Three tape formulations, plus speeds, bias, wow and flutter, noise and tape delay."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

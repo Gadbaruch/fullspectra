@@ -22,7 +22,7 @@ differentiators:
   - text: "Free, with one button: every click builds a new chain of delay, reverb and modulation."
   - text: "Uses Spaced Out's engine, with more than 50 effects under the hood."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: [funky-design]
 keywords:
   - k: spacey

@@ -18,3 +18,4 @@ For data/listings/zl-splitter.md. Never shown on the site.
 - 2026-12-17 filed under utilities/routing: the developer tags it Utility and Splitter
 - 2026-12-17 differentiators compared with the live listings in utilities/routing
 - 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) volumekeys: still hold; `peers_checked` updated (Claude, social finds round).

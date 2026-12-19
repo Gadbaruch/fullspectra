@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Inspired by Roland's JP-8000 virtual analog and its trance supersaw."
   - text: "Modern modulation, effects and arpeggiators."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Thick supersaw leads and pads."

@@ -24,7 +24,7 @@ differentiators:
   - text: "Eight ratio curves from 1:1 (colour with no compression) to MAX (brickwall), each with its own fixed threshold, so you drive the input instead of setting a threshold."
   - text: "An Optical mode, a GB mode for heavy distortion-style squashing, and Dist 2 / Dist 3 switches that add 2nd (tube-like) or 3rd (tape-like) harmonics with a tone control."
   - text: "Sidechain high-pass and band-pass filters, mid/side or left/right modes and a dry/wet knob on one hardware-style panel."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: gritty
     why: "Dist modes and GB mode add distortion on purpose."

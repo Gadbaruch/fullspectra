@@ -34,3 +34,4 @@ For data/listings/waves-maxxbass.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (devious-machines-bass-focus, klevgrand-freeamp): differentiators still hold, no change.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-fusion-transformer`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).

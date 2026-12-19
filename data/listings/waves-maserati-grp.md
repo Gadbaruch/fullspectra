@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Made for buses and grouped tracks rather than single instruments."
   - text: "Tony Maserati's chain from records by Jay-Z, Beyoncé and Black Eyed Peas."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Thick, glued groups."

@@ -22,7 +22,7 @@ differentiators:
   - text: Controls grain density separately from grain rate, and its grain window runs from soft curves to a rectangle for synchronous 'graintable' tones.
   - text: A Metadata modulator turns the sample's RMS level into a modulation source, one of nine modulator types in 12 slots that can run at audio or grain rate.
   - text: Presets embed their samples and hold eight snapshots, with undo and redo between them.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: detailed
     why: "Sub-sample grain scheduling and up to 256 grains per voice, built for precise rather than random control."

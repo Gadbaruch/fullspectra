@@ -14,3 +14,4 @@ For data/listings/arvital-audio-audioroute.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-17 filed under utilities/routing from the developer site: sends system audio to a DAW track, an app or a file
 - 2026-12-17 differentiators compared with the live listings in utilities/routing
+- 2026-12-19 differentiators re-checked against new shelf peer(s) volumekeys: still hold; `peers_checked` updated (Claude, social finds round).

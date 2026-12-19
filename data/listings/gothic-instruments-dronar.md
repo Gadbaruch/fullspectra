@@ -22,7 +22,7 @@ differentiators:
   - text: "Eight evolving layers (bass, mids, highs, effects) follow the chord you hold."
   - text: "2,107 presets from 50 GB of live instruments, sound design and synth recordings."
   - text: "Six main controls designed for one-handed playing, with a free webcam hand-tracking controller, DRONAR HAND."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: cinematic
     why: "Atmospheres from a trailer-music label."

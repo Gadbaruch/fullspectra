@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A compressor and a limiter made only for immersive 7.1.4 and 7.1.2 beds, such as Dolby Atmos, with no stereo edition."
   - text: "Linked and grouped channel control across the bed."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Clean dynamics on immersive beds."

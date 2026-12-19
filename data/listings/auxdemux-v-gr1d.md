@@ -20,7 +20,7 @@ differentiators:
   - text: "A topographic drum machine for Android: each spot on a terrain is a different beat."
   - text: "Drag to change the pattern; two fingers stretch hills or move the water line."
   - text: "Plays its own synth or your drum machine over MIDI."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: generative
     why: "Beats from a landscape."

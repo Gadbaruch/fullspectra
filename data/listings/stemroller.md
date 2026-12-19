@@ -92,6 +92,7 @@ community:
       status: none-found
   channels: []
   sentiment: "Video reviewers like that it's free, local and one click; one advises plenty of RAM (they use 16 GB)."
+peers_checked: 2026-12-19
 ---
 
 ## Summary

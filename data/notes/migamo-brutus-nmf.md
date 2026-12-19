@@ -1,0 +1,18 @@
+# BRUTUS-NMF: curator notes
+
+For data/listings/migamo-brutus-nmf.md. Never shown on the site.
+
+## Pending keywords
+- warehouse techno → suggest: none (genre)
+
+## Missing / to check
+- Release date unknown (page mentions version 1.1, no dates; no Wayback capture). "2026" is an inference.
+- macOS only per the page ("VST3 / AU · MACOS"); check for a Windows build later.
+- Page names Blawan (germanium module) and SOPHIE, Jimmy Edgar, Richard Devine (Nord Modular filter) only as users of the hardware modelled, with an explicit non-affiliation line. Not used_by.
+- Name on the page: "BRUTUS" / "BRUTUS NMF"; home page lists "BRUTUS-NMF". Kept the hyphenated home-page name.
+- No independent mentions, reviews or YouTube demos found (web searches for "migamo", "Mike Gao" and the product name, plus outlet-restricted searches on KVR, Synthtopia, rekkerd, Gearnews, CDM, BPB, MusicRadar, 19 Dec 2026). Reddit not searchable with the search tool. Mike Gao's YouTube channel (@MikeGaoTV) has no video of this product.
+- Used by: none found (no outlet or video coverage at all yet). Marketing copy names artists (e.g. Blawan, SOPHIE) only to describe the hardware modelled; not "used by" claims.
+- No Discord or forum; channels are Mike Gao's Instagram, TikTok, X and SoundCloud from the site footer. Developer not yet in data/developers.yaml; developer string and note copied from migamo-logdrum.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/brutus ($19.99, macOS VST3/AU, neural germanium model new in 1.1). Peers: 74 Saturation & distortion listings scanned for overlapping and "only" claims; none affected.

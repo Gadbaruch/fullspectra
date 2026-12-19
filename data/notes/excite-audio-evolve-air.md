@@ -17,3 +17,4 @@ For data/listings/excite-audio-evolve-air.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`eastwest-lo-fi`): no claim broken (agent loop).
 - 2026-12-17 differentiators re-checked against the new DevOcean Player: no change
 - 2026-12-17 differentiators re-checked against new shelf peer `samplescience-kaleodoscopic-sounds`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "The most limiting bands in this category: 16, behind a simplified interface."
   - text: "Made for detailed all-in-one mastering and maximising."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Linear-phase multiband limiting."

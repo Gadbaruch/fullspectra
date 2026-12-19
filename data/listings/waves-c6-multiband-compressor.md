@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six bands: four crossover bands plus two floating bands that act like a dynamic EQ."
   - text: "Sidechain on the bands, for vocal shaping, de-essing and resonance control."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Surgical frequency-specific dynamics."

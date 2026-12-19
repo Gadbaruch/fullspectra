@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tube-style compression with three saturation types: Mild, Crisp and Slam."
   - text: "Character modes made to add colour and glue rather than stay invisible."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Tube compression with Mild, Crisp and Slam saturation."

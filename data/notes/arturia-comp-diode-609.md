@@ -35,3 +35,4 @@ For data/listings/arturia-comp-diode-609.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-x-limit`, `heritage-audio-herchild-670`, `heritage-audio-tubesessor`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Low Control (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Compressor: no change
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-clipper, migamo-fl-reclaimer: still hold; `peers_checked` updated (Claude, social finds round).

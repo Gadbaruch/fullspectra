@@ -1,0 +1,18 @@
+# HARMONICORE: curator notes
+
+For data/listings/harmonicore.md. Never shown on the site.
+
+## Pending keywords
+- microtonal → suggest: experimental (used)
+- supersaw / wavefolder → suggest: none
+
+## Missing / to check
+- First release date unknown; the page gives none and there is no Wayback capture. It carries Polymachine's sounds (Polymachine launched Apr 2026), so "2026" is an inference.
+- Analog-style vs Wavetable / Hybrid: developer calls it a "VA synth" with the Polymachine engine (wavetables, FM, sample layer); filed under Analog-style.
+- "AI pattern generator" is described as trained on music → tag ai.
+- No independent mentions, reviews or YouTube demos found (web searches for "migamo", "Mike Gao" and the product name, plus outlet-restricted searches on KVR, Synthtopia, rekkerd, Gearnews, CDM, BPB, MusicRadar, 19 Dec 2026). Reddit not searchable with the search tool. Mike Gao's YouTube channel (@MikeGaoTV) has no video of this product.
+- Used by: none found (no outlet or video coverage at all yet). Marketing copy names artists (e.g. Blawan, SOPHIE) only to describe the hardware modelled; not "used by" claims.
+- No Discord or forum; channels are Mike Gao's Instagram, TikTok, X and SoundCloud from the site footer. Developer not yet in data/developers.yaml; developer string and note copied from migamo-logdrum.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/harmonicore ($24.99, macOS 11+ VST3/AU/standalone, Windows VST3/standalone, 934 presets, 419 tunings; v1.0.9 visible in screenshots). Filed under Analog-style: "VA SYNTH" in the developer's headline. Peers: 117 Analog-style listings scanned for overlapping and "only" claims (tunings, filter models, pattern generators); none affected.

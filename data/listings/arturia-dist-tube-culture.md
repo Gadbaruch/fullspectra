@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Switch between triode and pentode tube modes."
   - text: "An air boost and presets for vocals, drums and the mix bus."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Tube harmonics."

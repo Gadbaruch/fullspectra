@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "The only model of the LA-3A here, the early-70s solid-state sibling of the LA-2A."
   - text: "A quicker response and a more transparent curve than an LA-2A, with subtle harmonic distortion."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

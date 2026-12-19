@@ -26,3 +26,4 @@ For data/listings/moises.md. Never shown on the site.
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts); company-linked artist quotes stay out of used_by (Gad accepted the default)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).

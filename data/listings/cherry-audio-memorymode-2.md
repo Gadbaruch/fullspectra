@@ -23,7 +23,7 @@ differentiators:
   - text: "Each layer has its own 16x4 polyphonic step sequencer, arpeggiator and Touch Animator, a 16-step modulation sequencer."
   - text: "Ships with 800+ presets, including recreations of the 100 original Memorymoog factory patches."
   - text: "Ladder filter with 24 dB and 12 dB slopes plus a Modern mode; plays MPE and polyphonic aftertouch."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Modelled on the 1982 Moog Memorymoog polysynth."

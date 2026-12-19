@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Roland Juno-6 with its simple panel and built-in chorus."
   - text: "Arturia adds modulation, effects and more voices."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Analog-modelled polysynth tone."

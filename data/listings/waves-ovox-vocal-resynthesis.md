@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Played by your voice: it resynthesises a vocal into vocoder, talkbox, harmonies or synth sounds."
   - text: "Driven by your voice or MIDI, as a plugin or standalone."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: experimental
     why: "Resynthesises the voice into synth tones, vocoder and talkbox sounds."

@@ -1,0 +1,17 @@
+# FL RECLAIMER: curator notes
+
+For data/listings/migamo-fl-reclaimer.md. Never shown on the site.
+
+## Pending keywords
+- loud → suggest: aggressive
+- Soundgoodizer-style → suggest: none (inspiration, named in summary/differentiators only as the developer's own description)
+
+## Missing / to check
+- The developer says it's inspired by FL Studio's Soundgoodizer, Fruity Soft Clipper and Fast Dist and is not made, licensed or endorsed by Image-Line. The product name itself contains "FL"; we use it as the developer's product name.
+- Filed under Dynamics: developer lists it as a LOUDENER (loudener and soft clipper lead). Half the chain is distortion, so Saturation & distortion or Multi-FX are alternatives.
+- Oversampling off/2x/4x; latency 0 (off) or 31 samples (2x); 4x latency not stated.
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Used by: none found.
+- Developer name used "Migamo"; not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: developer catalogue labels it "LOUDENER" and the page leads with "Loud, clipped and still punching".

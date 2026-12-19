@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Launch release, announced 1 Dec 2026 (KVR); no version number or changelog published
 added: 2026-12-15
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 differentiators:
   - text: Switches between a granular cloud and a delay, from one set of controls.
   - text: Grain pitches can snap to a chord, so a cloud of random notes stays in harmony.

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Precise digital control over which harmonics are generated and how."
   - text: "Aimed at mixing and mastering rather than effect distortion."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Analogue-style glue and warmth."

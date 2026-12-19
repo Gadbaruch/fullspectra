@@ -3,15 +3,13 @@ title: "Stem separation: pull tracks apart"
 status: approved
 group: fix
 premise: "Split a finished song into vocals, drums, bass and the rest, then sample, remix or DJ with the parts."
-how_picked: "Tools that separate a mixed track into stems: free open-source models, dedicated separator apps and plugins, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus two that turn the parts into MIDI."
+how_picked: "Tools that separate a mixed track into stems: free open-source models, dedicated separator apps and plugins, DAWs that now do it built in, and a beat-making tool and DJ decks that use it. Plus three that turn the parts into notes."
 updated: 2026-12-19
 sections:
-  - heading: Free, open-source separators
+  - heading: A free, open-source separator
     picks:
       - tool: demucs
         why: "Splits a mix into four stems, or six with guitar and piano, from the command line or Python. It powers several free stem-splitting apps. Code is MIT."
-      - tool: spleeter
-        why: "Deezer's 2019 splitter: vocals and accompaniment, or four or five stems. Lightweight; newer models such as Demucs usually give cleaner results."
   - heading: Dedicated separators
     picks:
       - tool: izotope-photon
@@ -44,4 +42,6 @@ sections:
         why: "Spotify's free, open-source audio-to-MIDI converter: run it on a separated part to get notes, chords and pitch bends. Try it in the browser."
       - tool: mercurial-tones-blink
         why: "Splits a bounced mix into vocal, music and bass lanes and turns each into MIDI notes you can edit and drag into the DAW."
+      - tool: stemtab
+        why: "Splits a song into six stems, on the device on iPhone and iPad, then drafts editable sheet music from each part as MusicXML, PDF or MIDI. Also on Android, Mac and the web."
 ---

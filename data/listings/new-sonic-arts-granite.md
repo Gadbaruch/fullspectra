@@ -22,7 +22,7 @@ differentiators:
   - text: Motion Recorders let you drag a control's outer ring to record a gesture, which then replays as modulation.
   - text: Cycle Modulators step through set or random LFO-type shapes with each new grain, and effects are applied per grain.
   - text: Factory and expansion sound packs stream from a built-in cloud browser, so they play without installers.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: evolving
     why: "Recorded control motions and loop-position modulation keep textures moving, from slow drones onward (Sound On Sound)."

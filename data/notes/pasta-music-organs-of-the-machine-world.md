@@ -18,3 +18,4 @@ For data/listings/pasta-music-organs-of-the-machine-world.md. Never shown on the
 - 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.
 - 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold
 - 2026-12-19 critic: fresh-eye review against pasta-music.com/organs ($30, AU/VST3, Apple Silicon/macOS 12 via developer entry, 24-hour trial per Synthtopia): no errors found.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).

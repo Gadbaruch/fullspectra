@@ -24,9 +24,9 @@ keywords:
   - k: cold
     why: "A precise, modern tool with no vintage model."
 differentiators:
-  - text: "The only dedicated clipper in this category: it cuts peaks at a ceiling instead of compressing, so nothing pumps."
+  - text: "A dedicated clipper: it cuts peaks at a ceiling instead of compressing, so nothing pumps."
   - text: "Several clipping curves, designed to sit before or after a limiter."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: []
 industry_use: "none found"
 risk_label: none

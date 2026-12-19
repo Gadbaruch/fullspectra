@@ -30,7 +30,7 @@ differentiators:
   - text: "Streams any single app's audio to one or more AirPlay devices, such as HomePods, Apple TVs and Sonos speakers, in sync."
   - text: "Adds a 10-band EQ, Audio Unit plugins and effects such as Magic Boost to any app or to the whole system output."
   - text: "Makes the Mac's volume keys work on HDMI and DisplayPort outputs that don't support them."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

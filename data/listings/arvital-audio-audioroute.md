@@ -105,6 +105,7 @@ images:
     alt: "AudioRoute source picker: a list of apps with tick boxes and a level slider for each chosen app"
     source: "Image: Arvital Audio"
     permission: developer site, https://audio-route.com/screenshots/source-picker.png, downloaded 2026-12-17, cropped to the window
+peers_checked: 2026-12-19
 ---
 
 ## Summary

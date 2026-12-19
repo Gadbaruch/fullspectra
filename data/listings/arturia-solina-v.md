@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Solina String Ensemble, the 1970s string machine heard in disco, funk and synth-pop."
   - text: "Warm, swirling 1970s string pads."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Models the 1970s string machine."

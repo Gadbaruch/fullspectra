@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four delays and four reverbs based on Chris Lord-Alge's studio gear."
   - text: "Blend and route the effects between each other."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Big reverbs and delays."

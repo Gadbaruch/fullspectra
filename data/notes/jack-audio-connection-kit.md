@@ -22,3 +22,4 @@ For data/listings/jack-audio-connection-kit.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new SPHERE (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Splitter: the "only routing tool on Linux, macOS and Windows" claim removed, ZL Splitter runs on all three
 - 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) volumekeys: still hold; `peers_checked` updated (Claude, social finds round).

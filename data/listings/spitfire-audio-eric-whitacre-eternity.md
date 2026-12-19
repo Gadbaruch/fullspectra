@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eric Whitacre's electronic rig: a Soma Lyra-8, analogue synths, a felt piano and granular choir."
   - text: "Runs in Splice INSTRUMENT rather than Spitfire's own plug-in, and also standalone."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: evolving
     why: "Pads, drones and dual-layer patches that morph with a gesture."

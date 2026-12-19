@@ -122,8 +122,8 @@ const listings = defineCollection({
           const off = (o.platforms ?? []).filter((p) => !d.platforms.includes(p));
           if (off.length) ctx.addIssue({ code: 'custom', path: ['prices', i, 'platforms'], message: `${off.join(', ')} not in the listing's platforms` });
         }
-      } else if (d.price_usd === undefined) {
-        ctx.addIssue({ code: 'custom', path: ['price_usd'], message: 'price_usd is required (or give `prices`)' });
+      } else if (d.price_usd === undefined && d.price_eur === undefined) {
+        ctx.addIssue({ code: 'custom', path: ['price_usd'], message: 'price_usd (or price_eur, for €-only developers) is required (or give `prices`)' });
       }
       const pathErr = validateListingPath(d.category);
       if (pathErr) ctx.addIssue({ code: 'custom', path: ['category'], message: pathErr });
@@ -157,7 +157,14 @@ const listings = defineCollection({
       if (PROD && d.fixture) ctx.addIssue({ code: 'custom', path: ['fixture'], message: 'fixtures must never ship to production' });
     })
     .transform((d) => {
-      if (!d.prices) return { ...d, price_usd: d.price_usd ?? 0, price_usd_est: false, price_eur_est: false };
+      if (!d.prices) {
+        // €-only developers may give just price_eur; the dollar figure is then estimated (shown with ≈).
+        if (d.price_usd === undefined && d.price_eur !== undefined) {
+          const c = bothCurrencies(undefined, d.price_eur);
+          return { ...d, price_usd: c.usd.value, price_usd_est: c.usd.estimated, price_eur_est: false };
+        }
+        return { ...d, price_usd: d.price_usd ?? 0, price_usd_est: false, price_eur_est: false };
+      }
       // The headline price is the cheapest option in each currency; estimated figures stay marked.
       const rows = d.prices.map((o) => bothCurrencies(o.usd, o.eur));
       const cheapest = (k: 'usd' | 'eur') => rows.reduce((a, b) => (b[k].value < a[k].value ? b : a))[k];

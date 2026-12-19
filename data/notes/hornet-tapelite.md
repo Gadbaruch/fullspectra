@@ -12,3 +12,4 @@ For data/listings/hornet-tapelite.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the product page title calls it a "Vintage Tape Saturation Plugin".
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).

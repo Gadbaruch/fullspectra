@@ -23,7 +23,7 @@ differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1981 TB-303 bass synth."
   - text: "Built-in pattern sequencer with accent and slide, plus a randomiser that generates new lines."
   - text: "Extended panel adds drive and delay; an edit view sets pitch, gate, accent and slide per step."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "A model of the early-1980s bass synth behind acid house."

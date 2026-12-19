@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Released Apr 2024 with Re-synthesis V2"
 added: 2026-12-09
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 differentiators:
   - text: "Resynthesises any sample you drop in into a playable, organic synth sound."
   - text: "The IRIS oscillator and no-cables modulation make it feel like hardware you explore."

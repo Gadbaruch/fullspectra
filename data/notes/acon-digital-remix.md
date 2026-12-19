@@ -20,3 +20,4 @@ For data/listings/acon-digital-remix.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 audit: image added (official video thumbnail, Acon Digital YouTube) (Claude)
 - 2026-12-19 audit: re-verified; $49 list ($25 sale, bundle $79/$55), Windows 10/11, macOS 10.13+, VST/VST3/AU/AAX unchanged; page shows only version 1.x, no newer update date found; no changes (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).

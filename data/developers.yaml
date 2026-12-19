@@ -7127,3 +7127,54 @@ mercurial-tones:
   about: "A techno production brand (YouTube: Alice Efe - Mercurial Tones Academy) selling preset and sample packs, courses, a music label and plug-ins such as Blink, Siren, Dagon and Scepter."
   checked: false
   source: https://www.mercurialtones.com/about-us
+
+migamo:
+  name: Migamo
+  site: https://migamo.digital/
+  kind: indie
+  size: solo
+  about: Plug-in label of producer and developer Mike Gao; also makes the POLYMACHINE beat-making app for iPhone and iPad.
+  checked: false
+  source: https://migamo.digital/
+
+studiomood:
+  name: Studiomood
+  site: https://studiomood.de/
+  kind: indie
+  about: Design, app development and sound studio; makes VolumeKeys for the Mac.
+  checked: false
+  source: https://volumekeys.app/
+
+gilad-tal:
+  name: Gilad Tal
+  site: https://apps.apple.com/app/id6751810900
+  kind: indie
+  size: solo
+  about: Indie iOS developer of the KeyKey musical keyboard.
+  checked: false
+  source: https://apps.apple.com/app/id6751810900
+
+eheimiss:
+  name: EHeimiss
+  site: https://afterchime.com/
+  kind: indie
+  about: Indie maker of Afterchime, a cellular-automaton music puzzle game, and its free browser instrument.
+  checked: false
+  source: https://afterchime.com/ensemble
+
+changsha-blue-fox-information-technology:
+  name: Changsha Blue Fox Information Technology
+  site: https://stemtab.app/
+  kind: company
+  based: Changsha, China
+  about: Chinese app company behind StemTab.
+  checked: false
+  source: https://stemtab.app/en/app
+
+kumo-kenka:
+  name: Kumo Kenka
+  site: https://kumokenka-studio.kumokenka.chatgpt.site/
+  kind: indie
+  about: Music and visuals studio of an electronic artist; made the Foldwild melody toy.
+  checked: false
+  source: https://kumokenka-studio.kumokenka.chatgpt.site/foldwild

@@ -29,7 +29,7 @@ keywords:
     why: "A simulated circuit."
   - k: gritty
     why: "Stepped sub-harmonic tones."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

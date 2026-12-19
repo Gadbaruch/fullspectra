@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Yamaha CS-80 model for Windows as well as Mac, as a plugin or app, with its ribbon controller and polyphonic aftertouch."
   - text: "Brassy, cinematic polysynth sounds, with added modulation and effects."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Big, cinematic polysynth pads and brass."

@@ -73,7 +73,7 @@ mentions:
     date: "2025-04"
     note: "Launch news with formats and system requirements."
 used_by: []
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 ---
 
 ## Summary

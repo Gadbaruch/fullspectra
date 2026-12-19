@@ -17,3 +17,4 @@ For data/listings/geonkick.md. Never shown on the site.
 - 2026-12-16 filed under instruments/drums-percussion/drum-synths: the developer calls it a percussive synthesizer
 - 2026-12-16 differentiators compared with the live listings in instruments/drums-percussion/drum-synths
 - 2026-12-17 differentiators re-checked against new shelf peer `io-808`: still hold (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-logdrum, migamo-rhythm-machine: still hold; `peers_checked` updated (Claude, social finds round).

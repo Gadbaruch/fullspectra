@@ -22,7 +22,7 @@ differentiators:
   - text: "You play by placing, dragging and flinging grain clouds across your samples, laid out as a landscape on screen."
   - text: "iPad only, as a standalone app with no AUv3; it connects through Audiobus, Inter-App Audio and Ableton Link."
   - text: "Granulates live input and can record over its own output."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: visual
     why: "Audio files are laid out on screen and you see grain clouds moving over the waveforms."

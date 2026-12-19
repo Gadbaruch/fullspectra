@@ -23,7 +23,7 @@ differentiators:
   - text: "Software version of Roland's 2016 SYSTEM-8 virtual analogue synth: patches send to and fetch from the hardware for computer-free playing."
   - text: "Three oscillators with FM, cross-mod, ring mod, sync, Logic and Vowel types; filters include Jupiter-8 and Juno-106 models plus formant, harmonic and side-band types."
   - text: "A new Roland design rather than one vintage model: eight voices, poly/mono/unison, an arpeggiator and distortion, delay/chorus and reverb sections."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: bright
     why: "Supersaw, sync and FM leads and trance-style patches."

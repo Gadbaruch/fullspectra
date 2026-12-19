@@ -27,3 +27,4 @@ For data/listings/adhd-vorlan.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against the new DevOcean Player: no change
 - 2026-12-17 differentiators re-checked against new shelf peer `samplescience-kaleodoscopic-sounds`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 audit: re-verified on the developer's page; still name-your-price (free with 0), v1.0.1, Windows VST3/AAX and macOS VST3/AU/AAX; no changes
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).

@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "AI that does a job in your session: builds a mix chain, cleans a vocal, finds a sample, sings a demo."
 how_picked: "Each tool here uses AI or machine learning for a specific task inside a normal production workflow, and leaves the result for you to edit. Tools that generate whole songs are in our open AI models list."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Mixing helpers
     picks:
@@ -30,8 +30,8 @@ sections:
         why: "An AI model builds an editable patch from a short audio clip, so you start from a sound you heard rather than a preset name. A free Player version plays the presets."
       - tool: output-co-producer
         why: "Listens to your session, works out its key and rhythm, and suggests samples from Output's library that fit. Re-imagine generates variations of a sample."
-      - tool: native-instruments-guitar-rig
-        why: "Version 7 adds amps modelled with NI's machine-learning Intelligent Circuit Modeling, in a rack that works on any sound. A free Player version has a smaller set."
+      - tool: migamo-sample-excavator
+        why: "Finds real records from a plain-language request and plays them in the DAW, where an AI button picks chops for its 16 pads. Clearing the samples is up to you, the developer says."
   - heading: Instruments and assistants
     picks:
       - tool: dreamtonics-vocoflex

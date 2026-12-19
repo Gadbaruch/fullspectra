@@ -17,3 +17,4 @@ For data/listings/zam-plugins.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under effects/multi-fx, like Calf and Airwindows Consolidated: “collection of LV2/LADSPA/VST/JACK audio plugins for sound processing” (developer page)
 - 2026-12-19 critic: fresh-eye review against zamaudio.com/976 and the GitHub repo (19 plug-ins in the Makefile, 4.5 of 4 Apr 2026, GPL-2.0, AU/VST3/CLAP/LV2 targets, ARM/RISC-V builds): no errors found.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) first-circuit-fx-rack: still hold; `peers_checked` updated (Claude, social finds round).

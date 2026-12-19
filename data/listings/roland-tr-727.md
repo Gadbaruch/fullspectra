@@ -17,7 +17,7 @@ last_update: "2021-09"
 last_update_note: "released September 2021 with the TR-707; later version dates not found"
 keywords: [{"k": "vintage", "why": "Samples and panel of a 1985 digital drum machine."}, {"k": "lo-fi", "why": "25 kHz, 8-bit and 6-bit samples, with a clock you can slow down further."}, {"k": "hardware-like", "why": "Original and aged skins of the front panel."}]
 differentiators: [{"text": "Latin percussion only: 15 sounds from bongos, congas and timbales to whistles, quijada and star chime, with no kick or snare."}, {"text": "Plays the original 1985 TR-727 sample ROM through models of the converter, envelope and amplifier stages."}, {"text": "The sample clock runs from 6.25 to 100 kHz, and each sound gets the tuning and decay the hardware lacked."}, {"text": "Its kits and patterns are matched to Roland's TR-707 plug-in, so the two can run side by side."}]
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: ["emulation"]
 risk_label: "none"
 reality_confidence: "high"

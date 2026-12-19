@@ -20,7 +20,7 @@ last_update_note: "v0.9.0 public beta (rev. 23941, 15 Dec 2026)"
 added: "2026-12-16"
 differentiators: [{"text": "The paid successor to u-he's free TyrellN6: it loads N6 presets, with an adapter that brings them close to their original sound."}, {"text": "Adds an eight-slot modulation matrix, soft-sync options, noise colours and an expanded ring modulator to TyrellN6's two-oscillator layout."}, {"text": "Still a public beta: u-he gives everyone a free licence that removes the demo limits until it expires in 2027."}, {"text": "Runs on Linux as well as Mac and Windows, in CLAP and VST3."}]
 tags: []
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords: [{"k": "warm", "why": "Uses modelling technology first developed for u-he's Diva and Repro."}, {"k": "vintage", "why": "A two-oscillator analogue layout with a Vintage knob for drift."}, {"k": "hands-on", "why": "The synth controls sit on one panel, with tabs below for keys, matrix and effects."}]
 industry_use: "none found"
 risk_label: "none"

@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For getting a master up to level while keeping the punch, the low end and the peaks under control."
 how_picked: "Meters first, so you know where you stand; then clipping and saturation that add level before the limiter; then limiters, including multiband and mid/side ones that treat parts of the mix separately."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Measure first
     picks:
@@ -22,8 +22,8 @@ sections:
         why: "A limiter, a flexible clipper and a tone control in one plugin, with precision loudness metering. For the master or busses."
       - tool: black-box-hg-2
         why: "Four tube stages add saturation and density, so tracks sound fuller and louder at the same peak level. On the master bus of the KPop Demon Hunters soundtrack, per Sound On Sound."
-      - tool: minimal-audio-fuse-compressor
-        why: "Up to six bands of upward and downward compression, so quiet detail comes up and peaks come down before the limiter."
+      - tool: migamo-clipper
+        why: "Blends three clip curves (converter-style, soft and 'inflate') to a true-peak ceiling, and can split into three bands so the kick's clipping doesn't pull down the hats."
   - heading: The limiter
     picks:
       - tool: fabfilter-pro-l

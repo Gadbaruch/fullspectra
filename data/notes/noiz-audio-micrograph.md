@@ -22,3 +22,4 @@ For data/listings/noiz-audio-micrograph.md. Never shown on the site.
 ## History
 - 2026-12-18 created and published by the agent loop from the discovery queue; filed under Spectral & granular: the developer calls it a "realtime time stretch" with GRAIN and DENSITY (grain length and overlap) controls, and Bedroom Producers Blog calls it a granular time-stretching plugin; next to PaulXStretch and HyperWarp.
 - 2026-12-18 differentiators compared with all 24 live listings in effects/spectral-granular; no "only" claim used.
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).

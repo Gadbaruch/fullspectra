@@ -21,7 +21,7 @@ differentiators:
   - text: "KORG's own software version of its 1988 M1 workstation, with all 3,300 programs from the ROM and expansion cards."
   - text: "Programs and combinations are compatible with an original M1 and the iM1 iPad app."
   - text: "PCM waveforms run through a modelled copy of the original filter, amp and effects circuitry."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "The sound of a late-1980s digital workstation, presets included."

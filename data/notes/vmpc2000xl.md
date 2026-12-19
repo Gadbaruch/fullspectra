@@ -18,3 +18,4 @@ For data/listings/vmpc2000xl.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/grooveboxes: “emulator of the classic Akai MPC2000XL sampler/sequencer” (developer site); same category as Akai’s MPC 3
 - 2026-12-18 differentiators re-checked against new shelf peer(s) jimaudio-pure-acid, jimaudio-groove-rider-gr-16: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) polymachine: still hold; `peers_checked` updated (Claude, social finds round).

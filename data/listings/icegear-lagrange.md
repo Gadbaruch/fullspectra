@@ -81,6 +81,7 @@ community:
       url: https://www.kvraudio.com/forum/viewtopic.php?t=533616
   sentiment: "App Store rating 4.8 from 57 ratings (US store, 18 Dec 2026); no Reddit threads read this run."
 used_by: []
+peers_checked: 2026-12-19
 ---
 
 ## Summary

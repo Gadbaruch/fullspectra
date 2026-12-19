@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Six reorderable creative modules (Drive, Circuit, Drift, Comp, Noise, Filter), each with mid/side processing."
   - text: "Global Scale and Movement controls set intensity and add controlled randomness."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: []
 industry_use: "none found"
 risk_label: none

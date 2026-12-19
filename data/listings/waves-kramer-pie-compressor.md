@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models a vintage Pye compressor used at Olympic Studios, developed with Eddie Kramer."
   - text: "Its VU meter is modelled to move like the physical meter."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

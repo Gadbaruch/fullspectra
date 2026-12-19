@@ -326,3 +326,6 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Room to earn from data:** personal data is never sold; anonymous totals may be published or used in paid developer services, and the policy says so.
 - **Report page:** the optional email was dropped by the flag relay, so nobody could be answered. The page now puts it in the report's details. Privacy requests use `/report/?about=privacy`.
 - Open: legal name and a contact email for both pages. Rule: update `/privacy/` before collecting anything new.
+
+## 19 Dec 2026: €-only single prices (by Claude, social finds round)
+- A listing with one price from a developer who sells only in euros may now give `price_eur` without `price_usd` (until now only `prices` rows could be €-only). The build estimates the dollar figure at the site rate and marks it `price_usd_est`, so the site shows "≈$". Never converted by hand. `src/content.config.ts`, `docs/listing-schema.md`. First used for First Circuit FX Rack and VolumeKeys.

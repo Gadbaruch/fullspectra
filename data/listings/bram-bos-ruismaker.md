@@ -22,7 +22,7 @@ differentiators:
   - text: Runs only on iPhone and iPad, as an AUv3 plug-in or a standalone app; there is no desktop version.
   - text: The standalone app programs patterns with Euclidean algorithms, with randomise and mutation probability per channel.
   - text: Costs $4.99.
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lightweight
     why: "Bram Bos says it is light on the CPU, so you can run many instances at once."

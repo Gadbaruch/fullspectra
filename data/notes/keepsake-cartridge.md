@@ -19,3 +19,4 @@ For data/listings/keepsake-cartridge.md. Never shown on the site.
 - 2026-12-16 differentiators compared with every live listing in Drum synths
 - 2026-12-16 differentiators re-checked against the new Geonkick: no change
 - 2026-12-17 differentiators re-checked against new shelf peer `io-808`: still hold (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-logdrum, migamo-rhythm-machine: still hold; `peers_checked` updated (Claude, social finds round).

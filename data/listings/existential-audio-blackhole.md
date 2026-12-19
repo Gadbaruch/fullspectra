@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source (GPL-3.0), with an optional donation; projects that build on its code outside the GPL need a commercial licence."
   - text: "A driver with no app of its own: its 2, 16 or 64 channel devices are set up in macOS's Audio MIDI Setup and can be installed with Homebrew."
   - text: "Recording and monitoring at the same time means building Multi-Output or Aggregate devices by hand in Audio MIDI Setup."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Passes audio between apps untouched, with no added driver latency and 32-bit float throughout."

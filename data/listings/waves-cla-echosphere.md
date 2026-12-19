@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Just two effects: Chris Lord-Alge's slapback delay and plate reverb, set up for lead vocals."
   - text: "A narrow, fast tool rather than a full multi-effect."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lush
     why: "Plate reverb tail for lead vocals."

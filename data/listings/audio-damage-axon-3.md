@@ -30,7 +30,7 @@ differentiators:
   - text: "Each neuron can also send MIDI notes, so the network can drive other instruments as well as its own voices."
   - text: "Runs on Linux (CLAP, VST3, LV2) and as an iPad AUv3 as well as on Mac and Windows, with no copy protection."
   - text: "Its seven voices can modulate each other through shared FM and AM busses."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

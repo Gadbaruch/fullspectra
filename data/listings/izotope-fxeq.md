@@ -21,7 +21,7 @@ differentiators:
   - text: "Applies effects through EQ bands: each of five effect modules has its own six-band EQ deciding where it acts."
   - text: "Saturation, lo-fi, reverb, delay and modulation (chorus, flanger, phaser, doubler) in one plugin, with no sends or buses."
   - text: "FX Only mode for use as a send, plus a zero-latency limiter."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Lo-fi modes from vintage wear to bit-crushing."

@@ -1,0 +1,17 @@
+# First Circuit FX Rack: curator notes
+
+For data/listings/first-circuit-fx-rack.md. Never shown on the site.
+
+## Pending keywords
+- character → suggest: none (quality-adjacent; covered by lo-fi / gritty / vintage)
+
+## Missing / to check
+- Price published in euros only (€29); no USD list price on the developer page.
+- The developer says it imitates some effects of "a well-known hardware sampler" (KVR forum post); the sampler isn't named, so no `emulation` tag.
+- No FX Rack version number on the page; release date taken from the developer's KVR forum post (16 Dec 2026).
+- No demos or independent coverage found yet (YouTube, KVR, Synthtopia, Rekkerd, BPB searched 19 Dec 2026). Reddit could not be searched (blocked to the search tool).
+- The developer page says checkout must start before 1 Jan 2027 00:00 CET, without saying what changes after; recheck the price in January.
+- Used by: none found (new release).
+
+## History
+- 2026-12-19 created and published by agent from site suggestion form; filed under Multi-FX: the developer describes it as an effects rack plug-in with a chain of up to ten effects (developer page).

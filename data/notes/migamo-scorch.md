@@ -1,0 +1,19 @@
+# SCORCH: curator notes
+
+For data/listings/migamo-scorch.md. Never shown on the site.
+
+## Pending keywords
+- FL Distructor → suggest: none (the developer's "FL DISTRUCTOR KILLER" tagline; not a Feel)
+- amp sim → suggest: none (shelf question, see below)
+
+## Missing / to check
+- Developer tagline "FL DISTRUCTOR KILLER"; the page says it's inspired by FL Studio's Distructor and is not made, licensed or endorsed by Image-Line. The listing names FL Studio only as the inspiration, per the developer's own disclaimer.
+- Filed under Saturation & distortion: the developer leads with "four stages of distortion". It includes 4 amp types and 190 cabinet IRs, so Amp sims is an alternative.
+- Cabinet IRs are by Darwin's Cat, CC BY 4.0 (developer page).
+- The Polymachine App Store page lists "SCORCH: FL DISTRUCTOR KILLER" as a $3.99 in-app purchase (App Store, read 19 Dec 2026); that's the iOS app's version, not this plug-in.
+- First release date unknown; interface footer shows "V1 3.0" (unclear).
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Used by: none found.
+- Developer name used "Migamo"; not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Saturation & distortion: developer calls it "four stages of distortion" and lists it as DISTORTION on its catalogue.

@@ -1,0 +1,16 @@
+# MIGAMO CLIPPER: curator notes
+
+For data/listings/migamo-clipper.md. Never shown on the site.
+
+## Pending keywords
+- clipper → suggest: none (shelf/function)
+
+## Missing / to check
+- Not sold separately: the FL Pack FAQ says "Not yet. Today it comes with this pack" (read 19 Dec 2026). Price shown is the pack price ($19.99 for three plug-ins). If it goes on sale alone, update price and url. Gad may prefer not to list bundle-only products; flag for him.
+- One curve is called "LAVRY STYLE" on the page (a converter knee); the developer says it is not affiliated with Lavry. We describe it generically.
+- Windows minimum version not stated beyond 64-bit.
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Used by: none found.
+- Developer name used "Migamo"; not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Dynamics: a clipper with true-peak ceiling and loudness meters (developer FL Pack page).

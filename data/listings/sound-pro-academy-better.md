@@ -70,7 +70,7 @@ approved_by:
 - claude
 risk_label: none
 added: '2026-12-15'
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 approved_on: '2026-12-15'
 ---
 

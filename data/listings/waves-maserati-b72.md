@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A bass 'phattener' from Tony Maserati."
   - text: "Recreates his chain on records by Tupac Shakur, Jay-Z and The Notorious B.I.G."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Fat bass."

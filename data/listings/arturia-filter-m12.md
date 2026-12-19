@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Oberheim Matrix-12 filter in this category, with its many filter modes."
   - text: "Built for deep creative filtering with modulation, not mix EQ."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Analog filter colour."

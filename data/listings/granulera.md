@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2021-09"
 last_update_note: "V2, 18 Sep 2021 (itch.io development log)"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 differentiators:
   - text: "A three-oscillator granular synth for random, unpredictable textures."
   - text: "Grain windowing, randomisation and modulation per oscillator."

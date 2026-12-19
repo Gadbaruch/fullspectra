@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
 how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Freeze and smear
     picks:
@@ -14,8 +14,6 @@ sections:
         why: "Free and open source. Stretches a few seconds into hours of slowly shifting sound, then reshapes harmonics, pitch and tone in a chain of spectral stages."
       - tool: steinberg-x-stream
         why: "Free. Rebuilds any sample as a spectrum you can stretch to extreme lengths, blur over time and stack into chord-like layers."
-      - tool: unfiltered-audio-lo-fi-af
-        why: "Its spectral module adds MP3 artefacts and pitch ripple, alongside broken-mic, digital and analog degradation modules you can reorder."
       - tool: zynaptiq-adaptiverb
         why: "Resynthesises your sound into a smooth tail that follows the notes; can freeze it into drones."
   - heading: Rebuild a voice
@@ -24,6 +22,8 @@ sections:
         why: "FFT retuning, formant shifting, resynthesis and freeze turn a sung take into robotic vocals. Play new melodies and chords from the same take via MIDI."
       - tool: waves-ovox-vocal-resynthesis
         why: "Analyses a vocal and resynthesises it as vocoder, talkbox, harmonies or synth sounds, driven by your voice or by MIDI."
+      - tool: migamo-refractions
+        why: "Tracks up to 64 partials of the input and resynthesises them snapped to a chosen scale or chord, so a vocal or a drum loop comes out as harmony."
       - tool: zynaptiq-pitchmap
         why: "Re-pitches single notes inside a finished mix, played from a MIDI keyboard."
   - heading: Spectral synths

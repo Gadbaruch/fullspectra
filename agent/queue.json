@@ -14197,9 +14197,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "polymachine"
   },
   {
    "name": "Harmonicore",
@@ -14208,9 +14208,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "harmonicore"
   },
   {
    "name": "Refractions",
@@ -14219,9 +14219,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-refractions"
   },
   {
    "name": "Brutus-NMF",
@@ -14230,9 +14230,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-brutus-nmf"
   },
   {
    "name": "Rhythmgen",
@@ -14241,9 +14241,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "Max for Live device, runs only in Ableton Live (single-host add-on)"
   },
   {
    "name": "Home Bass",
@@ -14252,9 +14252,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-home-bass"
   },
   {
    "name": "Mosaic",
@@ -14263,9 +14263,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-mosaic"
   },
   {
    "name": "Logdrum",
@@ -14274,9 +14274,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-logdrum"
   },
   {
    "name": "Rhythm Machine",
@@ -14285,9 +14285,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-rhythm-machine"
   },
   {
    "name": "Rare Filters",
@@ -14296,9 +14296,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-rare-filters"
   },
   {
    "name": "Scorch",
@@ -14307,9 +14307,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-scorch"
   },
   {
    "name": "FL Reclaimer",
@@ -14318,9 +14318,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-fl-reclaimer"
   },
   {
    "name": "Migamo Clipper",
@@ -14329,9 +14329,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-clipper"
   },
   {
    "name": "Magic Keys",
@@ -14340,9 +14340,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-magic-keys"
   },
   {
    "name": "Sample Excavator",
@@ -14351,9 +14351,9 @@
    "why": "Gad, social finds 19 Dec 2026: list every product from this maker",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "migamo-sample-excavator"
   },
   {
    "name": "Filter Blender",
@@ -14529,9 +14529,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "duplicate",
+   "added": "2026-12-19",
+   "slug": "first-circuit"
   },
   {
    "name": "First Circuit FX Rack",
@@ -14540,9 +14540,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "first-circuit-fx-rack"
   },
   {
    "name": "VolumeKeys",
@@ -14551,9 +14551,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "volumekeys"
   },
   {
    "name": "Cue Ladder",
@@ -14562,9 +14562,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "retired by its developer; itch.io page 404"
   },
   {
    "name": "KeyKey Musical Keyboard",
@@ -14573,9 +14573,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "keykey"
   },
   {
    "name": "Afterchime Ensemble",
@@ -14584,9 +14584,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "afterchime-ensemble"
   },
   {
    "name": "StemTab",
@@ -14595,9 +14595,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "stemtab"
   },
   {
    "name": "Klakk",
@@ -14606,9 +14606,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "mechanical-keyboard typing sounds, not music software"
   },
   {
    "name": "Vocaleer",
@@ -14617,9 +14617,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "generic vocal warm-up subscription, no named developer or coverage"
   },
   {
    "name": "Piano Chord Explorer",
@@ -14628,9 +14628,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "anonymous SEO-style chord reference site"
   },
   {
    "name": "Tabletone Lab",
@@ -14639,9 +14639,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "card-game sound effects, not music; anonymous v0.1"
   },
   {
    "name": "Foldwild",
@@ -14650,9 +14650,9 @@
    "why": "site suggest form submission (email sweep 19 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "claimed",
-   "claimed_at": "2026-12-19T11:09",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "foldwild"
   }
  ]
 }

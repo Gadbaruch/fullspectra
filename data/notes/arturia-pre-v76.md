@@ -38,3 +38,4 @@ For data/listings/arturia-pre-v76.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `ssl-fusion-transformer`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 comparative claims checked against new tools in this category (hornet-tapelite); still true.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new Cassette (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-brutus-nmf, migamo-scorch: still hold; `peers_checked` updated (Claude, social finds round).

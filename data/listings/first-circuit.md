@@ -8,21 +8,23 @@ category: workstations/grooveboxes
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon) AU/VST3/standalone · Windows VST3/standalone · installer link sent by email"
 formats: [Standalone, VST3, AU]
-price_usd: 0
-price_model: free
-price_note: "Free · a Pro version and an FX Rack are announced as paid add-ons"
+price_model: freemium
+prices:
+  - { label: "First Circuit (free)", usd: 0, eur: 0, note: "free forever" }
+  - { label: "First Circuit Pro", eur: 49, note: "one-time; includes FX Rack" }
+price_note: "Pro adds a Mono Bass synth, 2 external MIDI lanes, linked pattern variations, inserts and a patchbay, 3 AUX returns, a Kit Generator, multi-out and FX Rack · 7-day Pro trial with a free account, no card · 14-day money-back guarantee · one licence for 2 computers"
 difficulty: beginner
 difficulty_reason: "Eight tracks of pads and steps; step locks and granular take a little longer."
 first_release: "2026"
 first_release_confidence: medium
 last_update: "2026-12"
-last_update_note: "Version 0.18.8 (Windows release, resizable interface) on 4 Dec 2026"
+last_update_note: "Free version 0.18.9 (sample browser, motion recording, per-track swing, drag single tracks out as WAV loops, new kits) per the developer page and KVR post, 16 Dec 2026"
 added: 2026-12-08
 differentiators:
   - text: "A free eight-track sampler and step sequencer that runs inside your DAW or on its own."
   - text: "Step locks on every parameter, plus a granular mode and scenes."
   - text: "Patterns drag straight into the DAW as MIDI."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: hands-on
     why: "Pads and a step grid on one screen."
@@ -40,8 +42,12 @@ approved_by: [claude]
 approved_on: 2026-12-08
 url: https://firstcircuit.octavoasis.com/
 links:
-  - label: Developer
+  - label: "First Circuit (free)"
     url: https://firstcircuit.octavoasis.com/
+  - label: "First Circuit Pro"
+    url: https://firstcircuit.octavoasis.com/pro
+  - label: "FX Rack"
+    url: https://firstcircuit.octavoasis.com/fx-rack
 images:
   - src: /images/tools/first-circuit/interface.webp
     alt: "First Circuit with sample controls above an eight-track step grid of kick, snare and hats"
@@ -68,4 +74,4 @@ used_by: []
 ---
 
 ## Summary
-A free groovebox plugin from a one-person developer: eight sample tracks, a step sequencer with per-step parameter locks, a granular mode and patterns you drag into your DAW as MIDI. It runs as an AU or VST3 plugin or a standalone app; a Pro version and an effects rack are announced.
+A free groovebox plugin from a one-person developer: eight sample tracks, a step sequencer with per-step parameter locks, a granular mode and patterns you drag into your DAW as MIDI. It runs as an AU or VST3 plugin or a standalone app; a paid Pro edition adds more tracks, routing and the FX Rack.

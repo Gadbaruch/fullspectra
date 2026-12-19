@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A parallel distortion with compression and four-band EQ, designed with Manny Marroquin."
   - text: "Aimed at vocals, Rhodes and Wurlis."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: gritty
     why: "Crunchy to down-and-dirty distortion."

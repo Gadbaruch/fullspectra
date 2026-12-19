@@ -46,3 +46,4 @@ For data/listings/gforce-axxess.md. Never shown on the site.
 - 2026-12-17 differentiators checked against new peer(s) amsynth (agent loop). Nothing contradicted.
 - 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)
+- 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).

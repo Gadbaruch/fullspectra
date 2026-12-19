@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Adaptive clipping and release aim to keep low end, punch and dynamics while getting louder."
   - text: "True-peak limiting and LUFS metering built in."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: transparent
     why: "Adaptive clipping and release preserve dynamics."

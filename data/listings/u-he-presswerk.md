@@ -21,7 +21,7 @@ differentiators:
   - text: "Runs on Linux as well as macOS and Windows, which few compressors in this category do."
   - text: "Feedback, feedforward or blended detection in one compressor."
   - text: "Simpler 'views' hide the controls you don't need."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Starts from the character of classic analogue compressors."

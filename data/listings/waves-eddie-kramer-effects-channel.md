@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eddie Kramer's tape delay and plate reverb, from Led Zeppelin and Rolling Stones records."
   - text: "Ambience only, rather than tone shaping."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Classic tape delay and plate reverb."

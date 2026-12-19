@@ -23,7 +23,7 @@ differentiators:
   - text: "Roland's own circuit-level model of its 1982 SH-101 monosynth."
   - text: "Also runs as a Plug-Out on Roland's SYSTEM-1, SYSTEM-1m and SYSTEM-8 hardware synths."
   - text: "Adds an arpeggiator with scatter and a crusher, delay and reverb section to the original panel."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "A model of an early-1980s analogue monosynth."

@@ -22,7 +22,7 @@ differentiators:
   - text: Records samples from the iPhone or iPad microphone into a granular engine that fits on one screen.
   - text: Costs $5.99 and runs as an AUv3 plug-in on iPhone as well as iPad.
   - text: Has a built-in note sequencer and arpeggiator that drive the grains.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: lightweight
     why: "A small one-screen app that runs on a phone."

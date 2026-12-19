@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tony Maserati's vocal chain from records by Beyoncé, Black Eyed Peas and Usher."
   - text: "Run from a few controls, aimed at pop and R&B vocals."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: bright
     why: "Polished, present vocal top end."

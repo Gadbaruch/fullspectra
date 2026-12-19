@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Modelled from Chris Lord-Alge's own LA-2A unit."
   - text: "Two main knobs and slow, programme-dependent optical compression."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

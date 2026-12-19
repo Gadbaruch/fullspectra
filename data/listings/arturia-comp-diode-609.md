@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only model of the Neve 33609 diode-bridge compressor in this category."
   - text: "Compressor and limiter in one unit, aimed at smooth bus compression."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: warm
     why: "Diode-bridge analog colour."

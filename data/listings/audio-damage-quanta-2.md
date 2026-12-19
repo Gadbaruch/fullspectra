@@ -22,7 +22,7 @@ differentiators:
   - text: "The only granular instrument in this category with a Linux build (CLAP, VST3, LV2), and it also runs on Mac, Windows and iPad."
   - text: "Layers up to 100 grains per voice with two virtual analogue oscillators and noise."
   - text: "A perpetual licence with no DRM; the iPad version is a separate $14.99 App Store purchase."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-19
 keywords:
   - k: evolving
     why: "Up to 100 grains per voice with LFOs and envelopes keep textures moving."

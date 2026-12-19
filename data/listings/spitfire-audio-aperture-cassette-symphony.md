@@ -21,7 +21,7 @@ differentiators:
   - text: "An orchestra resampled through 200 cassette players, in the spirit of the Mellotron."
   - text: "Dynamics and player count on one control: the Aperture fader goes from section leaders to full symphonic sections."
   - text: "Seven sections (high and low strings, winds and brass, plus percussion), with Worn variants that add more tape artefacts."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: lo-fi
     why: "Orchestra resampled through 200 cassette players."

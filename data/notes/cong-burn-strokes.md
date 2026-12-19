@@ -16,3 +16,4 @@ For data/listings/cong-burn-strokes.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Grooveboxes: Sequencer, Sampler, Synthesizer & Groovebox in the developer's own heading.
 - 2026-12-17 differentiators checked against the new VMPC2000XL: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer(s) jimaudio-pure-acid, jimaudio-groove-rider-gr-16: still hold; `peers_checked` updated (agent loop).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) polymachine: still hold; `peers_checked` updated (Claude, social finds round).

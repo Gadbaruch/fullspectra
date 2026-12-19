@@ -35,3 +35,4 @@ For data/listings/air-music-technology-iona.md. Never shown on the site.
 - 2026-12-17 comparative claims (only, few, unlike) checked against the new JC-303, OB-Xd and Ultramaster KR-106: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new peer Synth One J6; all still hold (agent loop)
 - 2026-12-19 audit: re-verified on AIR's page; v1.0.0.30, macOS 13+ / Windows 10-11, 10-day trial, no price shown (sale); no changes
+- 2026-12-19 differentiators re-checked against new shelf peer(s) harmonicore: still hold; `peers_checked` updated (Claude, social finds round).

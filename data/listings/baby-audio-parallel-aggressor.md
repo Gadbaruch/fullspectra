@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Parallel compression and parallel saturation side by side in one plugin, with no bus routing."
   - text: "Blends three signals: dry, a crushed 'Spank' copy and a saturated 'Heat' copy."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: aggressive
     why: "'Spank' parallel compression is extra aggressive by design."

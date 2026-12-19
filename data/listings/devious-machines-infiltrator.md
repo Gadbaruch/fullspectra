@@ -21,7 +21,7 @@ differentiators:
   - text: "Stacks up to ten effects from 54 modules, and a 32-step sequencer switches each one on and off for rhythmic patterns."
   - text: "Every effect has two tempo-synced, multi-segment envelopes with random, Euclidean, swing and pitch-snapping options."
   - text: "Effects can be switched by MIDI notes, envelopes triggered by audio level or MIDI, and envelopes sent out as MIDI CC."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: glitchy
     why: "Sequenced on/off switching of stacked effects, plus spectral and time effects (reverse, varispeed, granular stretch)."

@@ -23,7 +23,7 @@ differentiators:
   - text: "KORG's own recreation of its 1995 TRINITY workstation (ACCESS engine), supervised by the original developers."
   - text: "Includes all four original expansion libraries and the TR-Rack sounds: over 2,000 programs and combinations."
   - text: "Eight-part multitimbral with eight insert and two master effects, modelled D/A converters, and an EASY mode."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Model of a 1995 KORG workstation."

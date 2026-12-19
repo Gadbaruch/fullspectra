@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Elka Synthex, a rare Italian polysynth from the early 1980s."
   - text: "Drag-and-drop modulation and a 4-track Multi-Arp."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: vintage
     why: "Models the early-1980s Elka Synthex."

@@ -62,6 +62,7 @@ community:
     - {type: GitHub Discussions, status: official, url: "https://github.com/ZL-Audio/ZLEqualizer/discussions"}
   channels: []
 used_by: []
+peers_checked: 2026-12-19
 ---
 
 ## Summary

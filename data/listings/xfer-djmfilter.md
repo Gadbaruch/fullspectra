@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free on both macOS and Windows."
   - text: "One knob in the style of a club mixer filter: left for low-pass, right for high-pass, centre for untouched."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 tags: [minimal]
 keywords:
   - k: minimal

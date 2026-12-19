@@ -23,7 +23,7 @@ differentiators:
   - text: Stacks up to six kick pads, or spreads them over the keyboard, plays them in sequence or tunes the stack to the notes you play.
   - text: Each pad has its own distortion (20 models) and three-band graphic EQ, feeding four FX units with over 30 effect types.
   - text: Costs $49, about a third of the price of Rob Papen's full drum instrument, Punch 2.
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
   - k: gritty
     why: "Every pad has its own distortion module with 20 models."

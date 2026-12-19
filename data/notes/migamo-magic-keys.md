@@ -1,0 +1,18 @@
+# MAGIC KEYS: curator notes
+
+For data/listings/migamo-magic-keys.md. Never shown on the site.
+
+## Pending keywords
+- AI → suggest: tag `ai` (set)
+- text-to-music / prompt → suggest: generative
+
+## Missing / to check
+- Exact release month unknown; marked NEW on migamo.digital (19 Dec 2026). The page credits "Magenta RealTime 2"; Google's MRT2 page: https://magenta.tensorflow.org/mrt2 (not read in full).
+- Licence line from the developer page footer: Magenta RealTime code Apache 2.0, weights CC BY 4.0, credited to Google; Migamo not affiliated with Google.
+- Developer runs a "limited offer" (a free Migamo plug-in with purchase); not recorded as a price.
+- Filed under Experimental (a playable AI instrument; rule: playable AI instrument → Instruments › Experimental). Checked shelf peers: MACE generates one-shots/loops into a grid, Rippusion whole tracks, DDSP-VST timbre transfer without text; none plays a text prompt live from held keys.
+- No independent mentions, reviews or YouTube demos found (19 Dec 2026). Used by: none found.
+- Developer name used "Migamo"; not yet in data/developers.yaml.
+
+## History
+- 2026-12-19 created and published by agent from social find sent by Gad; filed under Experimental: developer calls it "an instrument built on Google's Magenta RealTime" (catalogue label SYNTH).
