@@ -20,3 +20,4 @@ For data/listings/harvest-plugins-harvest.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Utilities › MIDI tools: developer calls it "a MIDI sequence generator" that makes melodies, chords and drum patterns (https://harvestplugins.com/harvest/); Plugin Boutique files it under Music Theory Tools. 4 demos checked with YouTube oEmbed.
+- 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).

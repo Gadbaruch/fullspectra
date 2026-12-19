@@ -30,6 +30,7 @@ differentiators:
   - text: "Artist Mode sells voices made with partner singers: each can be tried for 14 days, and buying one pays the artist."
   - text: "Sold outright or as part of Session Loops' $5.99-a-month subscription, which also covers the DrumNet drum generator."
   - text: "Since v1.6 it works on regions on the DAW timeline through ARA, for example in Pro Tools, as well as live on the track."
+peers_checked: 2026-12-19
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -22,3 +22,4 @@ For data/listings/ace-step.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `inspiremusic` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-13 audit re-check: price (MIT, free), platforms, formats, last update (v0.1.8 release 18 May 2026, repo pushed 8 Nov 2026) unchanged; url is the GitHub repo, free version visible (Claude)
 - 2026-12-15 differentiators re-checked against new peer ACE Music V1 Flash; no change
+- 2026-12-19 differentiators re-checked against new tools in this category (`minimax-music-3`): no claim broken (agent loop).

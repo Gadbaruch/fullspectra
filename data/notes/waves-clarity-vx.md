@@ -33,3 +33,4 @@ For data/listings/waves-clarity-vx.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-depop, blok-tune: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `waldorf-lector-2`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 checked against new shelf peer session-loops-vocalnet (AI voice cloning plugin): differentiators still hold, no change (agent loop).
+- 2026-12-19 differentiators re-checked against new tools in this category (`voloco`): no claim broken (agent loop).

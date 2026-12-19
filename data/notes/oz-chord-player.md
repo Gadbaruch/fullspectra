@@ -24,3 +24,4 @@ For data/listings/oz-chord-player.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer Integrated Amalgamator (Offbeat Machines); all hold.
 - 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`harvest-plugins-harvest`): no claim broken (agent loop).
+- 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).

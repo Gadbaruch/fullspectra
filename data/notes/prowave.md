@@ -18,3 +18,4 @@ For data/listings/prowave.md. Never shown on the site.
 - 2026-12-17 filed under workstations/new-experimental beside Nota and Lemon Studio, as a young DAW in alpha
 - 2026-12-17 differentiators checked against the new Remiqora: still true (agent loop).
 - 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)
+- 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).

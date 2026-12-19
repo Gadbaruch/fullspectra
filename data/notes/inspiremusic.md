@@ -18,3 +18,4 @@ For data/listings/inspiremusic.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › AI music models: the README calls it "a toolkit for music, song, and audio generation" with downloadable pretrained models. Replaced Tencent SongGeneration in Phase 1 (its GitHub repo couldn't be read and its licence couldn't be confirmed). Facts from the GitHub README and LICENSE.txt (via raw.githubusercontent.com), search results and YouTube oEmbed.
 - 2026-12-15 differentiators re-checked against new peer ACE Music V1 Flash; no change
+- 2026-12-19 differentiators re-checked against new tools in this category (`minimax-music-3`): no claim broken (agent loop).

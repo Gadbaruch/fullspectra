@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
 how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
-updated: 2026-12-15
+updated: 2026-12-19
 sections:
   - heading: Whole songs
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Writes an editable melody-and-chord plan, then renders the song. Weights are CC BY-NC with an extra permission: individuals may sell the results, companies need a licence."
       - tool: diffrhythm
         why: "A full song from a lyrics file and a style in words or a reference clip, in one pass. Main weights Apache-2.0, but its VAE carries Stability AI's Community licence."
+      - tool: minimax-music-3
+        why: "Songs with vocals up to five minutes from tagged lyrics and a style, vocals and arrangement caption; needs a large NVIDIA GPU. Its own licence allows commercial use below $20M revenue, with credit."
   - heading: Clips and sounds
     picks:
       - tool: musicgen

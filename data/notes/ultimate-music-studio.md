@@ -21,3 +21,4 @@ For data/listings/ultimate-music-studio.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new Remiqora: still true (agent loop).
 - 2026-12-19 critic: version 6.0.0 (15 Dec 2026) added ACE Music V1 Flash as a main engine; its licence (ACE Music v1 Flash Community License: commercial use allowed, a separate licence to run it as a service, per ComfyUI's docs; weights page https://huggingface.co/ACE-Music/ACE-Music-V1-Flash names the licence) added to `licence`, and the model named in the first differentiator. `automatic` reason rewritten: it was about setup (picking a model set), not what the tool does.
 - 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)
+- 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).

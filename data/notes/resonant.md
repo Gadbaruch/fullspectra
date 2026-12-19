@@ -18,3 +18,4 @@ For data/listings/resonant.md. Never shown on the site.
 - 2026-12-19 differentiators compared with the 41 live listings in workstations/new-experimental; Ultimate Music Studio and Remiqora also run ACE-Step, so the differentiators are about the MCP server, Seed-VC voice conversion and Songwriter Studio
 - 2026-12-19 risk label: the README says the Windows builds are unsigned
 - 2026-12-19 images: three official README screenshots (Flow, Arrange, Songwriter Studio), converted to WebP at 1600 px
+- 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).

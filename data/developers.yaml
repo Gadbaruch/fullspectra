@@ -1304,6 +1304,14 @@ renoise:
   about: Small independent team; also makes the Redux sampler plugin.
   checked: false
 
+resonant-cavity:
+  name: Resonant Cavity
+  site: https://voloco.com/
+  kind: company
+  about: "Maker of the Voloco vocal app and its Voloco Performer and Producer plug-ins."
+  checked: false
+  source: https://voloco.com/
+
 riffle:
   name: Riffle
   site: https://www.riffle.studio/
@@ -1338,6 +1346,15 @@ ryan-challinor:
   about: Started Bespoke Synth in 2011; now developed with community contributors on GitHub.
   checked: false
   source: https://www.bespokesynth.com/
+
+ryan-robinson:
+  name: Ryan Robinson
+  site: https://rygrob.com/
+  kind: indie
+  size: solo
+  about: Independent developer of the iOS and Mac music apps ZOA, OODA, AutoPad and SDS-x; publishes tutorials as Audio Symmetric on YouTube.
+  checked: false
+  source: https://rygrob.com/
 
 ryohey:
   name: ryohey
@@ -7340,3 +7357,30 @@ calesthio:
   about: "Calesthio, the maker of Resonant, a free AGPL-licensed AI music workstation for Windows."
   checked: false
   source: https://github.com/calesthio
+
+easybrain:
+  name: Easybrain
+  site: https://easybrain.com/
+  kind: company
+  founded: 2016
+  size: large
+  about: "Mobile game studio with offices in Limassol, Warsaw and Minsk, best known for brain puzzle games; also publishes the Groovepad beat pad app."
+  checked: false
+  source: https://easybrain.com/
+
+minimax:
+  name: MiniMax
+  site: https://www.minimax.io/
+  kind: company
+  about: "AI company behind the MiniMax language, speech, video and music models; released the Music 3 song model as open weights in August 2026."
+  checked: false
+  source: https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model
+
+gantasmo:
+  name: GANTASMO
+  site: https://www.gantasmo.com
+  kind: open-source
+  based: "Las Vegas, NV, USA"
+  about: "Music project run by GitHub users danieljtrujillo and StarskreamEXE (per its GitHub profile), maker of the free AI workstation theDAW and a Windows/Linux port of Magenta RealTime 2."
+  checked: false
+  source: https://github.com/gantasmo

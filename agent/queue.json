@@ -11173,9 +11173,10 @@
     "https://github.com/gantasmo/theDAW"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "thedaw"
   },
   {
    "name": "Just a Sample",
@@ -11438,9 +11439,10 @@
     "https://github.com/b1rdmania/motif"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "19 Dec 2026: brand is Nintendo's Wario (sprite favicon, Wario Land-style title art), main feature plays third-party MIDI of copyrighted songs, no licence; requeue if renamed"
   },
   {
    "name": "MiniMax Music 3",
@@ -11451,9 +11453,10 @@
     "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "minimax-music-3"
   },
   {
    "name": "Stable Audio 3",
@@ -11651,9 +11654,10 @@
     "https://apps.apple.com/us/app/id1454398991"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "groovepad"
   },
   {
    "name": "Voloco",
@@ -11664,9 +11668,10 @@
     "https://apps.apple.com/us/app/id1052970183"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "voloco"
   },
   {
    "name": "Medly",
@@ -11780,9 +11785,10 @@
     "https://apps.apple.com/us/app/id1581881354"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "zoa"
   },
   {
    "name": "SAND",
@@ -14711,6 +14717,30 @@
    "status": "listed",
    "added": "2026-12-19",
    "slug": "boris-fx-hub"
+  },
+  {
+   "name": "OODA",
+   "developer": "Ryan Robinson",
+   "url": "https://rygrob.com",
+   "why": "portable MIDI sequencer by the maker of ZOA (found during that listing's research)",
+   "sources": [
+    "https://rygrob.com/zoa"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Voloco Producer",
+   "developer": "Resonant Cavity",
+   "url": "https://voloco.com",
+   "why": "desktop vocal preset designer plug-in by the maker of Voloco (found during that listing's research)",
+   "sources": [
+    "https://voloco.com"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-19"
   }
  ]
 }
