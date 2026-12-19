@@ -14,3 +14,4 @@ For data/listings/blok-slap.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from blokaudio.com/plugins, /trial, /boink, the terms of use (v2026-11-18), BLOK's public catalogue JSON (/api/v1/catalog/platform: categories, versions, dates, keywords) and the web player at blokaudio.com/#player/slap. Prices from /api/v1/billing/offers (EUR, tax exclusive). Image: BLOK web player still. Filed under effects/delay: developer: 'Slapback delay', categories Creative FX, Delay. Shelf peers' differentiators not re-checked (left for the later pass, per the batch brief).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) sinevibes-droplet-v2: still hold; `peers_checked` updated (agent loop, listings).

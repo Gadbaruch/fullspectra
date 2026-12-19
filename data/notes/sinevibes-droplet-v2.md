@@ -1,0 +1,15 @@
+# Droplet v2: curator notes
+
+For data/listings/sinevibes-droplet-v2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Windows and Linux builds came later (Windows Dec 2021 per Synthtopia; Linux date not read).
+- Sinevibes also sells a Droplet for KORG multi-engine synths (2021); that's a hardware add-on and is not part of this listing.
+- Demos: no video on Sinevibes' page, only audio examples; YouTube not searched.
+- Famous use not searched.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Delay: Sinevibes calls it a "raindrop delay" built from delay lines.

@@ -1,0 +1,14 @@
+# Mercury-8: curator notes
+
+For data/listings/cherry-audio-mercury-8.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current version number and date: not shown on the product page.
+- Famous use: none found. The demo tracks on the maker's page (Bill Wolfer, Jezz Woodroffe, Michael Oakley and others) are commissioned demos, not use on a release.
+- Reddit sentiment and SOS/MusicTech producer columns not searched this run.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Synths › Analog-style: Cherry Audio describes it as a virtual analog model of the JP-8, like its other vintage synths on this shelf.

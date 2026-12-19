@@ -1,0 +1,15 @@
+# Array v4: curator notes
+
+For data/listings/sinevibes-array-v4.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Synthtopia says earlier versions came out in 2012, 2013 and 2016; KVR has a Mac AU launch story, month not read.
+- Shelf: could also sit in Modulation beside the Sinevibes Switch gate sequencer (`also_in`); filed in Spectral & granular because the developer calls it a spectral effect.
+- Demos: no video on Sinevibes' page, only audio examples; YouTube not searched.
+- Famous use not searched.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Spectral & granular: Sinevibes describes it as a "spectral sequencer effect plugin".

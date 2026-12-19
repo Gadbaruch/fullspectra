@@ -15,3 +15,4 @@ For data/listings/migamo-refractions.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/refractions ($19.99, macOS 13.3+ VST3/AU/standalone, Windows VST3/standalone). Peers: all 25 Spectral & granular listings read; no "only" claim affected (CRQL RESYNTH also resynthesises, but without scale lock).
+- 2026-12-19 differentiators re-checked against new shelf peer(s) sinevibes-array-v4: still hold; `peers_checked` updated (agent loop, listings).

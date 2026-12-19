@@ -1,0 +1,15 @@
+# Mercury-4: curator notes
+
+For data/listings/cherry-audio-mercury-4.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- macOS minimum version not stated on the page (Apple Silicon supported); Cherry Audio's other synths need 10.13+.
+- Launch price was $39 intro, then $59 (MusicTech, KVR 2021); the page now lists $49.
+- Used by: Greg Hawkes' quote comes only from the maker's page, about the hardware model being his; no release credit found.
+- Current version number and date not found.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Synths › Analog-style: Cherry Audio describes a detailed emulation of the Jupiter-4.

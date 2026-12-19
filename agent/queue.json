@@ -13261,8 +13261,9 @@
     "https://www.synthtopia.com/content/2025/11/26/cherry-audio-intros-mercury-8-soft-synth-inspired-by-roland-jupiter-8/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "cherry-audio-mercury-8"
   },
   {
    "name": "SSL Native X-Saturator",
@@ -13276,7 +13277,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "reason": "checked 19 Dec 2026: solidstatelogic.com product URL returns 404 and the plug-in menu no longer lists it; find whether it is discontinued"
   },
   {
    "name": "Sunset Sound Studio Reverb II",
@@ -13318,7 +13320,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "reason": "checked 19 Dec 2026: soundparticles.com pages are JavaScript-only for plain requests; use the browser"
   },
   {
    "name": "Mastering Console 2",
@@ -13647,8 +13650,9 @@
     "https://www.musicradar.com/reviews/cherry-audio-mercury-4"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "cherry-audio-mercury-4"
   },
   {
    "name": "Bus Processor",
@@ -13719,8 +13723,9 @@
     "https://www.synthtopia.com/content/2021/02/18/sinevibes-droplet-delay-reverb-effect-for-korg-multi-engine-synthesizers/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "sinevibes-droplet-v2"
   },
   {
    "name": "Hybrid Filter",
@@ -13747,8 +13752,9 @@
     "https://www.synthtopia.com/content/2016/02/18/sinevibes-array-3-0-spectral-sequencer-for-os-x-now-available/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "sinevibes-array-v4"
   },
   {
    "name": "CR-78 Drum Machine",

@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Interface shows \"© 2026 MIGAMO\"; no version or release date on the developer page (read 19 Dec 2026)"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: glassy
     why: "The developer pitches it for turning loops into glassy pads."
