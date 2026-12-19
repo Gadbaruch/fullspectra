@@ -1,0 +1,17 @@
+# Ultra Analog VA-3: curator notes
+
+For data/listings/aas-ultra-analog-va-3.md. Never shown on the site.
+
+## Pending keywords
+none
+
+## Missing / to check
+- Mentions: MusicTech launch news (musictech.com/news/gear/aas-ultra-analog-va-3-release/) returned 403; Rekkerd launch news seen in search results only. Not added. No full magazine review of VA-3 found (SOS reviewed the original Ultra Analog, not VA-3).
+- Used by: none sourced for VA-3. SOS "Creating A Nu-disco Track" uses an earlier Ultra Analog (search snippet only); Richard Devine's video is an official AAS demo, not a credit.
+- Scala microtuning is from the product page; the manual's Microtuning section wasn't read.
+- Effects per layer vs global: the effects screenshot shows three Effects tabs (likely layer A, layer B and master); not confirmed in the manual text read.
+- Reddit not reachable from search tools; sentiment is from KVR forum search snippets.
+- Plugin Boutique lists RTAS among formats; AAS's own page doesn't; formats follow AAS.
+
+## History
+- 2026-12-19 created and published by agent (agent loop). Filed under Synths > Analog-style: the manual calls it "a virtual analog synthesizer" and AAS sells it as its "analog synthesizer plug-in". Differentiators written after reading the 125 analog-style peers' differentiators; no "only" claims. 7 demos checked with YouTube oEmbed; 3 official images from the product page.

@@ -1,0 +1,20 @@
+# Omnipressor: curator notes
+
+For data/listings/eventide-omnipressor.md. Never shown on the site.
+
+## Pending keywords
+- pumping → suggest: aggressive (already used)
+- dynamic reversal / envelope flipping → suggest: experimental (already used)
+
+## Missing / to check
+- Price: $99 list on Eventide's site and as Plugin Boutique's regular price (Plugin Boutique showed $49, 50% off until 3 Jan, not used). It was $149 regular in 2019 (KVR) and 2020 (Tape Op). Euro price not shown.
+- First release: the Pro Tools TDM version was in Eventide's Clockworks Legacy bundle, reviewed by Sound On Sound in Sept 2003; exact launch month not found, so "2003" (medium). Native AU/VST/AAX came in early 2012 (SOS Apr 2012, Computer Music Mar 2012).
+- Last update: 3.12.8 per Eventide's downloads page; release notes undated (3.12.7 added macOS 27 support, so 2026).
+- No iOS/AUv3 version found (Eventide's plug-in page, store and downloads list desktop only), so platforms_note overrides the developer's (which lists iOS).
+- Used by: Adam Hawkins (MGK) source does not say outright that it's the plug-in, but it is listed in the session among plug-ins. JJ Puig source talks about the plug-in version. Objekt names it among the plug-ins he uses in Ableton. McCabe (Mix, May 2004) and Maya Shenfeld (MusicRadar) turned up in search but were not read; Equipboard page not read (Jacknife Lee listed there per search).
+- Reddit not checked (not reachable with the search tool); Instagram and TikTok not checked.
+- Only one distinct official interface image: the other product-page images (PLTM, Omnipressor-1) show the same window.
+- Differentiators: grep of all live effects/dynamics listings found no other negative-ratio / reversal tool; Waves Magma StressBox also has a single expansion-to-compression knob, so differentiator 2 rests on the negative-ratio end.
+
+## History
+- 2026-12-19 created and published by Claude (agent loop) from the scout queue; filed under Dynamics: Eventide calls it a dynamics processor (gating, expansion, compression, limiting), and Plugin Boutique files it under Dynamics Processor. Checked against all live effects/dynamics peers.

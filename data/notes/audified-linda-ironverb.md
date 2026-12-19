@@ -1,0 +1,18 @@
+# Linda IronVerb: curator notes
+
+For data/listings/audified-linda-ironverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Last update: the release notes PDF lists versions 1.0.0 to 1.0.3, but its text could not be read; the file is dated 29 Aug 2025, used as the last update month (medium confidence).
+- OS minimums differ by source: product page says macOS 10.14+, manual (v1.0.1) says 10.13+, Plugin Boutique says 10.11+ and lists Windows 32-bit. Used the maker's product page.
+- Used by: none found (no dedicated Sound On Sound / MusicTech / Equipboard search run).
+- Reddit and Equipboard not checked; YouTube also shows a Spanish review (1hOhfiEHVw8) and another video (QFDdo-0O210), not verified.
+- Community: Audified shares the same channels as EarPark; `npm run tidy -- --developers` may move them to the developer entry.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under effects/reverb: maker calls it a "classic algorithmic reverb"
+- 2026-12-19 differentiators compared with the live listings in effects/reverb (incl. Valhalla Plate's metal-named algorithms and Audiority XenoVerb's metallic Bode mode; no "only" claims made, no peer claim affected)

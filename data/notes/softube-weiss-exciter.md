@@ -1,0 +1,21 @@
+# Weiss Exciter: curator notes
+
+For data/listings/softube-weiss-exciter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Filing: existing exciters are split (Arturia Bus EXCITER-104 in effects/eq-filter; Waves Aphex, Vitamin, Maserati HMX, Greg Wells ToneCentric and Wavesfactory Spectre in effects/saturation-distortion). Filed with the majority; Softube calls it a harmonic processor built on non-linearities.
+- Formats: Softube's page lists AU, VST, VST3 and AAX; the schema has no VST2 value, so formats are VST3, AU, AAX (KVR lists the same three). The developer platforms_note already says "VST, VST3, AU and AAX".
+- Bonedo URL is the canonical article URL taken from the page's own links (fetched via https://www.bonedo.de/?p=2546939).
+- Used by: none found (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard searched). Mixonline's 2026 NAMM TEC Awards finalists article (https://www.mixonline.com/business/2026-namm-tec-awards-finalists-named) reportedly lists it as a finalist; the page wasn't read, and Softube's page shows a TEC Awards 2026 finalist badge.
+- No hands-on review found yet in the main outlets (only launch news).
+- Reddit not reachable from search tools; community sentiment not recorded.
+- Plugin Boutique page failed to load (connection reset); not used.
+- Only one official interface image; other images on Softube's page are banners, graphs and crops.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-19 filed under effects/saturation-distortion: Softube describes it as a transparent harmonic processor with adaptive non-linearities; most exciters on the site sit here
+- 2026-12-19 differentiators compared with the live listings in effects/saturation-distortion (incl. Waves Aphex Vintage Aural Exciter, Waves Cobalt Saphira, Wavesfactory Spectre, Devious Machines Bass Focus); no peer claim invalidated

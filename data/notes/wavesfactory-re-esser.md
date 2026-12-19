@@ -1,0 +1,20 @@
+# Re-Esser: curator notes
+
+For data/listings/wavesfactory-re-esser.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Formats: the product page lists AAX, AU, VST and VST3, but its FAQ still says "VST and AU only at the moment, AAX still on the works by Avid". Sound On Sound and Production Expert list AAX, so AAX is kept.
+- Demo watermark: the page says every 90 seconds in one place and every 180 seconds (since v1.0.2) in another; the listing uses the newer 180 s.
+- Price: launch offer was €69 / $69 until 30 Nov 2025 (Sound On Sound, Gearnews); list price €99 / $99 used.
+- Used by: Bill Schnee comes from a testimonial on the developer's page (a quote, not a session credit). The page also shows image-only testimonials from Rik Simpson, Dom Morley, Thor Fienberg, Antonio Escobar, Delavanta Tabor and FloatingSpaces (Maggie Hou); no quote text could be read, so they're left out. No Sound On Sound Inside Track or interview credit found. Equipboard has no Re-Esser item page found.
+- Mentions: Rekkerd launch news exists (rekkerd.org/wavesfactory-releases-re-esser-advanced-sibilance-processor-plugin/) but wasn't read.
+- Reddit not checked; KVR forum thread on the release exists (one user found the price high, seen only in search snippets).
+- Community: the developer entry has no Discord, forum or subreddit; YouTube channel added on the listing.
+
+## History
+- 2026-12-19 created and published by the agent loop (listings task)
+- 2026-12-19 filed under effects/dynamics: developer calls it "the de-esser, reinvented" and Plugin Boutique files it under De-Esser; all live de-essers are in effects/dynamics
+- 2026-12-19 differentiators compared with the de-essers in effects/dynamics (FabFilter Pro-DS, Techivation T-De-Esser 2, Waves Renaissance DeEsser, Waves Sibilance, Waves DeEsser, Waves BSS DPR-402, iZotope Velvet); Velvet also splits sibilance and tone, so the split itself isn't claimed as unique. No peer "only" claim affected (Waves Sibilance's resynthesis claim still holds).

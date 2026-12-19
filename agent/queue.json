@@ -12122,8 +12122,9 @@
     "https://www.soundonsound.com/news/cableguys-release-timestop"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "cableguys-timestop"
   },
   {
    "name": "Tube Lab",
@@ -12194,8 +12195,9 @@
     "https://www.soundonsound.com/news/re-esser-plug-wavesfactory"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "wavesfactory-re-esser"
   },
   {
    "name": "Weiss Exciter",
@@ -12208,8 +12210,9 @@
     "https://www.gearnews.com/softube-weiss-exciter-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "softube-weiss-exciter"
   },
   {
    "name": "LOUD",
@@ -12342,8 +12345,9 @@
     "https://www.soundonsound.com/news/eventide-reintroduce-omnipressor"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "eventide-omnipressor"
   },
   {
    "name": "SUCCESSOR",
@@ -12468,8 +12472,9 @@
     "https://www.gearnews.com/aas-releases-ultra-analog-va-3-two-voice-virtual-analog-synthesizer/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "aas-ultra-analog-va-3"
   },
   {
    "name": "Miniraze",
@@ -12542,8 +12547,9 @@
     "https://www.musicradar.com/reviews/audified-linda-ironverb"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "audified-linda-ironverb"
   },
   {
    "name": "Bass Flow",

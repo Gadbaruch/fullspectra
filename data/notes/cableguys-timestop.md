@@ -1,0 +1,19 @@
+# TimeStop: curator notes
+
+For data/listings/cableguys-timestop.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: filed under Pitch & vocal because the core control is a Pitch knob and Modern mode is a pitch drop without a time change (Rekkerd tags it "pitch shift / time stretch"). Alternatives: Modulation, next to TimeShaper, or Multi-FX, where Plugin Boutique and Equipboard put it. Gad to confirm.
+- Price: Cableguys' store data and Plugin Boutique give $16 / €14; the Cableguys page (rendered during a winter sale banner) showed "16 €" to us, likely a currency/geo display. SOS, KVR and Rekkerd all give €14 / $16 as the launch list price.
+- OS minimum: Cableguys' system requirements say Windows 7+; Sound On Sound's news says Windows 10+. Used the developer's.
+- v1.1.1 release date unknown (Cableguys download is 1.1.1; KVR dated v1.1 to 21 Nov 2026).
+- Used by: none found. Equipboard has an item page (https://equipboard.com/items/cableguys-timestop) but it returned 403, so it wasn't read. Product is two months old.
+- Reddit not searchable from this run (search tool blocks reddit.com); no sentiment recorded. Gearspace has a thread: https://gearspace.com/threads/cableguys-timestop-instant-creative-tape-stops.1469696/ (not read).
+- Bedroom Producers Blog launch article (https://bedroomproducersblog.com/2026/10/23/cableguys-timestop/) returned 403; not used as a mention.
+- KVR product page returned 403; release month taken from KVR and Rekkerd news (12 Oct 2026).
+
+## History
+- 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Pitch & vocal: developer and press call it a "tape-stop plugin" driven by a Pitch knob; no existing tape-stop peer. Differentiators written after reading all pitch-vocal peers (closest: baby-audio-warp, a varispeed effect; waves-soundshifter, drawn pitch over time). Images: Cableguys product page (automation composite, shows the UI) and Cableguys' screenshot on Plugin Boutique. Demos checked with YouTube oEmbed.
