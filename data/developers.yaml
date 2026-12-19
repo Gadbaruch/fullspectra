@@ -200,6 +200,14 @@ apple:
   checked: true
   source: https://en.wikipedia.org/wiki/Apple_Inc.
 
+appsyogi:
+  name: AppsYogi
+  site: https://github.com/AppsYogi-com
+  kind: indie
+  about: Team behind ComposeYogi, an open-source browser studio.
+  checked: false
+  source: https://github.com/AppsYogi-com/ComposeYogi
+
 ardour-community:
   name: Ardour community
   site: https://ardour.org/
@@ -560,6 +568,15 @@ cycling-74:
   about: Makers of Max (with Jitter and Gen), RNBO and, with Ableton, Max for Live; founded by David Zicarelli.
   checked: false
   source: https://cycling74.com/about
+
+davide-della-casa:
+  name: Davide Della Casa
+  site: http://livecodelab.net/
+  kind: open-source
+  size: small
+  about: Started LiveCodeLab, a browser live-coding playground for visuals and sound, maintained with Guy John.
+  checked: false
+  source: http://livecodelab.net/
 
 ddmf:
   name: DDMF
@@ -1341,6 +1358,15 @@ sam-aaron-and-contributors:
   about: Sonic Pi began at the Cambridge University Computer Lab with Raspberry Pi; now community funded.
   checked: false
   source: https://en.wikipedia.org/wiki/Sonic_Pi
+
+seahill-studio:
+  name: Seahill Studio
+  site: https://seahill.studio/
+  kind: indie
+  based: Singapore
+  about: Site of GitHub developer seehiong, with free stylized 3D game assets, indie games and browser-based creative tools, including NoteFlow.
+  checked: false
+  source: https://github.com/seehiong
 
 sebastien-piquemal-sebpiq:
   name: Sébastien Piquemal (sebpiq)
@@ -7296,3 +7322,21 @@ harvest-plugins:
   about: "A two-person team making MIDI generators: Harvest, Forager and free Mini versions of both."
   checked: false
   source: https://harvestplugins.com/about/
+
+futureboard:
+  name: Futureboard
+  site: https://futureboard.studio
+  kind: startup
+  based: Thailand
+  about: "Futureboard Digital Technologies, which builds the Futureboard Studio DAW in Rust in the open, with an MIT-licensed Community Edition on GitHub."
+  checked: false
+  source: https://github.com/futureboard
+
+calesthio:
+  name: calesthio
+  site: https://github.com/calesthio
+  kind: open-source
+  based: "Seattle, WA, USA"
+  about: "Calesthio, the maker of Resonant, a free AGPL-licensed AI music workstation for Windows."
+  checked: false
+  source: https://github.com/calesthio

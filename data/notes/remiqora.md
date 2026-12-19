@@ -16,3 +16,4 @@ For data/listings/remiqora.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/new-experimental, next to Ultimate Music Studio: “music generation and production studio” with “a built-in multitrack DAW” (README)
+- 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)

@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Free and open source, and the main full DAW on Linux."
   - text: "Routes anything to anything; build it yourself or pay a little for installers."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 tags: [open-source]
 industry_use: none found
 risk_label: none

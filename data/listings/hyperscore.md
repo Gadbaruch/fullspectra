@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2022-08"
 last_update_note: "Web version (Hyperscore 5) live since May 2022; latest Product Updates post: Education Accounts, 31 Aug 2022 (newharmonyline.org)"
 added: 2026-12-19
+peers_checked: 2026-12-19
 keywords:
   - k: educational
     why: "Built for teaching composition in schools, with classroom accounts and curricular resources."

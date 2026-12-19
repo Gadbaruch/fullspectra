@@ -19,3 +19,4 @@ For data/listings/orca.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new Walzer (agent loop).
 - 2026-12-17 differentiators checked against the new WebAssembly Music (agent loop).
 - 2026-12-18 peers re-checked against new listing Bytebeat Composer (bytebeat-composer): differentiators still hold, none changed.
+- 2026-12-19 checked against new shelf peer(s) LiveCodeLab: differentiators still hold, no change (agent loop, listings)

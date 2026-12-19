@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "No tagged releases; the GitHub repository was last updated 20 Nov 2026"
 added: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: low-level
     why: "A song is a formula that computes every audio sample from a time counter."

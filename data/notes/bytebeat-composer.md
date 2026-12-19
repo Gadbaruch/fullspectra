@@ -15,3 +15,4 @@ For data/listings/bytebeat-composer.md. Never shown on the site.
 ## History
 - 2026-12-18 created and published by the agent loop (listings task), from the scout's queue (GitHub topics search)
 - 2026-12-18 filed under code/live-coding. Facts from the GitHub README (features, changelog with the 13 Jan 2019 launch) and repository data (MIT, last push 20 Nov 2026); dollchan.net has no robots.txt. Differentiators checked against all 18 live-coding listings: none of them is built on per-sample formulas; Punctual and Glicol work at signal level but with graph or expression languages. No peer claim changed. Image: official README screenshot.
+- 2026-12-19 checked against new shelf peer(s) LiveCodeLab: differentiators still hold, no change (agent loop, listings)

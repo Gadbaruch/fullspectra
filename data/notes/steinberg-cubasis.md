@@ -25,3 +25,4 @@ For data/listings/steinberg-cubasis.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new Synkopa and Gridline: still true (agent loop).
 - 2026-12-18 peers re-checked against new listing Maolan (maolan): differentiators still hold, none changed.
 - 2026-12-18 scout: Cubasis 3.9 (stem separation via zplane STEMS PRO V2, Magneto tape saturation, arpeggiator, AU MIDI Learn on iOS; checked on steinberg.help version history). last_update and Gearnews mention added.
+- 2026-12-19 checked against new shelf peer(s) Futureboard Studio: differentiators still hold, no change (agent loop, listings)

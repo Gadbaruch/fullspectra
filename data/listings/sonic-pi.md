@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The whole program also runs as a plugin inside a DAW."
   - text: "Ships a full tutorial from its origins as a school project."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: live
     why: "Made to be played on stage: live loops change while the music runs."

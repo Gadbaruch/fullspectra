@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Everything in one window, with Racks for patching your own chains."
   - text: "An AI assistant that edits the project from a chat box, using your own API key."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 tags: [ai]
 industry_use: none found
 risk_label: none

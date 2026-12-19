@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Steam release 20 Oct 2026; later update dates not read"
 added: 2026-12-09
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: hands-on
     why: "A Hardware page puts a playable keyboard and a 16-pad station first, mapped to computer keys or a MIDI controller."

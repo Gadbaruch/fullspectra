@@ -11270,9 +11270,10 @@
     "https://github.com/seehiong/noteflow"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noteflow-studio"
   },
   {
    "name": "Seq66",
@@ -11339,9 +11340,10 @@
     "https://github.com/sq8l-revival/SQ8L"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "unofficial port rebuilt from the closed-source binary without the author's permission; LICENSE.md grants no licence for the original work (incl. SQ-80 wave ROM and factory sounds); not affiliated with Siegfried Kullmann (README, checked 19 Dec 2026)"
   },
   {
    "name": "Bytebeat Composer",
@@ -11366,9 +11368,10 @@
     "https://github.com/AppsYogi-com/ComposeYogi"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "composeyogi"
   },
   {
    "name": "Futureboard Studio",
@@ -11379,9 +11382,10 @@
     "https://github.com/futureboard/futureboard-studio"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "futureboard-studio"
   },
   {
    "name": "Resonant",
@@ -11392,9 +11396,10 @@
     "https://github.com/calesthio/Resonant"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "resonant"
   },
   {
    "name": "DawDreamer",
@@ -11419,9 +11424,10 @@
     "https://github.com/davidedc/livecodelab"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "livecodelab"
   },
   {
    "name": "Wario.Style",

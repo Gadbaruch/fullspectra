@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "Formerly PreSonus Studio One: a single-window DAW with a linked mastering page and a Show page for live sets."
   - text: "Built-in Fender guitar and bass amp modelling."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: linear
     why: "A song timeline with a mastering Project page that links back to the songs."

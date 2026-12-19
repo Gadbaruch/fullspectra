@@ -17,3 +17,4 @@ For data/listings/iannix.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/new-experimental; README: “a graphical open-source sequencer, based on Iannis Xenakis works, for digital art”
 - 2026-12-17 differentiators checked against the new Remiqora: still true (agent loop).
+- 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)

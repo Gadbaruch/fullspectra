@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Deep MIDI, notation and audio editing with a long history in film scoring."
   - text: "An Arrangement Strip for moving song sections; pairs with MOTU interfaces."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: linear
     why: "Timeline, sequence and notation editors for detailed arranging."

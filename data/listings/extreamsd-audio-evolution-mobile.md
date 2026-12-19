@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A desktop-style multitrack studio for Android as well as iPhone and iPad."
   - text: "A one-off purchase on iOS."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: linear
     why: "A desktop-style multitrack timeline and mixer for audio and MIDI."

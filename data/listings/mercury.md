@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Small, readable syntax designed for beginners and audiences."
   - text: "Runs in a browser Playground or a Max-based version with visuals."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: live
     why: "A language for live-coded electronic music performances."

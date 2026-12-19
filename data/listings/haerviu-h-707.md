@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Mac 1.0, 7 Dec 2026 (version page); iPhone and iPad 1.0.2, 16 Dec 2026 (App Store)"
 added: 2026-12-17
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: hands-on
     why: "Built so you keep playing the groovebox while the computer records it and follows along."

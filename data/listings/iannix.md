@@ -22,7 +22,7 @@ first_release_confidence: low
 last_update: "2017-10"
 last_update_note: "Version 0.9.20, Oct 2017 (GitHub releases); its README says it is no longer actively maintained"
 added: 2026-12-17
-peers_checked: 2026-12-17
+peers_checked: 2026-12-19
 keywords:
 - k: visual
   why: "The score is a drawing: curves, cursors and trigger points."

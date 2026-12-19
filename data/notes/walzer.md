@@ -16,3 +16,4 @@ For data/listings/walzer.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Code › Live coding: "an interactive editor in the browser, where you write a song and hear every edit live" (README).
 - 2026-12-17 differentiators checked against the new WebAssembly Music (agent loop).
 - 2026-12-18 peers re-checked against new listing Bytebeat Composer (bytebeat-composer): differentiators still hold, none changed.
+- 2026-12-19 checked against new shelf peer(s) LiveCodeLab: differentiators still hold, no change (agent loop, listings)

@@ -25,3 +25,4 @@ For data/listings/chipforge.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new shelf peer `jjazzlab`: still hold (agent loop).
 - 2026-12-17 differentiators checked against the new IanniX and ProWave (agent loop).
 - 2026-12-17 differentiators checked against the new Remiqora: still true (agent loop).
+- 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)

@@ -15,3 +15,4 @@ For data/listings/retrosynth-my-synthesizers-online.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Browser DAWs (see Missing). JP8k, one of its synths, has its own listing.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)

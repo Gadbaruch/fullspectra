@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "Laid out like a Harrison analog console, with EQ, compression and sends on every channel."
   - text: "Built on Ardour and runs on Linux."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-19
 keywords:
   - k: hardware-like
     why: "Laid out like a Harrison analog console, with an EQ, compressor and knobs on every channel strip."
