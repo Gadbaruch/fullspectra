@@ -1,0 +1,15 @@
+# OCTACHRON: curator notes
+
+For data/listings/markus-teufel-octachron.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- "Elektron-style" in the summary is our description of per-step parameter locks; the developer doesn't name Elektron.
+- Amazona and Gearnews quotes appear on octachron.de; the articles were not found or read this run.
+- Famous-use searches beyond outlet searches not run; used by left empty.
+- No official forum or Discord found; developer's Instagram and YouTube channel are linked from octachron.de.
+
+## History
+- 2026-12-20 created and published by agent loop (listings run, queue item from App Store search). Filed under Utilities › MIDI tools: the developer calls it an "iOS MIDI Drum Sequencer" that "does not create any sounds of its own". Facts from octachron.de, the App Store page and iTunes lookup, Synthtopia, YouTube oEmbed.

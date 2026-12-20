@@ -17,3 +17,4 @@ For data/listings/aeolus-organ.md. Never shown on the site.
 - 2026-12-19 audit: re-verified; latest release still v0.3.0 (31 May 2025, GitHub), GPL-3.0, free downloads linked from the project page; no changes
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold, no change.
+- 2026-12-20 differentiators re-checked against new shelf peer Mellowsound (Fingerlab): all hold (agent loop).

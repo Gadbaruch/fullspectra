@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled D6 Clavinet with pickup selection."
   - text: "Built-in effects in a simple instrument."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Sampled from a classic D6-model Clavinet."

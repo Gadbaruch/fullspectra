@@ -30,7 +30,7 @@ differentiators:
   - text: "Learns custom chord shapes you play in on a MIDI keyboard, next to 60+ built-in shapes and voicings."
   - text: "An AI-GEN button, adapted from W. A. Production's InstaComposer, generates new chord sequences and patterns from the current scale."
   - text: "Sold with a line of genre expansion packs (Drum & Bass, Disco, Synthwave, Pop and more) that add presets."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 industry_use: none found
 risk_label: none
 reality_confidence: high

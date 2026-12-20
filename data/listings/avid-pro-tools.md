@@ -23,7 +23,7 @@ differentiators:
   - text: "Long the default in commercial studios and film and TV post."
   - text: "Video, timecode and Avid control-surface integration in higher tiers."
   - text: "A free Intro version; paid tiers mostly by subscription."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: linear
     why: "Built around recording, comping and editing audio on a timeline."

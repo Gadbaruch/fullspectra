@@ -19,3 +19,4 @@ For data/listings/futureboard-studio.md. Never shown on the site.
 - 2026-12-19 filed under workstations/full-daws: the README calls it a digital audio workstation for recording, arranging and mixing, with full track types, mixer and plug-in hosting
 - 2026-12-19 differentiators compared with the 34 live listings in workstations/full-daws; Maolan is also written in Rust, so the Rust point is tied to the GPUI interface; Haerviu H-707 and others run plug-ins out of process, so that point is tied to ARA 2 and the format list
 - 2026-12-19 images: three official README screenshots (workspace, mixer, audio repair), resized to 1600 px
+- 2026-12-20 differentiators re-checked against new shelf peer SAND (Matteo Caldari): all hold (agent loop).

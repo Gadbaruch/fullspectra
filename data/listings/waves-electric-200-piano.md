@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled '200-model' reed electric piano."
   - text: "Effects, compressor and amp built in."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "A sampled classic 1970s electric piano."

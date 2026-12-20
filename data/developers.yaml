@@ -739,6 +739,14 @@ fender:
   checked: true
   source: https://en.wikipedia.org/wiki/Fender_(company)
 
+fingerlab:
+  name: Fingerlab
+  site: https://www.fingerlab.net/
+  kind: indie
+  about: Makes music apps for iPhone, iPad and Mac, including Mellowsound, DM1, SK-51 and Musyc.
+  checked: false
+  source: https://www.fingerlab.net/mellowsound
+
 google-creative-lab:
   name: Google Creative Lab
   site: https://experiments.withgoogle.com/
@@ -984,6 +992,22 @@ manley:
   about: Tube studio hardware maker (a separate company from VTL since 1993), now owned by Dirk Ulrich's Rockforce Tech Holding; plugins sold through Plugin Alliance.
   checked: true
   source: https://www.manley.com/about
+
+markus-teufel:
+  name: Markus Teufel
+  site: http://www.octachron.de/
+  kind: indie
+  about: Makes OCTACHRON, a MIDI drum sequencer for iOS.
+  checked: false
+  source: http://www.octachron.de/
+
+matteo-caldari:
+  name: Matteo Caldari
+  site: https://getsand.app
+  kind: indie
+  about: Makes SAND, a clip sequencer and AUv3 host for iPhone, iPad and Mac.
+  checked: false
+  source: https://getsand.app
 
 meta-fair:
   name: Meta (FAIR)

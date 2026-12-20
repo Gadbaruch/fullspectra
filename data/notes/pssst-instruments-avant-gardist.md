@@ -20,3 +20,4 @@ For data/listings/pssst-instruments-avant-gardist.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (Instagram pssst.instruments); filed under Real instruments › Keys: a sampled (prepared) upright piano, like Snapshot Piano. Differentiators checked against the 31 Keys listings (only Snapshot Piano is also a prepared piano; it is built around camera-triggered texture layers).
 - 2026-12-19 differentiators checked against the new Rhodes Anthology (agent loop): still hold, no change.
+- 2026-12-20 differentiators re-checked against new shelf peer Mellowsound (Fingerlab): all hold (agent loop).

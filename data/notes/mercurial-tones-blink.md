@@ -19,3 +19,4 @@ For data/listings/mercurial-tones-blink.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-19 filed under utilities/midi-tools from the product page: "Turn audio into editable MIDI" (same category as NeuralNote and Skynr MIDI)
 - 2026-12-19 differentiators compared with every live listing in Utilities › MIDI tools
+- 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).

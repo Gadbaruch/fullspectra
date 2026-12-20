@@ -24,7 +24,7 @@ differentiators:
   - text: "Built from Mellotron master tapes: about 200 tape banks and 3.5 GB of samples."
   - text: "800+ patches, many curated by recording artists, in a resizable interface with new browsers."
   - text: "Poly aftertouch, an extended keyboard range and expansion packs for Chamberlin, Optigan, Orchestron and Streetly."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Mellotron and tape-replay sounds from master tapes."

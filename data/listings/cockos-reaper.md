@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "One version with every feature, scriptable in Lua, EEL and Python, plus its own JSFX plug-in language."
   - text: "Cheap to license, with a 60-day evaluation; runs on Linux."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: minimal
     why: "A small, fast, DRM-free program with no editions or upsells."

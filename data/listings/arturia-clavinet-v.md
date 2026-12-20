@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A physically modelled Clavinet, rather than sampled."
   - text: "The original's pickup and filter switches, plus amps and pedal effects."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Models the classic 1970s Clavinet."

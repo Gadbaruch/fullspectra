@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 0.7.9, 6 Dec 2026 (GitHub)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
 - k: loop-based
   why: "Loops are built as patterns, then arranged as clips on a playlist."

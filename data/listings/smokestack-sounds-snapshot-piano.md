@@ -23,7 +23,7 @@ differentiators:
   - text: "A prepared Schimmel upright recorded twice: with a pair of studio mics and with a vintage Polaroid camera's built-in mic."
   - text: "The interface is a camera: each photo switches on a texture layer, from piano drops to Mellotron tones and lo-fi flashbacks."
   - text: "An interactive arpeggiator on the back of the camera, plus a sub bass and a distance slider."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: lo-fi
     why: "A layer recorded through a Polaroid camera mic."

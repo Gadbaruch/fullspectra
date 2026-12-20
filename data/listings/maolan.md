@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "0.4.3, 17 Dec 2026 (GitHub releases)"
 added: 2026-12-18
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: linear
     why: "Built around a multitrack timeline for recording, editing and arranging."

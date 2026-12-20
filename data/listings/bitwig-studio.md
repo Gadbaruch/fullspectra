@@ -25,7 +25,7 @@ differentiators:
   - text: "Built around modulation: modulators can drive almost any parameter."
   - text: "The Grid lets you patch your own instruments and effects."
   - text: "Runs on Linux and supports CLAP."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: modular
     why: "The Grid is a built-in modular environment, and modulators can be added to almost any parameter."

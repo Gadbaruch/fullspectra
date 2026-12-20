@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "Apple's DAW for Mac and iPad, with Session Players, Chord ID and Stem Splitter."
   - text: "Dolby Atmos mixing and a large sound library included."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: linear
     why: "A timeline-first DAW built around tracks, takes and comping."

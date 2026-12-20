@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Windows-only DAW with the ProChannel console strip on every track."
   - text: "A free tier covers the core tools."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: linear
     why: "Classic track view, take lanes and comping for recording and arranging."

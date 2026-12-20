@@ -24,7 +24,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Windows-only DAW aimed at a full feature set without a steep learning curve."
   - text: "Can be bought rent-to-own."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: loop-based
     why: "Ships with a library of over 7,500 loops, beds and samples to build songs from."

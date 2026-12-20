@@ -1,0 +1,15 @@
+# Mellowsound: curator notes
+
+For data/listings/fingerlab-mellowsound.md. Never shown on the site.
+
+## Pending keywords
+- none
+
+## Missing / to check
+- Mac: the App Store lists macOS 12.5+ under the same app (iPad version, "not verified for macOS"). Synthtopia covered a separate Mac version with an Audio Unit in 2019 ($7.99); not checked whether that Mac AU build is still sold.
+- Fingerlab says the Mellotron is "heard on The Beatles, Radiohead and King Crimson records": that's about the original instrument, not this app, so nothing goes in used by.
+- Famous-use searches beyond outlet searches not run; used by left empty.
+- Fingerlab's Facebook page is the only social link on the product page; no forum or Discord found.
+
+## History
+- 2026-12-20 created and published by agent loop (listings run, queue item from App Store search). Filed under Instruments › Real instruments › Keys, instrument other-keys like Mellotron V and M-Tron: "built from real recordings of our own Mellotron M400, sampled note by note… Every sound is authentic". Free version visible on fingerlab.net/mellowsound. Facts from that page, the App Store page and iTunes lookup, Synthtopia, YouTube oEmbed.

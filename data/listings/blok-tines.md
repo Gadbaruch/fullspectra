@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.3.12 (stable) dated 13 Oct 2026 in BLOK's catalogue; the web player showed 0.3.13 on 19 Dec 2026 (date not shown)."
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "The sound of an MK1-era tine electric piano."

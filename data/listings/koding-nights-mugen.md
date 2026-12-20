@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Early Access 7 Dec 2021, full release 18 Oct 2022 (press kit); version 3.0 in June 2026, 3.1 (SoundFonts, WAV/MP3 export) on 4 Dec 2026 (Steam news, itch.io devlog)"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 differentiators:
   - text: "A standalone app that writes whole multi-track songs (melody, counter-melody, chords, bass and drums) in one pass, then exports each part as its own MIDI file."
   - text: "Seeded generation: keep a seed to get the same song back or explore controlled variations of it."
