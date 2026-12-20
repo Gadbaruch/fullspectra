@@ -21,7 +21,7 @@ differentiators:
   - text: "Plays 'Audio Models': thousands of single-cycle waves extracted from ordinary recordings."
   - text: "Import any audio to build your own models, from instruments to your voice."
   - text: "MPE, body resonance, filters and custom tunings from version 1.2."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: realistic
     why: "Organic tones taken from real recordings."

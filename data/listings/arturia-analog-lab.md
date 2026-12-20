@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A preset player for over 28 of Arturia's synth and keyboard emulations, with a few macros per sound."
   - text: "Analog Lab Play is free with 100 sounds."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Presets from emulations of classic synths and keys."

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two full orchestras plus heavy guitars, drum kits and synths in one library."
   - text: "Scale, Depth and Hype controls build intensity for trailer-style scoring."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: aggressive
     why: "Heavy guitars, drum kits and epic orchestra."

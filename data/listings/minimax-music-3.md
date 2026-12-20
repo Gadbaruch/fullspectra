@@ -25,6 +25,7 @@ keywords:
     why: "You describe genre, vocals and arrangement in words; it handles the notes and sound."
   - k: automatic
     why: "One request returns a finished stereo WAV of up to five minutes."
+peers_checked: 2026-12-20
 differentiators:
   - text: "Takes a structured caption with separate parts for overall style, vocal details and arrangement, so you can describe how the instruments change from section to section."
   - text: "Heavy to run at home: about 57 GB of weights around an 8-billion-parameter language model, and NVIDIA CUDA GPUs only."

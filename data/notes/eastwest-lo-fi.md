@@ -20,3 +20,4 @@ For data/listings/eastwest-lo-fi.md. Never shown on the site.
 - 2026-12-19 critic: fresh-eye review against soundsonline.com and SOS (Opus player, XY pad modes, $149 regular at dealers incl. Plugin Boutique and B&H; launch list was $299 with $199 intro): no errors found.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against FFOSSO (orchestral-tools-ffosso): no change
+- 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.

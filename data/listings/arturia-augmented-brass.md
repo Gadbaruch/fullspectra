@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Recorded brass with a control that morphs between the brass and synth engines."
   - text: "Over 300 presets, from orchestral brass to 1980s film-score pads."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: realistic
     why: "Built on recorded brass sections and solo instruments."

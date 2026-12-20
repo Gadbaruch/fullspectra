@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Evolving woodwind phrases recorded dry, laid out on a grid."
   - text: "48 evolutions for minimal, realistic textures."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: evolving
     why: "48 woodwind evolutions on a grid."

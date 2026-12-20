@@ -23,7 +23,7 @@ differentiators:
   - text: "Orbits are motion presets that move the point through the cube over time, so the blend keeps changing."
   - text: "Eight parallel samplers, each with its own arpeggiator, filters, envelopes and step sequencer."
   - text: "100+ multi-sampled instruments; drag in your own audio, or use the preset generator to randomise sounds, orbits and effects."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: evolving
     why: "Orbits keep the blend between sounds moving."

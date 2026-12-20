@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "Version 2.5.13, 7 May 2026 (GitHub releases)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
 - k: vintage
   why: "Modelled on Roland’s Juno polysynths of the early 1980s."

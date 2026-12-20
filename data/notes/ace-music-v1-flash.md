@@ -16,3 +16,4 @@ For data/listings/ace-music-v1-flash.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under AI music models: open weights and code, "text to whole songs on your own computer" (GitHub).
 - 2026-12-17 audit: version 0.2.2 → 0.3.0, 16 Dec 2026 (GitHub releases); licence, platforms and hardware needs still match (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`minimax-music-3`): no claim broken (agent loop).
+- 2026-12-20 peers re-checked against new listing stable-audio-3: no differentiator needed rewriting.

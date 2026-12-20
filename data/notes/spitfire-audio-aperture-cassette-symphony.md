@@ -42,3 +42,4 @@ For data/listings/spitfire-audio-aperture-cassette-symphony.md. Never shown on t
 - 2026-12-19 critic: added the Sound On Sound launch news (24 Nov 2022) as a mention (mentions were empty) and used it to date the release (confidence medium → high). Differentiators made concrete from Spitfire's and SOS's descriptions: Aperture fader range, seven sections and their Worn variants (section list and Worn wording cross-checked on Thomann's product page, 19 Dec 2026). spitfireaudio.com rate-limited fetches today (HTTP 429); price $249 list cross-checked in search results showing the US collection page ($249, on sale at $161).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against FFOSSO (orchestral-tools-ffosso): no change
+- 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.

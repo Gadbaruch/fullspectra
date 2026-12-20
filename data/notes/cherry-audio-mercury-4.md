@@ -15,3 +15,4 @@ For data/listings/cherry-audio-mercury-4.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Synths › Analog-style: Cherry Audio describes a detailed emulation of the Jupiter-4.
 - 2026-12-19 differentiators re-checked against new shelf peer `eastwest-iconic`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 peers checked against LØW (beatsurfing-low): no change
+- 2026-12-20 peers re-checked against new listing tal-software-tal-j-8: no differentiator needed rewriting.

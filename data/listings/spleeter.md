@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Deezer's stem splitter from 2019: two, four or five stems."
   - text: "Lightweight and still behind various apps."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: high-level
     why: "One command splits a mix into vocals/accompaniment, four or five stems."

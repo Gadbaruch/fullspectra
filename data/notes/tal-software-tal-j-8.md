@@ -1,0 +1,19 @@
+# TAL-J-8: curator notes
+
+For data/listings/tal-software-tal-j-8.md. Never shown on the site.
+
+## Pending keywords
+- jupiter / 80s → suggest: vintage (already used)
+
+## Missing / to check
+- Price: page shows "20% Intro Discount 80$ 64$ + VAT" (the intro wording looks left over from launch); $80 taken as the list price. No EUR price found.
+- Formats: TAL's download row lists VST, VST3, AU, AAX and CLAP (VST read as VST2).
+- First release December 2020 from Synthtopia (16 Dec 2020) and Gearnews launch news; TAL's change log on the page starts later.
+- Mention dates from the pages' datePublished metadata (Bonedo 15 Dec 2020, Amazona 3 Mar 2021); article text not read.
+- Used by: none found. Searches of SOS, MusicRadar, MusicTech, Attack gave no artist use; Equipboard not checked.
+- Reddit not searched (search tool blocks reddit.com); sentiment from KVR forum snippets only.
+- TAL's other Jupiter product (TAL-J-8X, mentioned in a KVR forum thread title) not checked.
+- Official TAL demo videos not found in YouTube search; all demos are independent.
+
+## History
+- 2026-12-20 created and published by Claude (agent loop) from the scout queue. Filed under Instruments > Synths > Analog-style: TAL calls it a synthesizer plug-in that emulates the Jupiter-8, with sounds generated in real time. Differentiators written after reading every analog-style peer (closest: arturia-jup-8-v, roland-jupiter-8, cherry-audio-mercury-8). Image: TAL product page. Demos checked with YouTube oEmbed.

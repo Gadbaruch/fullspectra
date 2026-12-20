@@ -15,3 +15,4 @@ For data/listings/vital-audio-helm.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery). Facts from tytel.org/helm, GitHub API (licence GPL-3.0, releases), MusicRadar Jul 2015. Videos checked with YouTube oEmbed. Peers on instruments/synths/analog-style re-checked: no claim affected.
+- 2026-12-20 peers re-checked against new listing tal-software-tal-j-8: no differentiator needed rewriting.

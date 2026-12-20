@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-12"
 last_update_note: "Version 3 released Dec 2024"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 differentiators:
   - text: "Blends synth oscillators with organic recordings from nature into evolving, living sounds."
   - text: "An Easy page and a visual XY pad that morphs between sounds."

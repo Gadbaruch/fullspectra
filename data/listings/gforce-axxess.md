@@ -24,7 +24,7 @@ differentiators:
   - text: "Turns the mono original into a six-voice polysynth, with Mono, Mono Legato and Unison modes plus detune and stereo spread."
   - text: "Keeps the Axxe's colour-capped slider panel; a 16-step sequencer that records what you play sits beside an arpeggiator."
   - text: "A VCA bypass lets notes drone on without an envelope, and a Vintage knob adds analogue drift."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "A model of ARP's 1975 Axxe."

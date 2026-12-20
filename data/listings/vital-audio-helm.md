@@ -32,6 +32,7 @@ keywords:
     why: "A small download that runs in 32-bit hosts and on older machines."
   - k: bright
     why: "Detuned unison saws and resonant filter sweeps are its home ground."
+peers_checked: 2026-12-20
 differentiators:
   - text: "Free and open source under GPL-3.0, with builds for Linux as well as macOS and Windows."
   - text: "Not modelled on any vintage hardware: two oscillators with unison, a sub and noise through one filter, all on one page."

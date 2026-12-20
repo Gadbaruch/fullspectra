@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "344 string players recorded with Hans Zimmer, with up to 26 mic signals."
   - text: "Unconventional techniques for very big, dense string writing."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: aggressive
     why: "344 players for very large, forceful string writing."

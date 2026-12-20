@@ -29,7 +29,7 @@ keywords:
     why: "Hoover and rave stabs."
   - k: hands-on
     why: "Every parameter on one panel."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 1.5.176, 15 Dec 2026 (download page)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: evolving
     why: "Granular, wavetable and pad instruments that keep moving while a note is held."

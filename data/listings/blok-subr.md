@@ -21,7 +21,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Version 0.2.12 dated 13 Oct 2026 in BLOK's catalogue (web player shows no version)."
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: minimal
     why: "A single mono sine voice with a few controls."

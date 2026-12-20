@@ -4,7 +4,7 @@ status: approved
 group: tech
 premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
 how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
-updated: 2026-12-19
+updated: 2026-12-20
 sections:
   - heading: Whole songs
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "Meta's text-to-music model makes short instrumental clips and can follow a melody you give it. The weights are non-commercial only: for experiments, not releases."
       - tool: stable-audio-open
         why: "Sounds rather than songs: drum loops, foley and textures up to 47 seconds, trained on Creative Commons audio. Stability AI's Community licence; commercial use free below a revenue cap."
+      - tool: stable-audio-3
+        why: "Stability's 2026 models: instrumental tracks up to about six minutes or short sounds, plus inpainting. Small and Medium weights download; free under the Stability AI Community License below $1M revenue."
   - heading: Play it live
     picks:
       - tool: magenta-realtime

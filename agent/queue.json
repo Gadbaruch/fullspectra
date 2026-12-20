@@ -11467,8 +11467,9 @@
     "https://huggingface.co/stabilityai/stable-audio-3-medium"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "stable-audio-3"
   },
   {
    "name": "Decent Sampler",
@@ -12505,8 +12506,9 @@
     "https://www.gearnews.com/tracktion-collective-sample-synth-hybrid-virtual-instrument-now-available-as-a-plugin/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "tracktion-collective"
   },
   {
    "name": "Drumbada",
@@ -14961,8 +14963,9 @@
     "https://www.musicradar.com/news/togu-audio-line-challenges-arturia-and-roland-with-the-tal-j-8-jupiter-8-synth-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "tal-software-tal-j-8"
   },
   {
    "name": "Pipa",

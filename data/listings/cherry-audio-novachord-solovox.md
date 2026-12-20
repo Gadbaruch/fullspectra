@@ -22,7 +22,7 @@ differentiators:
   - text: "Emulates the 1939 Hammond Novachord, a 72-note polyphonic tube instrument that predates the synthesizer."
   - text: "Comes with the Solovox, Hammond's monophonic lead keyboard, as a second instrument."
   - text: "Models the Novachord's divide-down oscillators, resonant band-pass filters, early ADSR-style envelope and vibrato."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Models two Hammond instruments from 1939 and the 1940s."

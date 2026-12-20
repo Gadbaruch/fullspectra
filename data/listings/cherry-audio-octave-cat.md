@@ -21,7 +21,7 @@ differentiators:
   - text: "Models the Octave CAT, a 1976 duophonic synth sold as a cheaper rival to the ARP Odyssey."
   - text: "A second page adds a step sequencer and effects (distortion, phaser, flanger/chorus, echo, reverb)."
   - text: "Choice of the original 'Mark I' or later 'SRM' panel, plus polyphonic aftertouch and voice modes."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: vintage
     why: "Model of a 1976 Octave synth."

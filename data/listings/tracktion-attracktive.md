@@ -28,7 +28,7 @@ keywords:
     why: "Packs include a sampled German grand piano and electric pianos."
   - k: lightweight
     why: "A simple preset player with a few macros per sound."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 industry_use: none found
 risk_label: none
 reality_confidence: high

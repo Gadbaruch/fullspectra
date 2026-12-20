@@ -18,3 +18,4 @@ For data/listings/minimax-music-3.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (queue: Hugging Face). Filed under Code › AI music models: a raw model (weights plus inference recipes for SGLang-Omni, Diffusers and ComfyUI) that the developer describes as "a music generation model" with "open weights"; no finished app of its own. Facts from the Hugging Face model card, LICENSE and commit history (HF API), GitHub README (raw), MiniMax blog post of 13 Aug 2026, MiniMax self-hosting guide, ComfyUI blog and docs, GIGAZINE, and YouTube oEmbed. Differentiators checked against every peer in this category (ace-step, ace-music-v1-flash, audioldm-2, basic-pitch, demucs, diffrhythm, heartmula, inspiremusic, magenta-realtime, musicgen, rave, spleeter, stable-audio-open, yue); no peer's claim is contradicted, so no peer was changed.
+- 2026-12-20 peers re-checked against new listing stable-audio-3: no differentiator needed rewriting.
