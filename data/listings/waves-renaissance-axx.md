@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tuned for guitars, bass and stringed instruments, with an attack control for pick definition."
   - text: "Just attack, compression and output."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: warm
     why: "Fat, sustained guitar tone."

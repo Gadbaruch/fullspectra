@@ -17,3 +17,4 @@ For data/listings/naturl-audio-al-1.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-19 filed under effects/dynamics: developer calls it "a premium limiter"; limiters live on the Dynamics shelf
 - 2026-12-19 differentiators compared with the live listings in effects/dynamics
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).

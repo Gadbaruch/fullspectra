@@ -1,0 +1,17 @@
+# Mad Filter 2: curator notes
+
+For data/listings/rast-sound-mad-filter-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Free Christmas offer: "three weeks" from about 18–19 Dec 2026, end date not published (estimate ~8–9 Jan 2027). Listed as paid at the €79 list price; recheck the page after the offer ends.
+- No USD price published; the site estimates it.
+- No Plugin Boutique or other store page found; KVR product page linked as the store listing.
+- The URL /downloads/mad-filter/ served version 1 before; v1 (2021) is the same product line, so first_release is v1's date.
+- No independent demo videos of version 2 yet.
+- Used by: none found.
+
+## History
+- 2026-12-20 created and published by the agent loop from the scout queue (BPB 19 Dec 2026). Developer confirmed as Rast Sound (product page title and interface). Filed under EQ & filter: the developer calls it a filter with "analog character" and movement; it filters rather than modulates.

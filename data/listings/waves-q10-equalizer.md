@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Waves' first plugin, from 1992."
   - text: "Ten paragraphic bands with six curve types each."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Precise paragraphic EQ."

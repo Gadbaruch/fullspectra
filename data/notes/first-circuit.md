@@ -27,3 +27,4 @@ For data/listings/first-circuit.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer(s) jimaudio-pure-acid, jimaudio-groove-rider-gr-16: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 updated from the developer's site suggestion: Pro (€49, one-time) added as a paid edition with a prices table, price model free → freemium, version 0.18.9, Pro and FX Rack links (FX Rack has its own listing: first-circuit-fx-rack). Checked against the official /pro page.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) polymachine: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) microwave-sampler: still hold; `peers_checked` updated (agent loop).

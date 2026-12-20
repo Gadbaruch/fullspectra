@@ -22,7 +22,7 @@ differentiators:
   - text: "A built-in low crossover keeps the bass out of the filter, with a Mono Lows switch."
   - text: "An envelope follower moves cutoff and morph, and Amp Mod adds audio-rate amplitude modulation that tracks the cutoff."
   - text: "Cutoff can snap to note values, tuned to any reference pitch, and two soft-clip flavours sit on the output."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: experimental
     why: "Comb, formant, phaser and creative modes such as Snarl and Howl go well past a plain low-pass."

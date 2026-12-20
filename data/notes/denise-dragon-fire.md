@@ -1,0 +1,15 @@
+# Dragon Fire: curator notes
+
+For data/listings/denise-dragon-fire.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Legacy product: the maker says it is no longer actively maintained, but it is still sold (Buy Now on the product page, Plugin Boutique). Recheck it stays available.
+- The product page HTML holds a hidden $29 sale price and a WINTER10 code; listed at the $69 regular price.
+- EUR price not shown; date of v1.3 unknown. KVR blocked our fetch.
+- Used by: none found (developer testimonials block is empty); Reddit search found nothing.
+
+## History
+- 2026-12-20 created and published by the agent loop from the discovery queue (Plugin Boutique, Gearnews, Sound On Sound). Filed under Dynamics: the developer files it under Compression and calls it a compressor.

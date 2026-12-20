@@ -22,7 +22,7 @@ differentiators:
   - text: "Eight modulators at once, including a pitch detector, MIDI/CV input and an audio-rate oscillator; modulators can modulate each other."
   - text: "Pan, phase and mid-side controls on each filter slot."
   - text: "Presets can be switched from MIDI notes, like keyswitches, or with MIDI CC 119."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: experimental
     why: "Filters like Robo Comb, Ripples, Double-Slit, Vowel and Strings go well beyond tone shaping."

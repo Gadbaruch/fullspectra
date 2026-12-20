@@ -22,7 +22,7 @@ differentiators:
   - text: "Simulates dust, scratches, warp and mechanical and electrical noise of a record, chosen by decade from 1930 to 2000."
   - text: "A Lo-fi effect for the worn tone of late-80s hip-hop sampling."
   - text: "Spindown for turntable stops, and RPM and wear controls."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: lo-fi
     why: "Record noise, warp and wear."

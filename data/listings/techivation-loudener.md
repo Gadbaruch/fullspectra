@@ -22,7 +22,7 @@ differentiators:
   - text: "Live mode runs at zero latency for recording and performance; Master mode adds lookahead and up to 8x oversampling."
   - text: "A Loud–Thick slider moves the processing between raw level boost and added density."
   - text: "Level-independent: no threshold or input gain to set, with suggested ranges drawn around the Loudness ring."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Raises perceived loudness while aiming to keep the track's dynamics."

@@ -15459,8 +15459,10 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "claimed_at": "2026-12-20T19:20",
+   "slug": "microwave-sampler"
   },
   {
    "name": "Chroma Pocket",
@@ -15473,7 +15475,9 @@
    "score": 6,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "claimed_at": null,
+   "reason": "researched 20 Dec 2026: real working browser PWA (free, no sign-up), but the maker is anonymous (Chroma Audio LLC, GitHub haidood, repo from Oct 2026), iOS build unsigned, heavy SEO/fork self-promotion; the only official image shows v0.1 and the app panels rendered blank in our browser. If listed: risk_label use at your own risk, link only the web app"
   },
   {
    "name": "Sunbleach",
@@ -15485,21 +15489,25 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "claimed_at": "2026-12-20T19:20",
+   "slug": "slime-green-beats-sunbleach"
   },
   {
    "name": "Mad Filter 2",
    "developer": "Rast Sound",
-   "url": "",
+   "url": "https://rastsound.com/downloads/mad-filter/",
    "why": "v2 adds a step sequencer and goes free for Christmas, BPB 2026-12-19 (article behind a bot check, not read; developer inferred from Mad Filter 1, confirm)",
    "sources": [
     "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/"
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "claimed_at": "2026-12-20T19:20",
+   "slug": "rast-sound-mad-filter-2"
   },
   {
    "name": "Restoration Suite 2",
@@ -15569,8 +15577,10 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "claimed_at": "2026-12-20T19:20",
+   "slug": "denise-dragon-fire"
   },
   {
    "name": "Orchid",
@@ -15654,8 +15664,10 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "claimed_at": "2026-12-20T19:20",
+   "slug": "denise-bite-harder"
   },
   {
    "name": "PanCake 2",

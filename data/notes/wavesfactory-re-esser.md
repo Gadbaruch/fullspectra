@@ -18,3 +18,4 @@ For data/listings/wavesfactory-re-esser.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task)
 - 2026-12-19 filed under effects/dynamics: developer calls it "the de-esser, reinvented" and Plugin Boutique files it under De-Esser; all live de-essers are in effects/dynamics
 - 2026-12-19 differentiators compared with the de-essers in effects/dynamics (FabFilter Pro-DS, Techivation T-De-Esser 2, Waves Renaissance DeEsser, Waves Sibilance, Waves DeEsser, Waves BSS DPR-402, iZotope Velvet); Velvet also splits sibilance and tone, so the split itself isn't claimed as unique. No peer "only" claim affected (Waves Sibilance's resynthesis claim still holds).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).

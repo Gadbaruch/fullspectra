@@ -31,7 +31,7 @@ differentiators:
   - text: "A Notch mode removes a vowel's formants from a sound instead of adding them."
   - text: "The motion recorder has 13 shapes and a SNAP control that pulls the path to the nearest vowel."
   - text: "An optional ±12-semitone pitch shifter sits before the formants, and a LOWS split keeps the bass out of them."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: []
 industry_use: "none found"
 risk_label: none

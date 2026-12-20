@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.0.10 (stable), published 16 Dec 2026 (BLOK catalogue data)"
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: funky
     why: "Pumping, bouncing sidechain grooves."

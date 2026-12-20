@@ -14,3 +14,4 @@ For data/listings/blok-bitboy.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from blokaudio.com/plugins, /trial, /boink, the terms of use (v2026-11-18), BLOK's public catalogue JSON (/api/v1/catalog/platform: categories, versions, dates, keywords) and the web player at blokaudio.com/#player/bitboy. Prices from /api/v1/billing/offers (EUR, tax exclusive). Image: BLOK web player still. Filed under effects/lo-fi-degrade: developer category Distortion, described as 'a handheld bitcrusher'; bitcrushers are filed under Lo-fi & degrade (Saturation & distortion is the alternative). Shelf peers' differentiators not re-checked (left for the later pass, per the batch brief).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).

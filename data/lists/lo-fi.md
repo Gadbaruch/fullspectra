@@ -3,8 +3,8 @@ title: "Lo-fi and bedroom pop"
 status: approved
 group: genres
 premise: "A laptop or a phone, soft keys, a wobble in the pitch and a bit of hiss."
-how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Four are free."
-updated: 2026-12-15
+how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Five are free."
+updated: 2026-12-20
 sections:
   - heading: Make it at home
     picks:
@@ -38,8 +38,8 @@ sections:
         why: "Free and open source: a reel-to-reel tape model with wow, flutter and a section for worn, degraded tape, from subtle warmth to heavy lo-fi."
       - tool: izotope-vinyl
         why: "Free: record dust, scratches, warp and wear picked by decade, plus a Lo-fi mode for the worn tone of late-80s sampled records."
-      - tool: softube-dirty-tape
-        why: "Two knobs: drive, and dirt for flutter, wobble and dropouts."
+      - tool: slime-green-beats-sunbleach
+        why: "Free: ages a beat into worn cassette over the length of the song, with faded highs, wow and flutter, and hiss."
   - heading: Small spaces
     picks:
       - tool: waves-lofi-space

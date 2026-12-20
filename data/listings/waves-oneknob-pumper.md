@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Fakes sidechain pumping in time with the track, with no sidechain routing."
   - text: "One knob."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: lush
     why: "Breathing, pumping movement."

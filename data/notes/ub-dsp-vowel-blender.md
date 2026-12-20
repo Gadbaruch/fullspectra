@@ -18,3 +18,4 @@ For data/listings/ub-dsp-vowel-blender.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under EQ & filter: developer calls it a formant filter plugin; not Pitch & vocal because it filters any sound rather than processing vocals.
 - 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).

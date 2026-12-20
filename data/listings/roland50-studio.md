@@ -32,7 +32,7 @@ differentiators:
   - text: "Two machines sit side by side on one shared BPM; a third collapses into a bar with its own play button."
   - text: "Its SP-404 can record samples from the computer's microphone, over four tracks with four effects."
   - text: "Records a performance and saves it as an MP4 video to download, or shares it as a link; there is no MIDI."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 industry_use: none found
 risk_label: none
 reality_confidence: high

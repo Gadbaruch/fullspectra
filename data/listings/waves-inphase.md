@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Aligns multi-miked recordings with delay, polarity and phase-shift filters."
   - text: "A waveform display to line up kick in/out, snare top/bottom or DI and amp."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Fixes phase without changing tone."

@@ -7443,3 +7443,30 @@ dhplugins:
   about: "Makes the HALO hybrid synth, its HALO FX plug-in and expansions, and the LFO-EQ and BASS-FACE plug-ins."
   checked: false
   source: https://dhplugins.com/halo-2/
+
+byron-sutterby:
+  name: Byron Sutterby
+  site: https://microwavesampler.github.io/microwave-sampler/
+  kind: indie
+  about: "Makes the MICROWAVE//SAMPLER beatmaking app for iPhone, iPad and Android, published as DREAMHZ."
+  checked: false
+  source: https://apps.apple.com/us/developer/byron-sutterby/id6838171460
+
+rast-sound:
+  name: Rast Sound
+  site: https://rastsound.com/
+  kind: company
+  based: Germany
+  founded: 2014
+  about: "Berlin company (Rast Media GmbH) making effect plug-ins, sample libraries of rare and world instruments, and iOS apps."
+  checked: false
+  source: https://rastsound.com/about/
+
+slime-green-beats:
+  name: Slime Green Beats
+  site: https://slimegreenbeats.com/
+  kind: indie
+  based: USA
+  about: "Producer-run shop selling effect and instrument plug-ins, drum kits and loop packs, with beatmaking tutorials on YouTube."
+  checked: false
+  source: https://www.kvraudio.com/developer/slime-green-beats

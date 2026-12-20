@@ -72,7 +72,7 @@ mentions: []
 community:
   sentiment: "App Store reviewers mostly like the drum section and the 303-style bass; one asked for more layout settings and one reported pattern playback trouble after an update."
 used_by: []
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 ---
 
 ## Summary

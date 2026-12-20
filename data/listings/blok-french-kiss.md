@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.8.4 shown in BLOK's web player on 19 Dec 2026; no dated changelog published. In BLOK's catalogue since 27 Oct 2026."
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: gritty
     why: "Drive pushes the circuit into harmonics."

@@ -106,6 +106,7 @@ used_by:
   - who: Dale Becker, mastering engineer (Becker Mastering)
     what: Quoted on the maker's site saying its optimizer replaced a hardware unit in his work (developer's page)
     source_url: https://naturl.audio/
+peers_checked: 2026-12-20
 ---
 
 ## Summary

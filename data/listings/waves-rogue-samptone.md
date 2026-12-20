@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Six vintage sampler circuits, each with its own quirks."
   - text: "Part of Waves' Rogue series."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four processors at once: high-level compression, low-level (upward) compression, a gate and an automatic leveller."
   - text: "Used on voiceover and podcasts as well as music."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Levels without obvious pumping."

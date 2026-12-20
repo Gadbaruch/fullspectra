@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only de-esser here that resynthesises the signal (Organic ReSynthesis) instead of compressing a band."
   - text: "Lets you brighten vocals without bringing back harshness."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Organic ReSynthesis removes esses without lisping."

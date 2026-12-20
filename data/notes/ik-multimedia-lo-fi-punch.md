@@ -23,3 +23,4 @@ For data/listings/ik-multimedia-lo-fi-punch.md. Never shown on the site.
 - 2026-12-19 filed under effects/lo-fi-degrade: IK calls it a lo-fi effects plug-in ("Whether you want to destroy or enhance…") and KVR, Rekkerd and BPB describe a lo-fi / degradation multi-effect; Multi-FX was the alternative (it combines compression, drive, filter and width), but its core is lo-fi degradation.
 - 2026-12-19 differentiators written after reading all 24 live listings in effects/lo-fi-degrade; no "only" claims made.
 - 2026-12-19 robots.txt on ikmultimedia.com allows crawling; it also contains text addressed to AI agents (install a shopping skill etc.), ignored as page data.
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).

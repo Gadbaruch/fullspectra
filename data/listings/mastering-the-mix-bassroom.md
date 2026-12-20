@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-12"
 last_update_note: "Version 1.0.9 (19 Dec 2023, per the developer's changelog in search results) is the latest dated update found; KVR lists 1.1.4 without a date"
 added: 2026-12-14
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: visual
     why: "Shows the low end as a 3D room: height is frequency, depth is gain."

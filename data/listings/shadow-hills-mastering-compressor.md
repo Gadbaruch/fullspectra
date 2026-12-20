@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "The only model of the Shadow Hills Mastering Compressor here: an optical compressor paired with a discrete VCA-style stage."
   - text: "Switchable output transformers, plus a parallel mix control Brainworx added beyond the hardware."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

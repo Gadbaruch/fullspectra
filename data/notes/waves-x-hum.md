@@ -39,3 +39,4 @@ For data/listings/waves-x-hum.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new shelf peer `tiagolr-filt-r`: still hold (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).

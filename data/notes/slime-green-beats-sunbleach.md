@@ -1,0 +1,16 @@
+# Sunbleach: curator notes
+
+For data/listings/slime-green-beats-sunbleach.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Product page shows a "▶ DEMO" item; not checked whether it is a YouTube video. No demo videos found by search.
+- Synthtopia (19 Dec) still says Windows-only; the product page and the developer's KVR post (15 Dec) list the Mac AU/VST3 version.
+- Only one official image (the product-grid image, cropped to the interface); product page gallery not checked for more.
+- Installers are unsigned (product page FAQ explains the Windows and macOS warnings).
+- Used by: none found; Reddit search found nothing.
+
+## History
+- 2026-12-20 created and published by the agent loop from the scout queue (Synthtopia 19 Dec 2026). Product page read in the browser (the fetch tool got 429). Filed under Lo-fi & degrade: the developer calls it a "free lo-fi tape effect" that turns a beat into "worn vintage tape".

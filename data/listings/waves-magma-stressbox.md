@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob runs both ways: expansion to the left, aggressive compression to the right, plus input, output and mix."
   - text: "Its expansion side sharpens transients and shortens room and reverb tails, so it can dry up a roomy recording as well as push it forward."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: aggressive
     why: "Turned right, heavy compression pushes the room sound forward and makes a source explode."

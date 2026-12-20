@@ -17,3 +17,4 @@ For data/listings/kern-audio-push.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-19 filed under effects/dynamics: developer calls it "three compression characters" and sells it as a compressor stage
 - 2026-12-19 differentiators compared with the live listings in effects/dynamics; FSK Audio Bark24 Dyn's "most bands" claim rewritten (PUSH has 40)
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).

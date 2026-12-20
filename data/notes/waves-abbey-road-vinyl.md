@@ -28,3 +28,4 @@ For data/listings/waves-abbey-road-vinyl.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer FAX (SpaceKidLabs); all still hold.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-bitboy, blok-speakr: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `ik-multimedia-lo-fi-punch`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).

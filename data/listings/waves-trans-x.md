@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Wideband and multiband transient modes, for single tracks or full mixes."
   - text: "Also used to tame room sound in recordings."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: bright
     why: "Brings out percussive attacks."

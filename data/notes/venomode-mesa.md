@@ -13,3 +13,4 @@ For data/listings/venomode-mesa.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery, "Effects / Limiter"). Filed under Dynamics: the maker calls it a "Loudness Clipper", and the other clippers (bx_clipper, Migamo Clipper, ZoidClip) are on this shelf. Peers on effects/dynamics re-checked: no claim affected (Evil Otto's Linux + iOS claim still holds; Mesa has no iOS build).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).

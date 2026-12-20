@@ -32,7 +32,7 @@ differentiators:
   - text: "One Amount control for resonance and harshness, with a frequency Focus you drag on the display."
   - text: "De-ess tools and a Removed listen that plays only what is being taken out."
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: []
 industry_use: none found
 risk_label: none

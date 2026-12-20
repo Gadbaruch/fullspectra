@@ -16,3 +16,4 @@ For data/listings/mastering-the-mix-carbon-q.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `heritage-audio-symph-eq`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against the new ZL Equalizer 2: no change
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).

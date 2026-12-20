@@ -23,7 +23,7 @@ differentiators:
   - text: "Models the UREI 1178 dual FET compressor rather than the more common 1176."
   - text: "Four saturation modes (Tape, Triode, Warm, Clip) act inside the gain-reduction circuit, not before or after it."
   - text: "Adds a full sidechain EQ, mid/side processing and look-ahead to the hardware's FET design."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: aggressive
     why: "Pulsar pitches it for smashing drum rooms and making vocals pop out hard."

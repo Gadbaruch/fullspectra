@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A software version of Waves' L2 hardware brickwall limiter."
   - text: "Look-ahead limiting with high-resolution dither and few controls."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Brickwall limiting that holds up at reasonable settings."

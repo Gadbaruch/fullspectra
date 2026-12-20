@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "The only model of the Vertigo VSC-2 here, a bus compressor built around four hand-built discrete VCAs."
   - text: "Aimed at clean, glossy compression on buses and masters."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
