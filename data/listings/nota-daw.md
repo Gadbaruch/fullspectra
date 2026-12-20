@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 0.62.3, 9 Dec 2026 (GitHub)
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: live
     why: Clips and scenes launch in a Session view and record into the arrangement.

@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Booming 808s, rolling hats and tuned vocals."
 how_picked: "One or two tools for each layer: the drum machine itself, making the 808 heavy and audible on phones, tuning and bending vocals, and finishing the beat. Several have sourced use on rap records."
-updated: 2026-12-19
+updated: 2026-12-20
 sections:
   - heading: Drums and hats
     picks:
@@ -34,8 +34,8 @@ sections:
         why: "An 808 sampler that finds the root note of any 808 you drop in, so it plays in tune, plus a line writer for 1, 2 or 4-bar 808 lines with slides in your key."
   - heading: Vocals
     picks:
-      - tool: waves-tune-real-time
-        why: "Low-latency automatic tuning while recording or on stage. Set key, scale and how fast notes snap, from subtle to hard-tuned."
+      - tool: united-plugins-traptune
+        why: "One big knob takes a vocal from natural to hard-tuned, with a second voice, doubler and vocal distortion on the same panel. The tuning section alone is free as TrapTune Core."
       - tool: waves-vocal-bender
         why: "Two controls for pitched-up or pitched-down vocal effects, with zero latency. For quick vocal character changes while tracking or mixing."
   - heading: Finish

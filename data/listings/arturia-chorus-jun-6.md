@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Juno-6 synth's BBD chorus as an effect, with its three modes."
   - text: "Just the Juno width, nothing else."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-20
 keywords:
   - k: warm
     why: "BBD chorus warmth."

@@ -18,3 +18,4 @@ For data/listings/ik-multimedia-tascam-388.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Effects › Saturation & distortion: Plugin Boutique files it under Tape Emulation, and IK's Tape Machine 24/80/99/440 and other tape emulations already sit on this shelf. Differentiators written against every saturation-distortion peer; the "no tape speed selector" claim names IK's other four tape models only. No peer "only…" claim is broken; ik-multimedia-tape-machine-99's "no play LF EQ, unlike IK's 80, 24 and 440" still holds (it names those models only).
 - 2026-12-19 lead review: dropped the "no tape speed selector" part of differentiator 3 (sources disagree; see Missing).
+- 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).

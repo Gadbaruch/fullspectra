@@ -17,3 +17,4 @@ For data/listings/audio-damage-shinronin.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Multi-FX: developer calls it a "modular filter and delay", the UI is labelled "modular multi effect", Plugin Boutique files it as Multi-Effect. Differentiators written after reading all effects/multi-fx peers (closest: unfiltered-audio-byome, a module chain with modulation; soundtoys-effect-rack's Recycle feedback). Image: Audio Damage product page. Demos checked with YouTube oEmbed.
+- 2026-12-20 differentiators re-checked against new shelf peer `rhodes-v-rack`: still hold; `peers_checked` updated (agent loop).

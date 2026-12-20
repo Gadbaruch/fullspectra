@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's reverb, delay, distortion and EQ settings, usable on any part."
   - text: "Not tied to one instrument, unlike his Bass, Drums, Guitars, Unplugged and Vocals plugins."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: lush
     why: "Reverb, delay and modulation."

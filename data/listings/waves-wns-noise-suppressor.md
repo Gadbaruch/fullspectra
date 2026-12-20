@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Multiband noise suppression with more control than the one-fader NS1."
   - text: "Aimed at film and video post-production."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Reduces noise on dialogue while preserving voice."

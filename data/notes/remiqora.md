@@ -18,3 +18,4 @@ For data/listings/remiqora.md. Never shown on the site.
 - 2026-12-17 filed under workstations/new-experimental, next to Ultimate Music Studio: “music generation and production studio” with “a built-in multitrack DAW” (README)
 - 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)
 - 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer `avid-sibelius`: still hold, no change (agent loop).

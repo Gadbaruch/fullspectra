@@ -20,7 +20,7 @@ differentiators:
   - text: "Delay, reverse, reverb, freeze, filter, shimmer and more in one effect."
   - text: "Each seed gives a new combination of effects and modulators."
   - text: "An XY pad explores the space."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: evolving
     why: "Every seed differs."

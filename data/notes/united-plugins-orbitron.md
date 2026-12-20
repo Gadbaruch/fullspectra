@@ -15,3 +15,4 @@ For data/listings/united-plugins-orbitron.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: "multi-FX modulation plugin" (product page).
 - 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).

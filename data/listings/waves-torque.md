@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A pitch shifter tuned for drums, in recordings or live."
   - text: "Changes the tone of snares, toms, kicks or a whole kit."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: transparent
     why: "Natural-sounding drum tuning."

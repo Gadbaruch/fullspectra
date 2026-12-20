@@ -27,7 +27,7 @@ differentiators:
   - text: "Models the Altec 1567A tube mixer from early Motown records, with its two-knob EQ."
   - text: "Includes Little Radiator, a simpler model of the 1566A preamp."
   - text: "Soundtoys donates all Radiator sales to non-profits."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: [emulation]
 industry_use: staple
 risk_label: none

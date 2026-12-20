@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Up to six pitch-shifted voices, each with formant correction and delay."
   - text: "For doubling, harmonies and spread on monophonic audio."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: lush
     why: "Stereo chorusing, doubling and spread effects."

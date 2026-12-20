@@ -22,7 +22,7 @@ differentiators:
   - text: "Resynthesizes the voice into a new signal instead of processing it, keeping the singer's identity."
   - text: "15 character modes, from natural choirs to futuristic and textural voices."
   - text: "Up to four scale-aware harmony voices, pitch correction to hard-tune, glide, a spectral filter and freeze."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: glassy
     why: "Synthetic, shimmering vocal tones."

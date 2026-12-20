@@ -22,3 +22,4 @@ For data/listings/session-loops-vocalnet.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent loop (listings run) from scout queue. Filed under Effects › Pitch & vocal: the developer calls it a "Real-Time Voice Cloning & Transformation Plugin" used as an audio effect on an input track; Plugin Boutique files it under Effects › Vocal Processing and KVR calls it an effect plugin. Same shelf as Dreamtonics Vocoflex (closest peer). Tagged ai. Differentiators written after reading all 46 listings on effects/pitch-vocal (incl. waldorf-lector-2 added today); no peer's "the only…" / "unlike most" claim is affected (VocalNet is paid, not on Linux, not a vocoder, not standalone).
 - 2026-12-19 differentiators re-checked against new tools in this category (`voloco`): no claim broken (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) `united-plugins-traptune`: still hold; `peers_checked` updated (agent loop).

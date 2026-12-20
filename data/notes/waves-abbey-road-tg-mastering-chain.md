@@ -43,3 +43,4 @@ For data/listings/waves-abbey-road-tg-mastering-chain.md. Never shown on the sit
 - 2026-12-17 comparative claims (only, few, unlike) checked against the new zam-plugins: still true (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) first-circuit-fx-rack: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against Sirocco Rack: no change (agent loop)
+- 2026-12-20 differentiators re-checked against new shelf peer `rhodes-v-rack`: still hold; `peers_checked` updated (agent loop).

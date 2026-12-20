@@ -23,7 +23,7 @@ differentiators:
   - text: "An asymmetrical mode shapes the positive and negative halves of the wave with different functions, adding even harmonics instead of only odd ones."
   - text: "Two LFOs and an envelope follower move the curves, bias, filter and levels, so the distortion changes over time or with the input."
   - text: "Runs on Linux and on iPhone and iPad as well as Mac and Windows."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: aggressive
     why: "Goes up to harsh digital distortion."

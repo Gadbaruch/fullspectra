@@ -97,6 +97,7 @@ mentions:
     date: "2026-06"
     note: "Launch news with the feature list."
 used_by: []
+peers_checked: 2026-12-20
 ---
 
 ## Summary

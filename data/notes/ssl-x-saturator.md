@@ -1,0 +1,17 @@
+# SSL Native X-Saturator: curator notes
+
+For data/listings/ssl-x-saturator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The old product URL (solidstatelogic.com/products/ssl-native-x-saturator) returns 404 and SSL's plug-in menu doesn't list it, but the store page store.solidstatelogic.com/plug-ins/ssl-native-x-saturator is live with Add to cart at $49 (20 Dec 2026), so it's on sale, not discontinued.
+- System requirements and current version not found: SSL's support site (user guide) and KVR block automated reading. Formats taken from rekkerd.org (Aug 2026); Apple silicon from SSL's store page.
+- Plugin Boutique and AudioDeluxe sell it (sale news), but their product URLs weren't opened, so no store links yet.
+- MusicRadar review date: page shows no date in the text we read; it covers the 2014 Expansion Pack 2 release.
+- Famous use: quick search only (outlets and YouTube), none found. Reddit not searched.
+
+## History
+- 2026-12-20 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: SSL calls it "analogue style distortion effects".
+- 2026-12-20 shelf peers' differentiators read against it; no "only" claim affected (agent loop).

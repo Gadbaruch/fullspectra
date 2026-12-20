@@ -22,7 +22,7 @@ differentiators:
   - text: "Lead, BG and Ad-lib roles each remember their own heart position, so one plug-in covers the main line, harmonies and fills."
   - text: "Pitch correction runs from Natural to Hard by key and scale, with a keyboard for choosing notes and separate Recording and Playback modes."
   - text: "An Advanced view opens the chain behind the heart: vocal inserts, a draggable EQ and effect sends with their own routing."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: visual
     why: "Tone and space are set by dragging a heart on a pad."

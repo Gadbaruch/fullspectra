@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models elysia's karacter, a discrete Class A stereo saturator known as 'the colouring box'."
   - text: "Sold as a bundle of plug-in versions."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

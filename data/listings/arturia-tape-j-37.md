@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Arturia's Studer J37 model, with four tape colour modes."
   - text: "A tape delay built in."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: warm
     why: "Arturia calls it thermionic warmth."

@@ -24,3 +24,4 @@ For data/listings/thedaw.md. Never shown on the site.
 - 2026-12-19 filed under workstations/new-experimental: GitHub description "Full-featured DAW, DJ, and VJ app" built on Stable Audio 3 and Magenta RT2; README "a free music studio that runs on your own computer"; placed beside the AI-centred studios Remiqora, Ultimate Music Studio, Resonant and Suno Studio
 - 2026-12-19 differentiators written after reading all 42 live listings in workstations/new-experimental (closest: chipforge and mazetools-soniface for visuals, dj-studio for DJ mixing, ultimate-music-studio and remiqora for local AI models and LoRA training)
 - 2026-12-19 images: four README screenshots (docs/readme/make.png, edit.png, dj.png, vj.png) from the official repo, resized to 1600 px and converted to WebP
+- 2026-12-20 differentiators re-checked against new shelf peer `avid-sibelius`: still hold, no change (agent loop).

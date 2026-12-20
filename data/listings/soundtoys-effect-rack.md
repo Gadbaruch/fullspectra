@@ -20,7 +20,7 @@ differentiators:
   - text: "Chains 14 Soundtoys effects in any order inside one plug-in."
   - text: "A Recycle control feeds the whole chain back into itself."
   - text: "Hundreds of chain presets; the effects only work inside the rack."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: experimental
     why: "Global Recycle feeds the rack's output back in for modulated reverbs and runaway delays."

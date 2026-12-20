@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Launch release, announced 1 Dec 2026 (KVR); no version number or changelog published
 added: 2026-12-15
-peers_checked: 2026-12-16
+peers_checked: 2026-12-20
 differentiators:
   - text: Ten modes for combining your track with a second sound, including a wavefolder, bit crusher, frequency shifter and 20-band vocoder.
   - text: The second sound can be a built-in oscillator or another track through the sidechain, with a button to swap the two roles.

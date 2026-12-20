@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Apollo DSP version added 8 Sept 2026 (MusicRadar; uaudio.com product republished the same day)."
 added: 2026-12-14
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: real-time
     why: "Low-latency correction meant for monitoring while a singer records."

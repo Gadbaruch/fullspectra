@@ -1,0 +1,18 @@
+# TrapTune: curator notes
+
+For data/listings/united-plugins-traptune.md. Never shown on the site.
+
+## Pending keywords
+- trap / hip hop (developer's genre pitch; genres aren't Feels)
+
+## Missing / to check
+- USD list prices: the developer's site shows euros (the currency switch didn't stick for our fetcher); Plugin Boutique's USD price not read.
+- The full TrapTune gallery image dates from 2022 (it shows Duck controls but no A/B/undo bar, which the 2026 Core screenshot has); the current full UI may differ slightly. Swap if a newer official screenshot appears.
+- The full plug-in's latest version number and date weren't found (KVR product page blocked our fetcher).
+- Developed by SounDevice Digital, sold by United Plugins; filed under United Plugins as on the product page and in developers.yaml.
+- Bedroom Producers Blog and Equipboard pages blocked our fetcher (bot check / 403); BPB facts on the Core release (introductory €7 ad-removal licence) were from search results only and aren't used.
+- Reddit not searchable with our tools; community sentiment unknown. No product Discord or forum found on the developer's site.
+- Famous use: searched Sound On Sound, MusicTech, MusicRadar, Mix, Attack and Equipboard; none found. The "Powered Artists" quotes on the product page (Laxx, Hagler, PERFXN, Eddie Grey) are testimonials, not documented use on releases.
+
+## History
+- 2026-12-20 created and published by Claude (agent loop, listings) from the scout queue; filed under Pitch & vocal: United Plugins calls it an automatic tuner and vocal effect, Plugin Boutique sells it under Effects / Vocal Processing. Free edition (TrapTune Core, ad-supported, unlimited) linked first per the free-edition rule. Peer differentiators on the shelf re-checked: none made untrue.

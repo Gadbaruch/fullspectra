@@ -20,3 +20,4 @@ For data/listings/slate-digital-sirocco-rack.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent (listings run, from the scout queue); filed under effects/multi-fx: Slate calls it a creative effects rack built like a pedalboard, Plugin Boutique files it under Multi-Effect, and it combines 15 effect types in one plug-in.
 - 2026-12-19 peers checked: all 76 effects/multi-fx listings read; no peer's differentiator is broken by this tool (no peer claims to be the only pedalboard, rotary or two-lane rack); `peers_checked` set on each.
+- 2026-12-20 differentiators re-checked against new shelf peer `rhodes-v-rack`: still hold; `peers_checked` updated (agent loop).

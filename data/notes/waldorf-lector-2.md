@@ -18,3 +18,4 @@ For data/listings/waldorf-lector-2.md. Never shown on the site.
 - 2026-12-19 created and published by agent loop (listings run) from scout queue; filed under Effects › Pitch & vocal: developer page calls it "the Lector vocoder", used "as an effect on a vocal track" or as a separate instrument version with the voice side-chained; shop category is just "Software". No older Lector listing existed. Peers checked: all 47 listings in effects/pitch-vocal; no differentiator needed rewriting.
 - 2026-12-19 checked against new shelf peer session-loops-vocalnet (AI voice cloning plugin): differentiators still hold, no change (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`voloco`): no claim broken (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer(s) `united-plugins-traptune`: still hold; `peers_checked` updated (agent loop).

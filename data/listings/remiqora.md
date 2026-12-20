@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Version 0.9.0, 15 Dec 2026 (GitHub, marked as a pre-release)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
 - k: generative
   why: "AI models write and perform whole songs, parts and sounds."

@@ -19,3 +19,4 @@ For data/listings/resonant.md. Never shown on the site.
 - 2026-12-19 risk label: the README says the Windows builds are unsigned
 - 2026-12-19 images: three official README screenshots (Flow, Arrange, Songwriter Studio), converted to WebP at 1600 px
 - 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer `avid-sibelius`: still hold, no change (agent loop).

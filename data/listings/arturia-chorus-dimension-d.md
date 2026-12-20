@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models Roland's Dimension D, a subtle studio widener."
   - text: "Mode buttons instead of rate and depth knobs."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-20
 keywords:
   - k: lush
     why: "Smooth, wide stereo chorus."

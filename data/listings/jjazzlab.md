@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-04"
 last_update_note: "Version 5.2.1, 13 Apr 2026 (jjazzlab.org)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: automatic
     why: "It writes the drum, bass and chord parts from the chords you type."

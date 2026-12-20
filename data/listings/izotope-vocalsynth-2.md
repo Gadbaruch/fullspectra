@@ -22,7 +22,7 @@ differentiators:
   - text: "Five blendable voice engines in one plugin: Vocoder, Talkbox, Compuvox (bitcrushed robot voice), Polyvox (doubles and harmonies) and Biovox, a vocal-tract model for nasality, vowels and formants."
   - text: "Three ways to drive it: Auto with built-in pitch correction, MIDI to play notes and chords from a keyboard, or Sidechain to use any routed audio as the carrier."
   - text: "Seven reorderable stompbox effects follow the engines, including Shred, a tempo-synced chopper with a step sequencer, plus Ring Mod, Transform and Distort."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: experimental
     why: "Sold as an effects playground for layering and morphing voices into new timbres."

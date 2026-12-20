@@ -13,3 +13,4 @@ For data/listings/rhodes-v-pan.md. Never shown on the site.
 
 ## History
 - 2026-12-16 created and published by the agent loop from the discovery queue; filed under Modulation: models "the iconic 'vibrato' stereo panning effect on the suitcase piano" (product page). Queue note said only box art was found; the product page also shows the interface in a laptop picture.
+- 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).

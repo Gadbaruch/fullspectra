@@ -17,3 +17,4 @@ For data/listings/cableguys-timestop.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Pitch & vocal: developer and press call it a "tape-stop plugin" driven by a Pitch knob; no existing tape-stop peer. Differentiators written after reading all pitch-vocal peers (closest: baby-audio-warp, a varispeed effect; waves-soundshifter, drawn pitch over time). Images: Cableguys product page (automation composite, shows the UI) and Cableguys' screenshot on Plugin Boutique. Demos checked with YouTube oEmbed.
+- 2026-12-20 differentiators re-checked against new shelf peer(s) `united-plugins-traptune`: still hold; `peers_checked` updated (agent loop).

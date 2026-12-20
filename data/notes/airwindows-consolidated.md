@@ -20,3 +20,4 @@ For data/listings/airwindows-consolidated.md. Never shown on the site.
 - 2026-12-19 audit: re-verified; desktop build still 13 Dec 2026 (GitHub DAWPlugin), free with no account; iOS AUv3 free, v1.0.11 (17 Dec 2026); no changes
 - 2026-12-19 differentiators re-checked against new shelf peer(s) first-circuit-fx-rack: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against Sirocco Rack: no change (agent loop)
+- 2026-12-20 differentiators re-checked against new shelf peer `rhodes-v-rack`: still hold; `peers_checked` updated (agent loop).

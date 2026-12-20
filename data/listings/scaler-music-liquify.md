@@ -22,7 +22,7 @@ differentiators:
   - text: "Its Harmony stage detects the track's key and boosts in-key frequencies while cutting out-of-key energy."
   - text: "Five stages in one plugin (harmony, saturation, air, multiband width, plate-style space) that can be reordered."
   - text: "Uses Scaler's patented note-aware processing, from the makers of the Scaler chord tools."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: scale-locked
     why: "Processes audio according to the detected key and scale."

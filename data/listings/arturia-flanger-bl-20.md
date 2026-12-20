@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A studio flanger model extended into wilder modulation."
   - text: "From jet sweeps to unpredictable movement."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-20
 keywords:
   - k: experimental
     why: "Arturia calls it unpredictable."

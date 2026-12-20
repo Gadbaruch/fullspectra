@@ -18,3 +18,4 @@ For data/listings/ub-dsp-grit-blender.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Saturation & distortion: developer calls it a saturation plugin.
 - 2026-12-19 differentiators checked against the new TASCAM 388 (agent loop): still hold, no change.
+- 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).

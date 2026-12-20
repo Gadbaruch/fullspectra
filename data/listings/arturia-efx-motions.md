@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Five audio modules plus a 16-step beat repeater."
   - text: "Over 300 presets for rhythmic motion on loops."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-20
 keywords:
   - k: glitchy
     why: "Beat repeater for stutters."

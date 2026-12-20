@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No release date on the developer page (read 19 Dec 2026); the interface shows version 1"
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 keywords:
   - k: gritty
     why: "27 kinds of dirt, from tape and tube to fold, rectify, bit crush and scrape."

@@ -2177,9 +2177,9 @@
     "https://www.musicradar.com/artists/shows-festivals/all-my-friends-dave-grohl-david-byrne-and-norah-jones-all-appear-at-lcd-soundsystems-100th-new-york-residency-show"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-08",
-   "reason": "rechecked 15 Dec 2026: still no official page found"
+   "reason": "rechecked 15 Dec 2026 and earlier: no official developer page found; skipped 20 Dec 2026 (agent loop)"
   },
   {
    "name": "Feedback Emulator",
@@ -6324,9 +6324,10 @@
     "https://bedroomproducersblog.com/2026/02/18/minimal-audio-poly-flanger/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "checked 15 Dec 2026: minimal.audio answers automated requests with a bot challenge"
+   "reason": "checked 15 Dec 2026: minimal.audio answers automated requests with a bot challenge",
+   "slug": "minimal-audio-poly-flanger"
   },
   {
    "name": "Walls",
@@ -9184,9 +9185,10 @@
     "https://www.avid.com/sibelius"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-10",
-   "reason": "checked 15 Dec 2026: avid.com answers automated requests with a bot challenge; the iPad app page (App Store) is readable"
+   "reason": "checked 15 Dec 2026: avid.com answers automated requests with a bot challenge; the iPad app page (App Store) is readable",
+   "slug": "avid-sibelius"
   },
   {
    "name": "SOVRANA",
@@ -13314,9 +13316,10 @@
     "https://bedroomproducersblog.com/2026/02/04/ssl-native-x-saturator-deal-2/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "reason": "checked 19 Dec 2026: solidstatelogic.com product URL returns 404 and the plug-in menu no longer lists it; find whether it is discontinued"
+   "reason": "checked 19 Dec 2026: solidstatelogic.com product URL returns 404 and the plug-in menu no longer lists it; find whether it is discontinued",
+   "slug": "ssl-x-saturator"
   },
   {
    "name": "Sunset Sound Studio Reverb II",
@@ -15737,8 +15740,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "rhodes-v-rack"
   },
   {
    "name": "TrapTune",
@@ -15752,8 +15756,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "united-plugins-traptune"
   },
   {
    "name": "Mic Room",

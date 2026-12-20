@@ -19,3 +19,4 @@ For data/listings/sinevibes-switch.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `eventide-rotary-mod`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-15 differentiators re-checked against Telescope ranch infinity dreams: still true.
 - 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).

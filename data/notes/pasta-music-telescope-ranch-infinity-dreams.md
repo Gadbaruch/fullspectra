@@ -14,3 +14,4 @@ For data/listings/pasta-music-telescope-ranch-infinity-dreams.md. Never shown on
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modulation: the developer calls it a "10 mode algorithmic modulator"; ring modulators Wave Shifter and Freak are there too. Industry-use search (Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack, Equipboard): none found.
 - 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).
+- 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).

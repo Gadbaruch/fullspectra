@@ -21,7 +21,7 @@ first_release: 2025-11
 first_release_confidence: high
 last_update: 2025-11
 last_update_note: v1.0.0, 24 Nov 2025 (Sinevibes' updates page)
-peers_checked: 2026-12-19
+peers_checked: 2026-12-20
 differentiators:
   - text: Twelve neighbouring MIDI keys each hold one effect, so you play repeats, stops and scratches like notes instead of picking preset gestures.
   - text: Any of the 12 algorithms can sit on any key, including the same one several times with different sizes.

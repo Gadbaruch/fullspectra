@@ -1,0 +1,19 @@
+# V-Rack: curator notes
+
+For data/listings/rhodes-v-rack.md. Never shown on the site.
+
+## Pending keywords
+- soulful (developer copy: "soulful sound"; not on the Feels list, close to warm)
+
+## Missing / to check
+- Latest version and update date: KVR answers our fetcher with 403 and the Rhodes page gives no version; last_update set to the release month.
+- Price: rhodesmusic.com shows $124.95 (20 Dec 2026); rekkerd.org gave a regular price of $129.95 at launch, MusicTech $124.95. Used the developer's page. No euro price found.
+- Sound On Sound review month taken from the page's datePublished (Dec 2024); the print issue may be earlier.
+- Two YouTube Shorts (Rhodes Piano, Happy Mag) identified by youtube.com/shorts/<id> answering 200.
+- Image is cropped from Rhodes' laptop mock-up on the product page; the manual PDF has no clean full-panel screenshot at usable size. Swap for a clean official GUI shot if one turns up.
+- Famous use: quick search only (SOS, Equipboard, Gearspace); none found. Equipboard item page linked, no artist entries read.
+- Reddit not searchable with our tools; no sentiment recorded.
+- Also sold as a free giveaway in UJAM promotions (BPB, Jul 2026, time-limited); not a free edition, so price_model stays paid.
+
+## History
+- 2026-12-20 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Rhodes calls it a seven-effect "software rack" and Plugin Boutique sells it under Effects / Multi-Effect. Facts from rhodesmusic.com product page, system requirements page and V-Rack manual v3 (PDF).
