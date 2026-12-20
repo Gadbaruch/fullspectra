@@ -32,7 +32,19 @@ approved_on: "2026-12-19"
 url: "https://digitaldigger.app/"
 stores: []
 links: [{"label": "Developer", "url": "https://digitaldigger.app/"}, {"label": "Releases and system requirements (GitHub)", "url": "https://github.com/tomaszbread/digital-digger/releases"}, {"label": "Tomasz Bread", "url": "https://tbread.art"}]
-images: []
+images:
+  - src: /images/tools/digital-digger/library.webp
+    alt: "Digital Digger's library: sample rows with waveforms, tags, tempo and key, beside a folder tree and an on-screen piano key filter"
+    source: "Image: Digital Digger"
+    permission: "official site, https://digitaldigger.app/ (press screenshot /img/dd/press/library-app-1792.png), downloaded 2026-12-20"
+  - src: /images/tools/digital-digger/editor.webp
+    alt: "Digital Digger's sample editor: a waveform with a marked loop region, transport buttons, position, length and volume knobs, and save options"
+    source: "Image: Digital Digger"
+    permission: "official site, https://digitaldigger.app/ (press screenshot /img/dd/press/editor-app-1792.png), downloaded 2026-12-20"
+  - src: /images/tools/digital-digger/separator.webp
+    alt: "Digital Digger's stem separator: six stem rows (vocals, drums, bass, guitar, piano, other) with play, mute and solo buttons"
+    source: "Image: Digital Digger"
+    permission: "official site, https://digitaldigger.app/ (press screenshot /img/dd/press/separator-app-1792.png), downloaded 2026-12-20"
 demos: [{"title": "Digital Digger - Collect, Edit & Separate Samples", "youtube_id": "KIdjkypjPA8", "source": "Digital Digger (YouTube)", "official": true}]
 mentions: [{"outlet": "Bedroom Producers Blog", "title": "Digital Digger is a FREE sampling app that splits songs into six stems", "url": "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/", "date": "2026-12", "note": "Launch news: six-stem separation on your own computer, key and tempo detection, and the system requirements for Mac and Windows."}]
 community:
