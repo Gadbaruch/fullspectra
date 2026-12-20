@@ -15435,6 +15435,470 @@
    "score": 1,
    "status": "queued",
    "added": "2026-12-19"
+  },
+  {
+   "name": "Tera Pro",
+   "developer": "VirSyn",
+   "url": "https://apps.apple.com/us/app/tera-pro/id1578464219",
+   "why": "modular synth for iOS/macOS (AUv3); v3.4 sample oscillator covered by Synthtopia 2026-12-20",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "MICROWAVE//SAMPLER",
+   "developer": "Byron Sutterby",
+   "url": "https://apps.apple.com/app/id6838171458",
+   "why": "first release: iPhone/iPad beatmaking sampler with scratching, covered by Synthtopia 2026-12-19; price not stated",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Chroma Pocket",
+   "developer": "Chroma Audio",
+   "url": "https://haidood.github.io/chroma-release/pocket/",
+   "why": "first release: free browser/mobile 8-track groovebox, covered by Synthtopia 2026-12-19; check the maker is real (github.io project site, 24-plugin Windows suite alongside)",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Sunbleach",
+   "developer": "Slime Green Beats",
+   "url": "https://slimegreenbeats.com/products/sunbleach",
+   "why": "first release: free Windows VST3 tape effect that ages a track over its length, covered by Synthtopia 2026-12-19",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/19/sunbleach-is-a-free-tape-effect-that-ages-tracks-as-they-play/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Mad Filter 2",
+   "developer": "Rast Sound",
+   "url": "",
+   "why": "v2 adds a step sequencer and goes free for Christmas, BPB 2026-12-19 (article behind a bot check, not read; developer inferred from Mad Filter 1, confirm)",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Restoration Suite 2",
+   "developer": "Acon Digital",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Studio Tools / Audio Restoration",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/5791-Restoration-Suite-2",
+    "https://www.soundonsound.com/news/acon-digital-release-restoration-suite-3",
+    "https://www.gearnews.com/pb-exclusive-sales-ssl-lmc-perfect-plate-acon-restoration-suite-2/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ROYAL 2",
+   "developer": "UJAM",
+   "url": "",
+   "why": "discovery candidate: 3 mentions in 2 outlets (Bedroom Producers Blog, Sound on Sound); Plugin Boutique Instruments / Virtual Instruments",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6257-ROYAL-2",
+    "https://bedroomproducersblog.com/2025/12/23/ujam-royal-2-deal/",
+    "https://www.soundonsound.com/reviews/ujam-virtual-bassist-royal-mellow-rowdy"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Custom Opto",
+   "developer": "Slate Digital",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/15771-Custom-Opto",
+    "https://www.gearnews.com/slate-digital-soups-up-the-custom-opto-compressor-plug-in/",
+    "https://www.soundonsound.com/reviews/slate-digital-custom-opto"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "U73b Compressor",
+   "developer": "Audified",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/2908-U73b-Compressor",
+    "https://www.gearnews.com/audified-u73b-compressor-u78-saturator-get-major-updates-go-on-sale/",
+    "https://www.musicradar.com/reviews/audified-u73b-compressor-2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Dragon Fire",
+   "developer": "Denise Audio",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/7384-Dragon-Fire",
+    "https://www.gearnews.com/denise-dragon-fire-multi-band-dynamics-processor-plug-in-with-analog-saturation/",
+    "https://www.soundonsound.com/reviews/denise-audio-dragon-fire"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Orchid",
+   "developer": "W. A. Production",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, Gearnews); Plugin Boutique Effects / Chorus",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/11-Chorus/6524-Orchid",
+    "https://bedroomproducersblog.com/2026/05/22/wa-production-orchid-free/",
+    "https://www.gearnews.com/w-a-production-orchid-four-way-chorus-on-steroids-for-under-7-quid/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Malfunction v3",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (CDM, MusicRadar); Plugin Boutique Effects / Filter",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/18221-Malfunction-v3",
+    "https://cdm.link/sinevibes-malfunction-v3/",
+    "https://www.musicradar.com/news/sinevibes-malfunction-ii-plugin-is-so-wrong-that-its-right"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "SSL Native Channel Strip 2",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, MusicRadar); Plugin Boutique Effects / Channel Strip",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/8653-SSL-Native-Channel-Strip-2",
+    "https://bedroomproducersblog.com/2026/06/26/ssl-native-channel-strip-2-deal/",
+    "https://www.musicradar.com/news/you-can-now-have-genuine-ssl-native-channel-strip-and-bus-compressor-plugins-for-dollar5-a-month"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "VISION 4X",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, MusicRadar); Plugin Boutique Effects / Spectral Analysis",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/9301-VISION-4X",
+    "https://bedroomproducersblog.com/2025/01/16/excite-audio-vision-4x-lite/",
+    "https://www.musicradar.com/reviews/excite-audio-vision-4x"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "BLEASS Phase Mutant",
+   "developer": "BLEASS",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Distortion",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/8859-BLEASS-Phase-Mutant",
+    "https://www.gearnews.com/bleass-phase-mutant-frequency-modulation-effects-plug-in-for-all-audio/",
+    "https://www.musicradar.com/reviews/bleass-phase-mutant"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Bite Harder",
+   "developer": "Denise Audio",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Bit Crusher",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/8068-Bite-Harder",
+    "https://www.gearnews.com/denise-audio-bite-harder-my-crush-bit-crushing-plug-ins-deluxe/",
+    "https://www.soundonsound.com/reviews/denise-audio-bite-harder"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "PanCake 2",
+   "developer": "Cableguys",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, MusicRadar); Plugin Boutique Effects / Modulator",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/33-Modulator/564-PanCake-2",
+    "https://www.musicradar.com/music-tech/gear-gadgets/perfect-for-pancake-day-grab-a-free-pancake-auto-panning-plugin-courtesy-of-cableguys",
+    "https://bedroomproducersblog.com/2013/02/13/pancake-2-by-cableguys/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Transient Shaper",
+   "developer": "Slate Digital",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Sound on Sound); Plugin Boutique Effects / Transient Shaper",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/36-Transient-Shaper/15810-Transient-Shaper",
+    "https://www.soundonsound.com/reviews/slate-digital-transient-shaper",
+    "https://www.soundonsound.com/news/slate-digital-introduce-transient-shaper"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Finisher BOOST",
+   "developer": "UJAM",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, Sound on Sound); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/10391-Finisher-BOOST",
+    "https://bedroomproducersblog.com/2026/01/12/get-ujam-finisher-boost-for-5-free-ik-multimedia-tape-machine-80/",
+    "https://www.soundonsound.com/reviews/ujam-finisher-boost"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Finisher DYNAMO",
+   "developer": "UJAM",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/8265-Finisher-DYNAMO",
+    "https://www.gearnews.com/ujam-finisher-dynamo-otherworldly-effects-without-excessive-tweaking/",
+    "https://www.soundonsound.com/reviews/ujam-finisher-dynamo"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "V-Rack",
+   "developer": "Rhodes",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Synthtopia, Sound on Sound); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/11499--V-Rack",
+    "https://www.soundonsound.com/reviews/rhodes-v-rack",
+    "https://www.synthtopia.com/content/2023/11/18/rhodes-announces-v-rack-multi-effects-plug-in/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "TrapTune",
+   "developer": "United Plugins",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Bedroom Producers Blog, Sound on Sound); Plugin Boutique Effects / Vocal Processing",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/9498-TrapTune",
+    "https://bedroomproducersblog.com/2026/06/22/united-plugins-traptune-core/",
+    "https://www.soundonsound.com/news/united-plugins-release-traptune"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Mic Room",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (Synthtopia, Bedroom Producers Blog); Plugin Boutique Effects / Vocal Processing",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/13144-Mic-Room",
+    "https://bedroomproducersblog.com/2025/08/15/ik-multimedia-mic-room-deal/",
+    "https://www.synthtopia.com/content/2015/12/01/ik-multimedia-intros-mic-room-turns-your-sm-58-into-a-neumann-u67/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Inertia v3",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 2 outlets (CDM, Synthtopia); Plugin Boutique Effects / Envelope Shaper",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/63-Envelope-Shaper/15610-Inertia-v3",
+    "https://cdm.link/inertia-sinevibes/",
+    "https://www.synthtopia.com/content/2015/12/23/sinevibes-inertia-2-0-envelope-sequencer-for-os-x/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Ensoniq ESQ-1 Synthesizer",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Synthtopia); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/17462-Ensoniq-ESQ-1-Synthesizer",
+    "https://www.synthtopia.com/content/2026/06/16/cherry-audio-intros-virtual-ensoniq-esq-1-synthesizer/",
+    "https://www.synthtopia.com/content/2012/03/15/review-of-the-ensoniq-esq-1-synthesizer/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Minipol",
+   "developer": "Karanyi Sounds",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Bedroom Producers Blog); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/7768-Minipol",
+    "https://bedroomproducersblog.com/2025/12/21/karanyi-minipol-free-2025/",
+    "https://bedroomproducersblog.com/2023/04/09/karanyi-minipol-free/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Haptic Perc",
+   "developer": "Sampleson",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Sound on Sound); Plugin Boutique Instruments / Virtual Instruments",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11911-Haptic-Perc",
+    "https://www.soundonsound.com/reviews/sampleson-haptic-perc",
+    "https://www.soundonsound.com/news/sampleson-release-haptic-perc"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Verberate 2",
+   "developer": "Acon Digital",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Sound on Sound); Plugin Boutique Effects / Reverb",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/5154-Verberate-2",
+    "https://www.soundonsound.com/news/acon-digital-release-verberate-immersive-23",
+    "https://www.soundonsound.com/reviews/acon-digital-verberate"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "REV6000",
+   "developer": "Relab Development",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Sound on Sound); Plugin Boutique Effects / Reverb",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/15051-REV6000",
+    "https://www.soundonsound.com/reviews/relab-vsr-rev6000",
+    "https://www.soundonsound.com/news/relab-announce-vsr-rev6000-plug"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Filterstep 2",
+   "developer": "Audiomodern",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Bedroom Producers Blog); Plugin Boutique Effects / Filter",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/18351-Filterstep-2",
+    "https://bedroomproducersblog.com/2026/11/16/audiomodern-filterstep-2/",
+    "https://bedroomproducersblog.com/2020/03/26/audiomodern-filterstep/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Loudness Penalty Studio",
+   "developer": "MeterPlugs",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Sound on Sound); Plugin Boutique Effects / Spectral Analysis",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/12279-Loudness-Penalty-Studio",
+    "https://www.soundonsound.com/news/loudness-penalty-studio-updated-version-15",
+    "https://www.soundonsound.com/reviews/meterplugs-loudness-penalty-studio"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Bad Tape 2",
+   "developer": "Denise Audio",
+   "url": "",
+   "why": "discovery candidate: 2 mentions in 1 outlets (Gearnews); Plugin Boutique Effects / Saturation",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/44-Saturation/9112-Bad-Tape-2",
+    "https://www.gearnews.com/denise-bad-tape-2-more-lo-fi-and-now-with-side-chain/",
+    "https://www.gearnews.com/denise-audio-my-crush-bad-tape-slappy-free-plugins-of-the-week/"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Skein",
+   "developer": "Glitchmachines",
+   "url": "",
+   "why": "discovery candidate: 1 mentions in 1 outlets (Synthtopia); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/17979-Skein",
+    "https://www.synthtopia.com/content/2025/01/11/glitchmachines-skein-offers-unconventional-take-on-fm-synthesis/"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-20"
   }
  ]
 }
