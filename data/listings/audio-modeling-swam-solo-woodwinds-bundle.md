@@ -42,11 +42,11 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://audiomodeling.com/swam-engine/solo-woodwinds/swam-solo-woodwinds-bundle
+url: https://audiomodeling.com/bundles/swam-solo-woodwinds
 stores: []
 links:
   - label: "Developer"
-    url: https://audiomodeling.com/swam-engine/solo-woodwinds/swam-solo-woodwinds-bundle
+    url: https://audiomodeling.com/bundles/swam-solo-woodwinds
   - label: "SWAM Flutes"
     url: https://audiomodeling.com/products/swam-flutes
   - label: "SWAM Clarinets"

@@ -46,3 +46,4 @@ For data/listings/waves-maserati-grp.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) first-circuit-fx-rack: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against Sirocco Rack: no change (agent loop)
 - 2026-12-20 differentiators re-checked against new shelf peer `rhodes-v-rack`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-21 audit: added two used-by entries from the quotes on Waves' product page (read today).

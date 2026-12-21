@@ -49,9 +49,9 @@ async function ok(url: string) {
 }
 
 let broken = 0;
-for (const url of queue) {
+async function check(url: string) {
   const slugs = [...links.get(url)!];
-  if (!(await ok(url))) { state[url] = { checked: today, status: -1, slugs, fails: 0 }; continue; }
+  if (!(await ok(url))) { state[url] = { checked: today, status: -1, slugs, fails: 0 }; return; }
   let status = 0, final: string | undefined;
   try {
     let r = await hit(url, 'HEAD');
@@ -63,6 +63,16 @@ for (const url of queue) {
   if (bad) broken++;
   state[url] = { checked: today, status, final, slugs, fails };
 }
+// Different hosts side by side (12 at a time); one host's links one after another, to keep the 2 s gap.
+const byHost = new Map<string, string[]>();
+for (const url of queue) {
+  const { host } = new URL(url);
+  (byHost.get(host) ?? byHost.set(host, []).get(host)!).push(url);
+}
+const hosts = [...byHost.values()].sort((a, b) => b.length - a.length); // longest first
+await Promise.all(Array.from({ length: 12 }, async () => {
+  for (let urls = hosts.shift(); urls; urls = hosts.shift()) for (const url of urls) await check(url);
+}));
 for (const u of Object.keys(state)) if (!links.has(u)) delete state[u];
 
 await mkdir(new URL('agent/state/', ROOT), { recursive: true });

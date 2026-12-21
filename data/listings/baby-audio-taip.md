@@ -10,7 +10,7 @@ formats: [VST3, AU, AAX, AUv3]
 price_usd: 99
 price_eur: 89
 price_model: paid
-price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99 / €9.99 (App Store)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $19.99 / €22.99 (App Store, 20 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Drive and output get you there; the extra tape-flavour controls are optional."
 first_release: "2021-09"

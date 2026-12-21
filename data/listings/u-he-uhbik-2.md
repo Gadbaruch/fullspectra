@@ -38,18 +38,18 @@ backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
-url: https://u-he.com/products/plug-ins/uhbik/
+url: https://u-he.com/products/uhbik/
 stores: []
 links:
   - label: Developer
-    url: https://u-he.com/products/plug-ins/uhbik/
+    url: https://u-he.com/products/uhbik/
   - label: u-he forum (KVR)
     url: https://www.kvraudio.com/forum/viewforum.php?f=31
 images:
   - src: /images/tools/u-he-uhbik-2/screen-1.webp
     alt: "The ten Uhbik 2 plug-ins"
     source: "Image: u-he"
-    permission: "official product page, https://u-he.com/products/plug-ins/uhbik/, downloaded 2026-12-07 (u-he also publishes press kits at https://u-he.com/press/)"
+    permission: "official product page, https://u-he.com/products/uhbik/, downloaded 2026-12-07 (u-he also publishes press kits at https://u-he.com/press/)"
 demos:
   - title: "Uhbik 2.0 – Creative FX Processing and Sound Design"
     youtube_id: "_Ys5NP_KgZw"

@@ -14,8 +14,8 @@ difficulty: intermediate
 difficulty_reason: "Its controls work differently from a normal EQ."
 first_release: "2025-08"
 first_release_confidence: high
-last_update: "2025-08"
-last_update_note: "Version 1.0 (27 Aug 2025, Plugin Alliance version history)"
+last_update: "2026-11"
+last_update_note: "Version 1.0.2 (26 Nov 2026, Plugin Alliance version history)"
 added: 2026-12-07
 keywords:
   - k: bright

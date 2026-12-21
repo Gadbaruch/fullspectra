@@ -38,12 +38,12 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://signal.vercel.app/
+url: https://signalmidi.app/
 licence: "MIT"
 stores: []
 links:
   - label: "Developer"
-    url: https://signal.vercel.app/
+    url: https://signalmidi.app/
   - label: "Source code"
     url: https://github.com/ryohey/signal
 images:

@@ -10,7 +10,7 @@ price_usd: 79
 price_model: paid
 price_note: "List price $79 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
 difficulty: beginner
-difficulty_reason: "Six preamp choices with a few controls."
+difficulty_reason: "Pick one of six preamps, turn up the gain and adjust lows and highs."
 first_release: "2026-11"
 first_release_confidence: high
 last_update: "2026-11"
@@ -24,10 +24,11 @@ keywords:
   - k: gritty
     why: "Drive when pushed."
 differentiators:
-  - text: "Six analogue preamps, each from a different rare hardware circuit."
-  - text: "Part of Waves' Rogue series."
+  - text: "Six switchable preamp models, labelled Tape, Heat, Body, Bite, Silk and Iron, each a neural-network model of a different rare circuit."
+  - text: "Bass Relief reduces how much the drive affects the low end, so bass stays solid when the gain is pushed."
+  - text: "Comes with the free Rogue Rack, which chains it with the other Rogue Modules in one window."
 peers_checked: 2026-12-20
-tags: [emulation]
+tags: [ai, emulation]
 industry_use: "none found"
 risk_label: none
 reality_confidence: high
@@ -83,4 +84,4 @@ used_by: []
 ---
 
 ## Summary
-Six analogue preamps, each modelled from a different rare hardware circuit with its own character and response. Part of Waves' Rogue series. For producers who want quick preamp colour.
+Six analogue preamps, each modelled from a different rare hardware circuit with its own character and response. Turn up the gain for more saturation, shape it with low and high controls, and use Bass Relief to keep the low end out of the drive. For producers who want quick preamp colour on single tracks or groups.

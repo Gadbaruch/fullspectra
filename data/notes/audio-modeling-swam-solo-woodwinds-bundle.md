@@ -16,3 +16,4 @@ For data/listings/audio-modeling-swam-solo-woodwinds-bundle.md. Never shown on t
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Winds: the bundle page says the instruments are "powered by physical modeling" with "natural articulation", and the Flutes page says they deliver "a playing experience that closely mirrors the behavior of an acoustic instrument". Facts from audiomodeling.com (bundle, Flutes, Clarinets, Double Reeds pages), YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-21 audit: developer link updated to the page the old one redirects to; $699 against $896 and the single prices re-read.

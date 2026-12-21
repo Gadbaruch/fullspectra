@@ -27,7 +27,7 @@ keywords:
     why: "Polish."
   - k: warm
     why: "Bus warmth."
-industry_use: "none found"
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -61,7 +61,14 @@ demos:
     source: "Higuera Producciones (YouTube)"
     official: false
 mentions: []
-used_by: []
+used_by:
+  - who: "Carey Willetts (producer and mixer: Dermot Kennedy, Freya Ridings)"
+    what: "Calls it their go-to for drums (quoted on Waves' product page)"
+    source_url: https://www.waves.com/plugins/maserati-grp
+  - who: "Preston “Prizzie” Reid (mixer: Usher, Ye, Muni Long)"
+    what: "Uses it on background and chant vocals (quoted on Waves' product page)"
+    source_url: https://www.waves.com/plugins/maserati-grp
+used_by_note: "Both quotes are published by the developer."
 ---
 
 ## Summary

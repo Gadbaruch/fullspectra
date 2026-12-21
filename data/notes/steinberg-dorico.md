@@ -20,3 +20,4 @@ For data/listings/steinberg-dorico.md. Never shown on the site.
 - 2026-12-19 checked against new shelf peer(s) Resonant: differentiators still hold, no change (agent loop, listings)
 - 2026-12-19 differentiators re-checked against new tools in this category (`thedaw`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer `avid-sibelius`: still hold, no change (agent loop).
+- 2026-12-21 critic: iPad upgrade prices were missing and the one-off Lifetime Unlock was not mentioned; added from the App Store page. Editions and euro prices re-read on the compare page.

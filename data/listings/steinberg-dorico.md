@@ -9,11 +9,11 @@ platforms_note: "macOS 10.15 to 15, Windows 10 and 11 (Dorico SE 6 page) · iPad
 formats: [Standalone]
 prices:
   - { label: "SE", platforms: [macOS, Windows], usd: 0, eur: 0, note: "up to eight players" }
-  - { label: "iPad", platforms: [iOS], usd: 0, eur: 0, note: "optional subscription for more players" }
+  - { label: "iPad", platforms: [iOS], usd: 0, eur: 0, note: "bigger ensembles and Engrave mode need a subscription or a one-off unlock" }
   - { label: "Elements", platforms: [macOS, Windows], eur: 99.99 }
   - { label: "Pro", platforms: [macOS, Windows], eur: 579 }
 price_model: freemium
-price_note: "Dorico SE is free with a Steinberg account (steinberg.net/dorico/se) · euro prices include 22% VAT, read 15 Dec 2026 · free trial of the paid editions"
+price_note: "Dorico SE is free with a Steinberg account (steinberg.net/dorico/se) · euro prices include 22% VAT, read 15 Dec 2026 · iPad upgrade $5.99 a month, $49.99 a year or $119.99 once (App Store, 21 Dec 2026) · free trial of the paid editions"
 difficulty: intermediate
 difficulty_reason: "Simple scores come quickly in the free edition, but Sound On Sound notes a steep learning curve for people used to other notation programs."
 first_release: "2016-10"
