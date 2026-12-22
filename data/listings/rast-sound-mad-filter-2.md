@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.00, rebuilt with a step sequencer and released around 18 Dec 2026 (official video, KVR)"
 added: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Warm and Scream are analog-style filter models with drive."

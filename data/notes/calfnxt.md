@@ -1,0 +1,19 @@
+# calfNXT: curator notes
+
+For data/listings/calfnxt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press or videos found; the project is from July 2026.
+- First tagged release on GitHub is 0.1.1 (1 Aug 2026).
+- Distribution packages: none confirmed.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Multi-FX, like Calf Studio Gear: a suite covering dynamics, EQ, reverb, modulation and pitch
+- 2026-12-22 industry-use search: nothing found
+- 2026-12-22 differentiators compared with the live listings in the same category

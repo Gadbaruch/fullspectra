@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Removes 50/60 Hz hum, DC offset and low rumble with eight harmonically linked notches."
   - text: "Made for restoration and dialogue cleanup."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Removes hum while keeping the source."

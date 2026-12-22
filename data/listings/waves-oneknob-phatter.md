@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob that adds bottom, weight and body."
   - text: "For thickening thin bass, keys, kicks and vocals fast."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Adds weight and body."

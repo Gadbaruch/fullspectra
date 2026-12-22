@@ -19,3 +19,4 @@ For data/listings/zynaptiq-balance.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude (agent loop). Filed under effects/eq-filter: Zynaptiq calls it an "adaptive balancing equalizer" and a global EQ, likened to match and tilt EQs.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change

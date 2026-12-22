@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A 1073-style EQ and preamp developed with Andrew Scheps."
   - text: "Adds mid-side mode and adjustable saturation the hardware doesn't have."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

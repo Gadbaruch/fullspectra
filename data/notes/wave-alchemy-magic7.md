@@ -1,0 +1,20 @@
+# Magic7: curator notes
+
+For data/listings/wave-alchemy-magic7.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Whether it uses recorded impulse responses isn’t stated by the developer.
+- Minimum macOS and Windows versions aren’t on the product page.
+- Not affiliated with Bricasti, per the product page.
+- No official video found in search.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Reverb: developer’s Effects section and description
+- 2026-12-22 industry-use search: no sourced use found
+- 2026-12-22 differentiators compared with the live listings in the same category

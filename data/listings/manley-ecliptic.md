@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Manley's own original mid/side mastering EQ, not an emulation of an existing unit."
   - text: "Shapes centre and sides from one set of controls, with parallel bands and modelled transformers."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: []
 industry_use: "none found"
 risk_label: none

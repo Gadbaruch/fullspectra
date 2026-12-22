@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "An analogue-style filter with three modulators: envelope, LFO and step sequencer."
   - text: "Made for rhythmic and evolving filter effects."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Analogue-style filter tones."

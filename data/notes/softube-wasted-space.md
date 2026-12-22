@@ -1,0 +1,19 @@
+# Wasted Space: curator notes
+
+For data/listings/softube-wasted-space.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Softube gave it away in spring 2025 (YouTube titles); $59 is the regular price.
+- No official video found in search.
+- Lo-fi & degrade also defensible.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Reverb: Softube calls it a lo-fi digital reverb
+- 2026-12-22 industry-use search: no sourced use found
+- 2026-12-22 differentiators compared with the live listings in the same category

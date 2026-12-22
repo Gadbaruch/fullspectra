@@ -1,0 +1,17 @@
+# PUNCH: curator notes
+
+For data/listings/zynaptiq-punch.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No official demo video found in search.
+- Zynaptiq’s download form lists no version number or date.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Dynamics: Zynaptiq calls it dynamics contouring; Sound On Sound groups it with transient shapers
+- 2026-12-22 differentiators compared with the live listings in the same category

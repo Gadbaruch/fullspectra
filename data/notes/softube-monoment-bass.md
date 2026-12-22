@@ -1,0 +1,17 @@
+# Monoment Bass: curator notes
+
+For data/listings/softube-monoment-bass.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Samplers also defensible: MusicRadar calls it a ROMpler. Filed under Hybrid because sampled sources run through a synth filter, LFO and envelopes.
+- Equipboard not checked.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Hybrid: the manual says the oscillators are replaced by stereo samples inside a synth workflow
+- 2026-12-22 differentiators compared with the live listings in the same category

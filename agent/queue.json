@@ -12495,8 +12495,9 @@
     "https://www.gearnews.com/softube-modular-assimilates-statement-lead-monoment-bass-and-parallels/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "softube-monoment-bass"
   },
   {
    "name": "Ultra Analog VA-3",
@@ -12770,8 +12771,9 @@
     "https://www.musicradar.com/news/softubes-weiss-eq-mp-plugin-is-designed-for-surgical-mixing-at-professional-quality"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "softube-weiss-eq-mp"
   },
   {
    "name": "Rum",
@@ -12815,8 +12817,9 @@
     "https://www.musicradar.com/news/softube-wasted-space-lofi-reverb-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "softube-wasted-space"
   },
   {
    "name": "Sparkverb",
@@ -12844,8 +12847,9 @@
     "https://bedroomproducersblog.com/2024/11/08/wave-alchemy-magic7/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "wave-alchemy-magic7"
   },
   {
    "name": "Degrader",
@@ -12890,7 +12894,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: uaudio.com answers 429 (rate limit)"
   },
   {
    "name": "RedSynth Pad",
@@ -13114,8 +13119,9 @@
     "https://github.com/boomshop/calfnxt"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-17"
+   "status": "listed",
+   "added": "2026-12-17",
+   "slug": "calfnxt"
   },
   {
    "name": "Retromulator",
@@ -13126,8 +13132,9 @@
     "https://www.synthtopia.com/content/2026/11/16/discodsp-updates-ob-xd-and-retromulator-with-new-hardware-inspired-features/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-17"
+   "status": "listed",
+   "added": "2026-12-17",
+   "slug": "discodsp-retromulator"
   },
   {
    "name": "Radio Ranger",
@@ -13425,8 +13432,9 @@
     "https://www.gearnews.com/punch-zynaptiq-plugin-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "zynaptiq-punch"
   },
   {
    "name": "Carbon Electra 2",

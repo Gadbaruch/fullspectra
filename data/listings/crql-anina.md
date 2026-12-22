@@ -28,7 +28,7 @@ differentiators:
   - text: "A spectral resonance suppressor whose Delta mode plays only what it removes, so it also isolates resonances and, with sidechain input, vocodes."
   - text: "Free, and runs on Linux as VST3 and CLAP as well as on macOS and Windows."
   - text: "Freeze holds the current suppression curve in place, so you can hear exactly what is being taken out."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -1,0 +1,22 @@
+# Retromulator: curator notes
+
+For data/listings/discodsp-retromulator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- FM & additive (DX7, OPL3) and Wavetable (Waldorf) also defensible; most of its synths are analogue or virtual-analogue.
+- Exact limits of unregistered copies: pieced together from the changelog (Freeze, engine oversampling, MPE).
+- $199 licence price from the GitHub README; the $99 offer from Synthtopia.
+- MATRIXSYNTH quotes a forum post saying the engine’s authors (The Usual Suspects) are unhappy with the release. The licence (GPL-3.0) allows it and the page credits them.
+- ROM files are never linked from our listing.
+- iOS minimum: the App Store says 16, the product page 14.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Analog-style: the core list is led by virtual-analogue and analogue synths
+- 2026-12-22 industry-use: dedicated search not run (released March 2026)
+- 2026-12-22 differentiators compared with the live listings in the same category

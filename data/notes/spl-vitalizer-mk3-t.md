@@ -37,3 +37,4 @@ For data/listings/spl-vitalizer-mk3-t.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer `minimal-audio-hybrid-filter`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).
 - 2026-12-21 audit: last update now 1.0.2, 26 Nov 2026 (licensing performance); $149 list re-read.
+- 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
