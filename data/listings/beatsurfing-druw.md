@@ -83,8 +83,17 @@ mentions:
   url: https://www.gearnews.com/beatsurfing-druw-synths/
   date: 2026-01
   note: 'Pre-order article, written from the prototype video: how touch shapes timing and accents.'
-community: {}
 added: 2026-12-22
+community:
+  channels:
+  - label: YouTube
+    url: https://www.youtube.com/c/BEATSURFING
+  - label: Instagram
+    url: https://www.instagram.com/beatsurfing/
+  - label: TikTok
+    url: https://www.tiktok.com/@beatsurfing
+  - label: Facebook
+    url: https://www.facebook.com/Beatsurfing2
 tags: []
 industry_use: none found
 risk_label: none
