@@ -1,0 +1,18 @@
+# Thorus XT: curator notes
+
+For data/listings/uvi-thorus-xt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- UVI’s interface images show “1.0.0-Beta.2” in the corner; no later screenshot found.
+- The queue had the original Thorus; uvi.net/thorus now leads to Thorus XT.
+- The testimonials predate XT.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Modulation: UVI calls it an “extended chorus designer”
+- 2026-12-22 differentiators compared with the live listings in the same category

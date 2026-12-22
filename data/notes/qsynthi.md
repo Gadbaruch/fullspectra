@@ -1,0 +1,17 @@
+# QSynthi: curator notes
+
+For data/listings/qsynthi.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No interface image on qsynthi.com, its download page or the GitHub repo (only logos, icons and wave videos), so the image is Synth Anatomy’s, from version 0.8. Version 0.9 added tooltips and a few buttons.
+- First public release date taken from June 2024 press; the paper is from 2023.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Experimental: the maker calls it a synthesizer based on the Schrödinger equation, outside conventional synthesis
+- 2026-12-22 differentiators compared with the live listings in the same category

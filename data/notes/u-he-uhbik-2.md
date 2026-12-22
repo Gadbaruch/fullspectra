@@ -47,3 +47,4 @@ For data/listings/u-he-uhbik-2.md. Never shown on the site.
 - 2026-12-21 audit: developer link updated to the page the old one redirects to; €199, Windows 7+, Linux beta re-read.
 - 2026-12-22 comparative claims checked against the new LensVox, Pedal FX: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Macula: still hold (agent loop).

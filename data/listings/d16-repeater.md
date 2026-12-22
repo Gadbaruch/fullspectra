@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2016"
 last_update_note: "Made with Slate Digital, released 2016"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "23 modelled delay units in one plugin, from oil cans, tape and plates to vintage digital delays."
   - text: "Two delay lines with their own time, feedback, filters, color, panning and mix."

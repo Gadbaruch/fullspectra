@@ -22,3 +22,4 @@ For data/listings/stimmverk.md. Never shown on the site.
 - 2026-12-19 filed under instruments/experimental from the developer page: "STIMMVERK builds on the analogue vocal tracts and speech chips of the 20th century" (VST3 instrument), and the README: "The machine is not trying to sound human."
 - 2026-12-19 differentiators compared with every live listing in Instruments › Experimental
 - 2026-12-22 comparative claims checked against the new Pedal Synth: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new QSynthi: still hold (agent loop).

@@ -1,0 +1,17 @@
+# Sparkverb: curator notes
+
+For data/listings/uvi-sparkverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch month from KVR’s September 2013 news, seen in search results (KVR refuses our requests).
+- UVI gave it away for a short time in spring 2026; $79 is the regular price.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Reverb: UVI describes an “algorithmic design” reverb
+- 2026-12-22 differentiators compared with the live listings in the same category

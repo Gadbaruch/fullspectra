@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "iPad version released 15 December 2026; desktop 1.1 update November 2024 (Inphonik press releases)"
 added: 2026-12-22
+peers_checked: 2026-12-22
 keywords:
   - k: lo-fi
     why: "12-bit samples at 26 kHz with their aliasing."

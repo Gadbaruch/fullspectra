@@ -16,3 +16,4 @@ For data/listings/inphonik-rx1200.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Samplers: Inphonik calls it a "12-bit sampler instrument"; Drum samplers also defensible
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new Reformer Pro: still hold (agent loop).

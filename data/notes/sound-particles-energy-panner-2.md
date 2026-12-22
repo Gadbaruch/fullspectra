@@ -16,3 +16,4 @@ For data/listings/sound-particles-energy-panner-2.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Stereo & imaging: the maker calls it a “dynamic panner controlled by loudness”
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).

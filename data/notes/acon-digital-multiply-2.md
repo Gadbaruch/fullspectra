@@ -18,3 +18,4 @@ For data/listings/acon-digital-multiply-2.md. Never shown on the site.
 - 2026-12-19 audit: re-verified; still a free full-version download (Multiply 2.x), Windows 11 / macOS 12+, VST3, AU, AAX; no version date newer than July 2026 found; no changes (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new MegaMorph: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).

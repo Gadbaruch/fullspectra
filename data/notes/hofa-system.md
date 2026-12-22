@@ -17,3 +17,4 @@ For data/listings/hofa-system.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Multi-FX: HOFA calls it a "modular plugin system for mixing & mastering" with EQ, dynamics, reverb, modulation and saturation
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new Macula: still hold (agent loop).

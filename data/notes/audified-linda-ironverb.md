@@ -17,3 +17,4 @@ For data/listings/audified-linda-ironverb.md. Never shown on the site.
 - 2026-12-19 filed under effects/reverb: maker calls it a "classic algorithmic reverb"
 - 2026-12-19 differentiators compared with the live listings in effects/reverb (incl. Valhalla Plate's metal-named algorithms and Audiority XenoVerb's metallic Bode mode; no "only" claims made, no peer claim affected)
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).

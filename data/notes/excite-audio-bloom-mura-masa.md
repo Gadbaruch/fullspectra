@@ -17,3 +17,4 @@ For data/listings/excite-audio-bloom-mura-masa.md. Never shown on the site.
 - 2026-12-22 filed under Samplers, like the other Bloom instruments: the page describes sample banks, a sampler Edit page and sample import
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new RX1200: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Reformer Pro: still hold (agent loop).

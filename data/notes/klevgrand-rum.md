@@ -16,3 +16,4 @@ For data/listings/klevgrand-rum.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Reverb: the maker calls it a "room simulator", and Sound On Sound and Tape Op cover it as a reverb
 - 2026-12-22 differentiators compared with the live listings in Reverb
+- 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).

@@ -20,3 +20,4 @@ For data/listings/air-music-technology-tape-double-track.md. Never shown on the 
 - 2026-12-19 audit: re-verified on AIR's page (no version or price shown, 10-day trial, macOS 14+ / Windows 10-11); platforms_note now mentions Force standalone and MPC desktop 3.6+
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).

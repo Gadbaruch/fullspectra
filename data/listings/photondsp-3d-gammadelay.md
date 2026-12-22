@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "3D version (v1.5.x) released 4 Dec 2026; GammaDelay first launched as a 2D plug-in in Sept 2026"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "Its interface is a 3D model of a tape machine you can rotate and zoom inside the DAW while it plays, with a flat 2D view as an option."
   - text: "Spectral unmasking: 32 detectors per channel cut only the frequencies in the repeats that clash with the dry signal, instead of ducking the whole echo."

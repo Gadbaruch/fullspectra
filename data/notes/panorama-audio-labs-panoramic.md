@@ -1,0 +1,18 @@
+# Panoramic: curator notes
+
+For data/listings/panorama-audio-labs-panoramic.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer’s page loads its price by script, so the list price comes from Sound On Sound.
+- All users are testimonials on the developer’s own site; no independent source found.
+- Sound On Sound and Mixdown describe the Mac-only launch; the product page now offers a Windows download.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Stereo & imaging: the maker calls it a “stereo field plugin”
+- 2026-12-22 differentiators compared with the live listings in the same category

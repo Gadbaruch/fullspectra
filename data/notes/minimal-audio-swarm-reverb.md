@@ -29,3 +29,4 @@ For data/listings/minimal-audio-swarm-reverb.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`denise-perfect-room-2`): no claim broken (agent loop).
 - 2026-12-19 peers checked against Mewlure (cat-psychedelia-mewlure): no change
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).

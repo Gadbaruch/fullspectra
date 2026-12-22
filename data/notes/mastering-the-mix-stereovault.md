@@ -15,3 +15,4 @@ For data/listings/mastering-the-mix-stereovault.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).

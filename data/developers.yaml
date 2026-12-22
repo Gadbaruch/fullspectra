@@ -7628,3 +7628,21 @@ inphonik:
   about: "Independent studio that models music machines of the 1980s and 1990s, sold without copy protection."
   checked: true
   source: https://www.inphonik.com/about/
+
+krotos:
+  name: Krotos
+  site: https://krotos.studio/
+  kind: company
+  based: Scotland
+  about: "Sound design software for film, games and TV, including Dehumaniser, Weaponiser and Krotos Studio."
+  checked: false
+  source: https://krotos.studio/reformer-pro
+
+qsynthi:
+  name: QSynthi
+  site: https://qsynthi.com/
+  kind: open-source
+  size: small
+  about: "Arthur Freye and Jannis Müller, who turned their research on sonifying the Schrödinger equation into a synth."
+  checked: false
+  source: https://arxiv.org/abs/2402.01773

@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Sounds for picture: textures, impacts, ambiences and movement, from real recordings or built from scratch."
 how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. Two are free."
-updated: 2026-12-09
+updated: 2026-12-22
 sections:
   - heading: Recorded source material
     picks:
@@ -28,8 +28,8 @@ sections:
         why: "Free and open source: stretches a few seconds of any recording into hours of slowly shifting texture, for drones, ambiences and tension beds."
       - tool: zynaptiq-wormhole
         why: "Made for film, game and TV sound design: spectral warp, pitch and frequency shift and reverb for creature voices, drones and shifted tails."
-      - tool: audiothing-noises
-        why: "36 banks of noise Hainbach recorded from vintage test gear, tape machines and field experiments, scanned with one big dial and sequenced."
+      - tool: krotos-reformer-pro
+        why: "Perform foley instead of editing it: move, rustle or breathe into a mic and it plays cloth, footsteps or animal sounds in time with you."
       - tool: horror-engine
         why: "Nine modelled horror instruments on one resonant box, free."
   - heading: Clean and place

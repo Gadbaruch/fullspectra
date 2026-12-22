@@ -1,0 +1,18 @@
+# SSL Native X-Echo: curator notes
+
+For data/listings/ssl-x-echo.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The launch price was $199 (2021); $99 is the store’s regular display price today, with no discount shown.
+- Minimum macOS and Windows versions not found on the product page; SSL’s support site refuses our requests.
+- The Echoplex comparison is Sound On Sound’s.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Delay: SSL calls it a “vintage tape delay”
+- 2026-12-22 differentiators compared with the live listings in the same category

@@ -27,3 +27,4 @@ For data/listings/minimal-audio-wave-shifter.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against V-Pan: still true (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer `minimal-audio-poly-flanger`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new MegaMorph: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).

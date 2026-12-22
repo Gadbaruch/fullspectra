@@ -20,3 +20,4 @@ For data/listings/denise-perfect-room-2.md. Never shown on the site.
 - 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Reverb: developer tags it "Reverb" and calls it "a new approach to reverb"; Plugin Boutique files it under Effects > Reverb. Image: official product page UI image (the earlier run missed it; it's an .avif on the Webflow CDN).
 - 2026-12-19 peers checked against Mewlure (cat-psychedelia-mewlure): no change
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
