@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Four hardware drive circuits, from warm to nasty fuzz."
   - text: "Part of Waves' Rogue series."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

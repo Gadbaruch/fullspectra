@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A multiband harmonic enhancer with per-band stereo width."
   - text: "Used in mixing, mastering and live."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: bright
     why: "Spark and definition."

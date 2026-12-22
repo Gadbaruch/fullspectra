@@ -31,3 +31,4 @@ For data/listings/excite-audio-bloom-ensemble-mallets.md. Never shown on the sit
 - 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Bloom Mura Masa: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new RX1200: still hold (agent loop).

@@ -21,7 +21,7 @@ differentiators:
   - text: "Emulates a 1970s two-oscillator bass pedal synth (the Moog Taurus), a bass-only monosynth played with the feet."
   - text: 'Keeps the original''s Hz/V "constant-beat" oscillator scaling, so the detune between its two oscillators stays even across the range.'
   - text: "A deliberately small panel: one 24 dB ladder-style filter, Bull, Tuba and Bass preset buttons and two foot-style sliders."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Models a 1970s bass pedal synth."

@@ -16,3 +16,4 @@ For data/listings/nugen-audio-halo-vision.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Metering & analysis: the maker calls it a “real-time visual analysis suite”
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new Youlean Loudness Meter 2: still hold (agent loop).

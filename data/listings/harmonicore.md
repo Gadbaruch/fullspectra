@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Version 1.0.9 shown in the official screenshots (read 19 Dec 2026); no release dates on the developer page"
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Filters fitted to a Juno-60, OB-6, Prophet-5 and Polysix measured on the developer's bench."

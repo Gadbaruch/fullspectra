@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.3, App Store 14 Dec 2026 (sampler memory and wavetable fixes); version 1.0 released 8 Dec 2026 per the App Store."
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: detailed
     why: "Two filters with 48 models, six each of envelopes, LFOs, multipoint envelopes and step sequencers, and a 580-destination matrix."

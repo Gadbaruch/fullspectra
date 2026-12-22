@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Drums, basses, synths and piano in the style of producer Trevor Horn."
   - text: "1,001 sounds aimed at synth-wave and electro-pop."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "1980s pop production sounds."

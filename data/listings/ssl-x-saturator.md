@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Still sold on SSL's store in December 2026 as a universal binary with Apple silicon support; version and date not found; year = when it was confirmed on sale"
 added: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Low drive adds second-order, valve-style warmth to help parts sit in a mix."

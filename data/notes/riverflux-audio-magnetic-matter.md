@@ -1,0 +1,18 @@
+# Magnetic Matter: curator notes
+
+For data/listings/riverflux-audio-magnetic-matter.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- riverfluxaudio.com blocks our crawler in robots.txt, so only the Gumroad shop was read.
+- The Bedroom Producers Blog article refuses our requests; its title and link come from search results.
+- Demo videos were checked for title and channel, not watched.
+- No press beyond Bedroom Producers Blog found.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Saturation & distortion: the shop page calls it "a free saturation plugin"
+- 2026-12-22 differentiators compared with the live listings in the same category

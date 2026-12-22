@@ -15,3 +15,4 @@ For data/listings/klevgrand-degrader.md. Never shown on the site.
 - 2026-12-22 filed under Lo-fi & degrade: the maker describes it as a "combined resampler and bitcrusher" and a lo-fi effect
 - 2026-12-22 differentiators compared with the live listings in Lo-fi & degrade
 - 2026-12-22 comparative claims checked against the new CSA-424 4-Track Cassette Recorder: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Krush2: still hold (agent loop).

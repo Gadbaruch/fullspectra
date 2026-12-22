@@ -17,3 +17,4 @@ For data/listings/noetic-systems-pedal-fx.md. Never shown on the site.
 - 2026-12-22 filed under Multi-FX: the maker lists drive, delay, fuzz and hall in one insert plugin
 - 2026-12-22 risk label set: new maker, version 0.2.6, no independent reviews
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).

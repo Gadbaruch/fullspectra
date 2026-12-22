@@ -24,7 +24,7 @@ differentiators:
   - text: "Adds up to 16-voice polyphony and unison to a synth that was mono, plus a sub oscillator, FM and a high-pass filter."
   - text: "X-LFO and X-ADSR are pre-wired to almost every parameter, so modulation needs no routing."
   - text: "Step sequencer with per-step slide, accent and probability, plus two sequenceable macros."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "Gritty basses with a screaming resonant filter."

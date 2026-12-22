@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six engines from BT share one signal path, including spectral wavetables, FM and subharmonics."
   - text: "Modulation built on BT's StutterEdit rhythms."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "Six engines that intermodulate inside one patch."

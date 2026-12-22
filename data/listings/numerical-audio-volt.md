@@ -76,7 +76,7 @@ community:
       url: https://twitter.com/numericalaudio
   sentiment: "App Store rating 4.6 from 195 ratings (US store, 18 Dec 2026); no Reddit threads read this run."
 used_by: []
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 ---
 
 ## Summary

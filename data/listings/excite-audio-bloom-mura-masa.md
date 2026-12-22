@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Launched late October 2025 (Attack Magazine, 30 Oct 2025); no later update date found"
 added: 2026-12-22
+peers_checked: 2026-12-22
 keywords:
   - k: loop-based
     why: "Most presets are tempo-synced phrases and sequences you launch from the keys."

@@ -16,3 +16,4 @@ For data/listings/current-state-audio-csa-424.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Lo-fi & degrade: a cassette recorder with hiss, wow and flutter; Saturation & distortion also defensible
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-22 comparative claims checked against the new Krush2: still hold (agent loop).

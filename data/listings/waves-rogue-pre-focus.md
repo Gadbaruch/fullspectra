@@ -27,7 +27,7 @@ differentiators:
   - text: "Six switchable preamp models, labelled Tape, Heat, Body, Bite, Silk and Iron, each a neural-network model of a different rare circuit."
   - text: "Bass Relief reduces how much the drive affects the low end, so bass stays solid when the gain is pushed."
   - text: "Comes with the free Rogue Rack, which chains it with the other Rogue Modules in one window."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [ai, emulation]
 industry_use: "none found"
 risk_label: none

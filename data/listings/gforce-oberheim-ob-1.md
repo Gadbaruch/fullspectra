@@ -24,7 +24,7 @@ differentiators:
   - text: "The mono original becomes polyphonic: Mono, Unison, Legato or Poly with up to 16 voices."
   - text: "A 2-pole or 4-pole filter with screaming resonance, plus added waveshaping, hard sync, cross-mod and a high-pass filter."
   - text: "16-step sequencer with probability and its own Macro track, plus arpeggiator, chorus, delay and reverb."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "GForce pitches it as snarling, with a screeching-resonance filter."

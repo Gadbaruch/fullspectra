@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of its 1978 JUPITER-4, its first polysynth, with up to eight voices (double the original)."
   - text: "Circuit Mod to change the character in real time, plus an advanced arpeggiator."
   - text: "Ensemble chorus, reverb, flanger, delay and overdrive; loads onto SYSTEM-8 hardware as a PLUG-OUT."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Models Roland's 1978 polysynth."

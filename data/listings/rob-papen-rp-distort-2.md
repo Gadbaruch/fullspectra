@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2022-04"
 last_update_note: "KVR lists v1.0.1 with no date; Rob Papen's site gives no version or changelog"
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "Clippers, fuzz, folders, rectifiers and low-fi types."

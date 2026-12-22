@@ -1,0 +1,18 @@
+# BOY-8: curator notes
+
+For data/listings/acustica-audio-boy-8.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Acustica doesn’t name the original hardware; Gearnews and Rekkerd say Oberheim, and the listing leaves that to the mention.
+- The price isn’t in the product page text we could read; both figures come from press.
+- Dollar price not found; the site estimates it from the euro price.
+- Demo video was checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Analog-style: the product page calls it an "eight-voice virtual analog synthesizer"
+- 2026-12-22 differentiators compared with the live listings in the same category

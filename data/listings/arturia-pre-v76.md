@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only V76 tube preamp model in this category, paired with the V612 EQ."
   - text: "Aimed at the sound of 1960s pop."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Tube preamp colour."

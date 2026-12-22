@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "Version 2 released Nov 2025 (Synthtopia, Rekkerd); KVR lists 2.0.4, its date not found"
 added: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: high-level
     why: "Made to pick one of 928 presets and play; editing is optional."

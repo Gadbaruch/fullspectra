@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 2.0.7, 25 Oct 2026, per the change log on TAL's product page"
 added: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Emulates Roland's early-1980s Jupiter-8 polysynth."

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A small ensemble playing intervallic gestures and modal colours, with Scale Mode."
   - text: "Made with Bleeding Fingers Music for cellular, ambient and neoclassical writing."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: experimental
     why: "Intervallic articulations and new modal colours."

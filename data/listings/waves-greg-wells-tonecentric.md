@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A tube-based harmonic enhancer developed with producer Greg Wells."
   - text: "For tracks or whole mixes, in the studio or live."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Tube-based harmonic richness."

@@ -18,3 +18,4 @@ For data/listings/rhodes-v-rack.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by Claude (agent loop, listings) from the scout queue; filed under Multi-FX: Rhodes calls it a seven-effect "software rack" and Plugin Boutique sells it under Effects / Multi-Effect. Facts from rhodesmusic.com product page, system requirements page and V-Rack manual v3 (PDF).
 - 2026-12-22 comparative claims checked against the new LensVox, Pedal FX: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).

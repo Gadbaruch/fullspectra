@@ -32,7 +32,7 @@ keywords:
     why: "Analogue-modelled SSM and Curtis filters with a Vintage drift control."
   - k: lush
     why: "Stacked layers, unison and built-in chorus and reverb for big pads."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

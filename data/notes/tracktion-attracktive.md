@@ -20,3 +20,4 @@ For data/listings/tracktion-attracktive.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-home-bass: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against FFOSSO (orchestral-tools-ffosso): no change
 - 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.
+- 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).

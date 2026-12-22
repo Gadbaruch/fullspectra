@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Three tape modes: coloured, clean and lo-fi."
   - text: "Extra tape speeds and a Low Boost for more head bump."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

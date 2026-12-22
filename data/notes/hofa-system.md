@@ -1,0 +1,19 @@
+# HOFA SYSTEM: curator notes
+
+For data/listings/hofa-system.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Called SYSTEM Basic until recently (also at Plugin Boutique); HOFA now calls the free edition SYSTEM Plugin Bundle FREE.
+- Channel strips also defensible: HOFA calls it a "channelstrip and flexible effect suite".
+- Whether the free download needs an email address today was not checked (it did in 2017).
+- Dollar prices not read; the shop showed euros.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Multi-FX: HOFA calls it a "modular plugin system for mixing & mastering" with EQ, dynamics, reverb, modulation and saturation
+- 2026-12-22 differentiators compared with the live listings in the same category

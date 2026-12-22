@@ -17,3 +17,4 @@ For data/listings/beatsurfing-low.md. Never shown on the site.
 - 2026-12-19 filed under instruments/synths/analog-style: developer calls it "a bass synth plugin"; the other dedicated bass synths (Pure SUB, Lowdown, SubBoomBass 2, Mariana) sit on this shelf
 - 2026-12-19 differentiators compared with the live listings in instruments/synths/analog-style
 - 2026-12-20 peers re-checked against new listing tal-software-tal-j-8: no differentiator needed rewriting.
+- 2026-12-22 comparative claims checked against the new BOY-8: still hold (agent loop).

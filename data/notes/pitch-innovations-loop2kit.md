@@ -18,3 +18,4 @@ For data/listings/pitch-innovations-loop2kit.md. Never shown on the site.
 - 2026-12-22 filed under Samplers: the maker calls it an “intelligent sampler plugin”
 - 2026-12-22 differentiators compared with the live listings in Samplers
 - 2026-12-22 comparative claims checked against the new Bloom Mura Masa: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new RX1200: still hold (agent loop).

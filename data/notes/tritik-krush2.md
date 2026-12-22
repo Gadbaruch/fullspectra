@@ -1,0 +1,17 @@
+# Krush2: curator notes
+
+For data/listings/tritik-krush2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No Krush2 video found; the videos in search results show the first Krush.
+- The launch was pay-what-you-want from €5; the page now says 10€.
+- Dollar price not published.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Lo-fi & degrade: Tritik calls it a "bitcrusher plugin", used "for aggressive lo-fi destruction"
+- 2026-12-22 differentiators compared with the live listings in the same category

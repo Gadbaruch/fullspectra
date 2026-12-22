@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the MCI JH24, a US transformerless 24-track machine built around op-amps and first made in 1980."
   - text: "IK aims it at multitracking and mix or master polish; Sound On Sound and MusicRadar heard it as the cleanest of IK's four machines."
   - text: "Runs at 15 or 30 ips, with tape formulas on push buttons and record and play calibration in a side panel."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Transformerless design; reviewers rate it the cleanest of IK's four."

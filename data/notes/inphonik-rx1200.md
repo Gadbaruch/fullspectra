@@ -1,0 +1,18 @@
+# RX1200: curator notes
+
+For data/listings/inphonik-rx1200.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The one user is a testimonial on the maker’s own site.
+- Desktop OS minimums are not on the product page.
+- Euro price for the plugin: €29 in the 2023 press release, not on today’s page, so left out.
+- Demo videos were checked for title and channel, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Samplers: Inphonik calls it a "12-bit sampler instrument"; Drum samplers also defensible
+- 2026-12-22 differentiators compared with the live listings in the same category

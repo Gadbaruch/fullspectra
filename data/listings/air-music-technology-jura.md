@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-05"
 last_update_note: "release date; AIR's page now offers the v1.2.0.8 installer and KVR lists v1.2.1.14, but neither gives an update date (checked 19 Dec 2026)"
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 differentiators:
   - text: "Models the 1982 Roland Juno-60: one DCO with sub-oscillator, its filter and both chorus modes, with a mix knob for the chorus."

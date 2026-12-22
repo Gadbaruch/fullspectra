@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-19
+updated: 2026-12-22
 sections:
   - heading: Sample and chop
     picks:
@@ -12,8 +12,8 @@ sections:
         why: "The software from Akai's MPC hardware, on Mac and Windows: 16-pad sampling and sequencing, as its own app or as a plugin inside another DAW."
       - tool: koala-sampler
         why: "Record or load anything on a phone, chop it onto 64 pads and sequence a beat. Shabaka Hutchings calls it his favourite sampler for beatmaking (MusicRadar)."
-      - tool: arturia-emulator-ii-v
-        why: "A model of E-mu's 1980s 8-bit sampler with analog filters. Load your own samples to get its dusty, lo-fi grain."
+      - tool: inphonik-rx1200
+        why: "A model of the E-mu SP-1200, the 12-bit drum sampler behind a lot of early hip-hop: 32 pads, faders for tune and decay, and the crunch of samples tuned down."
       - tool: ramzoid-dig
         why: "Pulls a random real record by country, era and style into the DAW, chopped onto seven pads and split into stems, locked to your tempo. The samples aren't cleared; that's up to you."
       - tool: vmpc2000xl

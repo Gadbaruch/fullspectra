@@ -22,7 +22,7 @@ differentiators:
   - text: "Modelled on the Roland Jupiter-4 that Greg Hawkes of The Cars played on the 1981 album Shake It Up."
   - text: "Plays up to 16 voices (the 1978 original had four), with velocity, MPE and unlimited patch storage."
   - text: "A model of the Roland RE-201 Space Echo tape delay sits on the panel beside a spring, plate and hall reverb."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Models the 1978 Jupiter-4."

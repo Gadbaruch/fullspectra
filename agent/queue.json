@@ -14821,9 +14821,10 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "reason": "22 Dec 2026: Rekkerd reports it as released (intro $69, regular $99, demo version); check redmirroraudio.com and list"
+   "reason": "22 Dec 2026: Rekkerd reports it as released (intro $69, regular $99, demo version); check redmirroraudio.com and list",
+   "slug": "red-mirror-audio-coven"
   },
   {
    "name": "Sirocco Rack",
@@ -15982,8 +15983,9 @@
    ],
    "score": 4,
    "note": "use the shop page only: riverfluxaudio.com's robots.txt blocks ClaudeBot (22 Dec 2026)",
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "riverflux-audio-magnetic-matter"
   },
   {
    "name": "LensVox",
@@ -16063,8 +16065,9 @@
     "https://www.gearnews.com/acustica-audio-boy-8-synth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "acustica-audio-boy-8"
   },
   {
    "name": "Panomatrix",
@@ -16197,8 +16200,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "reason": "22 Dec 2026: no official plugin page; blackstarplugins.com now sells only the St. James Plugin and the JJN 50 page returns 404"
   },
   {
    "name": "SSL 4K B",
@@ -16380,8 +16384,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "hofa-system"
   },
   {
    "name": "BLEASS Fusion",
@@ -16407,8 +16412,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "tritik-krush2"
   },
   {
    "name": "CrushShaper 2",
@@ -16526,8 +16532,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "youlean-loudness-meter-2"
   },
   {
    "name": "Hand Clapper",
@@ -16671,8 +16678,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "inphonik-rx1200"
   },
   {
    "name": "Motto Akemie",

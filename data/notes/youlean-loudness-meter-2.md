@@ -1,0 +1,18 @@
+# Youlean Loudness Meter 2: curator notes
+
+For data/listings/youlean-loudness-meter-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The official screenshots are from version 2.4.0; the current version is 2.5.15. No newer official one found on the product page.
+- Release month in 2016 not found (it won the KVR Developer Challenge that year).
+- Demo videos were checked for title and channel, not watched.
+- The holiday price has no end date in the text we read.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed under Metering & analysis: the developer calls it a "loudness meter"
+- 2026-12-22 differentiators compared with the live listings in the same category

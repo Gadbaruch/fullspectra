@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.1.11 dated 13 Oct 2026 in BLOK's catalogue; the web player showed 0.1.12 on 19 Dec 2026 (date not shown)."
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Tube, Tape and Valve characters add warmth."

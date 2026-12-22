@@ -22,7 +22,7 @@ differentiators:
   - text: "A tuned feedback module snaps to notes and scale presets or follows MIDI, so the effect can play melodic lines in key with the track."
   - text: "Distortion, feedback and a morphing filter with 24 types (including vowel and phaser) can be sent through a multi-band crossover."
   - text: "Curve sequencers, macros, a morphing LFO and an envelope follower are dragged onto any parameter."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "30 algorithms run from subtle saturation to heavy distortion."

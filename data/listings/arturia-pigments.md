@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six engine types in one synth: wavetable, virtual analog, granular, sampling, harmonic and modal."
   - text: "A visual modulation system; Pigments Play is free with 100 presets."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "Deep, visual modulation for moving sounds."

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Solo clarinet, bassoon, English horn and flute plus an 11-player ensemble, morphed with synth engines."
   - text: "Over 300 presets."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: realistic
     why: "Recorded solo and ensemble woodwinds."

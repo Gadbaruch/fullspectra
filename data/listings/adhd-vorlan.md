@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Version 1.0.1 (Windows code signing), published 29 Nov 2026 per the developer's changelog."
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "Granular sampling with grain size, overlap and randomisation, pitched by the developer at evolving textures."

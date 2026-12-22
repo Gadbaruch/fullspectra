@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.0.63 (Steam news 18 Nov 2026; App Store 16–18 Nov 2026). Standalone on Mac App Store 3 Aug 2026, Steam 18 Aug 2026."
 added: 2026-12-09
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 differentiators:
   - text: "Eight independent synth blocks, each with its own arpeggiator and step sequencer, that layer, split and cross-modulate."
   - text: "A free standalone player on Steam, Mac App Store and Microsoft Store loads every preset; the plugin is a separate paid licence."

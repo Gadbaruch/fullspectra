@@ -18,3 +18,4 @@ For data/listings/migamo-brutus-nmf.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/brutus ($19.99, macOS VST3/AU, neural germanium model new in 1.1). Peers: 74 Saturation & distortion listings scanned for overlapping and "only" claims; none affected.
 - 2026-12-19 differentiators checked against the new TASCAM 388 (agent loop): still hold, no change.
 - 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).

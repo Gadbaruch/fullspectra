@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2022-07"
 last_update_note: "Version 1.5.6 (28 Jul 2022) added native Apple Silicon support (changelog on the product page)"
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Tube, tape and other analog-style saturation added to chosen bands."

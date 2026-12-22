@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Version 1.0 per KVR; launch news 16 Oct 2024 (Sound On Sound); no dated later version found"
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Samples of 1970s and early-80s synths, aimed at the sounds of 80s hit records."

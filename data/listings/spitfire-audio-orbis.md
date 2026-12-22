@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built from David Fanshawe's archive of world field recordings."
   - text: "Over 2,500 sounds in a synth engine."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "Warped textures in the eDNA engine."

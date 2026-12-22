@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tube saturation from Waves' Magma line, from delicate warmth to aggressive drive."
   - text: "Aimed at vocals and instruments."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Tube saturation that thickens tracks."

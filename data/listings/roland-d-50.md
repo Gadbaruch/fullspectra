@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own recreation of the 1987 D-50, with the original sampled waveforms and LA (Linear Arithmetic) synthesis."
   - text: "Digital Circuit Behavior modelling keeps the original's character, down to its overtone noise."
   - text: "A virtual PG-1000 slider panel for programming, extra waveforms, a tempo-synced LFO and SysEx import of hardware patches."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Model of a 1987 Roland synth."

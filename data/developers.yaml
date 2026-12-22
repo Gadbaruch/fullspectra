@@ -7585,3 +7585,46 @@ blacksails-com:
   about: "Independent Canadian software studio with desktop apps on Steam and browser extensions."
   checked: false
   source: https://blacksails.com/
+
+red-mirror-audio:
+  name: Red Mirror Audio
+  site: https://redmirroraudio.com/
+  kind: indie
+  founded: 2026
+  about: "Musician and producer Nathan Photos’s plugin company; COVEN is its first instrument."
+  checked: true
+  source: https://redmirroraudio.com/about/
+
+hofa-plugins:
+  name: HOFA-Plugins
+  site: https://hofa-plugins.de/en/
+  kind: company
+  based: Karlsdorf, Germany
+  about: "Plugin arm of the HOFA recording studios; makes mixing, mastering and CD/DDP tools."
+  checked: true
+  source: https://hofa-plugins.de/en/hofa-system-plugin-bundle-free/
+
+tritik:
+  name: Tritik
+  site: https://www.tritik.com/
+  kind: indie
+  about: "Makes small effect plugins such as Krush, TkDelay and Irid."
+  checked: false
+  source: https://www.tritik.com/product/krush/
+
+youlean:
+  name: Youlean
+  site: https://youlean.co/
+  kind: indie
+  about: "Julijan Nikolic’s software; best known for its loudness meters."
+  checked: true
+  source: https://youlean.co/my-story/
+
+inphonik:
+  name: Inphonik
+  site: https://www.inphonik.com/
+  kind: indie
+  based: France
+  about: "Independent studio that models music machines of the 1980s and 1990s, sold without copy protection."
+  checked: true
+  source: https://www.inphonik.com/about/

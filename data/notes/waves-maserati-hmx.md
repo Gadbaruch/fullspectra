@@ -38,3 +38,4 @@ For data/listings/waves-maserati-hmx.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new peer `safari-audio-gorilla-drive` (Gorilla Drive V2): still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators checked against the new TASCAM 388 (agent loop): still hold, no change.
 - 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).

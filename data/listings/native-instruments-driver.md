@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A resonant low-pass/notch filter and drive stage from the designer of Massive."
   - text: "Envelope and audio-rate modulation."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "Distortion from light saturation to destruction."

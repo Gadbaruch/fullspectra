@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Launch on 26 Nov 2026 (fedDSP press release on KVR); no later version found"
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "ATTITUDE drives two saturation stages in series, up to assertive distortion."

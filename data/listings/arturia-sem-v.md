@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models Oberheim's SEM with its 12dB state-variable filter."
   - text: "Arturia rewrote the engine and added modern modulation."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Analog-modelled oscillators."

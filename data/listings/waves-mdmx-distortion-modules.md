@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Three pedal-style plugins: Overdrive, Fuzz and Screamer."
   - text: "Based on musicians' favourite hardware pedals."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

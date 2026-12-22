@@ -23,7 +23,7 @@ differentiators:
   - text: "Emulates Roland's 1993 JD-990 rack synth by running its original firmware on emulated chips."
   - text: "Free and open source under GPL-3.0, for Windows, macOS and Linux (including ARM)."
   - text: "Comes as an instrument and as JadeFX, an effect version for processing audio through the JD-990's effects."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: vintage
     why: "Emulation of a 1993 Roland rack synth."
