@@ -26,3 +26,4 @@ For data/listings/native-instruments-battery.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new eMOTION: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `beatsurfing-vrac-plus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change
+- 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).

@@ -12755,8 +12755,9 @@
     "https://www.soundonsound.com/news/klevgrand-rum-small-room-simulator"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "klevgrand-rum"
   },
   {
    "name": "Recoil",
@@ -12827,8 +12828,9 @@
     "https://www.synthtopia.com/content/2018/09/18/klevgrand-intros-degrader-effect-for-ios-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "klevgrand-degrader"
   },
   {
    "name": "Orbitron",
@@ -15157,9 +15159,10 @@
     "https://www.gearnews.com/beatsurfing-druw-synths/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "beatsurfing-druw"
   },
   {
    "name": "NEON",
@@ -15297,9 +15300,10 @@
     "https://www.synthtopia.com/content/2018/05/09/la-voix-du-luthier-onde-speaker-for-electronic-instruments/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "only runs inside MNTRA's own player, MNDALA (single-player library, out of scope); MNDALA itself could be a candidate"
   },
   {
    "name": "Glow",
@@ -15449,8 +15453,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "virsyn-tera-pro"
   },
   {
    "name": "MICROWAVE//SAMPLER",
@@ -15828,8 +15833,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "sampleson-haptic-perc"
   },
   {
    "name": "Verberate 2",
@@ -15885,8 +15891,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "meterplugs-loudness-penalty-studio"
   },
   {
    "name": "Bad Tape 2",
@@ -15900,8 +15907,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "reason": "legacy product: the maker no longer maintains it and sells it only on request by email (22 Dec 2026)"
   },
   {
    "name": "Skein",
@@ -15914,8 +15922,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "glitchmachines-skein"
   }
  ]
 }

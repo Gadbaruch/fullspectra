@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Installed with Loopcloud 8 (October 2026), whose single installer now covers the app and all its plug-ins (Loopcloud help centre); DRUM 1.5 was the last numbered DRUM release seen (December 2020)"
 added: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: automatic
     why: "The Kit Generator fills all 16 pads with samples that fit together, and the randomiser swaps a pad's sound from your library."

@@ -1,0 +1,18 @@
+# Rum: curator notes
+
+For data/listings/klevgrand-rum.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- iPad price and App Store page: not found in the US store search; Sound On Sound gave $14.99 as the normal price in 2021.
+- The interface image on the product page shows v1.0.0; the changelog since then lists no redesign.
+- VST3 assumed from Klevgrand’s other plug-ins; the page only says VST.
+- Used by: searches of Sound On Sound, MusicTech, MusicRadar, Tape Op, Mix and Equipboard results found no sourced use.
+- Reddit could not be searched this run (it blocks our crawler).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Reverb: the maker calls it a "room simulator", and Sound On Sound and Tape Op cover it as a reverb
+- 2026-12-22 differentiators compared with the live listings in Reverb

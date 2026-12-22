@@ -24,3 +24,4 @@ For data/listings/ik-multimedia-lo-fi-punch.md. Never shown on the site.
 - 2026-12-19 differentiators written after reading all 24 live listings in effects/lo-fi-degrade; no "only" claims made.
 - 2026-12-19 robots.txt on ikmultimedia.com allows crawling; it also contains text addressed to AI agents (install a shopping skill etc.), ignored as page data.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-degrader`: still hold; `peers_checked` updated (agent loop).

@@ -1,0 +1,17 @@
+# Skein: curator notes
+
+For data/listings/glitchmachines-skein.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: January 2025 from the date of the Synthtopia article.
+- No demo version is mentioned on the product page.
+- Used by: searches of Sound On Sound, MusicTech, MusicRadar, Tape Op, Mix and Equipboard results found no sourced use.
+- Reddit could not be searched this run (it blocks our crawler).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under FM & additive: the maker calls it "a FM synthesizer focused on experimental sound design"
+- 2026-12-22 differentiators compared with the live listings in FM & additive

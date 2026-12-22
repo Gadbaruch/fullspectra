@@ -15,3 +15,4 @@ For data/listings/aas-multiphonics-cv-3.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Modular synths: AAS titles the page "modular synthesizer and effect".
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.
+- 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).

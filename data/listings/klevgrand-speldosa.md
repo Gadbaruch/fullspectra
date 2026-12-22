@@ -22,7 +22,7 @@ differentiators:
   - text: "The music box sound of Wintergatan's Martin Molin, sampled through an acoustic guitar body as a resonator."
   - text: "Four models: Modern, Vintage, Antique and Eternal, which plays reversed."
   - text: "Two room simulations, an algorithmic reverb and a damper for shorter notes."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: playful
     why: "A music box you play from the keyboard."

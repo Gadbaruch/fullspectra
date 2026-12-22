@@ -22,3 +22,4 @@ For data/listings/orchestral-tools-tom-holkenborgs-percussion.md. Never shown on
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
 - 2026-12-19 audit: added interface image from Epicomposer (third-party; no official interface image found).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

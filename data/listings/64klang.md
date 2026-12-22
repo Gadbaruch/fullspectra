@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Version 3.0.0-rc.6, 11 Jun 2026 (GitHub releases)"
 added: 2026-12-17
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: modular
     why: "Sounds are graphs of more than 60 kinds of node, with no fixed signal path."

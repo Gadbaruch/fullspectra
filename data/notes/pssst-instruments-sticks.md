@@ -19,3 +19,4 @@ For data/listings/pssst-instruments-sticks.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (Instagram pssst.instruments); filed under Real instruments › Percussion: sampled wooden percussion with mic positions. Differentiators checked against the 16 Percussion listings plus Destruktor and Preparist (added the same day).
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

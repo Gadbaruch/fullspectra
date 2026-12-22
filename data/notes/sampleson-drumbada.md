@@ -13,3 +13,4 @@ For data/listings/sampleson-drumbada.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Real instruments › Percussion: the page says it "recreates the unique sound" of a section of bombos legüeros and "faithfully replicates" 15 percussionists playing together.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

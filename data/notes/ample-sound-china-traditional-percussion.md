@@ -13,3 +13,4 @@ For data/listings/ample-sound-china-traditional-percussion.md. Never shown on th
 - 2026-12-14 peers checked against new tools in this category (Skaka): no claim broken.
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

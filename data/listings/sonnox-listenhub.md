@@ -21,7 +21,7 @@ differentiators:
   - text: "A monitoring hub: compare your mix with tracks from streaming apps or files, loudness-matched."
   - text: "Solo frequency bands and check mono, sides and left/right with one click."
   - text: "Loudness and dynamics readouts; control it from a phone or tablet."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: educational
     why: "Learn by comparing with released tracks."

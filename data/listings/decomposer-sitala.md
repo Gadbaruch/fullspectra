@@ -22,7 +22,7 @@ differentiators:
   - text: "The only drum sampler in this category with an iPhone and iPad version, as a standalone app and AUv3 plug-in."
   - text: "A $20 licence for version 2, with the older version 1 still offered free."
   - text: "Sixteen pads with six knobs each; every sound is analysed so the same knobs adapt to it."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: minimal
     why: "Sixteen pads and six knobs: shape, compression, tuning, tone, volume and pan."

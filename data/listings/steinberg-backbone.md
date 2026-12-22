@@ -31,7 +31,7 @@ differentiators:
   - text: "Builds one drum sound at a time from up to eight layers and exports it as audio, rather than playing a full kit or sequencing beats."
   - text: "Decompose splits a sample into tonal and noise layers, and Resynth turns it into a spectral version you can speed up 800 times, slow down or freeze."
   - text: "DrumGAN, a neural network from Sony CSL, generates new kicks, snares and cymbals or variations of a loaded sample."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

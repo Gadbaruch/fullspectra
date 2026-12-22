@@ -16,3 +16,4 @@ For data/listings/zombiii-labs-emotion.md. Never shown on the site.
 - 2026-12-15 created and published from the discovery queue after Gad's go-ahead; filed under Drum samplers: sampled voices on 4 KB EPROMs, with your own WAV files loadable (itch.io page).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `beatsurfing-vrac-plus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change
+- 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).

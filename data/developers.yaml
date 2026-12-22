@@ -7470,3 +7470,29 @@ slime-green-beats:
   about: "Producer-run shop selling effect and instrument plug-ins, drum kits and loop packs, with beatmaking tutorials on YouTube."
   checked: false
   source: https://www.kvraudio.com/developer/slime-green-beats
+
+glitchmachines:
+  name: Glitchmachines
+  site: https://glitchmachines.com/
+  kind: indie
+  about: "Makes plug-ins and sound packs for experimental sound design, among them Fracture, Polygon and Skein."
+  checked: false
+  source: https://glitchmachines.com/products/skein/
+
+virsyn:
+  name: VirSyn
+  site: https://www.virsyn.net/
+  kind: indie
+  about: "Harry Gohs' label for software synths and effects, on desktop and iOS; makes Tera Pro."
+  checked: false
+  source: https://apps.apple.com/us/app/tera-pro/id1578464219
+
+meterplugs:
+  name: MeterPlugs
+  site: https://www.meterplugs.com/
+  kind: company
+  based: Canada
+  founded: 2009
+  about: "Founded by Ian Kerr; makes only metering and analysis tools, among them K-Meter, LCAST and Loudness Penalty."
+  checked: false
+  source: https://www.meterplugs.com/about

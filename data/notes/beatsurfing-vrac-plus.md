@@ -18,3 +18,4 @@ For data/listings/beatsurfing-vrac-plus.md. Never shown on the site.
 - 2026-12-16 filed under instruments/drums-percussion/drum-samplers from the user guide: sample-based drum machine
 - 2026-12-16 differentiators compared with the live listings in instruments/drums-percussion/drum-samplers
 - 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change
+- 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).

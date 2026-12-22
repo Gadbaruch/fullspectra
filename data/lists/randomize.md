@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
-updated: 2026-12-15
+updated: 2026-12-22
 sections:
   - heading: Start free
     picks:
@@ -24,6 +24,8 @@ sections:
         why: "Rolls a whole drum pattern and kit from up to three chosen genres; keep the parts you like and roll the rest, or let Infinity mode write a new pattern every loop."
       - tool: koding-nights-mugen
         why: "Writes a whole multi-track MIDI song from a seed: randomise for something new, or keep the seed and explore variations, then export each part to your DAW."
+      - tool: beatsurfing-druw
+        why: "Its dice deals a new drum layout with new sounds, built from the sample folders you mark. Then you play the part yourself, on a phone or tablet."
   - heading: New sounds
     picks:
       - tool: baby-audio-atoms
@@ -40,6 +42,4 @@ sections:
     picks:
       - tool: baby-audio-spaced-out
         why: "The full version of the engine behind Magic Dice: roll a chain, then open it up and edit everything."
-      - tool: waves-berzerk-distortion
-        why: "Ten distortion shapes plus feedback, and a 'Go Berzerk!' button that randomises the lot."
 ---

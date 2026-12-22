@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Runs in T-RackS 6 (IK's interface images are T-RackS 6 module renders); exact update date not found"
 added: 2026-12-15
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: [emulation]
 differentiators:
   - text: "A convolution model of FAME Studios in Muscle Shoals, Alabama: both live rooms, five iso booths, the EMT plate and the restored echo chamber."

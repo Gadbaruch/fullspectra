@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "v1.1 added a Reverse button for imported samples (Cableguys page and Cableguys video, 14 Apr 2025)"
 added: 2026-12-15
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: []
 differentiators:
   - text: "A plug-in effect you insert on a drum track: it detects each hit and layers samples on top in time, without MIDI or extra tracks."

@@ -1,0 +1,19 @@
+# Loudness Penalty Studio: curator notes
+
+For data/listings/meterplugs-loudness-penalty-studio.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker's page shows the price only in the cart; $149 was read at Plugin Boutique.
+- First release: 2024 from the July 2024 review; the exact month was not found.
+- No demo is listed for this product on the download page.
+- Matt Colton is a customer quote chosen by the developer, not an independent interview.
+- Sound On Sound's Polo G article mentions the Loudness Penalty plug-in, not this app; not used.
+- Reddit could not be searched this run (it blocks our crawler).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Metering & analysis: the page describes "loudness visualization and preview for online streaming"
+- 2026-12-22 differentiators compared with the live listings in Metering & analysis (MasterCheck 2 previews codecs; this app previews level only)

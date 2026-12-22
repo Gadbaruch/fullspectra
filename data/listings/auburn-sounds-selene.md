@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2025-09"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "An algorithmic ambience reverb from Auburn Sounds."
   - text: "Full Edition adds 2× oversampling and four shimmer modes, including −12."

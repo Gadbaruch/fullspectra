@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 0.3.4 (stable), published 26 Nov 2026 (BLOK catalogue data)"
 added: 2026-12-19
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: spacey
     why: "From a quiet halo to a long, moving wash."

@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Released 10 Sep 2026 as a native plug-in (KVR news); no later update found"
 added: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "Sounds of a cello being sawn, drilled, chopped and hammered."

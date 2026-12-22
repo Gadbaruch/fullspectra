@@ -22,7 +22,7 @@ differentiators:
   - text: "KORG's circuit-modelled ARP 2600 (CMT); KORG says all 100 patches in the original Patch Book sound right."
   - text: "Adds a second SEM-inspired filter, drive, a sequencer, arpeggiator and up to 16-voice polyphony."
   - text: "Colour-coded panel option, signal-flow arrows on cables and on-screen help for every control."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: modular
     why: "Semi-modular patch panel with on-screen cables."

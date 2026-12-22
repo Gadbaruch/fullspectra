@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 'wireless' modular: drag modules into a grid with no cables."
   - text: "Includes ZebraHZ, Hans Zimmer's custom version from The Dark Knight."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: lush
     why: "Large cinematic pads and textures; its sounds are all over film scores."

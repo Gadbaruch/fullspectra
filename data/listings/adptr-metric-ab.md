@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Loudness-matches reference tracks against your mix for A/B switching."
   - text: "Compare spectrum, stereo image and LUFS side by side, and listen through a filter bank."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

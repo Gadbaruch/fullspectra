@@ -29,3 +29,4 @@ For data/listings/u-he-bazillecm.md. Never shown on the site.
 - 2026-12-15 comparative claims (only, few, unlike) checked against the new PS-20 (agent loop).
 - 2026-12-17 “the only free plugin in this category” no longer true with the new 64klang (free, open source); reworded (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.
+- 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).

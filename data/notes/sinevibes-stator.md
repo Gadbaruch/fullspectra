@@ -17,3 +17,4 @@ For data/listings/sinevibes-stator.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude (agent loop). Filed under Effects > Lo-fi & degrade: Sinevibes calls it "a tape wobble simulator plugin" replicating wow, flutter and scrape flutter of worn tape machines; the shelf description is "Wobble, noise and bit loss on purpose". Differentiators written after reading all lo-fi-degrade peers (closest: softube-dirty-tape, native-instruments-tape-wobble, neold-warble, modbap-tape-theory). Image: Sinevibes full-size screenshot from the product page. Demo checked with YouTube oEmbed.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-degrader`: still hold; `peers_checked` updated (agent loop).

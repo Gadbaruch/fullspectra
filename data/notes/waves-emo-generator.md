@@ -28,3 +28,4 @@ For data/listings/waves-emo-generator.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new peers (Youyu WAV Compare): still true, no change.
 - 2026-12-19 differentiator 1 rewritten against the new Oscar (agent loop): Oscar is a second signal generator in the category, but standalone only, so the plug-in format is what sets eMo apart.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer `meterplugs-loudness-penalty-studio`: still hold; `peers_checked` updated (agent loop).

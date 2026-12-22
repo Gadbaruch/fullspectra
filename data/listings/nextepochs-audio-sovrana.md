@@ -35,7 +35,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: "v1.0.2 (12 Dec 2026, App Store): new panel design and 22 replaced factory patches"
 added: 2026-12-15
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 differentiators:
   - text: Four oscillators play as one fat note, as two pairs, or as a four-note chord through shared filters and envelopes.
   - text: Two ladder filters run in series, in parallel or one per side, with a Spacing control that pulls their cutoffs apart.

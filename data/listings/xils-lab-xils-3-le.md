@@ -22,7 +22,7 @@ differentiators:
   - text: "Recreates the EMS VCS3 (Synthi) with its pin-matrix patching and the EMS 256 analogue sequencer."
   - text: "Input modules (gate, envelope follower, pitch tracker) let it run as an effect on audio as well as an instrument."
   - text: "The light edition of XILS 3: one synth, one filter and 140 presets, sold at a low price."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: modular
     why: "Patched on a pin matrix where any module connects to any other."

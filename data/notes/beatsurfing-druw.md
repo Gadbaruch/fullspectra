@@ -1,0 +1,17 @@
+# DRUW: curator notes
+
+For data/listings/beatsurfing-druw.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- US dollar price: the page showed euros only.
+- Audiofanzine is quoted on the product page; the article itself was not read.
+- Used by: searches of Sound On Sound, MusicTech, MusicRadar, Tape Op, Mix and Equipboard results found no sourced use.
+- Reddit could not be searched this run (it blocks our crawler).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Drum samplers: the user guide calls it "a drum instrument that you perform", playing samples
+- 2026-12-22 differentiators compared with the live listings in Drum samplers

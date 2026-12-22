@@ -14,3 +14,4 @@ For data/listings/slime-green-beats-sunbleach.md. Never shown on the site.
 
 ## History
 - 2026-12-20 created and published by the agent loop from the scout queue (Synthtopia 19 Dec 2026). Product page read in the browser (the fetch tool got 429). Filed under Lo-fi & degrade: the developer calls it a "free lo-fi tape effect" that turns a beat into "worn vintage tape".
+- 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-degrader`: still hold; `peers_checked` updated (agent loop).

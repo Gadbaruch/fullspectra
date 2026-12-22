@@ -16,3 +16,4 @@ For data/listings/klevgrand-skaka.md. Never shown on the site.
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Real instruments › Percussion: Klevgrand says it creates shaker patterns "as played by a human being".
 - 2026-12-15 differentiators read against new tools in this category (sampleson-drumbada); still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

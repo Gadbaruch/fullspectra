@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Five reverb types including Echoes and Reverse, with a drive section up to heavy distortion."
   - text: "Ducking, gating, sidechain, tempo sync and freeze."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: []
 industry_use: "none found"
 risk_label: none

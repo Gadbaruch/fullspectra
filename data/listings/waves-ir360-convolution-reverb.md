@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A convolution reverb for surround production."
   - text: "Aimed at post-production and surround mixers."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Real sampled spaces in surround."

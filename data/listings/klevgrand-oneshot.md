@@ -22,7 +22,7 @@ differentiators:
   - text: "Multi-sampled drum kits with velocity layers, round robins and humanize controls, focused on realistic dynamics."
   - text: "OneShot2's Motion engine plays timed phrases such as cymbal swells, shaker patterns and brush strokes."
   - text: "Drop in your own samples to make them playable; each slot has its own mixer channel and multi-output routing."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: realistic
     why: "Detailed multi-sampled acoustic drums."

@@ -19,3 +19,4 @@ For data/listings/pssst-instruments-destruktor.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (Instagram pssst.instruments); filed under Real instruments › Percussion: developer calls it a "prepared cello percussion" plugin built from a real cello. Differentiators checked against the 16 Percussion listings.
+- 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).

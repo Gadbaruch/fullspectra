@@ -22,7 +22,7 @@ differentiators:
   - text: "The only VR instrument in this category: you build a Eurorack-style system of 30+ modules floating around you and patch it with your hands."
   - text: "Runs standalone on Meta Quest headsets as well as on PC VR through Steam, with no DAW or computer plugin involved."
   - text: "Patches can be shared online, and you can browse other users' creations at random; multichannel recording captures what you make."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: modular
     why: "A Eurorack-style system of 30+ modules (oscillators, sequencers, effects, logic) you patch freely."

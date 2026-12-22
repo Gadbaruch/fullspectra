@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A streamlined IR1: the same convolution sound and library with a simpler interface."
   - text: "For sampled spaces without many controls."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Real sampled spaces."

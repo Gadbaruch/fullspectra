@@ -17,3 +17,4 @@ For data/listings/mastering-the-mix-reference-3.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings task) from the scout queue; filed under Utilities › Metering & analysis: developer calls it a mix comparison plugin, Plugin Boutique files it under Studio Tools › Referencing Tools, and the other reference-track plug-ins (Metric AB, Ninja AB, ListenHub, Tonal Balance Control 3) and the maker's LEVELS sit on this shelf. Peers' differentiators read (22): no "the only…" claim broken (MasterCheck 2's codec-listening claim still holds).
+- 2026-12-22 differentiators re-checked against new shelf peer `meterplugs-loudness-penalty-studio`: still hold; `peers_checked` updated (agent loop).

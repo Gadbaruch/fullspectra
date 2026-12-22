@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "Only the June 2022 launch is dated; KVR lists version 1.4.0 with no release date (searched 15 Dec 2026)"
 added: 2026-12-15
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: []
 differentiators:
   - text: "Its algorithm comes from the reverb in Cherry Audio's Dreamsynth synthesizer, after classic hardware digital reverbs, with decay up to 35 seconds."

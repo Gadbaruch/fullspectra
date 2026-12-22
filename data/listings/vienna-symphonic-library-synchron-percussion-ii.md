@@ -22,7 +22,7 @@ added: 2026-12-08
 differentiators:
   - text: Its metals include a 70cm Chinese tam-tam and a four-octave chromatic set of Burmese tuned gongs.
   - text: Has five octaves of chromatic plate bells and a vibraphone with and without tremolo, both also sampled bowed.
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: realistic
     why: "Orchestral percussion recorded in depth on a scoring stage, with many performance variations per instrument."

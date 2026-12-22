@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The KORG MS-20 with its aggressive filters and patch bay."
   - text: "Arturia adds 6-voice polyphony and a 3-channel sequencer."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "Arturia pitches it as primal, raw energy."

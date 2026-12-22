@@ -22,7 +22,7 @@ differentiators:
   - text: "Builds sound from up to 512 sine partials per voice, shaped by up to 10 of 34 spectral modules per patch, each with its own spectrum display."
   - text: "A Morph Pad moves between up to four variations of one patch, free-form, tempo-synced or run like an envelope (X-Axis mode)."
   - text: "A Spectral Noise section replaces or thickens the partials with noise, and two sub-harmonic partials sit below the spectrum."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "The Morph Pad keeps a patch moving between its variations."

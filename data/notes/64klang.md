@@ -18,3 +18,4 @@ For data/listings/64klang.md. Never shown on the site.
 - 2026-12-17 filed under instruments/synths/modular-synths: “modular, node-graph-based software synthesizer package” (developer README); it is a plug-in, so not Workstations › Modular & patching
 - 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.
 - 2026-12-19 audit: re-verified on GitHub; latest release still v3.0.0-rc.6 (11 Jun 2026) with Linux, macOS arm, Win32 and Win64 builds, MIT; no changes (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).

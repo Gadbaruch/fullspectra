@@ -33,7 +33,7 @@ differentiators:
   - text: "A composer's own drum collection: Tom Holkenborg's kits, surdos, tupans and Yamaha Custom drums, as heard on his film scores."
   - text: "Up to 100 dynamic layers per instrument, spread across the keyboard from very quiet to very loud, so you play dynamics by choosing keys."
   - text: "Includes a kit patch laid out for pad controllers and e-drums such as MPC and Maschine, and Quad Toms patches with four kits playing at once."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

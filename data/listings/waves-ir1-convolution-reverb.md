@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Sampled venues including Wembley Arena and the Grand Ole Opry."
   - text: "Extensive shaping controls for convolution."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Real sampled spaces."
