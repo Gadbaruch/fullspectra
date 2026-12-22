@@ -22,7 +22,7 @@ differentiators:
   - text: "A wavetable synth that places each sound left to right and near to far, and keeps it moving while it plays."
   - text: "Delays come back from where the sound sits; effects can be put in any order."
   - text: "Load your own WAV wavetables and samples (version 1.1)."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: immersive
     why: "Moving sound placement in depth and width."

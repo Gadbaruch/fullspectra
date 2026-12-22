@@ -1,0 +1,16 @@
+# PSP BBDelay: curator notes
+
+For data/listings/psp-audioware-psp-bbdelay.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Delay times: PSP’s page says up to 800 ms (1600 ms in x2 mode), Sound On Sound says up to 1600 ms (3200 ms); left out of the listing.
+- Demo videos were checked for title and channel, not watched.
+- Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed: Delay: PSPaudioware calls it an analog-inspired delay and ambience processor
+- 2026-12-22 differentiators compared with the live listings in the same category

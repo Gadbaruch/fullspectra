@@ -13447,8 +13447,10 @@
     "https://www.soundonsound.com/news/scaler-music-launch-carbon-electra-2"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "scaler-music-carbon-electra-2",
+   "claimed_at": null
   },
   {
    "name": "DrumX",
@@ -13462,9 +13464,11 @@
     "https://www.musicradar.com/artists/best-of-2026-after-the-grammys-i-was-stood-in-mcdonalds-waiting-in-line-and-a-guy-came-up-to-me-and-said-you-bought-me-my-house-jimmy-jam-on-sampling-ai-and-his-new-eastwest-drum-machine-plugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "note": "MusicRadar interview, 21 Dec 2026: Jimmy Jam provided hundreds of drum patterns; released April 2026"
+   "note": "MusicRadar interview, 21 Dec 2026: Jimmy Jam provided hundreds of drum patterns; released April 2026",
+   "slug": "eastwest-drumx",
+   "claimed_at": null
   },
   {
    "name": "Brigade",
@@ -13478,7 +13482,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "reason": "checked 22 Dec 2026: karanyisounds.com answers 429 (rate limit)"
   },
   {
    "name": "Tube-Tech CL 1B Mk II",
@@ -13491,8 +13496,10 @@
     "https://www.gearnews.com/warm-wa-1b-review-the-accessible-tube-tech-cl-1b-alternative/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "softube-tube-tech-cl-1b-mk-ii",
+   "claimed_at": null
   },
   {
    "name": "SSL Native X-Comp",
@@ -13505,8 +13512,10 @@
     "https://bedroomproducersblog.com/2026/03/24/solid-state-logic-ssl-native-x-comp/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "ssl-x-comp",
+   "claimed_at": null
   },
   {
    "name": "OptoRED",
@@ -13519,8 +13528,10 @@
     "https://bedroomproducersblog.com/2026/09/23/tone-empire-optored-free/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "tone-empire-optored",
+   "claimed_at": null
   },
   {
    "name": "Galaxy Tape Echo",
@@ -13547,8 +13558,10 @@
     "https://www.gearnews.com/softube-echoes-delay-plugin-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "softube-echoes",
+   "claimed_at": null
   },
   {
    "name": "PSP BBDelay",
@@ -13561,8 +13574,10 @@
     "https://www.soundonsound.com/news/pspaudioware-release-psp-bbdelay"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "psp-audioware-psp-bbdelay",
+   "claimed_at": null
   },
   {
    "name": "PSP Tilt-Q",

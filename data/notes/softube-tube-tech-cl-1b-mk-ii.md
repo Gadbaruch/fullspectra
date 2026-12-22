@@ -1,0 +1,18 @@
+# Tube-Tech CL 1B Mk II: curator notes
+
+For data/listings/softube-tube-tech-cl-1b-mk-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Bowers and Gold used the version before Mk II; its sound is the Mk I setting of this plug-in.
+- No official video could be confirmed (the one on Softube’s page refuses the oEmbed check).
+- Universal Audio sells its own edition of this plug-in, also made by Softube; not covered here.
+- Demo videos were checked for title and channel, not watched.
+- Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed: Dynamics: Softube calls it optical compression for vocals, bass and guitar
+- 2026-12-22 differentiators compared with the live listings in the same category

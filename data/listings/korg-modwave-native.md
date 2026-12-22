@@ -21,7 +21,7 @@ differentiators:
   - text: "The software twin of KORG's 2021 modwave hardware: sounds move both ways between the plug-in and the keyboard."
   - text: "Kaoss Physics models a ball rolling and bouncing on a surface, and its position becomes four modulation sources."
   - text: "Motion Sequencing 2.0 splits timing, pitch, shape and step values into lanes with their own loop lengths and random skips."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "Multi-lane Motion Sequencing and Kaoss Physics keep sounds moving."

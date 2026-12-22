@@ -19,3 +19,4 @@ For data/listings/sonariq-jw-2.md. Never shown on the site.
 - 2026-12-16 filed under instruments/synths/wavetable from the Google Play: wavetable and granular synthesizer; analog-style is the alternative
 - 2026-12-16 differentiators compared with the live listings in instruments/synths/wavetable
 - 2026-12-19 differentiators re-checked against new shelf peer(s) alobend-synth: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new tools in the category: no change

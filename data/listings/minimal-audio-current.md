@@ -21,7 +21,7 @@ differentiators:
   - text: "Two spectral wavetable oscillators, a granular engine, a time-stretching sampler and a sub oscillator, mixed in one patch with FM/AM routing between sources."
   - text: "A built-in Stream browser that adds new presets, wavetables and samples every month."
   - text: "A Play view with two XY pads and four macros over each preset, and an effects rack built from Minimal Audio's own effect plugins."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: evolving
     why: "A granular engine and nine modulators keep sounds moving over time."

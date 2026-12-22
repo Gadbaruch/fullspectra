@@ -28,3 +28,4 @@ For data/listings/u-he-hive-2.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against OPUS 55: still true.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `sonariq-jw-2`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) alobend-synth: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new tools in the category: no change

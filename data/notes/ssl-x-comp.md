@@ -1,0 +1,17 @@
+# SSL Native X-Comp: curator notes
+
+For data/listings/ssl-x-comp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is the Duende hardware version (reviews from June 2008); date of the first native version not checked.
+- SSL’s support site refuses our requests (403); the user guide PDF on its main site was read.
+- Demo videos were checked for title and channel, not watched.
+- Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed: Dynamics: SSL sells it under compressor plug-ins and calls it a stereo compressor
+- 2026-12-22 differentiators compared with the live listings in the same category

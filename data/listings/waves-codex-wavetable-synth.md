@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A granular wavetable engine that can generate tables from your own audio."
   - text: "Virtual Voltage modelling on the filters."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "Built for big basses and screaming leads in EDM and dubstep."

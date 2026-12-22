@@ -1,0 +1,18 @@
+# OptoRED: curator notes
+
+For data/listings/tone-empire-optored.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The two press links were seen in search results only; both sites refuse our requests.
+- Videos predate version 4 and show the older interface.
+- Whether the Black Friday giveaway is still running was not confirmed; its end date was never published.
+- Demo videos were checked for title and channel, not watched.
+- Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the queue
+- 2026-12-22 filed: Dynamics: Tone Empire calls it an optical compressor / limiter
+- 2026-12-22 differentiators compared with the live listings in the same category
