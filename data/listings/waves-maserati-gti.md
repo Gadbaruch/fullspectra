@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tony Maserati's guitar chain from records by Alicia Keys, Macy Gray and Mary J. Blige."
   - text: "Aimed at guitar in pop and R&B."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "Electric guitar drive."

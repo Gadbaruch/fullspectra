@@ -1,0 +1,16 @@
+# BLEASS Spectral Gate: curator notes
+
+For data/listings/bleass-spectral-gate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- iPhone and iPad version announced as “soon available” (22 Dec 2026): add iOS and AUv3 when it is out, and then re-check PaulXStretch’s claim to be the only tool here on both Linux and iPhone or iPad.
+- The demo video was checked for title and channel, not watched.
+- Reddit could not be searched (it blocks our search tool).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Spectral & granular: the maker calls it a “spectral dynamics plugin”
+- 2026-12-22 differentiators compared with the live listings in the same category

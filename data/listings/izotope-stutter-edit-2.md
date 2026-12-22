@@ -21,7 +21,7 @@ differentiators:
   - text: "Each MIDI key triggers a gesture: a timed sequence of stutters, buffer repeats, filters and delays that sweep over its length."
   - text: "Hundreds of gestures designed with BT, the producer who co-created the original Stutter Edit."
   - text: "Auto mode plays gestures on its own, in time with the song, with no MIDI programming."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: glitchy
     why: "Built for stutters, repeats and buffer edits."

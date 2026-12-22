@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's guitar chain: EQ, compression, reverb, delay and pitch/chorus."
   - text: "Aimed at rock guitars."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: gritty
     why: "Driven rock guitars."

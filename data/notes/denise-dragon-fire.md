@@ -15,3 +15,4 @@ For data/listings/denise-dragon-fire.md. Never shown on the site.
 - 2026-12-20 created and published by the agent loop from the discovery queue (Plugin Boutique, Gearnews, Sound On Sound). Filed under Dynamics: the developer files it under Compression and calls it a compressor.
 - 2026-12-22 comparative claims checked against the new LOUD, IPA 25: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new SUCCESSOR: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).

@@ -24,3 +24,4 @@ For data/listings/noiz-audio-micrograph.md. Never shown on the site.
 - 2026-12-18 differentiators compared with all 24 live listings in effects/spectral-granular; no "only" claim used.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new BLEASS Spectral Gate: still hold (agent loop).

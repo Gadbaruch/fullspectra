@@ -1,0 +1,20 @@
+# Pedal Synth: curator notes
+
+For data/listings/noetic-systems-pedal-synth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month is inferred from the news coverage and the maker’s GitHub repo (created October 2026); no dated release note found.
+- System requirements are not published; the site offers macOS and Windows installers. Plugin formats come from the maker’s GitHub README.
+- The site does not say whether the installers are signed.
+- No demo video found; the Sounds page plays audio examples.
+- Modular synths is also defensible: the plugin is an open signal graph.
+- Reddit could not be searched (it blocks our search tool).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Experimental: a playable instrument whose main workflow is an AI agent building the patch
+- 2026-12-22 risk label set: new maker, version 0.2.6, no independent reviews
+- 2026-12-22 differentiators compared with the live listings in the same category

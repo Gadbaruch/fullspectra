@@ -41,6 +41,7 @@ keywords:
   why: Goes down to 3 bits, with saturation on top.
 - k: vintage
   why: Presets imitate old digital gear.
+peers_checked: 2026-12-22
 differentiators:
 - text: Resamples anywhere from 250 Hz to 96 kHz, with a jitter control that makes the rate unsteady.
 - text: Separate low-pass filters before and after the resampler, each with three settings, decide how much aliasing gets through.

@@ -23,7 +23,7 @@ differentiators:
   - text: "Seven transient effects and eight tonal effects, including a polyphonic SIFT pitch shifter and reverse delays with Crystals and ping-pong modes."
   - text: "Smoothing, Transient Decay, Focus and a source-type menu set where the split falls, shown on a scrolling two-layer waveform."
   - text: "Separate output levels for the transient and tonal layers, plus a sidechain input for the dynamics effects."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: experimental
     why: "Built for sound design: reverse delays, pitch shifting and reverbs on just the attack or just the body of a sound."

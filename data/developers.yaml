@@ -7543,3 +7543,45 @@ james-milton:
   about: "Developer of the Poly 2 and MV08 iOS music apps."
   checked: false
   source: https://james-milton.com/
+
+fovea-acoustics:
+  name: Fovea Acoustics
+  site: https://fovea-acoustics.com/
+  kind: indie
+  about: "Maker of the Macula vocal chain and the free LensVox; describes its plugins as made by a producer, for producers."
+  checked: false
+  source: https://fovea-acoustics.com/about.html
+
+noetic-systems:
+  name: Noetic Systems
+  site: https://www.pedl.studio/
+  kind: startup
+  about: "Maker of Pedal, a pair of plugins that AI agents can rewire inside a DAW."
+  checked: false
+  source: https://www.pedl.studio/
+
+current-state-audio:
+  name: Current State Audio
+  site: https://currentstateaudio.com/
+  kind: indie
+  about: "Makes plugin models of vintage recorders and studio gear; also sells as CSA & Primordial Audio."
+  checked: false
+  source: https://currentstateaudio.com/product/csa-424-4-track-cassette-recorder/
+
+panorama-audio-labs:
+  name: Panorama Audio Labs
+  site: https://panoramalabs.com.au/
+  kind: indie
+  based: Melbourne, Australia
+  about: "Mastering-led plugin company; makers of Panoramic and Panomatrix."
+  checked: false
+  source: https://panoramalabs.com.au/panomatrix/
+
+blacksails-com:
+  name: BlackSails.com
+  site: https://blacksails.com/
+  kind: indie
+  based: Canada
+  about: "Independent Canadian software studio with desktop apps on Steam and browser extensions."
+  checked: false
+  source: https://blacksails.com/

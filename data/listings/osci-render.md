@@ -20,7 +20,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Version 2.9.9.3, 20 Sep 2026 (GitHub releases)"
 added: 2026-12-16
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: audiovisual
     why: "The sound and the picture on the oscilloscope are the same signal."

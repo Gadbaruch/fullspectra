@@ -16,3 +16,4 @@ For data/listings/migamo-magic-keys.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Experimental: developer calls it "an instrument built on Google's Magenta RealTime" (catalogue label SYNTH).
+- 2026-12-22 comparative claims checked against the new Pedal Synth: still hold (agent loop).

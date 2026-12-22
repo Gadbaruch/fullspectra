@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "A 'meowizer': a virtual instrument that simulates a cat’s meow."
   - text: "16-voice polyphony, vibrato with its own attack, and chorus."

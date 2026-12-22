@@ -70,7 +70,7 @@ curator: Gad
 approved_by:
   - claude
 approved_on: 2026-12-15
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 ---
 
 ## Summary

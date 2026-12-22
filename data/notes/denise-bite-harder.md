@@ -14,3 +14,4 @@ For data/listings/denise-bite-harder.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by the agent loop from the discovery queue (Plugin Boutique, Gearnews, Sound On Sound). Filed under Lo-fi & degrade with its sibling My Crush: the developer calls it a bit crusher (site section Glitch).
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-degrader`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new CSA-424 4-Track Cassette Recorder: still hold (agent loop).

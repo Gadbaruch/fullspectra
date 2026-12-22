@@ -17,3 +17,4 @@ For data/listings/loudly-music-maker-jam.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Live looping: a loop mixer performed and recorded live, next to Groovepad and Remixlive
 - 2026-12-22 differentiators compared with the live listings in Live looping
+- 2026-12-22 comparative claims checked against the new Vortex DJ: still hold (agent loop).

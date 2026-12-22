@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the EMI TG12410 transfer console used in Abbey Road's mastering suites since the early 70s."
   - text: "A modular mastering chain: EQ, filters, compression/limiting and stereo spread."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

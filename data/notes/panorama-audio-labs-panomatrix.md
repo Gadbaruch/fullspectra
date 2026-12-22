@@ -1,0 +1,18 @@
+# Panomatrix: curator notes
+
+For data/listings/panorama-audio-labs-panomatrix.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer’s page loads its price by script, so prices come from Sound On Sound and Rekkerd.
+- All three users are testimonials on the developer’s own site; no independent source found.
+- Sound On Sound’s “macOS 10.5” looks like a typo; the developer says 10.15.
+- Demo videos were checked for title, channel and description, not watched.
+- Reddit could not be searched (it blocks our search tool).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Dynamics: the maker calls it “Multiband Dynamics and Saturation”
+- 2026-12-22 differentiators compared with the live listings in the same category

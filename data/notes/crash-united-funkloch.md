@@ -19,3 +19,4 @@ For data/listings/crash-united-funkloch.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer `ik-multimedia-lo-fi-punch`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-bite-harder, slime-green-beats-sunbleach: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-degrader`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new CSA-424 4-Track Cassette Recorder: still hold (agent loop).

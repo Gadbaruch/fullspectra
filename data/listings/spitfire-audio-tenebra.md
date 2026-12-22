@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Horror and suspense sounds from The Newton Brothers."
   - text: "182 sounds from modular synths, orchestras and field recordings."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: cold
     why: "Dread, tension and suspense."

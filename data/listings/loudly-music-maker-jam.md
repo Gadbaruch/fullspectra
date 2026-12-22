@@ -26,6 +26,7 @@ keywords:
   why: Shaking the phone makes a random remix.
 - k: social
   why: Tracks are shared with a community inside the app.
+peers_checked: 2026-12-22
 differentiators:
 - text: Works as an eight-channel mixer with a fader per loop, rather than a grid of pads.
 - text: The chord progression and harmony of a song can be changed after the loops are in place.

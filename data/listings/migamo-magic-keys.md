@@ -28,6 +28,7 @@ keywords:
     why: "Generates audio live on your own GPU as you play, with no cloud."
   - k: playful
     why: "Steered by PROMPT, NOTES and WILDNESS knobs and a row of preset prompts."
+peers_checked: 2026-12-22
 differentiators:
   - text: "The only instrument in this category that turns a typed text prompt into sound played live from the keys you hold, generated on your own GPU."
   - text: "WILDNESS, PROMPT and NOTES knobs set how adventurous it gets and how closely it follows your words and your keys; drums and a key gate switch on and off."

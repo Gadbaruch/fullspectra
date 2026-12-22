@@ -1,0 +1,17 @@
+# LensVox: curator notes
+
+For data/listings/fovea-acoustics-lensvox.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found that shows LensVox itself; the developer’s page has audio examples.
+- Exact release day and version number not found.
+- The Reverb category is also defensible: two of the three modules are reverbs.
+- Reddit could not be searched (it blocks our search tool).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Multi-FX: the maker calls it a “vocal reverb & delay plugin” built from three separate modules
+- 2026-12-22 differentiators compared with the live listings in the same category

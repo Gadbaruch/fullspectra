@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One main fader runs a whole vocal chain: compression, EQ, doubling, delay and reverb."
   - text: "Designed with producer Greg Wells, aimed at pop vocals."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: lush
     why: "Doubling, delay and reverb for a big vocal."

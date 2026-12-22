@@ -16,3 +16,4 @@ For data/listings/pulsar-audio-ipa-25.md. Never shown on the site.
 - 2026-12-22 filed under Dynamics: “Multi-VCA Dynamics Processor” on the maker's page, in its Compressors section
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new SUCCESSOR: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).

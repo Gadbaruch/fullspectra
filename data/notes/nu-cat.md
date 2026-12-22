@@ -20,3 +20,4 @@ For data/listings/nu-cat.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against the new osci-render: no change
 - 2026-12-18 differentiators re-checked against new shelf peer Radio Ranger (Audio Oddities); all hold
 - 2026-12-19 differentiators re-checked against new shelf peer STIMMVERK (Alex Knip / Volgastimme); all hold (agent loop).
+- 2026-12-22 comparative claims checked against the new Pedal Synth: still hold (agent loop).

@@ -27,6 +27,7 @@ keywords:
     why: "One voice becomes a machine choir of up to 64 layers."
   - k: experimental
     why: "Sends other instruments through a synthetic vocal tract, as Kraftwerk's Florian Schneider tried."
+peers_checked: 2026-12-22
 differentiators:
   - text: "The only speech synth in this category: typed lyrics in English, German, Russian or French are sung a syllable per note, or spoken as a whole line from one key."
   - text: "Five voice models, among them a rebuilt Votrax VS-6 vocal tract and emulations of the SC-01 and SSI-263A speech chips."

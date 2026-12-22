@@ -14823,7 +14823,7 @@
    "new_maker": true,
    "status": "queued",
    "added": "2026-12-19",
-   "reason": "checked 19 Dec 2026: release scheduled for January 2027; list once it is out"
+   "reason": "22 Dec 2026: Rekkerd reports it as released (intro $69, regular $99, demo version); check redmirroraudio.com and list"
   },
   {
    "name": "Sirocco Rack",
@@ -15968,8 +15968,9 @@
     "https://bedroomproducersblog.com/2026/12/21/bleass-spectral-gate/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "bleass-spectral-gate"
   },
   {
    "name": "Magnetic Matter",
@@ -15994,8 +15995,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "fovea-acoustics-lensvox"
   },
   {
    "name": "Macula",
@@ -16020,8 +16022,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "noetic-systems-pedal-synth"
   },
   {
    "name": "Pedal FX",
@@ -16033,8 +16036,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "noetic-systems-pedal-fx"
   },
   {
    "name": "CSA-424 4-Track Cassette Recorder",
@@ -16046,8 +16050,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "current-state-audio-csa-424"
   },
   {
    "name": "BOY-8",
@@ -16071,8 +16076,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "panorama-audio-labs-panomatrix"
   },
   {
    "name": "Panoramic",
@@ -16124,8 +16130,9 @@
    ],
    "score": 5,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "blacksails-vortex-dj"
   },
   {
    "name": "deciphony",

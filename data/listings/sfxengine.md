@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Steam release 23 Jun 2023; the developer says it was written in 2004 and used professionally since. Latest Steam news is a Retro sound pack, 25 Feb 2026; last program update date not found."
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "Builds game sound effects from up to twelve engines in series, from oscillators and samples to custom effects such as Oxyverb and Tuned Flange."
   - text: "Any parameter can be modulated, and the modulators are wav files you can import, draw or edit."

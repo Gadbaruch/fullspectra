@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 1.0.0; announced on Tensorpunk's YouTube channel on 7 Dec 2026 (product page first published 8 Nov 2026)."
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: experimental
     why: "Reshapes sounds inside a generative model's latent space, with effects that act before the audio is decoded."

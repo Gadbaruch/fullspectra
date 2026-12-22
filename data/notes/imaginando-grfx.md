@@ -19,3 +19,4 @@ For data/listings/imaginando-grfx.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new BLEASS Spectral Gate: still hold (agent loop).

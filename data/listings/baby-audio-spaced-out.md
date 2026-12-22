@@ -21,7 +21,7 @@ differentiators:
   - text: "Delay, reverb and modulation in one wet-FX plugin, with a 16-step echo sequencer."
   - text: "A joystick morphs through modulated reverb spaces."
   - text: "Over 50 parameters with no submenus, plus a dice button that generates chains."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: spacey
     why: "Space-echo-inspired delays into deep modulated reverbs."

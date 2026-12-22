@@ -29,3 +29,4 @@ For data/listings/native-instruments-traktor-pro.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new tools in this category (`seq66`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`groovepad`): no claim broken (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) loudly-music-maker-jam: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Vortex DJ: still hold (agent loop).
