@@ -19,3 +19,4 @@ For data/listings/goldwave.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peers `acon-digital-acoustica-8`, `fxchainplayer`, `izotope-rx`, `ocenaudio`, `photosounder`, `rogue-amoeba-fission`, `twistedwave-audio-editor`, `wooji-juice-hokusai-audio-editor` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `boris-fx-sound-forge`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators checked against the new Mastering Console 2 (agent loop): still hold, no change.
+- 2026-12-22 comparative claims checked against the new Restoration Suite 3: still hold (agent loop).

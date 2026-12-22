@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Five processors in one: gate, leveller, de-esser, compressor and limiter, with parallel detection."
   - text: "Made for Waves' eMotion LV1 live mixer, and usable in the studio."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Clean dynamics for stage or studio."

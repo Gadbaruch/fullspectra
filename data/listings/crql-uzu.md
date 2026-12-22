@@ -28,7 +28,7 @@ differentiators:
   - text: "Phases in the frequency domain: it cuts 512 to 8192 notches into the spectrum's magnitudes instead of using all-pass stages or delays."
   - text: "Has Linux builds, and is one of the few in this category available as CLAP."
   - text: "A Blur control and block sizes up to 8192 smear the sound, so it doubles as a spectral sound-design effect; expect latency."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

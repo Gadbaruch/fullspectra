@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A tube vari-mu mastering compressor with a parallel dual tube circuit."
   - text: "Six switchable rectifier settings change the compression character."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

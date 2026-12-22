@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Just three knobs: Attack, Sustain and an output limiter."
   - text: "Started life as a module in Guitar Rig."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Shapes attack and sustain without obvious colour."

@@ -107,6 +107,7 @@ used_by:
   source_url: https://pitchinnovations.com/products/loop2kit
 tags: []
 added: 2026-12-22
+peers_checked: 2026-12-22
 risk_label: none
 reality_confidence: high
 status: approved

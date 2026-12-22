@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Compressor, limiter and de-esser in one; frequency-selective compression also makes it a tone shaper."
   - text: "Models the BSS DPR-402, used for hard-hitting drums on rock, dance and hip-hop records since the 80s."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

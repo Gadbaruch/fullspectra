@@ -18,3 +18,4 @@ For data/listings/just-a-sample.md. Never shown on the site.
 - 2026-12-17 filed under instruments/sample-based/samplers: “modern audio sampler” (developer site)
 - 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Bloom Mura Masa: still hold (agent loop).

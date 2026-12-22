@@ -23,7 +23,7 @@ differentiators:
   - text: "Three LFOs, six waveforms each with separate left and right phase, wired to the lines in one of three routings: one each, shared or mixed."
   - text: "A switch between a clean delay-line model and an Analog BBD mode that adds the colour of the old chips."
   - text: "Still ships 32-bit Windows builds alongside 64-bit, for older hosts."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Analog BBD mode adds bucket-brigade colour."

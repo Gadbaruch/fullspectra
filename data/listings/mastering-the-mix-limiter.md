@@ -30,7 +30,7 @@ differentiators:
   - text: "Destination presets (Spotify, Apple Music, YouTube, SoundCloud, Club, CD, Vinyl and more) set the loudness ranges drawn on its LUFS, dynamic-range and true-peak meters."
   - text: "Three input sliders: clean gain, NRG (harmonic drive for perceived loudness) and PCH (transient enhancement before limiting)."
   - text: "Suggests how far to link left and right channels from the measured stereo correlation of your track."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: []
 industry_use: none found
 risk_label: none

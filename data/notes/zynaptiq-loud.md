@@ -1,0 +1,15 @@
+# LOUD: curator notes
+
+For data/listings/zynaptiq-loud.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No independent review found yet.
+- Reddit could not be searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Dynamics: the maker describes a “feed-back multi-band limiter” at the end of a track, bus and master processor
+- 2026-12-22 differentiators compared with the live listings in the same category

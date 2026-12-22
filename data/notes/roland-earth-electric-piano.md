@@ -1,0 +1,18 @@
+# EARTH Electric Piano: curator notes
+
+For data/listings/roland-earth-electric-piano.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Roland's highlights say 19 piano types; its specifications page names 18.
+- Sound On Sound gave macOS 11 and Windows 10 at launch; Roland's specifications now say macOS 13 and Windows 11.
+- Roland's 2025 press release gives the regular price as $249.99, the Roland Cloud page $249.
+- Launch month: Mix covered it on 24 Oct 2025, Roland's US press release is dated 18 Nov 2025.
+- Reddit could not be searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Real instruments › Keys: Roland says it “captures the full spectrum of classic electric piano sounds” with “a new level of realism and expression”
+- 2026-12-22 differentiators compared with the live listings in the same category

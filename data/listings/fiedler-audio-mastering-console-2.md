@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2025-09"
 last_update_note: "Version 2.0 released Sep 2025 (Mix, Sonic State); KVR lists v2.1.9, date not found"
 added: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: immersive
     why: "Masters Dolby Atmos mixes up to 9.1.6, binaural and Apple Spatial Audio."

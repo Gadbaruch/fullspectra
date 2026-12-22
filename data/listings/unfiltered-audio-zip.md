@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Reacts to six kinds of analysis (level, quietness, brightness, darkness, noisiness, tonalness), so it can squash only noisy or only bright parts."
   - text: "Compressor and downward expander in one."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

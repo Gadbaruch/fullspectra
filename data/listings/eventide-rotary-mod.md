@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2024-03"
 last_update_note: "iOS 1.0.19 (Mar 2024, App Store); desktop version since May 2020"
 added: 2026-12-15
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 differentiators:
   - text: "A Leslie speaker simulation where rotor and horn speeds are set separately, then balanced against each other."
   - text: "Two cabinet sizes, Standard and Giant, plus a high-cut control for a darker tone."

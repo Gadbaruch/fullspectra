@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.6 (KVR news, 2 Dec 2026): native VST3/AU/AAX and standalone, tight mode, single-key tuning, round robin modes, new reverb and wow"
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: cinematic
     why: "Aimed at film composers, with horror and thriller colours."

@@ -1,0 +1,17 @@
+# MegaMorph: curator notes
+
+For data/listings/sync-audio-megamorph.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Workstations › Plugin hosts would also be defensible: it hosts synths and effects. Filed with its sibling MegaMod because the maker leads with the envelope.
+- Version number not shown on the product page.
+- The developer's cart loads the price by script; $79 comes from Sound On Sound and Plugin Boutique.
+- Reddit could not be searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Modulation: the maker's page calls it “an MSEG Envelope that attaches to the bottom of your existing plug-ins”
+- 2026-12-22 differentiators compared with the live listings in the same category

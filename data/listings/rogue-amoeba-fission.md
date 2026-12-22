@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "2.9.5 (13 Aug 2026): macOS 27 support, option-scroll gain adjustment, updated ffmpeg import component"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: lightweight
     why: "A single-file editor with a handful of tools (remove, split, crop, fade, normalise) and no project or track structure."

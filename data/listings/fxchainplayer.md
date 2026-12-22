@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Updated on itch.io 2026-11"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "A desktop audio player for nearly every format, including DSD, tracker modules and C64 SID files."
   - text: "A real-time VST3/AU effect chain in the playback engine, and bounce to file."

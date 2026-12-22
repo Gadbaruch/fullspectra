@@ -21,7 +21,7 @@ differentiators:
   - text: "A bucket-brigade tri-chorus, after the 1970s string-machine and stompbox choruses, combined with Eventide's micro-pitch detuning."
   - text: "Separate depth for left, centre and right voices, plus an envelope that changes the mix or rate with your playing."
   - text: "Swirl and HotSwitch for live tweaks; the UI is built for performance."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: lush
     why: "Syrupy tri-chorus for pads, strings and guitars."

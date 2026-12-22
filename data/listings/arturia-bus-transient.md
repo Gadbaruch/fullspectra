@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A multi-band transient shaper: add or remove attack and sustain separately in each band."
   - text: "A built-in clipper and a real-time display of what each band is doing."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Shapes dynamics without colouring tone."

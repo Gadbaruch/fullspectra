@@ -21,7 +21,7 @@ differentiators:
   - text: "A modelled lo-fi piano using Stanford’s 1995 commuted piano synthesis."
   - text: "Through studio reverb, vinyl or tape noise, flutter, bitcrush and saturation."
   - text: "16 voices and 25 presets."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: lo-fi
     why: "Chillhop piano."

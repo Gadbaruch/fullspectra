@@ -13,3 +13,4 @@ For data/listings/fingerlab-mellowsound.md. Never shown on the site.
 
 ## History
 - 2026-12-20 created and published by agent loop (listings run, queue item from App Store search). Filed under Instruments › Real instruments › Keys, instrument other-keys like Mellotron V and M-Tron: "built from real recordings of our own Mellotron M400, sampled note by note… Every sound is authentic". Free version visible on fingerlab.net/mellowsound. Facts from that page, the App Store page and iTunes lookup, Synthtopia, YouTube oEmbed.
+- 2026-12-22 comparative claims checked against the new EARTH Electric Piano: still hold (agent loop).

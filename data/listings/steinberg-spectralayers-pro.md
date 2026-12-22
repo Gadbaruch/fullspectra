@@ -22,7 +22,7 @@ differentiators:
   - text: "Built around the spectral view: you select, cut and move sound as a picture in layers, down to single harmonics."
   - text: "AI processes unmix songs into stems, and stems into parts such as a drum kit's pieces or a voice and its breaths."
   - text: "Works inside a DAW through ARA2 as well as standalone, with the closest integration in Cubase and Nuendo."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: detailed
     why: "Edits at the level of single frequencies and transients."

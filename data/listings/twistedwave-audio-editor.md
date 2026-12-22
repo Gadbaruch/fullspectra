@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "1.108 (9 Oct 2026, App Store version history); recent builds added customisable default names for new documents and tap-to-edit cursor and selection positions"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: lightweight
     why: "A 38 MB phone and tablet app for recording and editing one file at a time."

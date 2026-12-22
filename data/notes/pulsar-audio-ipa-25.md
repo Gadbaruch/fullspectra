@@ -1,0 +1,17 @@
+# IPA 25: curator notes
+
+For data/listings/pulsar-audio-ipa-25.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sound On Sound gave Windows 7 at launch; Pulsar's page now says Windows 10 or 11.
+- US dollar list price not found on Pulsar's page, which shows euros here.
+- Date of version 1.0.22 not shown.
+- KVR forum threads discuss it but were not read in full; Reddit could not be searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Dynamics: “Multi-VCA Dynamics Processor” on the maker's page, in its Compressors section
+- 2026-12-22 differentiators compared with the live listings in the same category

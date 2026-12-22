@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Photosounder 1.12.1, 18 Jul 2026 (changelog). Version 1.0, 17 Dec 2008. Steam release 11 Aug 2026."
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 differentiators:
   - text: "Imports any JPEG, PNG or BMP picture and plays it as sound, and exports sounds as images to edit in a graphics program."
   - text: "Built for creating as much as cleaning: image tools on the spectrogram for sci-fi textures, extreme stretches and resynthesis, alongside noise and click removal."

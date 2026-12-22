@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Made together with dbx."
   - text: "Very fast attack and just threshold, ratio and output, with some new features added."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

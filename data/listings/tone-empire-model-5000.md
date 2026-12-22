@@ -22,7 +22,7 @@ differentiators:
   - text: "A VCA bus compressor with British-console ratio and timing."
   - text: "Knock adds a low-end boost circuit of its own; TransX adds input and output transformers."
   - text: "Autogain, A/B and up to 8× oversampling."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Transformer colour."

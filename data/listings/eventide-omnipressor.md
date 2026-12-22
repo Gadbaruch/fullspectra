@@ -118,7 +118,7 @@ used_by:
   - who: "Objekt (TJ Hertz, producer and DJ)"
     what: "Uses mostly the Omnipressor for dynamics when mixing in Ableton (MusicRadar interview, Aug 2022)."
     source_url: https://www.musicradar.com/news/objekt-interview-1
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 ---
 
 ## Summary

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 16-band peak limiter for whole mixes, behind a simplified interface."
   - text: "Made for detailed all-in-one mastering and maximising."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Linear-phase multiband limiting."

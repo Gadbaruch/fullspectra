@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two knobs that recreate New York parallel compression: a crushed, EQ'd and saturated copy faded in under the dry sound."
   - text: "A low-end preservation filter keeps kicks and bass out of the crushed copy."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: aggressive
     why: "High-ratio 'Spank' compression for New York-style punch."

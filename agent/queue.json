@@ -11744,7 +11744,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 22 Dec 2026: untitled.stream refuses our requests (403); App Store data readable: a store, share and organise app with stems and pitch/speed edits"
   },
   {
    "name": "DRC",
@@ -12053,8 +12054,9 @@
     "https://www.attackmagazine.com/technique/tutorials/make-your-tracks-bloom-mura-masa-style/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "excite-audio-bloom-mura-masa"
   },
   {
    "name": "Earth Electric Piano",
@@ -12067,8 +12069,9 @@
     "https://www.soundonsound.com/news/roland-release-earth-electric-piano"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "roland-earth-electric-piano"
   },
   {
    "name": "BALANCE",
@@ -12097,7 +12100,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: ikmultimedia.com robots.txt blocks ClaudeBot"
   },
   {
    "name": "Satyrus",
@@ -12111,7 +12115,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: waproduction.com robots.txt blocks ClaudeBot"
   },
   {
    "name": "Concatenator",
@@ -12186,8 +12191,9 @@
     "https://www.soundonsound.com/news/sync-audio-release-megamorph"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "sync-audio-megamorph"
   },
   {
    "name": "Formant",
@@ -12201,7 +12207,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: minimal.audio serves a bot challenge (403)"
   },
   {
    "name": "Re-Esser",
@@ -12244,8 +12251,9 @@
     "https://www.soundonsound.com/news/zynaptiq-introduce-loud-wide"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "zynaptiq-loud"
   },
   {
    "name": "IPA 25",
@@ -12258,8 +12266,9 @@
     "https://www.soundonsound.com/news/pulsar-audio-introduce-ipa-25-plug"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "pulsar-audio-ipa-25"
   },
   {
    "name": "Vari-Amp",
@@ -12304,8 +12313,9 @@
     "https://www.gearnews.com/pb-exclusive-sales-ssl-lmc-perfect-plate-acon-restoration-suite-2/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "acon-digital-restoration-suite-3"
   },
   {
    "name": "Ninja AB",

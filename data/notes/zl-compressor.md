@@ -21,3 +21,4 @@ For data/listings/zl-compressor.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer `pulsar-audio-smasher`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 peers checked against PUSH (kern-audio-push) and AL-1 (naturl-audio-al-1): no change
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new LOUD, IPA 25: still hold (agent loop).

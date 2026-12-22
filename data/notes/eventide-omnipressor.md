@@ -19,3 +19,4 @@ For data/listings/eventide-omnipressor.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude (agent loop) from the scout queue; filed under Dynamics: Eventide calls it a dynamics processor (gating, expansion, compression, limiting), and Plugin Boutique files it under Dynamics Processor. Checked against all live effects/dynamics peers.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new LOUD, IPA 25: still hold (agent loop).

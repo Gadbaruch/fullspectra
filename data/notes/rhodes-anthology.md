@@ -19,3 +19,4 @@ For data/listings/rhodes-anthology.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Real instruments › Keys: Rhodes calls it "the most authentic, playable, and musical representation" of four of its electric pianos, "sampled and modelled" by its team (product page, manual); instrument: electric-piano.
 - 2026-12-20 differentiators re-checked against new shelf peer Mellowsound (Fingerlab): all hold (agent loop).
+- 2026-12-22 comparative claims checked against the new EARTH Electric Piano: still hold (agent loop).
