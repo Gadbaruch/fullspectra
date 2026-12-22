@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A mobile DAW for iPhone, iPad, Android and Chromebook, with AUv3 hosting on iOS."
   - text: "Projects move to Cubase on the desktop."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: linear
     why: "A track timeline with audio, MIDI, automation and a full mixer, like a desktop DAW."

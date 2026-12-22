@@ -31,7 +31,7 @@ keywords:
 differentiators:
   - text: "The only DAW in this category that runs on Windows, Mac, Linux, iOS and Android with one project format."
   - text: "Songtree, an online space for building songs with other users."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: [ai]
 industry_use: none found
 risk_label: none

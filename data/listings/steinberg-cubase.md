@@ -24,7 +24,7 @@ added: 2026-12-07
 differentiators:
   - text: "Detailed MIDI editing with score and expression maps."
   - text: "Instrument Stacks for layering instruments."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: linear
     why: "A classic timeline sequencer with deep MIDI editing, score and expression maps."

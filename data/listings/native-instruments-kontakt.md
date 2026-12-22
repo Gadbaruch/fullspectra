@@ -23,7 +23,7 @@ differentiators:
   - text: "Hosts other makers' libraries: the free Player runs NI's own and over a thousand licensed third-party ones."
   - text: "Libraries not made for the Player open in it for 15 minutes at a time; using them fully takes the full version."
   - text: "The full version adds editing, mapping and scripting, so you can build your own instruments."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: realistic
     why: "Host for most deep-sampled orchestral, piano and guitar libraries, NI's and third parties'."

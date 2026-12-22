@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 14.40 for macOS uploaded 7 Dec 2026 (nch.com.au version log); the first release predates the 2012 reseller sell sheet, exact year not found"
 added: 2026-12-09
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: linear
     why: "A classic multitrack timeline for recording, trimming, splitting and mixing clips."

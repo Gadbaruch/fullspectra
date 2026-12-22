@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.1.1 (itch.io devlog, about 7 Dec 2026; first public version announced on itch.io on 2 Aug 2026)."
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: playful
     why: "Turns a game controller into the instrument, with two built-in music games."

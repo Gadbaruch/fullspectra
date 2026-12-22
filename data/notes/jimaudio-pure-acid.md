@@ -15,3 +15,4 @@ For data/listings/jimaudio-pure-acid.md. Never shown on the site.
 - 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Filed under Workstations › Grooveboxes: the App Store calls it "a bassline synthesizer and drum machine in one app" usable as "a ready-to-go realtime musical instrument (groove box)"; same shelf as Acid Machine 2. Facts from the App Store page and iTunes lookup data (description, price, version, release date, screenshots), YouTube oEmbed.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) polymachine: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-20 differentiators re-checked against new shelf peer(s) microwave-sampler: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) auxy-studio, james-milton-poly-2: still hold; `peers_checked` updated (agent loop).

@@ -30,7 +30,7 @@ differentiators:
   - text: "Per-step chance, plus random pitch or volume for each hit, so a pattern changes as it loops."
   - text: "Comes with named sample packs that a free account can download as files for use in another DAW or sampler; you can also load your own MP3 or WAV."
   - text: "Six mix channels plus master, each with effects slots: bitcrusher, chorus, compressor, delay, distortion with cabinet models, EQ and reverb."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

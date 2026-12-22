@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 3.0.8 on 17 Nov 2026 (App Store)"
 added: 2026-12-20
+peers_checked: 2026-12-22
 differentiators:
   - text: "Makes no sound of its own: every track plays an AUv3 instrument or an external MIDI device, arranged as audio and MIDI clips on a grid."
   - text: "Song sections each have their own length and launch all their clips at once like scenes, and a project exports as an Ableton Live set."

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "23 low-cost, single-instrument libraries."
   - text: "Run in Splice's free INSTRUMENT plug-in."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Felt, upright and vintage pianos, intimate strings and brass."

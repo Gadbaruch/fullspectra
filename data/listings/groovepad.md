@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Google Play updated 15 Oct 2026; iOS 1.24.0 on 10 Sep 2026 (App Store lookup, 'performance and stability improvements')"
 added: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: loop-based
     why: "Every session is built by tapping loops from a genre sound pack on a pad grid."

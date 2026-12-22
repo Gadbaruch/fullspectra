@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2026-11
 last_update_note: Version 2026.11.1-beta2.0.0, 12 Nov 2026 (GitHub releases)
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: linear
     why: A timeline DAW with audio, MIDI, bus and folder tracks, takes, markers and automation lanes.

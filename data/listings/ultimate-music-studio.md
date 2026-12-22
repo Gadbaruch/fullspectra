@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 6.0.0, 15 Dec 2026 (GitHub)
 added: 2026-12-17
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: generative
     why: Writes whole songs with vocals from a style and lyrics.

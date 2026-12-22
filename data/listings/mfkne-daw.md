@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1, released 10 December 2026
 added: 2026-12-15
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 differentiators:
   - text: Drop in a whole song and it finds the beat grid and key, even when the tempo drifts, then plays it in the project tempo and key.
   - text: PARTS cuts a song into lettered sections, with the same letter for parts that sound alike, ready to drag onto tracks.

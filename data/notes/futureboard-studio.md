@@ -20,3 +20,4 @@ For data/listings/futureboard-studio.md. Never shown on the site.
 - 2026-12-19 differentiators compared with the 34 live listings in workstations/full-daws; Maolan is also written in Rust, so the Rust point is tied to the GPUI interface; Haerviu H-707 and others run plug-ins out of process, so that point is tied to ARA 2 and the format list
 - 2026-12-19 images: three official README screenshots (workspace, mixer, audio repair), resized to 1600 px
 - 2026-12-20 differentiators re-checked against new shelf peer SAND (Matteo Caldari): all hold (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) medly: still hold; `peers_checked` updated (agent loop).

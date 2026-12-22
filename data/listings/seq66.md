@@ -33,7 +33,7 @@ differentiators:
   - text: "Mute groups, pattern sets and playlists can be switched from the keyboard or a MIDI grid controller, set up with MIDI Learn."
   - text: "Can run headless from the command line, and works with the Non/New Session Manager."
 tags: []
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none
 reality_confidence: high

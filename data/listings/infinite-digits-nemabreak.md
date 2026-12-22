@@ -23,7 +23,7 @@ differentiators:
   - text: "Operations stay separate from slices, so one chain can be swapped onto another sample, and renders can be captured back in and sliced again."
   - text: "Runs on Linux as well as macOS and Windows (standalone and VST3)."
   - text: "The free edition has every feature but caps a project at three source files; the full licence is $19 one-time."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: glitchy
     why: "Retriggers, jumps, tape stops and bitcrushing chop breaks into stutters."

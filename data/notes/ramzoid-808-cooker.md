@@ -16,3 +16,4 @@ For data/listings/ramzoid-808-cooker.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Samplers: KVR and developer describe a sample player for 808 basses.
+- 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).

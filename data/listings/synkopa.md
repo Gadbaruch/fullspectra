@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 0.9.61, 17 Dec 2026 (GitHub)"
 added: 2026-12-17
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
 - k: loop-based
   why: "You build patterns in a Channel Rack and place them on a playlist."

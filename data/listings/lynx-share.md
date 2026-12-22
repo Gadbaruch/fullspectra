@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: 0.1.34-beta, 6 Dec 2026 (GitHub)
 added: 2026-12-17
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: loop-based
     why: Songs are built from patterns, or from clips launched in a grid.

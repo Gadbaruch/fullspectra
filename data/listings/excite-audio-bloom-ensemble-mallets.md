@@ -23,7 +23,7 @@ differentiators:
   - text: Its factory banks are all tuned percussion (piano, vibraphone, marimba, glockenspiel and bells) as solo voices, full ensembles and ready-made sequences.
   - text: A step sequencer per sample sets trigger, velocity, probability and timing, and modulates pitch, volume, filters and effects per step.
   - text: White keys play 14 sample slots and black keys apply modifiers such as half-time, double-time, reverse and octave shifts.
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: loop-based
     why: "Most presets are tempo-synced mallet loops, phrases and sequences rather than single notes."

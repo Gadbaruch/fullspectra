@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Up to eight sample layers with five time-stretching algorithms."
   - text: "Built for turning found sounds into instruments quickly."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: playful
     why: "Fast drag-and-drop sampling designed around fun."

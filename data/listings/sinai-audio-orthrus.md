@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v1.0.0 (version in the official trial download links on sinaiaudio.com, 2026-12-14); release planned for 14 Dec 2026 after a free public beta (Synthtopia, Rekkerd)"
 added: 2026-12-14
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: experimental
     why: "Each sample layer reshapes the other through keyed spectral filters."

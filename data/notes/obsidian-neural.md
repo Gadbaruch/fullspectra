@@ -20,3 +20,4 @@ For data/listings/obsidian-neural.md. Never shown on the site.
 - 2026-12-17 filed under workstations/live-looping: “AI music generation for live performance… you build your track loop by loop” (developer README)
 - 2026-12-18 differentiators re-checked against new tools in this category (`seq66`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`groovepad`): no claim broken (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) loudly-music-maker-jam: still hold; `peers_checked` updated (agent loop).

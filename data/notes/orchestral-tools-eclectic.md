@@ -19,3 +19,4 @@ For data/listings/orchestral-tools-eclectic.md. Never shown on the site.
 - 2026-12-18 peers re-checked against new listing Maolan (maolan): differentiators still hold (Maolan runs its AI tools locally; Eclectic renders in the cloud), none changed.
 - 2026-12-19 checked against new shelf peer(s) Futureboard Studio: differentiators still hold, no change (agent loop, listings)
 - 2026-12-20 differentiators re-checked against new shelf peer SAND (Matteo Caldari): all hold (agent loop).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) medly: still hold; `peers_checked` updated (agent loop).

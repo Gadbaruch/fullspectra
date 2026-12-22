@@ -11646,7 +11646,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "same as Launchpad: novationmusic.com robots.txt blocks ClaudeBot (checked 18 Dec 2026); App Store data readable"
   },
   {
    "name": "Groovepad",
@@ -11685,9 +11686,10 @@
     "https://apps.apple.com/us/app/id940268124"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "medly"
   },
   {
    "name": "Auxy Studio",
@@ -11698,9 +11700,10 @@
     "https://apps.apple.com/us/app/id1034348186"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "auxy-studio"
   },
   {
    "name": "Music Maker JAM",
@@ -11711,9 +11714,10 @@
     "https://apps.apple.com/us/app/id880929886"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "loudly-music-maker-jam"
   },
   {
    "name": "Flat",
@@ -11724,9 +11728,10 @@
     "https://apps.apple.com/us/app/id1177592149"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tutteo-flat"
   },
   {
    "name": "[untitled]",
@@ -11927,9 +11932,10 @@
     "https://apps.apple.com/us/app/id1477029326"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "james-milton-poly-2"
   },
   {
    "name": "TR-727",
@@ -12032,8 +12038,9 @@
     "https://www.soundonsound.com/news/pitch-innovations-release-loop2kit"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "pitch-innovations-loop2kit"
   },
   {
    "name": "Bloom Mura Masa",
@@ -15428,7 +15435,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-19",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 22 Dec 2026: thenatan.com still serves only a parked page; find the maker's current site (same as DIAL)"
   },
   {
    "name": "Ting",

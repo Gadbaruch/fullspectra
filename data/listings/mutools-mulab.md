@@ -24,7 +24,7 @@ added: 2026-12-07
 differentiators:
   - text: "A built-in modular engine for patching your own synths and effects."
   - text: "Also runs as a plug-in inside other DAWs."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: modular
     why: "Its built-in modular engine lets you patch your own synths, samplers, effects and modulation."

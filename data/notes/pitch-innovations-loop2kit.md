@@ -1,0 +1,19 @@
+# Loop2Kit: curator notes
+
+For data/listings/pitch-innovations-loop2kit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The page also spells it “Loop 2 Kit”.
+- No changelog found; updates since launch are undated.
+- Harris Jayaraj's testimonial is published by the developer; no independent source found.
+- Drum samplers would also be defensible; it takes melodic loops too, and the maker calls it a sampler.
+- Rekkerd reported drag and drop trouble in Logic Pro in Aug 2026; the developer said a fix was in progress.
+- Reddit was not searched this run (it blocks our crawler).
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Samplers: the maker calls it an “intelligent sampler plugin”
+- 2026-12-22 differentiators compared with the live listings in Samplers

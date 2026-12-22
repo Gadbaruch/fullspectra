@@ -28,3 +28,4 @@ For data/listings/infinite-digits-nemabreak.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new INTERSECT: still true (agent loop).
 - 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).

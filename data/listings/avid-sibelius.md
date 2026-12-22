@@ -21,6 +21,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Sibelius 2026.11 for desktop and mobile, 19 Nov 2026 (App Store and Scoring Notes)"
 added: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - { k: ensemble, why: "One master score for any line-up, with every player's part updated automatically." }
   - { k: linear, why: "Music is written bar by bar on staves, from start to end." }

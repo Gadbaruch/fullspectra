@@ -29,3 +29,4 @@ For data/listings/excite-audio-bloom-ensemble-mallets.md. Never shown on the sit
 - 2026-12-17 differentiators checked against the new Just a Sample: still true (agent loop).
 - 2026-12-19 audit: added interface images (Play, Banks) from excite-audio.com.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) ramzoid-808-cooker: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).

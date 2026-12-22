@@ -16,3 +16,4 @@ For data/listings/microwave-sampler.md. Never shown on the site.
 
 ## History
 - 2026-12-20 created and published by the agent loop from the scout queue (Synthtopia 19 Dec 2026). Filed under Grooveboxes: the developer calls it a "hardware-inspired sampler for chopping, flipping, arranging" with pads, scenes and a timeline, the same kind of app as Koala Sampler and BeatMaker 3 on this shelf.
+- 2026-12-22 differentiators re-checked against new shelf peer(s) auxy-studio, james-milton-poly-2: still hold; `peers_checked` updated (agent loop).

@@ -23,7 +23,7 @@ added: 2026-12-07
 differentiators:
   - text: "A virtual rack of instruments you patch with on-screen cables."
   - text: "The Rack also runs as a plugin inside other DAWs."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 keywords:
   - k: hardware-like
     why: "Instruments and effects look and patch like rack hardware, cables included."

@@ -31,7 +31,7 @@ differentiators:
   - text: "Each of its eight rows loads a one-shot from Splice's sample catalogue, picked by type (kick, snare, hats, toms, percussion, FX, synth hits) in a list under the grid."
   - text: "Starts from featured beats by artists such as KSHMR, Lex Luger and KRNE, which you can edit, clear or replace with your own."
   - text: "Exports the pattern as a free MIDI file and the samples via Splice credits, for finishing the beat in a DAW; it doesn't render audio."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-22
 tags: []
 industry_use: none found
 risk_label: none

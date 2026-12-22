@@ -7496,3 +7496,50 @@ meterplugs:
   about: "Founded by Ian Kerr; makes only metering and analysis tools, among them K-Meter, LCAST and Loudness Penalty."
   checked: false
   source: https://www.meterplugs.com/about
+
+medly-labs:
+  name: Medly Labs
+  site: https://medlylabs.com/
+  kind: indie
+  based: Canada
+  about: "Small team behind the Medly music-making app for iPhone and iPad."
+  checked: false
+  source: https://medlylabs.com/about
+
+auxy:
+  name: Auxy
+  site: https://auxy.co/
+  kind: indie
+  based: Sweden
+  founded: 2014
+  about: "Makers of the Auxy Studio app and, since 2026, the Svensson 49 keyboard; built by Henrik Lenberg and Fredrik Gadnell."
+  checked: false
+  source: https://auxy.co/about/
+
+loudly:
+  name: Loudly
+  site: https://www.loudly.com/
+  kind: company
+  based: Berlin, Germany
+  about: "Runs an AI music generator and the Music Maker JAM app, which Magix first developed."
+  checked: false
+  source: https://www.musicmakerjam.app/
+
+tutteo:
+  name: Tutteo
+  site: https://flat.io/
+  kind: company
+  based: London, UK
+  founded: 2012
+  about: "Makers of the Flat notation editor; started by French founders as a student project, now a remote team."
+  checked: false
+  source: https://www.scoringnotes.com/news/flat-sharpens-a-natural-approach-to-platform-agnostic-music-notation-software/
+
+james-milton:
+  name: James Milton
+  site: https://james-milton.com/
+  kind: indie
+  size: solo
+  about: "Developer of the Poly 2 and MV08 iOS music apps."
+  checked: false
+  source: https://james-milton.com/
