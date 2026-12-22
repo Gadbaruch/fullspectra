@@ -1,0 +1,17 @@
+# BritStrip: curator notes
+
+For data/listings/heritage-audio-britstrip.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sound On Sound describes the lighter version as the one for i73 PRO DSP; Heritage Audio and Mix describe two native plug-ins, with and without the preamp. We follow the maker.
+- Ash Soan and others made presets; that is not counted as use.
+- The walkthrough video dates from October 2024, when the plug-in came with i73 PRO interfaces.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Channel strips: the maker calls it a recreation of its console channel strip
+- 2026-12-22 differentiators compared with the live listings in the same category

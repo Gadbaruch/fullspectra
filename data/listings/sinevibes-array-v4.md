@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2025-02"
 last_update_note: "Version 4 released Feb 2025 (KVR, Synthtopia, Rekkerd); developer screenshot shows 4.1.0, date not found"
 added: 2026-12-19
+peers_checked: 2026-12-22
 tags: []
 differentiators:
   - text: "Splits audio into eight bands an octave apart and gates each one with its own step sequence, so parts of the spectrum switch on and off in rhythm."

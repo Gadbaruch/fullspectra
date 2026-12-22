@@ -1,0 +1,17 @@
+# SUCCESSOR: curator notes
+
+For data/listings/heritage-audio-successor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Heritage Audio names Chris Lord-Alge as a user of the hardware; no source found for the plug-in, so nobody is listed under used by.
+- Few plug-in demos found; most videos show the hardware and were left out.
+- Only a wide rack view and a close-up are on the official page.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Dynamics: the maker calls it a “British diode-bridge compressor”
+- 2026-12-22 differentiators compared with the live listings in the same category

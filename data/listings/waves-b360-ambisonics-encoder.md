@@ -17,9 +17,9 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The only plugin here that encodes into Ambisonics B-format for 360° audio."
+  - text: "A dedicated encoder: turns mono, stereo and surround tracks into Ambisonics B-format for 360° audio."
   - text: "For YouTube 360, Facebook 360 and VR projects."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: spacey
     why: "360° Ambisonics mixes."

@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models a vintage Helios console channel, developed with Eddie Kramer."
   - text: "Preamp and EQ with high-end presence and fat low boosts."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

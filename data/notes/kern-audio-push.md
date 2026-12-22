@@ -19,3 +19,4 @@ For data/listings/kern-audio-push.md. Never shown on the site.
 - 2026-12-19 differentiators compared with the live listings in effects/dynamics; FSK Audio Bark24 Dyn's "most bands" claim rewritten (PUSH has 40)
 - 2026-12-20 differentiators re-checked against new shelf peer(s) denise-dragon-fire: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new LOUD, IPA 25: still hold (agent loop).
+- 2026-12-22 comparative claims checked against the new SUCCESSOR: still hold (agent loop).

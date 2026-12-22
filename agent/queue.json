@@ -12360,8 +12360,9 @@
     "https://www.soundonsound.com/reviews/zynaptiq-morph-pro-3"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "zynaptiq-morph-3"
   },
   {
    "name": "Omnipressor",
@@ -12389,8 +12390,9 @@
     "https://www.soundonsound.com/reviews/heritage-audio-successor"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "heritage-audio-successor"
   },
   {
    "name": "Bus Processor 670",
@@ -12404,7 +12406,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: no page found on softube.com (guessed address 404, not in its sitemap); find the official page"
   },
   {
    "name": "BritStrip",
@@ -12417,8 +12420,9 @@
     "https://www.soundonsound.com/reviews/heritage-audio-britstrip"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "heritage-audio-britstrip"
   },
   {
    "name": "Insight 2",
@@ -12432,7 +12436,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: izotope.com answered every request with 429 (rate limit)"
   },
   {
    "name": "Energy Panner 2",
@@ -12445,8 +12450,9 @@
     "https://www.attackmagazine.com/technique/tutorials/panning-effects-for-breakdowns-with-sound-particles-energy-panner/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "sound-particles-energy-panner-2"
   },
   {
    "name": "ANIMATE",
@@ -12460,7 +12466,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "reason": "checked 22 Dec 2026: masteringthemix.com answered every request with 429 (rate limit)"
   },
   {
    "name": "Halo Vision",
@@ -12473,8 +12480,9 @@
     "https://www.soundonsound.com/reviews/nugen-audio-halo-vision"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "nugen-audio-halo-vision"
   },
   {
    "name": "Monoment Bass",
@@ -12609,8 +12617,9 @@
     "https://www.soundonsound.com/reviews/sound-particles-brightness-panner"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "sound-particles-brightness-panner-2"
   },
   {
    "name": "RP-Distort 2",
@@ -14746,7 +14755,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "checked 22 Dec 2026: no page found on softube.com (guessed address 404, not in its sitemap); find the official page"
   },
   {
    "name": "Boris FX Hub",
@@ -15546,8 +15556,10 @@
     "https://www.gearnews.com/pb-exclusive-sales-ssl-lmc-perfect-plate-acon-restoration-suite-2/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "duplicate",
+   "added": "2026-12-20",
+   "slug": "acon-digital-restoration-suite-3",
+   "reason": "older version of the listed Restoration Suite 3"
   },
   {
    "name": "ROYAL 2",

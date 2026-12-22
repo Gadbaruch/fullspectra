@@ -15,3 +15,4 @@ For data/listings/zynaptiq-wide.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Stereo imaging: Zynaptiq calls it stereo imaging and mono-to-stereo upmixing.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).

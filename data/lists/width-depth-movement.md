@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
 how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
-updated: 2026-12-19
+updated: 2026-12-22
 sections:
   - heading: Width
     picks:
@@ -36,8 +36,8 @@ sections:
         why: "A rhythmic auto-panner with tempo-synced LFO, step and random modes. A threshold lets the music's own dynamics move the pan."
       - tool: eventide-instant-flanger-mk-ii
         why: "Eventide's 1975 Instant Flanger, with the sweep driven by an oscillator or by an envelope follower that tracks your playing."
-      - tool: waves-brauer-motion
-        why: "A circular auto-panner designed with mixer Michael Brauer for 3D-like, spherical motion, with two panners you can sync and modulate."
+      - tool: sound-particles-energy-panner-2
+        why: "A panner driven by loudness: the louder the sound, the further it moves, in stereo or surround. The part makes its own movement, with no automation to draw."
       - tool: bleass-dragonfly
         why: "A tremolo whose rate can follow MIDI, the input or a sidechain, so the movement reacts to the track."
 ---

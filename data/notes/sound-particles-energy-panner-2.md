@@ -1,0 +1,18 @@
+# Energy Panner 2: curator notes
+
+For data/listings/sound-particles-energy-panner-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Euro price not read: the site shows it only after switching currency.
+- Trial length: news outlets say 30 days; the product page only says a free trial.
+- Most demo videos show the first version.
+- The Alan Meyerson credit comes from the developer’s announcement and product page; the webinar itself was not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Stereo & imaging: the maker calls it a “dynamic panner controlled by loudness”
+- 2026-12-22 differentiators compared with the live listings in the same category

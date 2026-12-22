@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Renaissance EQ, compression and gating with a double-precision audio path."
   - text: "Separate sidechains for the gate and the compressor."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Clean, double-precision processing."

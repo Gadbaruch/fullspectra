@@ -22,7 +22,7 @@ differentiators:
   - text: "Shows a stereo recording as a map of frequency against left-right position, and you select a sound by drawing a box around it."
   - text: "Solos, mutes or inverts the selection, and can send it to a second output so one part of a mix gets its own effects."
   - text: "Grew out of the Focus EQ in zplane's song-learning app deCoda, for pulling one instrument out of a finished mix."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: visual
     why: "You work on a frequency and stereo display, selecting what you see."

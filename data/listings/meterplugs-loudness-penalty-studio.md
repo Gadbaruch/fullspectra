@@ -94,6 +94,7 @@ community:
   - label: X
     url: https://x.com/meterplugs
 added: 2026-12-22
+peers_checked: 2026-12-22
 tags: []
 risk_label: none
 reality_confidence: high

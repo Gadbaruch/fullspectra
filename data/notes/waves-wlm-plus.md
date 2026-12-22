@@ -27,3 +27,4 @@ For data/listings/waves-wlm-plus.md. Never shown on the site.
 - 2026-12-19 differentiators checked against the new Oscar (agent loop): still hold, no change.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`mastering-the-mix-reference-3`): no claim broken (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer `meterplugs-loudness-penalty-studio`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-22 comparative claims checked against the new Halo Vision: still hold (agent loop).

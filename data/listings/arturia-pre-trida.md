@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Trident A-Range model in this category, with its preamp and EQ."
   - text: "A channel strip for tonal shaping rather than surgical EQ."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: warm
     why: "Console colour."

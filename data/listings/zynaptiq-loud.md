@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.0.0, 25 Sept 2026 (Zynaptiq change log)"
 added: 2026-12-22
+peers_checked: 2026-12-22
 keywords:
   - k: minimal
     why: "One main dial with Tone, Mix and two modes around it."

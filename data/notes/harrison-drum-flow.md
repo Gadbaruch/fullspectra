@@ -21,3 +21,4 @@ For data/listings/harrison-drum-flow.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-19 filed under effects/channel-strips: Plugin Boutique section "Channel Strip" and Harrison’s description, "an all-in-one drum processing suite" with six reroutable effects; follows Bass Flow
 - 2026-12-19 differentiators compared with every live listing in effects/channel-strips
+- 2026-12-22 comparative claims checked against the new BritStrip: still hold (agent loop).

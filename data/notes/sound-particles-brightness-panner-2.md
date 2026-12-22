@@ -1,0 +1,17 @@
+# Brightness Panner 2: curator notes
+
+For data/listings/sound-particles-brightness-panner-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No video of version 2 found; the demos show the first version.
+- Euro price not read: the site shows it only after switching currency.
+- Trial length: news outlets say 30 days; the product page only says a free trial.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Stereo & imaging, next to Energy Panner 2: a panner driven by frequency content
+- 2026-12-22 differentiators compared with the live listings in the same category

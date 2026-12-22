@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-09"
 last_update_note: "Released September 2025 (Sound On Sound, 23 Sept 2025); version 1.0.22 on the site is undated"
 added: 2026-12-22
+peers_checked: 2026-12-22
 keywords:
   - k: hardware-like
     why: "Models the detection, knees and release of a classic VCA bus compressor."

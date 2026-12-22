@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Learns a noiseprint, then removes broadband noise like hiss and air conditioning."
   - text: "For tracks, mixes or damaged recordings."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Removes hiss while keeping the music."

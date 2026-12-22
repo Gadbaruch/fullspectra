@@ -28,3 +28,4 @@ For data/listings/unfiltered-audio-specops.md. Never shown on the site.
 - 2026-12-17 differentiators checked against new peer(s) noise-repellent (agent loop). Nothing contradicted.
 - 2026-12-18 differentiators re-checked against new shelf peer Micrograph (Noiz Audio); all hold
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).

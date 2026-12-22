@@ -1,0 +1,18 @@
+# MORPH 3: curator notes
+
+For data/listings/zynaptiq-morph-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Both quoted users worked with versions before 3.
+- The Heptapod quote is published by the developer.
+- AU5 is named as a user in Zynaptiq’s press release and on Equipboard; no primary source read.
+- Demo videos were checked for title and channel only, not watched.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Spectral & granular: the maker calls it “a real-time plug-in for audio morphing”, with a granular style-transfer module. Multi-FX, where WORMHOLE sits, would also be defensible
+- 2026-12-22 differentiators compared with the live listings in the same category

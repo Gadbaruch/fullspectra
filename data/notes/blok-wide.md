@@ -15,3 +15,4 @@ For data/listings/blok-wide.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from https://blokaudio.com/plugins, https://blokaudio.com/trial, the home page plans and FAQ, the legal centre (publisher ESTRELA RECORDS) and the public catalogue JSON the site loads (/api/v1/catalog/platform, /api/v1/billing/offers). Filed under Stereo imaging: BLOK catalogue category "Stereo Width". Image: official interface image from the BLOK player (catalogue covers are artwork, not used). Differentiators checked against every live listing on the shelf for "only" claims; none affected and none made.
+- 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).

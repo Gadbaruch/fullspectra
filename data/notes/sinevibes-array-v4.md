@@ -13,3 +13,4 @@ For data/listings/sinevibes-array-v4.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by the agent loop (listings task) from the queue; filed under Spectral & granular: Sinevibes describes it as a "spectral sequencer effect plugin".
+- 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).

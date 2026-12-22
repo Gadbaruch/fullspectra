@@ -28,3 +28,4 @@ For data/listings/waves-b360-ambisonics-encoder.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Upsizer FX and Virtual Stage FX: still true (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `time-off-audio-dime-ms`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 "the only plugin here that encodes into Ambisonics" no longer holds: Energy Panner 2 and Brightness Panner 2 also output Ambisonics; rewritten (agent loop).

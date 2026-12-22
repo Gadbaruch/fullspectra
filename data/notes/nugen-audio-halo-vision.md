@@ -1,0 +1,18 @@
+# Halo Vision: curator notes
+
+For data/listings/nugen-audio-halo-vision.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Channel limit: the product page mentions mixes up to 7.1.4, while NUGEN’s v1.2 news says 7.1.2; the listing gives neither.
+- The interface image is from the current product page but dates from 2022, before v1.2.
+- All three users come from stories built on NUGEN Audio material, so the status stays below staple.
+- Plugin Boutique still lists older minimum systems; we follow NUGEN’s page.
+- Reddit was not searched.
+
+## History
+- 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-22 filed under Metering & analysis: the maker calls it a “real-time visual analysis suite”
+- 2026-12-22 differentiators compared with the live listings in the same category

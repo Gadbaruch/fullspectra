@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Ocean Way Nashville control rooms over headphones."
   - text: "For mixing on headphones."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-22
 keywords:
   - k: transparent
     why: "Accurate reference."
