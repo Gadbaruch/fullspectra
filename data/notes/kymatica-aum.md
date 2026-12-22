@@ -29,3 +29,4 @@ For data/listings/kymatica-aum.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
 - 2026-12-22 updated to version 1.5 (App Store, 14 Dec 2026: MIDI Clock receive, iOS 13+); Synthtopia mention added (agent loop, scout).
+- 2026-12-22 first differentiator rewritten: "only iPad-only host" was wrong (AUM also runs on iPhone, and Audiobus is an iOS-only host in the same category) (agent loop, scout).
