@@ -21,7 +21,7 @@ differentiators:
   - text: "Detects the key and scale of any audio in real time, showing three likely keys with percentages."
   - text: "Suggests compatible notes and chords you can audition or drag into the DAW as MIDI."
   - text: "Version 2 adds MIDI input and integration, and offline analysis."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: educational
     why: "Learn which notes and chords fit."

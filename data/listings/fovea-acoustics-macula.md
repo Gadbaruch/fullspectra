@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.1.4 on the developer’s site, 22 Dec 2026"
 added: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: automatic
     why: "Listens to the take, finds the key and sets the chain."

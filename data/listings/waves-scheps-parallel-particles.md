@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four parallel processors (thick, bite, air, sub) from Andrew Scheps."
   - text: "Adds thickness, presence, air or deep subs without a full chain."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: warm
     why: "Thickness and weight."

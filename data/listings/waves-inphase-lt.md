@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A simplified InPhase: phase alignment with fewer controls."
   - text: "Made for quick fixes on multi-miked sources."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: transparent
     why: "Phase alignment without tone change."

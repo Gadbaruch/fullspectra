@@ -86,7 +86,7 @@ mentions:
     date: "2025-06"
     note: "Goes through the four related effects and lists FILT-R’s original six filter types."
 used_by: []
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 ---
 
 ## Summary

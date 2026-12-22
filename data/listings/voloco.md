@@ -32,7 +32,7 @@ differentiators:
   - text: "Detects the key of the beat you load, including free in-app beats from the BeatStars library, and tunes the voice to it."
   - text: "Records several vocal layers in one project and adds vocal separation from songs, Auto Mix, Auto Master and lyric writing in the same app."
   - text: "Free to use with ads; subscriptions are bought in the app, and the presets also load in the free Voloco Performer plug-in on Mac and PC."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 industry_use: none found
 risk_label: none
 reality_confidence: high

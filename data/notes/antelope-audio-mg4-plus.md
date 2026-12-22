@@ -19,3 +19,4 @@ For data/listings/antelope-audio-mg4-plus.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-rare-filters: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
+- 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)

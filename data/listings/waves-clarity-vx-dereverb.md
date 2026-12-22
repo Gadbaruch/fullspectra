@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Removes the room from voice recordings with a neural network."
   - text: "Made for recordings in untreated spaces."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 tags: [ai]
 industry_use: "none found"
 risk_label: none

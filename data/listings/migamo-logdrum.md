@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No version or release date on the developer page (read 19 Dec 2026); year inferred from the product being on sale now"
 added: 2026-12-19
+peers_checked: 2026-12-23
 keywords:
   - k: funky
     why: "Made for the bouncing, pitched log drum bass lines of amapiano."

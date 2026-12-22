@@ -1,0 +1,17 @@
+# CR-78 Drum Machine: curator notes
+
+For data/listings/cherry-audio-cr-78.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The famous users named on the product page (Blondie, Phil Collins and others) played the hardware, not this plug-in, so "used by" stays empty.
+- MusicTech’s review was not read: the site’s robots.txt blocks our crawler.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Drum synths: Cherry Audio says it uses modelled synthesis, not samples
+- 2026-12-23 differentiators compared with the live listings in the same category

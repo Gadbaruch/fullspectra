@@ -26,7 +26,7 @@ keywords:
     why: "Stereo chorus, phaser and auto-pan for wide, moving keys and pads."
   - k: hardware-like
     why: "One rack panel of knobs and faders laid out like the piano's effects section."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 differentiators:
   - text: "Models the stereo effects section of the Rhodes MK8 piano, made by Rhodes itself: drive, EQ/filter, Vari-Pan, VCA compressor, phaser, chorus and delay in a fixed rack."
   - text: "The chorus and delay are bucket-brigade models, and the delay adds jitter, clipping, low and high cut, tap tempo and ping-pong."

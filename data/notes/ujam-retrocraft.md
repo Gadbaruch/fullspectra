@@ -1,0 +1,19 @@
+# RETROCRAFT: curator notes
+
+For data/listings/ujam-retrocraft.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: UJAM’s own page didn’t show it to our crawler.
+- Lo-fi & degrade is also defensible; filed next to Finisher RETRO.
+- Preset counts differ: UJAM says over 150, its launch text says 100 plus 56 basic ones.
+- UJAM’s page carries many artist testimonials; none clearly says where the plug-in was used, so "used by" stays empty.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Multi-FX: UJAM’s launch text calls it a creative multi-effect plugin
+- 2026-12-23 differentiators compared with the live listings in the same category

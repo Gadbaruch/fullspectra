@@ -18,3 +18,4 @@ For data/listings/pulsar-audio-poseidon.md. Never shown on the site.
 - 2026-12-19 created and published by Claude (agent loop). Filed under Effects > EQ & filter: Pulsar calls it a "Musical Console EQ" and the manual describes the Trident A-Range EQ section it models. Differentiators written after reading all eq-filter peers (closest: pulsar-audio-w495, soundtoys-sie-q, native-instruments-solid-eq, softube-equalizers). Images: Pulsar product page (rack render with curve display; in-DAW screenshot on a laptop). Demos checked with YouTube oEmbed.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
+- 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)

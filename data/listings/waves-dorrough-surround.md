@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Dorrough-style meters for 5.0 and 5.1 surround."
   - text: "Shows density per channel."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

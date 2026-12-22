@@ -21,7 +21,7 @@ differentiators:
   - text: "The only surround upmixer in this category: stereo to 5.0 or 5.1."
   - text: "Eight modes for different material, with Ambience controls for the size of the surround stage and Punch controls that move transients between the front pair and the centre."
   - text: "UM226 adds LoAir, which generates an octave-lower harmonic for the LFE channel, and a steep low-pass filter on that channel."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: immersive
     why: "Spreads a stereo mix around a 5.0 or 5.1 speaker setup."

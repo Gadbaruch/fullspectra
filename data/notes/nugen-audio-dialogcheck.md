@@ -1,0 +1,19 @@
+# DialogCheck: curator notes
+
+For data/listings/nugen-audio-dialogcheck.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Both "used by" stories appear in Mix and seem to be based on NUGEN Audio material.
+- Metering & analysis has mostly music tools; this one is for post-production, noted in the summary.
+- The interface image is from an October 2025 upload, before versions 1.1 and 1.2.
+- Production Expert’s review was not read: the site’s robots.txt blocks our crawler.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Metering & analysis: NUGEN Audio calls it a dialog intelligibility meter
+- 2026-12-23 differentiators compared with the live listings in the same category

@@ -1,0 +1,17 @@
+# VOXCRAFT: curator notes
+
+For data/listings/ujam-voxcraft.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “No de-esser, noise removal or note editor” is read from the interface, UJAM’s module list and its launch text, not from a hands-on test.
+- Sound On Sound’s page gives $39, the introductory price; UJAM lists $69.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Pitch & vocal: UJAM describes it as a tool for vocal manipulation
+- 2026-12-23 differentiators compared with the live listings in the same category

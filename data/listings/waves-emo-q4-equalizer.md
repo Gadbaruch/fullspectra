@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A four-band paragraphic EQ optimised for the stage."
   - text: "Works alone or inside the eMotion LV1 channel strip, where its analyser also runs."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: transparent
     why: "Clean live EQ."

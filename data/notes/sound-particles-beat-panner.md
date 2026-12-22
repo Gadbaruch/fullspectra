@@ -1,0 +1,19 @@
+# Beat Panner: curator notes
+
+For data/listings/sound-particles-beat-panner.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sound On Sound gives older minimum systems (macOS 10.15, Windows 10); we follow the developer’s specs page.
+- Plugin Boutique showed $149 on 23 Dec 2026, which matches the launch price; the developer lists $199.
+- The interface image shows version 1.0.0; the current one is 1.1.1.
+- Michael Boddicker’s testimonial on the product page describes a first try, so it isn’t listed as "used by".
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Stereo & imaging: Sound Particles calls it a panning sequencer; sits with its sibling panners
+- 2026-12-23 differentiators compared with the live listings in the same category

@@ -1,0 +1,18 @@
+# BLEASS Peaks: curator notes
+
+For data/listings/bleass-peaks.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Desktop minimum systems come from Plugin Boutique; BLEASS’s page doesn’t give them.
+- One BLEASS video title mentions CLAP; it could mean the hand-clap sound or the plug-in format, so the format is not listed.
+- Beardyman made a video with it, linked from BLEASS’s page; kept as a demo, not a "used by" claim.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: EQ & filter: BLEASS calls it a playable polyphonic filter
+- 2026-12-23 differentiators compared with the live listings in the same category

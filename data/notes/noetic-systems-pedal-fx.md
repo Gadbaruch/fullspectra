@@ -19,3 +19,4 @@ For data/listings/noetic-systems-pedal-fx.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Macula: still hold (agent loop).
+- 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)

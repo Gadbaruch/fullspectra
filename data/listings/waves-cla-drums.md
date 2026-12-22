@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Covers six drum mic positions, from kick and snare to overheads and room, in one plugin."
   - text: "Chris Lord-Alge's settings, aimed at rock drums."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: bright
     why: "Radio-ready rock drums."

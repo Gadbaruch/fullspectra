@@ -16,3 +16,4 @@ For data/listings/panorama-audio-labs-panoramic.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Stereo & imaging: the maker calls it a “stereo field plugin”
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)

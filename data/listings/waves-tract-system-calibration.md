@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Measures a PA, auto-corrects system EQ and time-aligns speakers."
   - text: "A full live-system calibration suite rather than a single meter."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: detailed
     why: "Measurement and analysis of the PA."

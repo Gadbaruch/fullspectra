@@ -18,3 +18,4 @@ For data/listings/crash-united-klattsch.md. Never shown on the site.
 - 2026-12-19 checked against new shelf peer session-loops-vocalnet (AI voice cloning plugin): differentiators still hold, no change (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`voloco`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer(s) `united-plugins-traptune`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-23 comparative claims checked against VOXCRAFT: no change (agent loop)

@@ -16,3 +16,4 @@ For data/listings/sound-particles-brightness-panner-2.md. Never shown on the sit
 - 2026-12-22 filed under Stereo & imaging, next to Energy Panner 2: a panner driven by frequency content
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).
+- 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)

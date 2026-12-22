@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2023-07"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-23
 differentiators:
   - text: "A hybrid drum synth that models gritty, sampled-from-vinyl beats without samples."
   - text: "Spectral and modelled drums through studio reverb, a record or tape player and a digital sampler."

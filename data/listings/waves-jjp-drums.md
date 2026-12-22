@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Separate parallel chains for kick, snare and toms from Jack Joseph Puig."
   - text: "Recreates his drum processing on records by Sheryl Crow and Goo Goo Dolls."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: gritty
     why: "Parallel compression punch."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two main controls for pitched-up or pitched-down vocal effects, with zero latency."
   - text: "Made for quick character changes while tracking."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 keywords:
   - k: experimental
     why: "Extreme pitch and formant shifts for character voices."

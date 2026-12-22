@@ -16,3 +16,4 @@ For data/listings/rast-sound-mad-filter-2.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by the agent loop from the scout queue (BPB 19 Dec 2026). Developer confirmed as Rast Sound (product page title and interface). Filed under EQ & filter: the developer calls it a filter with "analog character" and movement; it filters rather than modulates.
 - 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
+- 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)

@@ -17,3 +17,4 @@ For data/listings/calfnxt.md. Never shown on the site.
 - 2026-12-22 filed under Multi-FX, like Calf Studio Gear: a suite covering dynamics, EQ, reverb, modulation and pitch
 - 2026-12-22 industry-use search: nothing found
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)

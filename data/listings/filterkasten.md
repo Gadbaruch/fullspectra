@@ -27,7 +27,7 @@ keywords:
     why: "Analog-style drive."
   - k: real-time
     why: "Tempo-synced movement."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -31,7 +31,7 @@ differentiators:
   - text: "In MIDI mode you set the lowest and highest note, so a melody can travel from one side to the other as it climbs."
   - text: "Each input channel can follow its own path, seen in a circular, polygon or room view."
   - text: "Goes from mono and stereo up to 22.2, 360 Reality Audio and 6th-order Ambisonics, with a mixer for the output channels."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 tags: []
 industry_use: none found
 risk_label: none

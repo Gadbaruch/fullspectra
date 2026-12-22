@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The Minimoog ladder filter as an effect, with modulation added."
   - text: "Runs standalone as well as a plugin, which few tools here do."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: warm
     why: "Arturia describes it as warm and silky."

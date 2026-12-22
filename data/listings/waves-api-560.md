@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the API 560 ten-band graphic EQ from 1967."
   - text: "Proportional-Q filters for broad-stroke tone shaping."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

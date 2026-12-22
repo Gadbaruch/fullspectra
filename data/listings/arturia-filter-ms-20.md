@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The KORG MS-20 filters as an effect, with distortion built in."
   - text: "Runs standalone as well as a plugin, which few tools here do."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: gritty
     why: "Built-in distortion and screaming filters."

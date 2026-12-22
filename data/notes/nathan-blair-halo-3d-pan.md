@@ -24,3 +24,4 @@ For data/listings/nathan-blair-halo-3d-pan.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-wide: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).
+- 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)

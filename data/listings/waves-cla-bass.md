@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's bass chain: sub, bass, treble, compression, drive and pitch controls."
   - text: "Aimed at modern rock and pop bass."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: gritty
     why: "Driven rock bass."

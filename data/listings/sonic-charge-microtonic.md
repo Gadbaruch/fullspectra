@@ -22,7 +22,7 @@ differentiators:
   - text: "Its synthesis engine was later built into Teenage Engineering's PO-32 Tonic hardware, which can exchange sounds with it."
   - text: "Randomises and morphs between whole kits and between patterns to find new drum sounds."
   - text: "On sale since December 2003, with version 3.3.4 adding VST3 in 2022; a 3-week free trial before the $99 licence."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-23
 keywords:
   - k: hardware-like
     why: "A drum-machine workflow: eight synthesized channels driven by a built-in step pattern engine that syncs to the host."

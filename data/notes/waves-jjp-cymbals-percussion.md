@@ -49,3 +49,4 @@ For data/listings/waves-jjp-cymbals-percussion.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new LensVox, Pedal FX: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Macula: still hold (agent loop).
+- 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)

@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.8.10 (beta), October 2026 (BLOK catalogue data)"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: minimal
     why: "One Depth control."

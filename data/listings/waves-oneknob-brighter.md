@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob that adds brightness from the mid-highs up."
   - text: "For lifting dull tracks quickly."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: bright
     why: "Intelligent treble boost."

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tracks the pitch of a monophonic source and adds tuned subharmonics, so the low end stays in key."
   - text: "A pitch-following EQ boost and analog-style resonant filters, then saturation, compression and mono-bass in one strip."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: warm
     why: "Analog-modelled filter network and saturation add harmonics."

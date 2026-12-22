@@ -18,7 +18,7 @@ last_update: "2026-12"
 last_update_note: "first release (MusicRadar and Sound On Sound, December 2026)"
 keywords: [{"k": "visual", "why": "Each section has its own moving display of what it is doing."}, {"k": "bright", "why": "Air control and an Exciter add high-frequency texture."}, {"k": "real-time", "why": "A low-latency Live mode for hearing the processed voice while recording."}]
 differentiators: [{"text": "Built around mix engineer Yoad Nevo's own vocal chain, in a fixed order from input cleanup to reverb."}, {"text": "Seven sections stay in view at once, each with two or three controls and a deeper panel with its own display."}, {"text": "Live mode cuts latency for singing through it; Mixing mode is for working on the take afterwards."}, {"text": "Delta Listen plays only what the denoiser, de-essers and resonance smoothing are taking away."}]
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 tags: []
 risk_label: "none"
 reality_confidence: "high"

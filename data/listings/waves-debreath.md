@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Finds and reduces breath sounds automatically."
   - text: "Can output only the breaths, and fill reduced spots with room tone."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 keywords:
   - k: transparent
     why: "Reduces breaths while leaving words untouched."

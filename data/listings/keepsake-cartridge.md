@@ -18,7 +18,7 @@ last_update: "2026-12"
 last_update_note: "Manual dated 2 Dec 2026"
 added: "2026-12-16"
 differentiators: [{"text": "Everything it plays goes into a four-beat memory, and each hit can make blocks of it repeat, jump or run backwards on the host's beat grid."}, {"text": "Each voice plays 0.5 to 20 milliseconds of a sample, shaped with a tone, one-bit noise, ring modulation and a crusher that goes down to 1 bit."}, {"text": "DRIFT slides between your kit and a randomised version of it, and zero always brings the original back."}, {"text": "Kits save as one text file with their four samples inside, and dropping the file on the panel loads it."}]
-peers_checked: 2026-12-19
+peers_checked: 2026-12-23
 tags: []
 keywords: [{"k": "glitchy", "why": "Hits scramble the last four beats into repeats, jumps and reversals."}, {"k": "lo-fi", "why": "One-bit noise and a bit crusher that goes down to 1 bit."}, {"k": "experimental", "why": "Four tiny sample clicks and a corruptible memory instead of a normal drum kit."}, {"k": "cheap-but-special", "why": "Costs $19."}]
 industry_use: "none found"

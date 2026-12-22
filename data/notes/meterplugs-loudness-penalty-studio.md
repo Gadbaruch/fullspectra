@@ -19,3 +19,4 @@ For data/listings/meterplugs-loudness-penalty-studio.md. Never shown on the site
 - 2026-12-22 differentiators compared with the live listings in Metering & analysis (MasterCheck 2 previews codecs; this app previews level only)
 - 2026-12-22 comparative claims checked against the new Halo Vision: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Youlean Loudness Meter 2: still hold (agent loop).
+- 2026-12-23 differentiators re-checked against DialogCheck: no change (agent loop)

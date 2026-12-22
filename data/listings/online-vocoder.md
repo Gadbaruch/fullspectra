@@ -18,7 +18,7 @@ last_update: "2026-12"
 last_update_note: "pages dated 15 Dec 2026 in the sitemap"
 keywords: [{"k": "playful", "why": "Made for robot voices, memes and clips to pass to a friend."}, {"k": "audiovisual", "why": "Takes video in and exports a captioned vertical clip with the new sound."}, {"k": "lightweight", "why": "Opens in a tab, with nothing to install."}]
 differentiators: [{"text": "Runs in a browser tab with no account or install; your recordings are processed on your device and not uploaded."}, {"text": "Works on video as well as sound: it keeps your footage, adds captions and visual effects, and exports a vertical clip."}, {"text": "Can use your own song as the carrier, with an Auto beat button that lines the first phrase up with a strong beat."}, {"text": "Free mixes stop at 30 seconds; a $4.99 monthly plan raises that to 90."}]
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 tags: []
 risk_label: "none"
 reality_confidence: "medium"

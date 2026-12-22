@@ -23,7 +23,7 @@ differentiators:
   - text: "Modern mode drops the pitch while staying on the beat, sliced by transients or a set interval, alongside the classic pitch-and-speed drop."
   - text: "Loop mode repeats a slice of audio as it slows, for stutter fills and DJ-style transitions; since v1.1 releasing the knob also gives a tape-start."
   - text: "At $16 / €14, one of the cheapest paid tools in this category."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 keywords:
   - k: glitchy
     why: "Loop mode turns the stop into a stutter fill."

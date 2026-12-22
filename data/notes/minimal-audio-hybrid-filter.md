@@ -21,3 +21,4 @@ For data/listings/minimal-audio-hybrid-filter.md. Never shown on the site.
 - 2026-12-19 created and published by Claude (agent loop, listings) from the scout queue (Plugin Boutique Effects / Filter, BPB free notice 2026-05-01); filed under EQ & Filter.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) rast-sound-mad-filter-2: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
+- 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)

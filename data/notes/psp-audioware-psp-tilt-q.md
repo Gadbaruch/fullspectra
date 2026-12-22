@@ -1,0 +1,18 @@
+# PSP Tilt-Q: curator notes
+
+For data/listings/psp-audioware-psp-tilt-q.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- PSP’s page has testimonials (Maor Appelbaum, Alberto Rizzo Schettino, Enrico De Paoli). Only Schettino clearly describes regular use; not counted as "used by" without an independent source.
+- macOS minimum: PSP’s page says 10.14, Sound On Sound’s news says 10.15; we follow PSP.
+- The review date (May 2026) comes from a search summary; the page shows none.
+- Demo videos were checked for title and channel, not watched.
+- "Used by" was searched with one or two queries, not the full set in the skill; Reddit got one shared query with no threads found; Equipboard was not searched.
+
+## History
+- 2026-12-23 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: EQ & filter: PSPaudioware calls it a tilt and contour equalizer
+- 2026-12-23 differentiators compared with the live listings in the same category

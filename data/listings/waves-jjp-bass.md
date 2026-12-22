@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Jack Joseph Puig's parallel processing for electric and synth bass."
   - text: "Recreates his chains on records by U2 and Mary J. Blige."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: warm
     why: "Full low end."

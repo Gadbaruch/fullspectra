@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2025-07"
 last_update_note: "1.0.3 (bug fixes), dated 14 Jul 2025 in Dreamtonics' news post as seen in search results; KVR lists 1.0.3 as current"
 added: 2026-12-14
-peers_checked: 2026-12-20
+peers_checked: 2026-12-23
 keywords:
   - k: real-time
     why: "Transforms the voice as it plays, down to 35 ms latency in the lowest-latency mode."

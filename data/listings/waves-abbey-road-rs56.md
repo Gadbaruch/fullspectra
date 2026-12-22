@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Abbey Road's RS56 'Curve Bender', originally a mastering EQ at the studio."
   - text: "Three bands of broad shaping, recreated for creative mixing."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

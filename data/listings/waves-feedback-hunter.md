@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Finds feedback frequencies on stage monitors and PA with one click, then cuts them."
   - text: "Made for ringing out live systems quickly."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 keywords:
   - k: transparent
     why: "Removes feedback without changing the mix."

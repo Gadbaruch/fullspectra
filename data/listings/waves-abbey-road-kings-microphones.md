@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models three rare vintage microphones from Abbey Road, used on the film 'The King's Speech'."
   - text: "Applies their character to any signal, from period broadcast tone to warm colour."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-23
 tags: [emulation]
 industry_use: "none found"
 risk_label: none
