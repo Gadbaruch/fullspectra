@@ -6,7 +6,7 @@ developer: Kymatica
 developer_note: "Jonatan Liljedahl, Kymatica AB, Sweden"
 category: workstations/plugin-hosts
 platforms: [iOS]
-platforms_note: "iPhone and iPad · hosts AUv3, Inter-App Audio and Audiobus · Ableton Link"
+platforms_note: "iPhone and iPad, iOS 13 or later · hosts AUv3, Inter-App Audio and Audiobus · Ableton Link"
 formats: [Standalone]
 price_usd: 24.99
 price_model: paid
@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "A mixer-style host that's easy to start, with deep routing once you build bigger setups."
 first_release: "2016-02"
 first_release_confidence: high
-last_update: "2025-11"
-last_update_note: "1.4.8 (23 Nov 2025, App Store)"
+last_update: "2026-12"
+last_update_note: "1.5 (14 Dec 2026, App Store): receives MIDI Clock, so it can follow external hardware"
 added: 2026-12-07
 differentiators:
   - text: "The only iPad-only host in this category, for AUv3 instruments and effects."
@@ -62,7 +62,12 @@ demos:
     youtube_id: "ikrj1iAFAG0"
     source: "The Sound Test Room (YouTube)"
     official: false
-mentions: []
+mentions:
+  - outlet: Synthtopia
+    title: "Kymatica AUM 1.5 Adds MIDI Clock Receive For Hardware Synchronization"
+    url: https://www.synthtopia.com/content/2026/12/21/kymatica-aum-1-5-midi-clock-receive-hardware-sync/
+    date: "2026-12"
+    note: "News on version 1.5, which lets a hardware sequencer or drum machine set AUM's tempo and transport."
 community:
   places: []
   channels: []
@@ -70,4 +75,4 @@ used_by: []
 ---
 
 ## Summary
-The central hub of many iPad music setups: a mixer-style host where you load AUv3 instruments and effects, route audio and MIDI anywhere, and record mixes or individual tracks. It syncs with other apps and devices through Ableton Link and works with external audio interfaces and controllers.
+The central hub of many iPad music setups: a mixer-style host where you load AUv3 instruments and effects, route audio and MIDI anywhere, and record mixes or individual tracks. It syncs with other apps and devices through Ableton Link, can follow MIDI Clock from hardware, and works with external audio interfaces and controllers.

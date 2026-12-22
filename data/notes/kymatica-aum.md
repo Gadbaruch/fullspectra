@@ -28,3 +28,4 @@ For data/listings/kymatica-aum.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
+- 2026-12-22 updated to version 1.5 (App Store, 14 Dec 2026: MIDI Clock receive, iOS 13+); Synthtopia mention added (agent loop, scout).
