@@ -6,7 +6,6 @@ For data/listings/carla.md. Never shown on the site.
 (none: all keywords are from the Workstations feels set)
 
 ## Missing / to check
-- Licence not checked in the repository.
 - first_release not verified.
 - Used by: none found.
 - Mentions: none added in this pass; look for independent reviews (SOS, MusicRadar, KVR).
@@ -26,3 +25,4 @@ For data/listings/carla.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
+- 2026-12-22 critic: licence confirmed from the README (GPL 2 or later); differentiators rewritten, the first one said nothing specific.

@@ -6,7 +6,6 @@ For data/listings/alexander-zolotov-virtual-ans-3.md. Never shown on the site.
 - spectral / microtonal → suggest: new (method words, probably not Feels)
 
 ## Missing / to check
-- warmplace.ru (homepage, changelog, desktop and Android downloads) was not reachable from this session; the URLs come from the App Store description. Desktop and Android prices and the current version number outside iOS are unchecked; the desktop versions were free in 2019 (Rekkerd, CDM).
 - First release: the earliest dated coverage found is Synthtopia, Sep 2013; Rekkerd's older "Image To Sound Converter" post suggests earlier versions (date not seen).
 - Famous use: the original ANS was used by Artemiev, Schnittke and Kreichi and in Tarkovsky films (App Store text), but that's the hardware, not this app. No sourced use of Virtual ANS found.
 - Mentions: summaries from search results; pages not read in full.
@@ -26,3 +25,4 @@ For data/listings/alexander-zolotov-virtual-ans-3.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against the new osci-render: no change
 - 2026-12-18 differentiators re-checked against new shelf peer Radio Ranger (Audio Oddities); all hold
 - 2026-12-19 differentiators re-checked against new shelf peer STIMMVERK (Alex Knip / Volgastimme); all hold (agent loop).
+- 2026-12-22 audit: warmplace.ru read for the first time. The desktop version is a free download (one zip for Windows, macOS and Linux), so the price is now per platform and freemium; Android terms and version added.

@@ -6,7 +6,6 @@ For data/listings/almamplayer.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- Release month estimated from itch.io upload order (no date shown on the page).
 
 ## History
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under MIDI tools: a MIDI visualiser.
@@ -24,3 +23,4 @@ For data/listings/almamplayer.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`harvest-plugins-harvest`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
+- 2026-12-22 audit: dates now from the itch.io development log (posts of 22 Jul 2022 and 26 Feb 2023) and GitHub; licence added.

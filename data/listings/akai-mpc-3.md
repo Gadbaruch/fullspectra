@@ -10,7 +10,7 @@ platforms_note: "Desktop app for Mac and Windows; also runs as a plugin in other
 formats: [Standalone, VST3, AU, AAX]
 price_usd: 199
 price_model: paid
-price_note: "$199 MSRP · free with eligible Akai hardware · free update for MPC 2 owners · a free MPC 3 Beats tier exists (16 tracks since Dec 2026, free inMusic account)"
+price_note: "$199 MSRP ($49.99 in Akai's own store on 22 Dec 2026) · free with eligible Akai hardware · free update for MPC 2 owners · a free MPC 3 Beats tier exists (16 tracks since Dec 2026, free inMusic account)"
 difficulty: advanced
 difficulty_reason: "Pads and sequences are quick to start, but it's a full 128-track production environment with its own workflow to learn."
 first_release: "2024-07"

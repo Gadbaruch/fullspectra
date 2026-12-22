@@ -19,7 +19,7 @@ difficulty_reason: "Starter Mode and Automix get new DJs mixing in minutes; four
 first_release: "2014-12"
 first_release_confidence: high
 last_update: "2026-12"
-last_update_note: "djay Pro 6 with TrackSense released 3 Dec 2026 for Mac and Windows (KVR news); iOS app at 5.6.11 (App Store). The Mac app started as djay around 2006 and became djay Pro on 18 Dec 2014."
+last_update_note: "djay Pro 6.0.3 for Mac, 18 Dec 2026: new Instant FX and simpler Automix settings (release notes); version 6 with TrackSense came out on 3 Dec 2026 for Mac and Windows. iOS app at 5.6.11 (App Store). djay Pro first launched on 18 Dec 2014."
 added: 2026-12-09
 differentiators:
   - text: "TrackSense maps each track's song structure on the computer, labelling intros, verses, drops and outros as coloured sections that drive cues, phrase sync and Automix."

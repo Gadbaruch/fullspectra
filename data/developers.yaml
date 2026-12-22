@@ -2656,7 +2656,7 @@ emastered:
 
 masterchannel:
   name: Masterchannel
-  site: https://masterchannel.ai/
+  site: https://master.channel/
   kind: startup
   founded: 2022
   about: "Oslo AI mastering company led by Christian Ringstad Schultz (CEO) and Simon Hestermann (CTO); also licenses its engine to distributors."
@@ -4283,7 +4283,7 @@ altered-labs:
   checked: false
   source: https://alteredlabs.net/products
   note: Small maker of drum machine plugins and apps and VCV Rack modules
-  platforms_note: Mac, Windows and Linux (VST3, AU, standalone) · iPhone and iPad (AUv3 and app) · VCV Rack module sold separately · 12 stereo outputs
+  platforms_note: Mac, Windows and Linux (VST3, AU, standalone) · iPhone and iPad (AUv3 and app) · VCV Rack modules sold separately · a separate stereo output per drum in VST3, AU and AUv3
   community:
     places:
       - type: Discord

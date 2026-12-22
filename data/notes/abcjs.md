@@ -7,7 +7,6 @@ For data/listings/abcjs.md. Never shown on the site.
 
 ## Missing / to check
 - Replacement: chosen instead of the Superpowered Web Audio SDK, whose site says "Superpowered is sunsetting" (checked 2026-12-08). abcjs wasn't in data/listings, origin/main or agent/queue.json.
-- Images: none. The official site, docs and examples (abcjs.net, docs.abcjs.net, examples.abcjs.net, paulrosen.github.io) are blocked from this session, and the README only has a logo. Add a screenshot of rendered notation from the official examples when reachable.
 - Demos: only one video found that shows abcjs itself (a Japanese tutorial); Michael Eskin's ABC Transcription Tools videos use abcjs inside another app and were left out.
 - First release 2009 from the licence copyright ("2009-2026 Paul Rosen and Gregory Dyke"); npm package since April 2017.
 - JavaScript Weekly mention not opened (from search results).
@@ -18,3 +17,4 @@ For data/listings/abcjs.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiator reworded after VexFlow joined the shelf (it also renders notation): no longer "the only" notation library (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-22 audit: image added (screenshot of the official editor example).

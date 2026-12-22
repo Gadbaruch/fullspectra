@@ -50,7 +50,11 @@ links:
     url: https://examples.abcjs.net/
   - label: "npm package"
     url: https://www.npmjs.com/package/abcjs
-images: []
+images:
+  - src: /images/tools/abcjs/editor.webp
+    alt: "abcjs example page: a tune typed as ABC text above the sheet music drawn from it"
+    source: "Image: abcjs"
+    permission: "screenshot of the official examples site, https://examples.abcjs.net/editor-synth, taken 2026-12-22 (cropped to the editor)"
 demos:
   - title: "ラズパイ活用講座 第1回 abcjs 楽譜作成・演奏スクリプト"
     youtube_id: "KcODhxDFz7I"

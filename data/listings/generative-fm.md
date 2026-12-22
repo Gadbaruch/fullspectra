@@ -50,7 +50,11 @@ links:
     url: https://docs.generative.fm/docs/introduction
   - label: "Source code (GitHub)"
     url: https://github.com/generativefm
-images: []
+images:
+  - src: /images/tools/generative-fm/player.webp
+    alt: "Generative.fm player: rows of trending and most played generators, each with a geometric cover"
+    source: "Image: Generative.fm"
+    permission: "screenshot of the official web player, https://play.generative.fm/, taken 2026-12-22"
 demos:
   - title: "\"Quarter Eyes\" - Ambient Generative Music - Study Music for Focus and Working"
     youtube_id: "TdzJ0lC-4wA"

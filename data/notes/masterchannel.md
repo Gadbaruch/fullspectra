@@ -6,9 +6,6 @@ For data/listings/masterchannel.md. Never shown on the site.
 - AI mastering → function, covered by the ai tag
 
 ## Missing / to check
-- Developer site not read: masterchannel.ai redirects to https://master.channel/, which is not on this session's allowlist (host needed: master.channel). Current prices, plans, settings and images still to check there.
-- Settings: MusicRadar (Dec 2023) found no user adjustments; newer versions may have added some. Recheck.
-- Images: none (developer site unreachable).
 - first_release: the company's blog (search result) describes a soft launch in summer 2021 and a full launch in January 2022; Sound On Sound says launched in 2022.
 - Wez Clarke "Grammy-winning": MusicRadar says Grammy winner; MusicTech (search result) calls him a two-time nominee. Summary follows MusicRadar.
 - White-label partners (Ditto, Symphonic, recordJet) come from search results of their own pages, not read here.
@@ -25,3 +22,4 @@ For data/listings/masterchannel.md. Never shown on the site.
 - 2026-12-10 audit: `landr-mastering-plugin-pro` removed from `vs` (duplicate of `landr-mastering-plugin`, merged) (Claude).
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `trummerschlunk-master-me`: still hold (agent loop).
+- 2026-12-22 audit: master.channel read for the first time (site moved from masterchannel.ai). Prices were from Jan 2024; now the monthly and yearly prices of the three plans. Settings updated: engineer, genre and mood, loudness, EQ. Images: the site shows only portraits and studio photos, so still none.

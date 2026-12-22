@@ -9,11 +9,14 @@ tags: [ai]
 platforms: [Web]
 platforms_note: "Runs in the browser: upload a mix, preview the master free, pay to download · MusicRadar (Dec 2023) found masters delivered at 44.1 kHz / 16-bit"
 formats: [Standalone]
-price_usd: 15
 price_model: subscription
-price_note: "Unlimited $15/month and Unlimited Pro $20/month on an annual subscription (Sound On Sound, Jan 2024, for the Wez Clarke AI launch) · free preview · resellers such as recordJet sell single masters (about $5, search results) · masterchannel.ai now redirects to master.channel, which this session could not reach, so current prices were not read"
+prices:
+  - { label: "Artist, monthly", usd: 25, note: "or $180 a year" }
+  - { label: "Professional, monthly", usd: 29, note: "adds Wez Clarke's profile and sound controls; or $228 a year" }
+  - { label: "Partner, monthly", usd: 99, note: "multiple users and white-labelling; or $948 a year" }
+price_note: "Every plan has unlimited mastering downloads (master.channel, 22 Dec 2026) · cancel anytime"
 difficulty: beginner
-difficulty_reason: "Upload a track and download the master; there are few or no settings to learn."
+difficulty_reason: "Upload a track, pick an engineer profile, genre and mood, and download the master; finer controls are optional."
 first_release: "2022-01"
 first_release_confidence: medium
 last_update: "2026"
@@ -21,7 +24,7 @@ last_update_note: "Live web service; Wez Clarke AI engineer model added Dec 2023
 added: 2026-12-08
 keywords:
   - k: automatic
-    why: "Its AI analyses the upload and masters it without settings to dial in."
+    why: "Its AI analyses the upload and masters it for you."
   - k: high-level
     why: "You pick a result rather than tweak processors."
   - k: lightweight
@@ -39,11 +42,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://masterchannel.ai/
+url: https://master.channel/
 stores: []
 links:
   - label: "Developer"
-    url: https://masterchannel.ai/
+    url: https://master.channel/
+  - label: "Pricing"
+    url: https://master.channel/pricing
   - label: "Blog"
     url: https://blog.masterchannel.ai/
 images: []

@@ -6,17 +6,19 @@ developer: Alexander Zolotov (WarmPlace)
 developer_note: "Independent developer (NightRadio) behind SunVox and PixiTracker"
 category: instruments/experimental
 platforms: [iOS, Android, Windows, macOS, Linux]
-platforms_note: "iPhone and iPad, iOS 12 or later; also listed for Apple silicon Macs through the App Store ('Designed for iPad') · Android, Windows, macOS and Linux versions are on the developer's site (named in the App Store description; platforms per Synthtopia and Rekkerd) · AUv3 and Audiobus on iOS"
+platforms_note: "Windows, macOS and Linux in one download · iPhone and iPad, iOS 12 or later, with AUv3 and Audiobus · Android"
 formats: [Standalone, AUv3]
-price_usd: 5.99
-price_model: paid
-price_note: "$5.99 on the App Store (US) · Rekkerd and CDM (2019) describe the desktop versions as a free download with donations welcome; current desktop and Android terms not checked"
+price_model: freemium
+prices:
+  - { label: "Desktop", platforms: [Windows, macOS, Linux], usd: 0, note: "free download from the developer" }
+  - { label: "iPhone and iPad", platforms: [iOS], usd: 5.99, note: "App Store" }
+price_note: "Free on Windows, macOS and Linux from warmplace.ru, donations welcome · $5.99 on the App Store (US) · Android is paid; Google Play sales have been blocked for Russian developers since Dec 2024, so the developer asks buyers to email"
 difficulty: intermediate
 difficulty_reason: "Drawing a sound on the sonogram works at once, but composing with brushes, pure tones and spectral images takes practice, and the manual is written for desktop shortcuts."
 first_release: "2013-09"
 first_release_confidence: low
-last_update: "2025-10"
-last_update_note: "iOS v3.0.4, 3 Oct 2025 (App Store version history): better 32-bit WAV export, JPEG orientation, new example files. Version 3.0 came out in June 2019 (CDM, Synthtopia). First release is the earliest dated article seen (Synthtopia, Sep 2013); older versions existed."
+last_update: "2025-12"
+last_update_note: "3.0.4b for Android, 16 Dec 2025; 3.0.4 on every system, 3 Oct 2025 (developer changelog). Version 3.0 came out in June 2019."
 added: 2026-12-09
 peers_checked: 2026-12-19
 tags: [emulation]

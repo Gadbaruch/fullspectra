@@ -10,13 +10,14 @@ platforms_note: "Windows, macOS, Linux"
 formats: [Standalone]
 price_usd: 0
 price_model: open-source
-price_note: "Free on itch.io · open source on GitHub"
+price_note: "Free on itch.io · open source on GitHub (GPL-3.0)"
+licence: "GPL-3.0"
 difficulty: beginner
 difficulty_reason: "Load a MIDI file and pick colours."
-first_release: "2022-08"
+first_release: "2022-07"
 first_release_confidence: low
-last_update: "2022-08"
-last_update_note: "Available on itch.io in Dec 2026"
+last_update: "2023-02"
+last_update_note: "Latest itch.io development post, 26 Feb 2023; the code on GitHub was last changed in Oct 2024"
 added: 2026-12-09
 peers_checked: 2026-12-20
 tags: [open-source]

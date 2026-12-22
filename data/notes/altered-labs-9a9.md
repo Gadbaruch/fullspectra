@@ -7,7 +7,6 @@ For data/listings/altered-labs-9a9.md. Never shown on the site.
 
 ## Missing / to check
 - No demo video found.
-- Release date taken from the launch news (Dec 2026).
 
 ## History
 - 2026-12-08 created and published by Claude from the discovery queue (100-listing round requested by Gad); filed under Drum synths: a synthesised drum machine.
@@ -22,3 +21,4 @@ For data/listings/altered-labs-9a9.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against the new Geonkick: no change
 - 2026-12-17 differentiators re-checked against new shelf peer `io-808`: still hold (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-logdrum, migamo-rhythm-machine: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-22 audit: re-verified on alteredlabs.net and the App Store. The dollar price had been converted from €9; now official prices per platform. Added the App Store, manual and VCV Rack links, version 1.4.7 and the November App Store release date.

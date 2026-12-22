@@ -26,8 +26,9 @@ keywords:
   - k: experimental
     why: "Plugin bridges load formats and types not native to the current platform."
 differentiators:
-  - text: "Free and open source, a key tool in Linux audio."
-  - text: "Loads almost every plugin format, with a patchbay; also loads as an LV2 plugin."
+  - text: "Two ways to run plugins: a rack that processes them top to bottom, or a patchbay where you wire audio and MIDI ports yourself; with JACK, each plugin can also be its own client."
+  - text: "Loads LADSPA, DSSI, LV2, VST2, VST3 and AU plugins plus SF2, SF3 and SFZ sound banks, and itself runs inside a DAW as an LV2 or VST2 plugin."
+  - text: "Plugin parameters can be automated by MIDI CC, and the whole host controlled over the network with OSC."
 peers_checked: 2026-12-19
 tags: [open-source]
 industry_use: none found
@@ -39,7 +40,7 @@ curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
 url: https://kx.studio/Applications:Carla
-licence: "GPL-2.0-or-later (to check)"
+licence: "GPL-2.0-or-later"
 stores: []
 links:
   - label: "Developer"
