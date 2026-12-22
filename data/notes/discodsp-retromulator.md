@@ -18,5 +18,5 @@ For data/listings/discodsp-retromulator.md. Never shown on the site.
 ## History
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Analog-style: the core list is led by virtual-analogue and analogue synths
-- 2026-12-22 industry-use: dedicated search not run (released March 2026)
+- 2026-12-22 industry-use search: no sourced use found
 - 2026-12-22 differentiators compared with the live listings in the same category
