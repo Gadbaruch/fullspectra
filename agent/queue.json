@@ -16749,6 +16749,561 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-22"
+  },
+  {
+   "name": "Level Mirror",
+   "developer": "tokyomeltdown",
+   "url": "https://tokyomeltdown.github.io/level-mirror/",
+   "why": "first release covered by Synthtopia 2026-12-22; before/after comparison at matched loudness, macOS; $13, free until 10 Jan 2027",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/level-mirror-plugin-compares-audio-before-and-after-processing-at-matched-levels/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "fades no. 01",
+   "developer": "Thephonoloop",
+   "url": "https://thephonoloop.com/collections/instruments/products/fades-no-01",
+   "why": "new release covered by Synthtopia 2026-12-22; three-layer sample instrument. Check first that it runs in any host, not only in a sampler",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/thephonoloop-fades-no-01-sample-based-instrument/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "SUPER-80",
+   "developer": "DenverSynthLabs",
+   "url": "https://store.denversynth.com/super80",
+   "why": "new release covered by Synthtopia 2026-12-22; Roland MKS-80 model, VST3/AU/standalone. The maker sells about 40 more plugins, none listed",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/super-80-recreates-the-roland-mks-80-super-jupiter-in-a-plugin/"
+   ],
+   "score": 6,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Phynth",
+   "developer": "Fingerlab",
+   "url": "https://www.fingerlab.net/portfolio/phynth",
+   "why": "first release (17 Dec 2026, App Store) covered by Synthtopia; FM synth with physics-based modulation, iOS and Mac",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/fingerlab-phynth-four-operator-fm-physics-modulation/",
+    "https://apps.apple.com/us/app/phynth-physics-fm-synth/id6764072690"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "osci-motion",
+   "developer": "James H Ball",
+   "url": "https://osci-render.com/motion/",
+   "why": "new release covered by Synthtopia 2026-12-22; animated scenes turned into audio for oscilloscopes, Windows/Mac/Linux",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Waveboard",
+   "developer": "Luke Bradford",
+   "url": "https://apps.lukebradford.xyz/waveboard/",
+   "why": "version 2.1 (17 Dec 2026) plays on iPhone, covered by Synthtopia; modular synth maker for iPad",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/22/waveboard-modular-synth-now-plays-on-iphone/",
+    "https://apps.apple.com/us/app/waveboard-modular-synth-maker/id544597426"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "EQ Mirror",
+   "developer": "tokyomeltdown",
+   "url": "https://tokyomeltdown.github.io/eq-mirror/",
+   "why": "on the maker's site, found with Level Mirror; measures the curve an EQ applies; $29, macOS",
+   "sources": [
+    "https://tokyomeltdown.github.io/"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Comp Mirror",
+   "developer": "tokyomeltdown",
+   "url": "https://tokyomeltdown.github.io/comp-mirror/",
+   "why": "on the maker's site, found with Level Mirror; measures what a compressor does to each hit; $29, macOS",
+   "sources": [
+    "https://tokyomeltdown.github.io/"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Dewdrop",
+   "developer": "Second State Games",
+   "url": "https://store.steampowered.com/app/4163480/",
+   "why": "Steam Audio Production tag; physics puzzle and musical sandbox, out 18 Sep 2026. Check that free music making is central",
+   "sources": [
+    "https://store.steampowered.com/app/4163480/"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "MOMENT: A Clockwork Melody",
+   "developer": "CAT TWO GAMES",
+   "url": "https://store.steampowered.com/app/5375520/",
+   "why": "Steam Audio Production tag; puzzle game where collisions play notes, with a Free Mode, out 21 Dec 2026. Check that free music making is central",
+   "sources": [
+    "https://store.steampowered.com/app/5375520/"
+   ],
+   "score": 5,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Noteahead",
+   "developer": "Jussi Lind",
+   "url": "https://juzzlin.github.io/Noteahead/",
+   "why": "open source, found through GitHub topics; tracker-style MIDI sequencer and studio for Linux, v14.1.0 on 18 Dec 2026",
+   "sources": [
+    "https://github.com/juzzlin/Noteahead"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Wavenerd",
+   "developer": "0b5vr",
+   "url": "https://0b5vr.github.io/wavenerd/",
+   "why": "open source, found through GitHub topics; GLSL music live coding in the browser with two decks and a mixer",
+   "sources": [
+    "https://github.com/0b5vr/wavenerd"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "rustel",
+   "developer": "TZFM",
+   "url": "https://rustel.cc",
+   "why": "open source, found through GitHub topics; terminal live-coding engine for the Strudel pattern language",
+   "sources": [
+    "https://github.com/tzfm/rustel"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "The Harmonic Algorithm",
+   "developer": "Oscar South",
+   "url": "https://docs.theharmonicalgorithm.com/",
+   "why": "open source, found through GitHub topics; harmony analysis and live coding project",
+   "sources": [
+    "https://github.com/OscarSouth/theHarmonicAlgorithm"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "pattrns",
+   "developer": "Renoise",
+   "url": "https://github.com/renoise/pattrns",
+   "why": "open source, found through GitHub topics; Lua and Rust pattern sequence engine",
+   "sources": [
+    "https://github.com/renoise/pattrns"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Mango",
+   "developer": "FX-Mechanics",
+   "url": "https://github.com/odoare/Mango",
+   "why": "open source, found through GitHub topics; step-sequenced glitch effect, VST3/AU/standalone, v0.2.3 on 19 Dec 2026",
+   "sources": [
+    "https://github.com/odoare/Mango"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Nallely",
+   "developer": "dr-schlange",
+   "url": "https://dr-schlange.github.io/nallely-midi/",
+   "why": "open source, found through GitHub topics; Python environment patching MIDI gear and virtual modules",
+   "sources": [
+    "https://github.com/dr-schlange/nallely-midi"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Anklang",
+   "developer": "Tim Janik",
+   "url": "https://tim-janik.github.io/anklang/",
+   "why": "open source, found through GitHub topics; synthesizer and MIDI composer; last stable release June 2024",
+   "sources": [
+    "https://github.com/tim-janik/anklang"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "FluidSynth",
+   "developer": "FluidSynth contributors",
+   "url": "https://www.fluidsynth.org",
+   "why": "open source, found through GitHub topics; SoundFont 2 software synthesizer, v2.6.4 on 13 Dec 2026",
+   "sources": [
+    "https://github.com/FluidSynth/fluidsynth"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "TinySoundFont",
+   "developer": "Bernhard Schelling",
+   "url": "https://github.com/schellingb/TinySoundFont",
+   "why": "open source, found through GitHub topics; SoundFont synthesizer in one C header",
+   "sources": [
+    "https://github.com/schellingb/TinySoundFont"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "VocalShaper",
+   "developer": "Do-sth-sharp",
+   "url": "https://github.com/do-sth-sharp/VocalShaper",
+   "why": "open source, found through GitHub topics; JUCE-based DAW, v0.3.5 on 16 Dec 2026",
+   "sources": [
+    "https://github.com/do-sth-sharp/VocalShaper"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Fragmenta",
+   "developer": "Misagh Azimi",
+   "url": "https://misaghazimi.com/fragmenta",
+   "why": "open source, found through GitHub topics; desktop app to fine-tune and perform with music diffusion models",
+   "sources": [
+    "https://github.com/MAz-Codes/Fragmenta"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Schrammel OJD",
+   "developer": "Schrammel",
+   "url": "https://schrammel.io",
+   "why": "open source, found through GitHub topics; guitar overdrive pedal model, 0.9.9 on 12 Dec 2026",
+   "sources": [
+    "https://github.com/JanosGit/Schrammel_OJD"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "audio/ui",
+   "developer": "Ouest Labs",
+   "url": "https://www.audio-ui.dev",
+   "why": "open source, found through GitHub topics; web components for audio interfaces: knobs, meters, piano rolls",
+   "sources": [
+    "https://github.com/ouestlabs/audio-ui"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "CPLUG",
+   "developer": "Tremus",
+   "url": "https://github.com/Tremus/CPLUG",
+   "why": "open source, found through GitHub topics; C wrapper for VST3, Audio Unit and CLAP plugin formats",
+   "sources": [
+    "https://github.com/Tremus/CPLUG"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "MidiTok",
+   "developer": "Nathan Fradet",
+   "url": "https://miditok.readthedocs.io/",
+   "why": "open source, found through GitHub topics; Python tokenizer for symbolic music, v3.1.1 on 25 Nov 2026",
+   "sources": [
+    "https://github.com/Natooz/MidiTok"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "YUP",
+   "developer": "kunitoki",
+   "url": "https://yup.audio",
+   "why": "open source, found through GitHub topics; C++20 framework for audio apps and plugins, v3.0.0 on 15 Dec 2026",
+   "sources": [
+    "https://github.com/kunitoki/yup"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Waveform Playlist",
+   "developer": "Naomi Aro",
+   "url": "https://naomiaro.github.io/waveform-playlist/",
+   "why": "open source, found through GitHub topics; multitrack Web Audio editor for React, v18 on 14 Dec 2026",
+   "sources": [
+    "https://github.com/naomiaro/waveform-playlist"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "AudioPlugSharp",
+   "developer": "Mike Oliphant",
+   "url": "https://github.com/mikeoliphant/AudioPlugSharp",
+   "why": "open source, found through GitHub topics; framework for audio plugins in C#, v0.8 on 7 Dec 2026",
+   "sources": [
+    "https://github.com/mikeoliphant/AudioPlugSharp"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Mercury-6",
+   "developer": "Cherry Audio",
+   "url": "",
+   "why": "discovery candidate: 3 outlets (Synthtopia, Gearnews, MusicRadar); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10332-Mercury-6",
+    "https://www.gearnews.com/review-cherry-audio-mercury-6-the-wait-is-over/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Hybrid 3",
+   "developer": "AIR Music Technology",
+   "url": "",
+   "why": "discovery candidate: 3 outlets (Synthtopia, Bedroom Producers Blog, Gearnews); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/1545-Hybrid-3",
+    "https://www.gearnews.com/deal-get-the-air-music-technology-hybrid-2020-software-synth-for-3-55/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Hybrid 6000",
+   "developer": "UVI",
+   "url": "",
+   "why": "discovery candidate: 3 outlets (Synthtopia, Gearnews, Sound on Sound); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16050-Hybrid-6000",
+    "https://www.gearnews.com/uvi-goes-infinite-with-falcon-2-hybrid-synthesizer/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "PROMARS",
+   "developer": "Roland",
+   "url": "",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Sound on Sound); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15277-PROMARS",
+    "https://www.soundonsound.com/reviews/roland-mrs2-promars-retrozone"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Bass Master",
+   "developer": "Loopmasters Plugins",
+   "url": "",
+   "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Instruments / Virtual Instruments",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/4412-Bass-Master-",
+    "https://www.musicradar.com/reviews/loopmasters-bass-master"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Delay Pro",
+   "developer": "AIR Music Technology",
+   "url": "",
+   "why": "discovery candidate: 2 outlets (MusicRadar, Sound on Sound); Plugin Boutique Effects / Delay",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/10561-Delay-Pro",
+    "https://www.soundonsound.com/reviews/air-music-technology-air-delay-pro"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Vocoder",
+   "developer": "Softube",
+   "url": "",
+   "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Vocoder",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/43-Vocoder/8817-Vocoder",
+    "https://www.gearnews.com/softube-vocoder-20-band-vocoder-plug-in-with-6-voice-carrier-synth/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Schmidt Vi",
+   "developer": "UJAM",
+   "url": "",
+   "why": "covered by Gearnews 2026-12-22; new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Instruments / Synth",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18639-Schmidt-Vi",
+    "https://www.gearnews.com/schmidt-vi-synth/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Droid",
+   "developer": "Wavea",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Instruments / Generator",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/69-Generator/18619-Droid"
+   ],
+   "score": 5,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "MORG Vintage 83609",
+   "developer": "Evertone Project",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18621-MORG-Vintage-83609"
+   ],
+   "score": 5,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "MORG Vintage 2A",
+   "developer": "Evertone Project",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18622-MORG-Vintage-2A"
+   ],
+   "score": 5,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Tiger Bus Compressor",
+   "developer": "Safari Audio",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Effects / Compressor",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18631-Tiger-Bus-Compressor"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "OPEN",
+   "developer": "KERN Audio",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Effects / Reverb",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/18596-OPEN"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Dream FX Rack",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "new in the Plugin Boutique catalogue between 15 and 23 Dec 2026 (release date not checked); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17614-Dream-FX-Rack"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-23"
   }
  ]
 }

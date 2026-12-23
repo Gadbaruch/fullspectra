@@ -40,6 +40,8 @@
       "name": "Valhalla DSP blog",
       "url": "https://valhalladsp.com/feed/",
       "kind": "developer"
-    }
+    },
+    { "name": "Ableton blog", "url": "https://www.ableton.com/en/blog/feeds/latest/", "kind": "developer" },
+    { "name": "Furnace releases", "url": "https://github.com/tildearrow/furnace/releases.atom", "kind": "github" }
   ]
 }
