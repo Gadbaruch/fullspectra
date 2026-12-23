@@ -40,6 +40,8 @@ links:
   url: https://apps.apple.com/us/app/poly-2/id1477029326
 - label: Developer
   url: https://james-milton.com/
+- label: Manual
+  url: https://poly-docs.readthedocs.io/
 images:
 - src: /images/tools/james-milton-poly-2/ring.webp
   alt: 'Poly 2 on iPad: coloured circles inside a large ring, with small control icons around it on black'

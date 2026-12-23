@@ -5,6 +5,7 @@ slug: "roland-tr-727"
 developer: "Roland"
 category: "instruments/drums-percussion/drum-synths"
 platforms: ["macOS", "Windows"]
+platforms_note: "macOS 12 or later (Apple silicon native) · Windows 11 · needs an internet connection to authorise"
 formats: ["VST3", "AU", "AAX"]
 price_usd: 149
 price_model: "paid"

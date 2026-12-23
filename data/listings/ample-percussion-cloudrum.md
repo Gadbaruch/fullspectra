@@ -7,7 +7,7 @@ developer_note: "Beijing sample-instrument maker best known for its Ample Guitar
 category: instruments/real-instruments/percussion
 instrument: [percussion]
 platforms: [macOS, Windows]
-platforms_note: "Windows 7/8/10/11 (64-bit only) · Mac OS X 10.7 or higher, Intel-based Mac with 2 GB RAM (no Apple silicon build mentioned) · 1 GB disk space, 760 MB library streamed from disk · also VST2 (32- and 64-bit on Windows)"
+platforms_note: "The download is v1.01 from 2017, made for 64-bit Windows and Intel Macs; no Apple silicon build is mentioned in its manual · the product page now names macOS 10.15 or later, Windows 7 to 11, Apple M1 and VST3, but the download is still v1.01 (23 Dec 2026) · also VST2 · 760 MB library"
 formats: [AU, AAX, Standalone]
 price_usd: 0
 price_model: free
@@ -17,7 +17,7 @@ difficulty_reason: "One instrument with four articulations and a small effects r
 first_release: "2017-12"
 first_release_confidence: medium
 last_update: "2017-12"
-last_update_note: "Demo songs and projects dated 17–19 Dec 2017 on amplesound.net; current download is v1.01, date not shown"
+last_update_note: "v1.01, 29 Dec 2017 (official news page)"
 added: 2026-12-08
 keywords:
   - k: meditative
@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "A free instrument devoted to one tuned steel tongue drum with a three-octave range, rather than a percussion collection."
   - text: "Its Cycle x3 option stretches each note's round robin from 4 to 12 samples, and Double plays different samples on the left and right channels."
-  - text: "Has had no update since its 2017 v1.01 release; its Mac requirements still name Intel Macs and OS X 10.7."
+  - text: "The download has not changed since v1.01 in December 2017, although the product page now describes a newer edition."
 peers_checked: 2026-12-22
 industry_use: none found
 risk_label: none

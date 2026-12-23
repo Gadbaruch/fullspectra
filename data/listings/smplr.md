@@ -49,7 +49,11 @@ links:
     url: https://danigb.github.io/smplr/
   - label: "npm"
     url: https://www.npmjs.com/package/smplr
-images: []
+images:
+  - src: /images/tools/smplr/demo-mallet.webp
+    alt: "smplr demo page: a sampled balafon loaded and ready, with volume and reverb sliders and an on-screen piano keyboard"
+    source: "Image: smplr (screenshot by Fullspectra)"
+    permission: "screenshot of the official demo site, https://danigb.github.io/smplr/, taken 2026-12-23 (cropped to one instrument)"
 demos: []
 mentions: []
 community:

@@ -9,18 +9,19 @@ platforms: [Web]
 platforms_note: "Runs in a desktop or mobile browser with WebGL and Web Audio; drag to look around, click to move, or leave the autopilot on"
 formats: [Standalone]
 price_usd: 0
-price_model: free
-price_note: "Free to use in the browser, no account · the source code is published on GitHub (licence not checked) · the music is also sold as an album on Bandcamp and streamed on Spotify"
+price_model: open-source
+licence: MIT
+price_note: "Free in the browser, no account · open source (MIT unless a file says otherwise) · the music is also sold as an album on Bandcamp and streamed on Spotify"
 difficulty: beginner
 difficulty_reason: "Open the page and it plays; you only drag to look around and click to wander, or let the autopilot walk for you."
 first_release: "2024-03"
 first_release_confidence: low
-last_update: "2025"
-last_update_note: "No changelog seen; the site was widely shared again in June 2025 (Boing Boing, Hacker News, per search). The app is served from a versioned folder (vH)."
+last_update: "2026-11"
+last_update_note: "Last changes to the source code on 11 Nov 2026 (GitHub); the site itself has no changelog"
 added: 2026-12-08
 keywords:
   - k: generative
-    why: "Every sound is generated live from code; the layout of the musical forest is hand-placed, the rest is algorithmic."
+    why: "All the music is generated from code. The main page plays loops rendered from it; the /edit page runs the code live."
   - k: immersive
     why: "A 3D landscape where the music depends on where you stand: instruments fade in as you approach them."
   - k: meditative
@@ -45,7 +46,9 @@ stores: []
 links:
   - label: "Launch in browser"
     url: https://ambient.garden/
-  - label: "Patches (sound code explained)"
+  - label: "Live version (runs the music code in the browser, with an editor)"
+    url: https://ambient.garden/edit
+  - label: "Patches (edit and run the sound code)"
     url: https://ambient.garden/patches
   - label: "Source code (GitHub)"
     url: https://github.com/pac-dev/AmbientGarden
@@ -53,7 +56,11 @@ links:
     url: https://github.com/pac-dev/AmbientGardenAlbum
   - label: "Album on Bandcamp"
     url: https://purecode.bandcamp.com/album/a-walk-through-the-ambient-garden
-images: []
+images:
+  - src: /images/tools/ambient-garden/landscape.webp
+    alt: "ambient.garden: a dotted green landscape at sunset with a winding path and trees labelled vibraphones, resonant drone and vocal overtones"
+    source: "Image: ambient.garden by Pierre Cusa (screenshot by Fullspectra)"
+    permission: "screenshot of the official web piece, https://ambient.garden/, taken 2026-12-23; its source is published under the MIT licence"
 demos: []
 mentions:
   - outlet: Boing Boing

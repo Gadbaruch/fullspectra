@@ -48,7 +48,7 @@ stores:
   - label: "Steam"
     url: https://store.steampowered.com/app/685240/Paradiddle/
   - label: "Meta Quest Store"
-    url: https://www.oculus.com/experiences/quest/5719805344724551/
+    url: https://www.meta.com/experiences/paradiddle/5719805344724551/
 links:
   - label: "Press kit"
     url: https://paradiddleapp.com/press-kit/

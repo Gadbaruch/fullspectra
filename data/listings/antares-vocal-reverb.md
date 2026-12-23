@@ -10,7 +10,7 @@ platforms_note: "macOS 14 or later · Windows 10 and 11 · sold as Vocal Reverb 
 formats: [VST3, AU, AAX]
 price_usd: 129
 price_model: paid
-price_note: "Perpetual licence or included in the AutoTune Unlimited subscription · $129 at US retailers (Adorama); the official page showed no price to our crawler · free trial"
+price_note: "Perpetual licence or included in the AutoTune Unlimited subscription · $129 at US retailers (Adorama); the official page showed no price to our crawler · 3-day free trial"
 difficulty: beginner
 difficulty_reason: "Answer a few questions about the song and AI Assist sets up the reverb."
 first_release: "2023"
@@ -38,10 +38,10 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-09
-url: https://www.antarestech.com/products/ai-powered-vocal-chain/vocal-reverb
+url: https://www.antarestech.com/products/vocal-mixing/vocal-reverb
 links:
   - label: Developer
-    url: https://www.antarestech.com/products/ai-powered-vocal-chain/vocal-reverb
+    url: https://www.antarestech.com/products/vocal-mixing/vocal-reverb
 images:
   - src: /images/tools/antares-vocal-reverb/interface.webp
     alt: "Vocal Reverb interface: reverb type, pre-delay and decay controls, a tail display and an AI Powered assist button"

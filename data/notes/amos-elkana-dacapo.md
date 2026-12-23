@@ -20,3 +20,4 @@ For data/listings/amos-elkana-dacapo.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tools in this category (`groovepad`): no claim broken (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) loudly-music-maker-jam: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Vortex DJ: still hold (agent loop).
+- 2026-12-23 facts re-verified: also runs on Mac, one purchase covers both (developer page and App Store) (agent loop, audit).

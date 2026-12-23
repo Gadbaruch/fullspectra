@@ -6,7 +6,7 @@ developer: "Peter Salomonsen"
 category: code/live-coding
 platforms:
 - Web
-platforms_note: "Runs in the browser · a separate Audio Unit plug-in for macOS plays exported instruments in a DAW"
+platforms_note: "Runs in the browser · a plug-in that plays exported instruments in a DAW is available as source code only, with build steps for Apple silicon Macs"
 formats:
 - Standalone
 price_usd: 0
@@ -33,7 +33,7 @@ keywords:
 differentiators:
 - text: "Songs are JavaScript, while instruments are written in AssemblyScript or Faust and compiled inside the page."
 - text: "An optional AI agent, run on your own Claude subscription, can write the song, instruments and visuals as code you can edit."
-- text: "Exports a song as a small WebAssembly file, and a separate Mac plug-in plays exported instruments in a DAW."
+- text: "Exports a song as a small WebAssembly file, and a companion Mac plug-in, which you build from source, plays exported instruments in a DAW."
 - text: "Each project is a Git repository you can push to GitHub from the browser."
 tags:
 - ai

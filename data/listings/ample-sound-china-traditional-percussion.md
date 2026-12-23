@@ -6,23 +6,23 @@ developer: Ample Sound
 developer_note: "Chinese developer of sampled guitars, basses and Chinese instruments"
 category: instruments/real-instruments/percussion
 platforms: [macOS, Windows]
-platforms_note: "macOS and Windows · plugin and standalone"
+platforms_note: "macOS 10.15 or later · Windows 7 to 11 (64-bit) · Apple M1, Intel Core i5 or Ryzen 5 and up · 15 GB of samples · also VST2 · free iLok account needed, no dongle"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 169
 price_model: paid
-price_note: "$169 on Ample Sound's store"
+price_note: "$169 list, shown reduced to $135 on the official purchase page (23 Dec 2026)"
 difficulty: intermediate
-difficulty_reason: "49 instruments with many articulations; the Riffer sequencer helps."
+difficulty_reason: "50 instruments with many articulations; the Riffer sequencer helps."
 first_release: "2024-10"
 first_release_confidence: high
-last_update: "2026"
-last_update_note: "Sold on Ample Sound’s site in Dec 2026"
+last_update: "2024-10"
+last_update_note: "Released 31 Oct 2024 (official news page); no later update to it is named there"
 added: 2026-12-09
 instrument: [percussion]
 differentiators:
-  - text: "49 Chinese percussion instruments (drums, gongs, cymbals, blocks and bowls) recorded with the Gufeng Percussion Ensemble."
+  - text: "50 Chinese percussion instruments (drums, gongs, cymbals, blocks and bowls) recorded with the Gufeng Percussion Ensemble."
   - text: "Up to 13 articulations per instrument with velocity layers and round robins."
-  - text: "A Percussion Riffer sequencer for building patterns."
+  - text: "A percussion version of the Riffer sequencer for building patterns, and a mixer with the separate microphones of each instrument."
 peers_checked: 2026-12-22
 keywords:
   - k: realistic
@@ -66,4 +66,4 @@ used_by: []
 ---
 
 ## Summary
-A sampled collection of 49 Chinese percussion instruments, from big drums and gongs to cymbals, woodblocks and bowls, recorded with the Gufeng Percussion Ensemble. Each instrument has several playing techniques, and a built-in Riffer sequences patterns.
+A sampled collection of 50 Chinese percussion instruments, from big drums and gongs to cymbals, woodblocks and bowls, recorded with the Gufeng Percussion Ensemble. Each instrument has several playing techniques, and a built-in Riffer sequences patterns.

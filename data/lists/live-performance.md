@@ -15,7 +15,7 @@ sections:
       - tool: audio-damage-enso
         why: "A looper plugin built like pedal and tape loopers, with record and play heads at independent speeds and tape ageing on every pass."
       - tool: amos-elkana-dacapo
-        why: "An iPad looper that knows your song's sections in advance: press Record once and it layers up to ten tracks in turn, hands-free. MIDI foot control for the rest."
+        why: "A looper for iPad and Mac that knows your song's sections in advance: press Record once and it layers up to ten tracks in turn, hands-free. MIDI foot control for the rest."
   - heading: Host your sounds
     picks:
       - tool: deskew-gig-performer

@@ -11,13 +11,13 @@ formats: [VST3, AU, AAX, LV2, Standalone]
 price_usd: 149
 price_eur: 149
 price_model: paid
-price_note: "$149 / €149 list on anukari.com · one-time purchase, three devices per licence · 7-day free trial (full version, email activation) · 1.1 was a free update for owners"
+price_note: "$149 / €149 list on anukari.com · one-time purchase or rent-to-own at $9.99 a month for 15 months · three devices per licence · 7-day free trial (full version, email activation) · 1.1 was a free update for owners"
 difficulty: advanced
 difficulty_reason: "Presets play straight away, but building your own means wiring masses, springs, exciters and mics together in a 3D editor."
 first_release: "2025-05"
 first_release_confidence: high
 last_update: "2026-11"
-last_update_note: "Version 1.1 released 10 Nov 2026 (download page shows 1.1.4); 1.0 left beta in June 2026"
+last_update_note: "Version 1.1 released 10 Nov 2026 (download page shows 1.1.5); 1.0 left beta in June 2026"
 added: 2026-12-08
 differentiators:
   - text: "You build each instrument yourself in a 3D editor from masses, springs, mallets, bows and virtual mics, and watch the structure move as it plays."

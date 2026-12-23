@@ -9,7 +9,7 @@ platforms_note: "iPad and iPhone, iOS/iPadOS 17 or later; on iPhone it runs in l
 formats: [Standalone, AUv3]
 price_usd: 14.99
 price_model: paid
-price_note: "US App Store list price, read 18 Dec 2026. The graph editor is an optional one-off in-app purchase ($14.99); factory graph patches play without it. One purchase covers iPad and iPhone; no subscription."
+price_note: "$14.99 list; $7.99 on the App Store and the developer’s page when read on 23 Dec 2026. The graph editor is an optional one-off in-app purchase, also $14.99 list and $7.99 that day; factory graph patches play without it. One purchase covers iPad and iPhone; no subscription."
 difficulty: intermediate
 difficulty_reason: "Factory patches and the keyboard and sequencer surfaces play straight away; building your own patches in the graph editor takes longer."
 first_release: "2026-08"

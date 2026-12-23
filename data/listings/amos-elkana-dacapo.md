@@ -6,12 +6,13 @@ developer: Amos Elkana
 category: workstations/live-looping
 platforms:
 - iOS
-platforms_note: iPad only, iPadOS 15 or later; works offline · built-in mic or a compatible USB audio interface
+- macOS
+platforms_note: iPad with iPadOS 15 or later, and Mac with macOS 11 or later (Apple silicon and Intel); no iPhone version · works offline · built-in mic or a compatible USB audio interface
 formats:
 - Standalone
 price_usd: 44
 price_model: paid
-price_note: One-time purchase on the US App Store (read 15 Dec 2026)
+price_note: One-time purchase on the US App Store (read 23 Dec 2026); it covers both iPad and Mac
 difficulty: intermediate
 difficulty_reason: Recording is one press, but you need to describe the piece in bars, time signatures and tempos first.
 first_release: "2026-11"
@@ -90,4 +91,4 @@ approved_on: '2026-12-15'
 ---
 
 ## Summary
-An iPad looper that knows the shape of your piece before you play. You enter the sections, bars, time signatures and tempos, arm up to ten tracks and press Record once; it records one full pass per track and moves to the next on the downbeat. For solo players who want their hands on the instrument, not on a pedal.
+A looper for iPad and Mac that knows the shape of your piece before you play. You enter the sections, bars, time signatures and tempos, arm up to ten tracks and press Record once; it records one full pass per track and moves to the next on the downbeat. For solo players who want their hands on the instrument, not on a pedal.
