@@ -1,0 +1,13 @@
+# OODA: curator notes
+
+For data/listings/ooda.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Reddit (blocked for us) and Equipboard (403) not read; the famous-use check was one or two searches over Sound On Sound, MusicRadar, MusicTech, Attack, Mix and Tape Op, not the full set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Filed under MIDI tools, next to ZOA by the same developer: described as "a MIDI step sequencer" that sends MIDI to other instruments. Facts from the developer page, manual and App Store.

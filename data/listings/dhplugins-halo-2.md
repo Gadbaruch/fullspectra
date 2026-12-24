@@ -31,7 +31,7 @@ keywords:
     why: "Four distortions and a custom waveshaper sit in the main panel."
   - k: dark
     why: "MusicRadar describes an uncompromising sound aimed at bass music."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "Every sound stacks a sample layer, a sub and a synth layer; the 300+ sample banks are resampled from hardware and software synths."
   - text: "Sample FM: the synth or a sample, including your own WAV or AIFF, can frequency-modulate the sample layer."

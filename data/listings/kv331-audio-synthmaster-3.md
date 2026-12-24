@@ -21,7 +21,7 @@ differentiators:
   - text: "Modular layers: up to 16 per patch, each with up to 16 oscillator, filter and shaper modules wired in a routing view."
   - text: "Many synthesis types in one engine: VA, additive, vector, wavetable, granular, FM, phase distortion, modelling and SFZ samples."
   - text: "Granular oscillator with up to 16 voices of 32 grains each, working on samples, multisamples or wavetables."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: detailed
     why: "Layers, modules and up to 32 modulation sources per layer."

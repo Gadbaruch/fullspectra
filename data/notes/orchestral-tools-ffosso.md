@@ -22,3 +22,4 @@ For data/listings/orchestral-tools-ffosso.md. Never shown on the site.
 - 2026-12-19 created and published by the agent loop from the discovery queue (CDM 2026-12-18). Filed under Instruments › Hybrid: the FAQ calls it an "instrument platform" that combines synthesis, DSP processing and multi-sampling into virtual instruments; the module grid is a secondary, beta feature. Price model subscription with a $0 free tier you can keep (skill rule of 13 Dec 2026). Differentiators written after reading every live hybrid listing.
 - 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.
 - 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).

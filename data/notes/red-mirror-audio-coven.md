@@ -16,3 +16,4 @@ For data/listings/red-mirror-audio-coven.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Hybrid: the maker calls it "a hybrid synthesizer"; it joins synthesis engines with a sample-based granular one
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).

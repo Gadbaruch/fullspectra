@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-07"
 last_update_note: "Version 1.5.23 on 5 Jul 2025, AUv3 fixes (App Store)"
 added: 2026-12-18
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 differentiators:
   - text: Plays one piano-roll phrase with up to four playheads at once, each with its own speed, direction and pitch, drawing on Bach's canons and twelve-tone technique.
   - text: The original 2015 iPad and iPhone version of the multi-playhead idea, kept on sale next to its successor, Rubato, which adds Mac, more playheads and time-bending.

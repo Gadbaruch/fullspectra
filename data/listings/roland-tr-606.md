@@ -22,7 +22,7 @@ differentiators:
   - text: "Roland's own model of the 1981 TR-606 Drumatix, the TB-303's companion drum machine."
   - text: "Adds tuning, decay and level per sound, flams, sub-steps and pattern variations the original lacked."
   - text: "Built-in step sequencer that syncs to the DAW, with separate outputs and a link to the TR-06 hardware."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Model of a 1981 Roland drum machine."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.3.1 on 2 Nov 2026, SDK and support-link updates (App Store)"
 added: 2026-12-19
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 keywords:
   - k: generative
     why: "Melody, harmony and rhythm come from a running Game of Life simulation."

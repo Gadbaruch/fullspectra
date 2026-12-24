@@ -22,7 +22,7 @@ differentiators:
   - text: "Uses the original 1985 TR-707 sample ROM with Analog Circuit Behavior modelling of the circuits around it."
   - text: "All 15 original sounds and 64 original patterns, plus 43 new patterns and kits."
   - text: "Adds tuning, decay and sample-rate controls and a sequencer with flams, sub-steps and per-instrument shuffle."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Model of a 1985 digital drum machine."

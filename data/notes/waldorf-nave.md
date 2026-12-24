@@ -1,0 +1,15 @@
+# Nave: curator notes
+
+For data/listings/waldorf-nave.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No dollar price for the plug-in on Waldorf's site.
+- iPad app last updated in 2018; still on sale on the US App Store on 24 Dec 2026, not tested on current iPadOS.
+- Reddit (blocked for us) and Equipboard (403) not read; the famous-use check was one or two searches over Sound On Sound, MusicRadar, MusicTech, Attack, Mix and Tape Op, not the full set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Filed under Wavetable: Waldorf lists "two independent advanced wavetable oscillators". Facts from the plug-in, iPad and shop pages and the App Store lookup API.

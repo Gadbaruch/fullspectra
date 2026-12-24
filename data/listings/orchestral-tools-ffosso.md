@@ -36,7 +36,7 @@ keywords:
     why: Layers, Orbits and Jupiter engines keep textures drifting and moving.
   - k: modular
     why: Every instrument is a grid of sampler, synth, effect and function modules you can rewire.
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: Instruments download from a cloud library inside the app; a free tier keeps 11 of them, and a subscription opens 180+ with new ones added weekly.
   - text: "Factory instruments sit on performance engines such as Threads (three-lane polyrhythmic arpeggiator), Chords, Orbits (XY motion) and Jupiter (particle-driven textures)."

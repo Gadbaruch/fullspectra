@@ -28,3 +28,4 @@ For data/listings/dystopian-waves-krusis.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`harvest-plugins-harvest`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
+- 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).

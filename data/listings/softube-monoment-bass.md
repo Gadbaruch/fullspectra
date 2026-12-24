@@ -90,6 +90,7 @@ used_by:
   - who: "Madison Mars (DJ and producer)"
     what: "Praises it for subs and dirty basses, and made presets for it (developer’s site)."
     source_url: https://www.softube.com/us/products/plug-ins/monoment-bass
+peers_checked: 2026-12-24
 ---
 
 ## Summary

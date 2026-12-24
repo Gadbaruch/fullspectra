@@ -20,3 +20,4 @@ For data/listings/voicecanvas.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer(s) alexandernaut-fugue-machine-classic: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
+- 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).

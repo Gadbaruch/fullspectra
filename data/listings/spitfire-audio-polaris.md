@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A string orchestra playing like classic synths, resampled through the Fairlight and E-mu Emulator II."
   - text: "Made with BT; 421 presets."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "A string orchestra imitating synth pads."

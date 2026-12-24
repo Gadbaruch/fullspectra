@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built for lo-fi: sampling, synthesis and degradation (wobble, noise, bit reduction) in one instrument."
   - text: "Aimed at lo-fi hip hop and worn-out sounds."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lo-fi
     why: "The whole instrument is about lo-fi character."

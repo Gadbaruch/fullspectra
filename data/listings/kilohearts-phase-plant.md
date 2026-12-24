@@ -23,7 +23,7 @@ differentiators:
   - text: "Generators include analogue waves, wavetables (with an editor), samples, noise and a granular engine."
   - text: "Audio-rate FM, phase and ring modulation between any generators, including self-modulation."
   - text: "Three effect lanes load Kilohearts' Snapin effects, saved inside the patch; MPE supported."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Patches are built from freely added generators, modulators and effects."

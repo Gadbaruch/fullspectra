@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2023"
 last_update_note: "Version 2 of the 2008 Drumazon"
 added: 2026-12-09
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 differentiators:
   - text: "A synthesised model of the 909's 11 voices, with extra tuning, decay and attack controls."
   - text: "Two effect buses and a master section with a multiband compressor, distortion, reverb, delay and more."

@@ -17,3 +17,4 @@ For data/listings/tone-empire-optored.md. Never shown on the site.
 - 2026-12-22 filed: Dynamics: Tone Empire calls it an optical compressor / limiter
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).

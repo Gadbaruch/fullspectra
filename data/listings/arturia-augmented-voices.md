@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Recorded choirs and vocal textures blended with synth engines."
   - text: "Over 500 presets, from straight choirs to hybrid voices."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Choir pads and layered vocal textures."

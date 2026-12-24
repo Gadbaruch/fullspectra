@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No version or release date on the developer page (read 19 Dec 2026)"
 added: 2026-12-19
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: generative
     why: "Writes whole kits or single lanes in 16 styles, with 15 one-press variation moves."

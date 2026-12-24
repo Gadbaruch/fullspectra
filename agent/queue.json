@@ -13928,8 +13928,9 @@
     "https://www.gearnews.com/uvi-lets-you-become-a-drum-designer-by-layering-synths-and-samples/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "reason": "runs only inside UVI Player or Falcon (uvi.net specs, checked 24 Dec 2026)"
   },
   {
    "name": "Lens",
@@ -13942,8 +13943,9 @@
     "https://bedroomproducersblog.com/2022/09/07/auburn-sounds-lens/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-18"
+   "status": "listed",
+   "added": "2026-12-18",
+   "slug": "auburn-sounds-lens"
   },
   {
    "name": "BOINK",
@@ -14818,8 +14820,9 @@
     "https://rygrob.com/zoa"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "ooda"
   },
   {
    "name": "Voloco Producer",
@@ -14929,8 +14932,9 @@
     "https://www.synthtopia.com/content/2015/05/26/waldorf-nave-now-available-as-a-plugin-vst-au-aax/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "waldorf-nave"
   },
   {
    "name": "TRK-01",
@@ -14957,8 +14961,9 @@
     "https://www.musicradar.com/news/blast-from-the-past-roland-jv-1080"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "roland-jv-1080"
   },
   {
    "name": "Hats",
@@ -14971,8 +14976,9 @@
     "https://www.gearnews.com/audiothing-releases-hats-hi-hat-cymbal-synth/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "audiothing-hats"
   },
   {
    "name": "Eos 2",
@@ -14985,8 +14991,9 @@
     "https://www.synthtopia.com/content/2017/05/09/audio-damage-eos-2-algorithmic-reverb-now-available-for-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "audio-damage-eos-2"
   },
   {
    "name": "Air",
@@ -15027,8 +15034,9 @@
     "https://www.gearnews.com/roland-cloud-puts-the-xv-5080-universe-of-sound-online/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "roland-xv-5080"
   },
   {
    "name": "TAL-J-8",

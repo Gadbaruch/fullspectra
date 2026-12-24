@@ -21,7 +21,7 @@ differentiators:
   - text: "A string orchestra that answers your playing, with notes returning at random intervals."
   - text: "Its Scale Mode picks the notes that answer you from a chosen scale, or from the key it detects as you play."
   - text: "Includes vintage synths played and processed by Ólafur Arnalds, next to strings recorded with SinfoniaNord in Akureyri, Iceland."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: evolving
     why: "Players respond at random intervals, so phrases keep changing."

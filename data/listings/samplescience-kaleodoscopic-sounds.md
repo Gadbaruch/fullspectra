@@ -70,7 +70,7 @@ images:
     alt: "Kaleodoscopic Sounds panel: envelope, modulation and filter knobs on top, four effects and an on-screen keyboard below"
     source: "Image: SampleScience"
     permission: developer site, https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html, downloaded 2026-12-17
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 ---
 
 ## Summary

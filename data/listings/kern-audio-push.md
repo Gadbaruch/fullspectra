@@ -31,7 +31,7 @@ keywords:
   - k: minimal
     why: Four knobs, two toggles and a character switch.
 differentiators:
-  - text: "The most bands in this category: compresses 40 bands spaced on the ERB scale of human hearing, changing only magnitude, not phase."
+  - text: "Compresses 40 bands spaced on the ERB scale of human hearing, changing only magnitude, not phase."
   - text: "Three characters with different gain computers: SETTLE for bus glue, TIGHT for transients and DRIFT for upward compression."
   - text: "Meant to sit before your usual compressor, as a per-band stage your broadband compressor can't reach."
   - text: "Drag dots on the spectrum to set where it compresses hardest; an external sidechain is analysed across all 40 bands."

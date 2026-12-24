@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Visual drag-and-drop wavetable editing, now with five oscillator types including granular and spectral."
   - text: "An arpeggiator and a clip sequencer on one screen."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: aggressive
     why: "A go-to for bright, aggressive EDM basses and leads."

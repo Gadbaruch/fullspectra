@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Blink Engine 1.0 (developer's product page, 19 Dec 2026)"
 added: "2026-12-19"
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 keywords: [{"k": "automatic", "why": "Finds the notes in a mix and sorts them into vocal, music and bass lanes."}, {"k": "visual", "why": "Each part shows as coloured notes in a piano roll above the original waveform."}, {"k": "detailed", "why": "Notes can be redrawn, shortened, moved and given new velocity before export."}]
 differentiators: [{"text": "Multi mode splits a stereo mix into three MIDI lanes, vocals, music and bass, each with its own mute, solo and playback sound; Single mode is for one instrument."}, {"text": "Captures a passage while the DAW plays as well as opening audio files, and comes as AAX for Pro Tools besides VST3, AU and standalone."}, {"text": "A Mix control blends the MIDI playback with the original recording to check what was picked out, with key, tempo and quantise settings in the same window."}]
 tags: []

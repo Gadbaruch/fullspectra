@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Orchestral, chamber and solo strings morphing into synthesis."
   - text: "500 presets, from realistic ensembles to processed pads."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: realistic
     why: "Orchestral, chamber and solo string recordings."

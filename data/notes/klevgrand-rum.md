@@ -18,3 +18,4 @@ For data/listings/klevgrand-rum.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in Reverb
 - 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Eos 2: still hold (agent loop).

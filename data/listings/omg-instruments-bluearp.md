@@ -31,7 +31,7 @@ differentiators:
   - text: "Four modes in one plugin: arpeggiator, fixed arp, drum sequencer and guitar strum with picking patterns."
   - text: "Chains link patterns into longer ones, and chain variations switch them by chord, velocity and other conditions."
   - text: "Free with no paid tier, and also sold as a hand-made hardware unit, BlueARP DM, with the same engine."
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

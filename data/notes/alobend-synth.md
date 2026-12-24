@@ -19,3 +19,4 @@ For data/listings/alobend-synth.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad; filed under Synths › Wavetable: Gumroad page calls it "a wavetable synthesizer designed for dynamic Just Intonation". Differentiators checked against the 23 wavetable listings (none mentions just intonation).
 - 2026-12-21 critic: facts match the Gumroad page; no errors.
 - 2026-12-22 differentiators re-checked against new tools in the category: no change
+- 2026-12-24 comparative claims checked against the new Nave: still hold (agent loop).

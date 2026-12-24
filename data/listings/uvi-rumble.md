@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Released 10 June 2026; KVR lists v1.0.3 as current, date not found"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: []
 differentiators:
   - text: "Splits each sound into three frequency bands (Body, Character, Air), and each band is a full synth engine with its own oscillator, wave-shaper and effect."

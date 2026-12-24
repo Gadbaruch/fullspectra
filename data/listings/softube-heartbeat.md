@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Softube's catalogue-wide version 2.6.48 (released 11 Nov 2026, Softube release notes; KVR lists Heartbeat at 2.6.48); no Heartbeat-specific changelog found"
 added: 2026-12-14
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Drum voices inspired by 1980s analogue drum machines."

@@ -1,0 +1,14 @@
+# Hats: curator notes
+
+For data/listings/audiothing-hats.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- AudioThing publishes prices in euros for us; no dollar price read.
+- Reddit (blocked for us) and Equipboard (403) not read; the famous-use check was one or two searches over Sound On Sound, MusicRadar, MusicTech, Attack, Mix and Tape Op, not the full set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Filed under Drum synths: AudioThing calls it "a drum synthesizer plugin dedicated to hi hats and cymbals sounds". Facts from the product page, its price feed and the Computer Music review.

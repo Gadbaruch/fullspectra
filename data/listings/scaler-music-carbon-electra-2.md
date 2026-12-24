@@ -111,6 +111,7 @@ used_by:
     what: "Describes writing chord progressions with its sequencer (developer’s site)."
     source_url: https://scalermusic.com/products/carbon-electra-2/
 used_by_note: "From testimonials on the developer’s site."
+peers_checked: 2026-12-24
 ---
 
 ## Summary

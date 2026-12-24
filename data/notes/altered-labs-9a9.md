@@ -23,3 +23,4 @@ For data/listings/altered-labs-9a9.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-logdrum, migamo-rhythm-machine: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 audit: re-verified on alteredlabs.net and the App Store. The dollar price had been converted from €9; now official prices per platform. Added the App Store, manual and VCV Rack links, version 1.4.7 and the November App Store release date.
 - 2026-12-23 differentiators re-checked against Cherry Audio CR-78: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new Hats: still hold (agent loop).

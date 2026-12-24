@@ -22,7 +22,7 @@ differentiators:
   - text: "Six-voice drum synth inspired by the Nord Drum: each voice mixes Tone, Noise and Click, with 39 tone models."
   - text: "Imports Nord Drum 3P kits and turns them into editable sounds."
   - text: "64-step lanes with probability, ratchets, microtiming and parameter locks, plus song and setlist modes."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: hands-on
     why: "Pads, X/Y and note repeat for live play."

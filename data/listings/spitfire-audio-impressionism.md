@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Orchestral colours in unusual combinations: trills, clouds and atonal clusters."
   - text: "Each note evolves through three phases on the mod wheel."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: evolving
     why: "Each note moves through three phases."

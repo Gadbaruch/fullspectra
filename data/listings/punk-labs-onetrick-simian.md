@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2022-09"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 tags: [open-source]
 differentiators:
   - text: "An open-source drum synth inspired by hexagonal 1980s classics like the Simmons SDS-V."

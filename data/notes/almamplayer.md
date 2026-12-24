@@ -24,3 +24,4 @@ For data/listings/almamplayer.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
 - 2026-12-22 audit: dates now from the itch.io development log (posts of 22 Jul 2022 and 26 Feb 2023) and GitHub; licence added.
+- 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).

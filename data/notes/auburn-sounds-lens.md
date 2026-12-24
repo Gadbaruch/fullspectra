@@ -1,0 +1,16 @@
+# Lens: curator notes
+
+For data/listings/auburn-sounds-lens.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch price was $105 (blog, 2022); itch.io now marks $65.34 as the regular price and $49 as "25% off".
+- Bedroom Producers Blog has a launch article (403 for us, not read, not listed).
+- Spectral & granular is a possible alternative home.
+- Reddit (blocked for us) and Equipboard (403) not read; the famous-use check was one or two searches over Sound On Sound, MusicRadar, MusicTech, Attack, Mix and Tape Op, not the full set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Filed under Dynamics: the developer calls it a "Crystal Clear Multiband Compander". Facts from the product page, release post, user guide, Mouse Wheel Update post and the itch.io store page.

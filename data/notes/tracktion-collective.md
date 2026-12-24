@@ -17,3 +17,4 @@ For data/listings/tracktion-collective.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by Claude (agent loop) from the scout queue. Filed under Instruments > Hybrid from Tracktion's own description ("Sample-Based Diversity Meets Synthesis Power"). Differentiators written after reading every hybrid peer (closest: arturia-analog-lab, roland-zenology-pro, uvi-falcon, softube-parallels). Image: Tracktion product page. Demos checked with YouTube oEmbed.
 - 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).

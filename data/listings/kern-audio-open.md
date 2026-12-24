@@ -51,6 +51,7 @@ curator: "Gad"
 approved_by: ["claude"]
 approved_on: 2026-12-24
 used_by: []
+peers_checked: 2026-12-24
 ---
 
 ## Summary

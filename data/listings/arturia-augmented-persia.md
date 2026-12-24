@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Persian and Middle Eastern instruments (oud, tar, saz, ney, kamancheh, shah kaman) blended with synthesis."
   - text: "Over 200 presets, from plucked sounds to drones."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: realistic
     why: "Deeply sampled traditional instruments."

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2020-04"
 last_update_note: "Steam release 22 Apr 2020; no Steam news or later updates found"
 added: 2026-12-09
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 differentiators:
   - text: "A one-button random MIDI song maker with two parts, a bass line (walking or random) and a treble line, each on a General MIDI instrument."
   - text: "Songs run from 16 to 11,000 bars at 20–300 BPM, so a single file can last from seconds to over 36 hours."

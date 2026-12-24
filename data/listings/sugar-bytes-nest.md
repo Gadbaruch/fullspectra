@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "iPad version 1.0.1 (28 Nov 2026, App Store); the desktop version is 1.0.9, undated"
 added: 2026-12-15
-peers_checked: 2026-12-20
+peers_checked: 2026-12-24
 differentiators:
   - text: "You wire your own sequencer from 20+ modules modelled on logic chips: shift registers, multiplexers, counters, flip-flops, plus if/else and maths."
   - text: "Eight note voices go to four targets, each an internal synth, a drum kit, a MIDI output or a hosted plug-in, so one patch can play a whole arrangement."

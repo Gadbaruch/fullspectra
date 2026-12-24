@@ -23,3 +23,4 @@ For data/listings/ocean-swift-devocean-player.md. Never shown on the site.
 - 2026-12-19 peers checked against FFOSSO (orchestral-tools-ffosso): no change
 - 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.
 - 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).
