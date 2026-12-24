@@ -14,3 +14,4 @@ For data/listings/air-music-technology-sprite.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Multi-FX: AIR calls it a "multi-effects plugin". Images extracted from the PDF user guide.
+- 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Released Jun 2026"
 added: 2026-12-09
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 differentiators:
   - text: "Pitch correction, formant shift and up to several harmony voices in one vocal plugin."
   - text: "Harmonies can follow a scale or be played live from a MIDI keyboard."

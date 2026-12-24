@@ -13,3 +13,4 @@ For data/listings/bleass-fusion.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Saturation & distortion: the developer calls it a wavetable distortion.
+- 2026-12-24 comparative claims checked against the new RootOne: still hold (agent loop).

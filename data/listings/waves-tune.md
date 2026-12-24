@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A graphical pitch editor with control over timing, vibrato and formants."
   - text: "Correct or reshape notes on a piano roll."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Natural-sounding note-by-note correction."

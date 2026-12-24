@@ -1,0 +1,15 @@
+# HalfTime: curator notes
+
+For data/listings/cableguys-halftime.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Store data lists €10 / $12 while the page shows €12; the page price is used for euros.
+- Cableguys also names Armin van Buuren, David Guetta, 808 Mafia and The Chemical Brothers as users, and labels the Genius “Savage” video as showing HalfTime on a hit; the video was not watched, so neither is listed under used by.
+- Could also sit under Modulation, where TimeShaper is.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/pitch-vocal: half-speed playback lowers the pitch; filed next to Cableguys’ own TimeStop, the closest tool.

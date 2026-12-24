@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v1.1.0 (KVR); Mac AU and VST3 added 15 Dec 2026 (developer's KVR post)"
 added: 2026-12-20
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lo-fi
     why: "Turns a clean track into worn cassette tape."

@@ -1,0 +1,14 @@
+# Texture: curator notes
+
+For data/listings/devious-machines-texture.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Could also sit under Spectral & granular: it has a granular engine, but layering is the main job.
+- Testimonials on the product page (Transforma, High Rankin, Mouldy Soul and others) are not listed.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: the maker calls it a sound layering effect; sits with its Infiltrator, and Plugin Boutique also files it as a multi-effect.

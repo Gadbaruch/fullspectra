@@ -24,7 +24,7 @@ differentiators:
   - text: "Moments transcribes the lyrics so you can put throws, doubling or harmonies on single words (in ARA hosts)."
   - text: "Vocal Assistant listens to a vocal and builds a full processing chain, guided by style, key and mood in Custom Flow."
   - text: "A whole vocal chain in one plugin: EQ, compressors, de-esser, pitch, dimension, delay and reverb."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: automatic
     why: "Vocal Assistant designs the chain from the audio."

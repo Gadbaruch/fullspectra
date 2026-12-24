@@ -33,7 +33,7 @@ differentiators:
   - text: "Monophonic and real-time only: there is no graphical note editor."
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
 tags: []
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

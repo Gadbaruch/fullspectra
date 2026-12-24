@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Goodhertz bundle 3.15.0 on 20 Nov 2026 (downloads page); Lossy was started in June 2014 and Goodhertz's blog post about it dates from 2015 (official page)"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "Built around the sound of heavily compressed digital audio (low-bitrate mp3s, broken phone calls, streaming video) rather than tape, vinyl or bit depth."
   - text: "Loss modes include packet loss, and a reverb section can sit before or after the codec effect."

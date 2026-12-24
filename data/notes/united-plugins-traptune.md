@@ -17,3 +17,4 @@ For data/listings/united-plugins-traptune.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by Claude (agent loop, listings) from the scout queue; filed under Pitch & vocal: United Plugins calls it an automatic tuner and vocal effect, Plugin Boutique sells it under Effects / Vocal Processing. Free edition (TrapTune Core, ad-supported, unlimited) linked first per the free-edition rule. Peer differentiators on the shelf re-checked: none made untrue.
 - 2026-12-23 comparative claims checked against VOXCRAFT: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new HalfTime: still hold (agent loop).

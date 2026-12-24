@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "Version 1.1.1, 20 Mar 2025 (GitHub releases)"
 added: 2026-12-17
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
 - k: glitchy
   why: "Rewired encoders chirp, smear and break up."

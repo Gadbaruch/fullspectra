@@ -1,0 +1,14 @@
+# RootOne: curator notes
+
+For data/listings/leapwing-rootone.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Leapwing’s page loads its price separately; $119 comes from the page’s own shop data and the page says the offer runs until 3 January 2027.
+- Whether Windows 11 is supported is not stated on the page.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/saturation-distortion: generates harmonics and subharmonics, like bx_subsynth and Submarine in the same category.

@@ -33,7 +33,7 @@ differentiators:
   - text: "A Level LFO adds band-by-band tremolo, and Spread places bands across the stereo field in alternating, tilted or scattered patterns."
   - text: "Loads as an effect on a vocal track or as a separate instrument plug-in played from a keyboard, with the voice sent in by side-chain."
 tags: []
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

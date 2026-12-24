@@ -1,0 +1,15 @@
+# CrushShaper 2: curator notes
+
+For data/listings/cableguys-crushshaper.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Cableguys’ page calls it CrushShaper; its store data and screenshot say CrushShaper 2 (sold), with the old CrushShaper no longer for sale. Same naming as DriveShaper 2.
+- All reviews found are of version 1. Exact release month of version 2 not checked (it came with ShaperBox 3).
+- Darude is quoted on the product page about the idea of moving bitcrushing, not clearly about his own use, so not listed.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/lo-fi-degrade: Cableguys calls it a creative bitcrusher with vintage lo-fi; sold on its own, so not an add-on (DriveShaper precedent).

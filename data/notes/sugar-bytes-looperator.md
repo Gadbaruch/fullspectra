@@ -1,0 +1,14 @@
+# Looperator: curator notes
+
+For data/listings/sugar-bytes-looperator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current iPad unlock price not confirmed; $17.99 is from 2020.
+- Dollar list price for desktop not shown to us on Sugar Bytes’ site.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: Sugar Bytes sells it as an effect with a step matrix; it processes incoming audio, unlike Egoist, which loads samples.

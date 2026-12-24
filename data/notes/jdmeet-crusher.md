@@ -13,3 +13,4 @@ For data/listings/jdmeet-crusher.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from a site suggestion; filed under Saturation & distortion: the maker calls it a distortion and saturation effect, not a bitcrusher.
+- 2026-12-24 comparative claims checked against the new RootOne: still hold (agent loop).

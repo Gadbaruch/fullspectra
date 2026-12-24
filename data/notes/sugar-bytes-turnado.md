@@ -1,0 +1,15 @@
+# Turnado: curator notes
+
+For data/listings/sugar-bytes-turnado.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch month: search results put it on sale in late May 2011 (Synthtopia, KVR forum); version 1.0.1 followed in June.
+- “Adam” in the MusicRadar interview is taken to be Adam Port, from the line-up in the article.
+- The iPad app was reviewed as a paid app in 2013; the App Store now shows it as free.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: Sugar Bytes calls it a real-time multi effect.

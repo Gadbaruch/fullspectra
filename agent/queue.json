@@ -16513,8 +16513,9 @@
     "https://www.musicradar.com/reviews/cableguys-crushshaper"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "cableguys-crushshaper"
   },
   {
    "name": "HalfTime",
@@ -16526,8 +16527,9 @@
     "https://www.musicradar.com/news/win-your-copy-of-cableguys-halftime-plugin-in-computer-music-252"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "cableguys-halftime"
   },
   {
    "name": "Texture",
@@ -16539,8 +16541,9 @@
     "https://www.musicradar.com/news/you-can-now-add-your-own-samples-to-devious-machines-texture-15"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "devious-machines-texture"
   },
   {
    "name": "Looperator",
@@ -16552,8 +16555,9 @@
     "https://www.soundonsound.com/reviews/sugar-bytes-looperator-ipad"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sugar-bytes-looperator"
   },
   {
    "name": "Turnado",
@@ -16565,8 +16569,9 @@
     "https://www.soundonsound.com/reviews/sugar-bytes-turnado-thesys"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sugar-bytes-turnado"
   },
   {
    "name": "RootOne",
@@ -16578,8 +16583,9 @@
     "https://www.soundonsound.com/reviews/leapwing-rootone"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "leapwing-rootone"
   },
   {
    "name": "Reformer Pro",

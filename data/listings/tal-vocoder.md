@@ -22,7 +22,7 @@ differentiators:
   - text: "A classic multiband vocoder with its own carrier synth (pulse, saw, sub and noise), so it talks without a second instrument."
   - text: "Sidechain routing to use any track as carrier or modulator."
   - text: "Runs on Linux as well as Mac and Windows."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Modelled on the sound of 1980s hardware vocoders."

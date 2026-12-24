@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Still sold and updated; on sale Oct 2026"
 added: 2026-12-09
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 differentiators:
   - text: "Changes the pitch of individual notes inside a full mix in real time: play new melodies or chords on a MIDI keyboard."
   - text: "Pulls sounds apart with Zynaptiq's MAP de-mixing, then retunes, re-maps or suppresses them."

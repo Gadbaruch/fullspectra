@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Stereo pitch shifters with frequency modulation and LFOs, from ADT doubling to mangling."
   - text: "Presets from Richard Devine and The Crystal Method's Scott Kirkland."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 tags: [experimental]
 industry_use: "none found"
 risk_label: none
