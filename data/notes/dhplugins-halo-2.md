@@ -17,3 +17,4 @@ For data/listings/dhplugins-halo-2.md. Never shown on the site.
 - 2026-12-19 created and published by agent (listings loop) from the queue (Plugin Boutique discovery). Filed under Hybrid: the maker calls it a "Hybrid Sampler, ROMpler & Synthesiser". Peers on instruments/hybrid re-checked: no claim affected.
 - 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.
 - 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).
+- 2026-12-24 critic: "more than 50 Reese-tagged basses" is on neither the maker's page nor Plugin Boutique; reworded to what the page says. £ list prices re-read, unchanged (on sale).

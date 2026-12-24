@@ -27,7 +27,7 @@ keywords:
   - k: gritty
     why: "Fuzz, gate and sag from a germanium transistor circuit."
   - k: hardware-like
-    why: "Elektron Monomachine-style per-step parameter locks on any knob."
+    why: "Models a germanium Eurorack fuzz module and the Nord Modular's low-pass filter."
 differentiators:
   - text: "A neural model trained on recordings of a germanium Eurorack fuzz module, with drive, gate, sag and fuzz-mix controls."
   - text: "Includes clip curves the developer measured from FL Studio's soft clipper and Fast Distortion A and B, plus a smart clip with transient punch."

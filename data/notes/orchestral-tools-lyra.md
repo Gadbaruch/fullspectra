@@ -19,3 +19,4 @@ For data/listings/orchestral-tools-lyra.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (magory-magnetic-strings); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.

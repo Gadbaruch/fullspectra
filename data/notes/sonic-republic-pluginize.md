@@ -25,3 +25,4 @@ For data/listings/sonic-republic-pluginize.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`studiorack`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`waves-central`, `arturia-software-center`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer `boris-fx-hub`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.

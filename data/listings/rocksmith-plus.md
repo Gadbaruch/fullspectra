@@ -39,7 +39,7 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://www.rocksmith.com/
+url: https://www.ubisoft.com/en-us/game/rocksmith/plus
 stores:
   - label: "Steam"
     url: https://store.steampowered.com/app/2834910
@@ -49,9 +49,9 @@ stores:
     url: https://store.ubisoft.com/us/rocksmith-plus
 links:
   - label: "Developer"
-    url: https://www.rocksmith.com/
+    url: https://www.ubisoft.com/en-us/game/rocksmith/plus
   - label: "Song library"
-    url: https://www.rocksmith.com/songlibrary
+    url: https://www.ubisoft.com/en-us/game/rocksmith/plus/song-library
 images:
   - src: /images/tools/rocksmith-plus/ui-1.webp
     alt: "Rocksmith+ guitar note highway: coloured notes travelling down a fretboard towards the player"

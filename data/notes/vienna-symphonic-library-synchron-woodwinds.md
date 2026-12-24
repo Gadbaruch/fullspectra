@@ -17,3 +17,4 @@ For data/listings/vienna-symphonic-library-synchron-woodwinds.md. Never shown on
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Real instruments › Winds: VSL calls it "exceptional orchestral woodwinds, recorded at Synchron Stage Vienna" and its meta description "authentic orchestral scoring". Facts from vsl.co.at product and manual data (read through the site's own page API), YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit: image added (official product page, vsl.co.at) (Claude)
+- 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.

@@ -8,10 +8,9 @@ instrument: [woodwind]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 87.1 GB of samples (36.5 GB SINEarc compressed), 24-bit/48 kHz, single instruments and mic positions can be downloaded separately · SINE also loads as VST2"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 299
 price_eur: 299
 price_model: paid
-price_note: "€299 incl. VAT on orchestraltools.com (8 Dec 2026); launched at €149.50 until 3 Dec 2026 · also part of Berlin Orchestra Max · the dollar figure is approximate (no US price seen)"
+price_note: "€299 incl. VAT on orchestraltools.com (8 Dec 2026); launched at €149.50 until 3 Dec 2026 · also part of Berlin Orchestra Max"
 difficulty: intermediate
 difficulty_reason: "Ready-made sections play straight away in SINE; writing convincing woodwind lines with legato and performance articulations takes some orchestration knowledge."
 first_release: "2026-11"

@@ -8,10 +8,9 @@ category: utilities/plugin-managers
 platforms: [macOS]
 platforms_note: "Mac only: macOS 14 Sonoma or later · Universal binary (Apple Silicon and Intel) · Developer ID signed and notarized · no Windows version"
 formats: [Standalone]
-price_usd: 70
 price_eur: 69.99
 price_model: paid
-price_note: "€69.99 one-time licence with two Mac activations and free 1.x updates · launched at €49 for early adopters, with a rent-to-own option at launch · free evaluation as a separate app with no signup (14 days on the developer's home page, 15 in its press kit) · the dollar figure is approximate (no US price seen)"
+price_note: "€69.99 one-time licence with two Mac activations and free 1.x updates · launched at €49 for early adopters, with a rent-to-own option at launch · free evaluation as a separate app with no signup (14 days on the developer's home page, 15 in its press kit)"
 difficulty: beginner
 difficulty_reason: "A scan sorts everything into categories; switching plugins on and off is select, Apply."
 first_release: "2026-05"

@@ -8,10 +8,9 @@ instrument: [percussion, mallets]
 platforms: [macOS, Windows]
 platforms_note: "Runs in VSL's own Synchron Player (AU/VST/VST3/AAX host) · minimum macOS 12 or Windows 10 64-bit, Intel Core i7, 16 GB RAM, SSD; recommended 32 GB RAM · iLok account needed (physical iLok 2/3 key or iLok Cloud, which needs a constant connection) · 81 GB installed (Standard) or 171 GB (Full)"
 formats: [VST3, AU, AAX]
-price_usd: 465
 price_eur: 465
 price_model: paid
-price_note: "€465 Standard Library, €840 Full Library (search results of the VSL product page; the price bar loads by script) · also sold in six separate portions (Timpani, Drums, Cymbals & Gongs, Mallets, Bells, Orchestral Percussion) and in the Synchron Percussion Bundle · the dollar figure is approximate (no current US price seen)"
+price_note: "€465 Standard Library, €840 Full Library (search results of the VSL product page; the price bar loads by script) · also sold in six separate portions (Timpani, Drums, Cymbals & Gongs, Mallets, Bells, Orchestral Percussion) and in the Synchron Percussion Bundle"
 difficulty: intermediate
 difficulty_reason: "Presets play straight away; choosing beaters, rolls, articulations and mic positions for each instrument takes orchestration knowledge."
 first_release: "2017-04"

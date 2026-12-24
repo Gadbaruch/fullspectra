@@ -8,10 +8,9 @@ instrument: [woodwind]
 platforms: [macOS, Windows]
 platforms_note: "Runs in VSL's own Synchron Player (AU/VST/VST3/AAX host) · minimum macOS 12 or Windows 10 64-bit, Intel Core i7, 16 GB RAM, SSD; recommended 32 GB RAM · iLok account needed (physical iLok 2/3 key or iLok Cloud, which needs a constant connection) · 72 GB installed (Standard) or 120 GB (Full)"
 formats: [VST3, AU, AAX]
-price_usd: 595
 price_eur: 595
 price_model: paid
-price_note: "€595 Standard Library (5 mic positions) · €850 Full Library (adds High Stereo and High Surround 3D mics) · a €399 deal price for Standard appeared in search results of VSL's overview page · crossgrades for Big Bang Orchestra and Prime owners · prices from search results of vsl.co.at (the site's price bar loads by script); the dollar figure is approximate (no US price seen)"
+price_note: "€595 Standard Library (5 mic positions) · €850 Full Library (adds High Stereo and High Surround 3D mics) · a €399 deal price for Standard appeared in search results of VSL's overview page · crossgrades for Big Bang Orchestra and Prime owners · prices from search results of vsl.co.at (the site's price bar loads by script)"
 difficulty: intermediate
 difficulty_reason: "The Flow view plays well straight away; the Precision presets, keyswitch articulations and mic mixer reward orchestration knowledge."
 first_release: "2021-09"

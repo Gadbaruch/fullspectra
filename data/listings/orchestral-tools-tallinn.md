@@ -8,10 +8,9 @@ instrument: [choir, bowed-strings, organ]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 92 GB of samples (43 GB SINEarc compressed), 24-bit/48 kHz · single instruments and mic positions can be downloaded separately · also VST2"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 399
 price_eur: 399
 price_model: paid
-price_note: "€399 on orchestraltools.com (9 Dec 2026, VAT included) · launched at €299 (May 2021) after a €249 pre-order · the dollar figure is approximate (no US price seen)"
+price_note: "€399 on orchestraltools.com (9 Dec 2026, VAT included) · launched at €299 (May 2021) after a €249 pre-order"
 difficulty: intermediate
 difficulty_reason: "Patches play straight away, but choosing syllables, organ registrations and the blend of six mic positions in a very reverberant church takes some experience."
 first_release: "2021-05"

@@ -8,10 +8,9 @@ instrument: [plucked-strings]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 94 GB of samples (32.4 GB SINEarc compressed), 24-bit/48 kHz · single instruments and mic positions can be downloaded separately · also VST2"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 149
 price_eur: 149
 price_model: paid
-price_note: "€149 on orchestraltools.com (9 Dec 2026, VAT included) · launched at €119 until 6 May 2026 · the dollar figure is approximate (no US price seen)"
+price_note: "€149 on orchestraltools.com (9 Dec 2026, VAT included) · launched at €119 until 6 May 2026"
 difficulty: beginner
 difficulty_reason: "Each instrument is a small set of plucks, glissandi, tremolos and chords that play straight away; release samples are chosen automatically."
 first_release: "2026-04"

@@ -8,10 +8,9 @@ instrument: [brass]
 platforms: [macOS, Windows]
 platforms_note: "Runs in VSL's free Synchron Player (AU, VST, VST3, AAX Native host) · minimum macOS 12 or Windows 10, 16 GB RAM, SSD; recommended 32 GB RAM · iLok account (dongle or iLok Cloud) · Standard Library 99,680 samples / 33 GB, Full Library 341,764 samples / 61 GB"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 575
 price_eur: 575
 price_model: paid
-price_note: "€575 Standard Library, €790 Full Library incl. VAT (VSL shop, read 8 Dec 2026) · the dollar figure is approximate (no US price seen) · Sound On Sound listed €435 / €595 at release in 2021 · also part of the Synchron Series Package"
+price_note: "€575 Standard Library, €790 Full Library incl. VAT (VSL shop, read 8 Dec 2026) · Sound On Sound listed €435 / €595 at release in 2021 · also part of the Synchron Series Package"
 difficulty: intermediate
 difficulty_reason: "Flow presets play straight away; Precision presets, articulation stacks and nine mic positions take orchestration and mixing knowledge."
 first_release: "2021-07"

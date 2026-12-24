@@ -9,10 +9,9 @@ instrument: [mallets, percussion]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · also VST2 · 10 GB of samples (3 GB SINEarc compressed), 24-bit/48 kHz · single instruments and mic positions can be downloaded separately"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 49
 price_eur: 49
 price_model: paid
-price_note: "€49 incl. VAT on orchestraltools.com (9 Dec 2026) · the dollar figure is approximate (no US price seen) · launched in June 2022 with an intro price of €29 (KVR, search result)"
+price_note: "€49 incl. VAT on orchestraltools.com (9 Dec 2026) · launched in June 2022 with an intro price of €29 (KVR, search result)"
 difficulty: beginner
 difficulty_reason: "Load a patch in the free SINE player and play; the processed pads and plucks need no setup."
 first_release: "2022-06"

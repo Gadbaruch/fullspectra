@@ -19,3 +19,4 @@ For data/listings/array-sounds-array-studio.md. Never shown on the site.
 - 2026-12-19 checked against new shelf peer(s) Futureboard Studio: differentiators still hold, no change (agent loop, listings)
 - 2026-12-20 differentiators re-checked against new shelf peer SAND (Matteo Caldari): all hold (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) medly: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 audit: re-read arraysounds.com: 24 video templates (was 14); prices, platforms and trial unchanged, intro prices still on.

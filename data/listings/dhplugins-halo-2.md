@@ -36,7 +36,7 @@ differentiators:
   - text: "Every sound stacks a sample layer, a sub and a synth layer; the 300+ sample banks are resampled from hardware and software synths."
   - text: "Sample FM: the synth or a sample, including your own WAV or AIFF, can frequency-modulate the sample layer."
   - text: "Comes with HALO FX, a separate plug-in that puts its filters, distortions and effects on any track."
-  - text: "Sound set made for drum and bass and bass music, with more than 50 Reese-tagged basses."
+  - text: "Sound set made for drum and bass and bass music, from Reese basses to pads, leads and stabs."
 tags: []
 industry_use: none found
 risk_label: none

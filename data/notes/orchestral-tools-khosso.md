@@ -23,3 +23,4 @@ For data/listings/orchestral-tools-khosso.md. Never shown on the site.
 - 2026-12-17 critic: image alt text named an instrument list the image does not show; VST2 added (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) pssst-instruments-destruktor, pssst-instruments-preparist, pssst-instruments-sticks: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.

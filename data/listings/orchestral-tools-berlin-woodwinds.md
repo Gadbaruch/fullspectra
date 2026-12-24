@@ -8,10 +8,9 @@ instrument: [woodwind]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 187 GB of samples (54 GB SINEarc compressed), single instruments and mic positions can be downloaded separately · a Kontakt edition also exists"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 399
 price_eur: 399
 price_model: paid
-price_note: "€399 incl. VAT on orchestraltools.com (8 Dec 2026) · also in the Berlin Woodwinds bundle with Soloists 1 & 2, Additional Instruments and SFX · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price · the dollar figure is approximate (no US price seen)"
+price_note: "€399 incl. VAT on orchestraltools.com (8 Dec 2026) · also in the Berlin Woodwinds bundle with Soloists 1 & 2, Additional Instruments and SFX · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price"
 difficulty: intermediate
 difficulty_reason: "Loads and plays in SINE straight away; getting the most from adaptive legato, attack options, runs and divisi players takes some orchestration knowledge."
 first_release: "2013"

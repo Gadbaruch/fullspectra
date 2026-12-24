@@ -9,10 +9,9 @@ instrument: [percussion, mallets]
 platforms: [macOS, Windows]
 platforms_note: "Runs in Orchestral Tools' free SINE player (latest version required): Standalone, VST, VST3, AU, AAX · macOS 10.15+ (Apple Silicon supported), Windows 10, 8 GB RAM minimum (16 GB+ recommended) · 195 GB of samples, 79 GB as compressed SINEarc; single instruments and mic positions can be downloaded separately · an older Kontakt edition (needs Kontakt 5.5.1+, no timpani) also exists"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 399
 price_eur: 399
 price_model: paid
-price_note: "€399 incl. VAT on orchestraltools.com (7 Dec 2026) · also part of larger Berlin bundles · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price · the dollar figure is approximate (no US price seen)"
+price_note: "€399 incl. VAT on orchestraltools.com (7 Dec 2026) · also part of larger Berlin bundles · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price"
 difficulty: intermediate
 difficulty_reason: "Consistent mappings and presets make it quick to play; stacking instruments, picking sticks and balancing five mics takes orchestration knowledge."
 first_release: "2015-10"

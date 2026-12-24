@@ -21,7 +21,7 @@ added: 2026-12-08
 differentiators:
   - text: "You draw an LFO curve for playback time, so stutters, half-time, reverse, scratches and tape stops come from one shape."
   - text: "Works per band (up to three), so you can stutter the highs while the bass plays on."
-  - text: "Curves can be triggered by incoming audio instead of the beat."
+  - text: "Curves can be triggered by MIDI or incoming audio instead of the beat."
 peers_checked: 2026-12-22
 keywords:
   - k: glitchy

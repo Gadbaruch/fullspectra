@@ -24,3 +24,4 @@ For data/listings/armonymaker.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tool(s) in this category (`harvest-plugins-harvest`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new tools in this category (`zoa`): no claim broken (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
+- 2026-12-24 audit: re-read the itch.io page: sold at €8, no dollar price shown, so price_usd 9 replaced by price_eur 8; a demo is offered. Platforms unchanged.

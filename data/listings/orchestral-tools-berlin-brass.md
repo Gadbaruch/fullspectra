@@ -8,10 +8,9 @@ instrument: [brass]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 387 GB of samples (155 GB SINEarc compressed); single instruments and mic positions can be downloaded separately · also VST2 · a Kontakt edition also exists (Kontakt 5.5.1 or later)"
 formats: [VST3, AU, AAX, Standalone]
-price_usd: 499
 price_eur: 499
 price_model: paid
-price_note: "€499 on orchestraltools.com (8 Dec 2026) · also sold in bundles · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price · the dollar figure is approximate (no US price seen)"
+price_note: "€499 on orchestraltools.com (8 Dec 2026) · also sold in bundles · Kontakt-edition owners (bought after 17 Nov 2021) can move to SINE for 10% of the regular price"
 difficulty: intermediate
 difficulty_reason: "Patches play straight away, but choosing players, articulations, legato types and mic positions for each line takes orchestration knowledge."
 first_release: "2017"

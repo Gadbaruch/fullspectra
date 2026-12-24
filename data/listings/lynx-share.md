@@ -31,7 +31,7 @@ keywords:
   - k: lightweight
     why: Its maker describes it as a lightweight DAW; one download holds everything.
 differentiators:
-  - text: Opens FL Studio projects and Ableton Live 11 and 12 sets, and exports to both formats, with a report of what was approximated.
+  - text: Opens FL Studio projects and Ableton Live 11 and 12 sets, and exports to both formats, with a report of what was approximated; GarageBand, BandLab and LMMS projects open in part.
   - text: "Switches one project between three layouts: FL Studio-style patterns, an Ableton-style clip grid, or a single simple window."
   - text: Up to four people can work on one project live, or pass it on as a file with third-party plug-in parts rendered to audio.
   - text: Can run third-party plug-ins in a separate process, so a crashing one goes silent instead of closing the project.

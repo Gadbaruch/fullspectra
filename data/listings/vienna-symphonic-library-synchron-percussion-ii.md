@@ -8,10 +8,9 @@ instrument: [percussion, mallets]
 platforms: [macOS, Windows]
 platforms_note: "Runs in VSL's own Synchron Player (AU/VST/VST3/AAX host) · iLok account needed · 341.6 GB of samples (Sound On Sound) · Standard Library with fewer mic positions, Full Library with more"
 formats: [VST3, AU, AAX]
-price_usd: 495
 price_eur: 495
 price_model: paid
-price_note: "€495 Standard Library, €890 Full Library incl. VAT (Sound On Sound, May 2021) · search results of vsl.co.at show €465 for Standard now; the site's price bar loads by script and was not read · also sold as six separate parts (Timpani, Drums, Cymbals & Gongs, Mallets, Bells, Orchestral Percussion) and in the Synchron Percussion Bundle · the dollar figure is approximate (no current US price seen)"
+price_note: "€495 Standard Library, €890 Full Library incl. VAT (Sound On Sound, May 2021) · search results of vsl.co.at show €465 for Standard now; the site's price bar loads by script and was not read · also sold as six separate parts (Timpani, Drums, Cymbals & Gongs, Mallets, Bells, Orchestral Percussion) and in the Synchron Percussion Bundle"
 difficulty: intermediate
 difficulty_reason: "Presets play straight away; choosing beaters, techniques and mic positions for each instrument takes orchestration knowledge."
 first_release: "2020-07"

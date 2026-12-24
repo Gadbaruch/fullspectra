@@ -18,7 +18,7 @@ prices:
   usd: 149
   note: all instruments and add-ons
 price_model: paid
-price_note: One-time licences with free updates; early-access intro prices of $69 (Standard) and $99 (Pro) were running on 15 Dec 2026 · free trial
+price_note: One-time licences with free updates; early-access intro prices of $69 (Standard) and $99 (Pro) were running on 24 Dec 2026 · free trial
 difficulty: intermediate
 difficulty_reason: A multitrack DAW, sample editor and video editor in one app; useful with basic production knowledge.
 first_release: "2026-10"
@@ -27,7 +27,7 @@ last_update: "2026-12"
 last_update_note: Early access; the MIDI Matrix add-on arrived in December 2026 and needs version 3.15.31 or later
 differentiators:
 - text: Writes ACID and Apple Loops tags in batches, with tempo and key detection that flags tags that disagree with the audio.
-- text: Has a video editor on the music timeline, with 14 music-reactive templates, a screen and camera recorder and OBS streaming control.
+- text: Has a video editor on the music timeline, with 24 music-reactive templates, a screen and camera recorder and OBS streaming control.
 - text: Plays a hardware synth over MIDI, records each key and exports the set as SFZ, Decent Sampler or SoundFont.
 - text: On Mac, Internet Guard can run a plug-in with its network access switched off.
 keywords:

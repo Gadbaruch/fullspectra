@@ -8,9 +8,9 @@ category: utilities/midi-tools
 platforms: [Windows, Linux]
 platforms_note: "Windows, Linux"
 formats: [Standalone]
-price_usd: 9
+price_eur: 8
 price_model: paid
-price_note: "€8 on itch.io"
+price_note: "€8 minimum on itch.io (24 Dec 2026) · free demo"
 difficulty: beginner
 difficulty_reason: "Set options and generate."
 first_release: "2023-07"

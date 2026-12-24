@@ -9,10 +9,9 @@ instrument: [percussion]
 platforms: [macOS, Windows]
 platforms_note: "SINE player: macOS 10.15 or higher (Apple silicon supported), Windows 10 · 8 GB RAM minimum, 16 GB+ recommended · 10 GB of samples (5 GB SINEarc compressed), 24-bit/48 kHz · SINE also loads as VST2 · no Kontakt version"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 299
 price_eur: 299
 price_model: paid
-price_note: "€299 incl. VAT on orchestraltools.com (8 Dec 2026) · single instruments and mic positions can be downloaded separately · the dollar figure is approximate (no US price seen)"
+price_note: "€299 incl. VAT on orchestraltools.com (8 Dec 2026) · single instruments and mic positions can be downloaded separately"
 difficulty: intermediate
 difficulty_reason: "Loads and plays in the free SINE player straight away; mapping its dynamic layers and drum kits into cinematic parts takes some arranging experience."
 first_release: "2021-06"
