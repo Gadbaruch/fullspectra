@@ -39,8 +39,8 @@ cd "$WT"
   gets its own page linked first, labelled e.g. "Kontakt Player (free)", with the paid page as a
   separate link; `price_note` says where the free edition is and what it needs.
 - **Manners on the web:** honour robots.txt (skip sites that block ClaudeBot/anthropic-ai), no
-  faked user agents, no bot-challenge bypassing, no logins, no social-platform scraping, a few
-  seconds between requests to one host. Removal requests always win.
+  faked user agents, no bot-challenge bypassing, no logins, no social-platform scraping (Meta's
+  official API through `npm run instagram` is fine), a few seconds between requests to one host. Removal requests always win.
 - **Never** touch `data/prices/` by hand (the nightly workflow owns it), never commit secrets,
   never force-push, never rewrite history, never delete a listing file (use `status: rejected`).
 - **URLs are permanent.** Any change that renames or removes a public URL (listing slug, category,

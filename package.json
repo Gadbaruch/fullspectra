@@ -13,6 +13,7 @@
     "prices": "node scripts/prices/fetch.ts",
     "discover": "node scripts/discover/crawl.ts",
     "feeds": "node scripts/discover/feeds.ts",
+    "instagram": "node scripts/discover/instagram.ts",
     "linkcheck": "node scripts/agent/linkcheck.ts",
     "mcp": "node mcp/src/stdio.ts",
     "mcp:http": "node mcp/src/dev-http.ts",

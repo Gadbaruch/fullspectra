@@ -329,3 +329,8 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 
 ## 19 Dec 2026: €-only single prices (by Claude, social finds round)
 - A listing with one price from a developer who sells only in euros may now give `price_eur` without `price_usd` (until now only `prices` rows could be €-only). The build estimates the dollar figure at the site rate and marks it `price_usd_est`, so the site shows "≈$". Never converted by hand. `src/content.config.ts`, `docs/listing-schema.md`. First used for First Circuit FX Rack and VolumeKeys.
+
+## 24 Dec 2026: Instagram through Meta's official API (Gad's request)
+- The scout reads new posts from maker accounts linked in our listings and a creator list (`agent/instagram.json`) with `npm run instagram`. It uses Business Discovery, which Meta documents as working without App Review for an app that serves only our own account; to be confirmed with the real token. Scraping, logging in and scrolling a feed stay banned (Instagram's terms).
+- Not used: hashtag search (needs App Review and business verification, covers 24 hours, hides usernames, leaves out ads).
+- Captions and state stay on the Mac in `~/.fullspectra/instagram/`; the token is in the keychain and lasts about 60 days.

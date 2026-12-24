@@ -1,0 +1,5 @@
+{
+  "note": "Creator accounts read by `npm run instagram`, on top of every maker account linked from data/listings and data/developers.yaml. Only public Business or Creator accounts can be read. skip = linked in listings but not worth reading.",
+  "creators": ["plugindex.app", "arcticlabsaudio", "wayoutfactory", "andrewbarrproducer", "barnyardrecs", "aaronshirkmusic", "r.ceusan", "ohmai4x", "shawnisadhd", "prodbyflames", "metamyther", "mynoritylive"],
+  "skip": []
+}
