@@ -14,3 +14,4 @@ For data/listings/eigendrum.md. Never shown on the site.
 ## History
 - 2026-12-18 created and published by agent loop (listings run, queue item). Filed under Toys › Musical toys: the site calls itself "a study of the vibrating plane" and is built for exploring, not producing. Facts from eigendrum.com (home page, robots.txt) and the GitHub API (repo dates, licence field).
 - 2026-12-19 differentiators re-checked against new shelf peer Harmony Hands (Mohamed Mosa); all hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.

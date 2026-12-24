@@ -23,3 +23,4 @@ For data/listings/ambient-garden.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
 - 2026-12-19 audit: image search repeated (GitHub repo, osar.fr, share card, web search); still no image of the piece, none added.
 - 2026-12-23 facts re-verified: licence is MIT, the main page plays pre-rendered loops (the live one is /edit), last update November 2026; first image added, a screenshot of the official page (agent loop, audit).
+- 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.

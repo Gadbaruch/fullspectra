@@ -1,0 +1,14 @@
+# JD Low Parallel: curator notes
+
+For data/listings/jdmeet-low-parallel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release date: not found; the earliest page read is dated 18 Dec 2026.
+- The installer was not run.
+- Searches were partial: one web search and one YouTube search for the maker, no Reddit, Equipboard or full famous-use set. No independent mentions or demo videos found.
+
+## History
+- 2026-12-24 created and published by the agent loop from a site suggestion; filed under Saturation & distortion: the maker calls it parallel distortion.

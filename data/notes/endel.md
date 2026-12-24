@@ -24,3 +24,4 @@ For data/listings/endel.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 12 other live listings on the shelf. Facts from the listing's own summary and fields. Removed stray `</content>`/`</invoke>` lines left at the end of the file (mechanical).
 - 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.

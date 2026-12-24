@@ -14,3 +14,4 @@ For data/listings/foldwild.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from site suggestion form; filed under Musical Toys: four pitches and 16 steps make it a play and exploration piece (studio lists it as "an interactive piece"), though its MIDI export can feed a DAW.
+- 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.

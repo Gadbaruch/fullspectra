@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 13.0 on 5 Sep 2026 (App Store version history; faster loading, keys that shake while they sound)"
 added: 2026-12-19
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "Made to make everyday typing feel like a little jam."

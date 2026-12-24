@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "1.2.7 released 2 Oct 2026 (AppStream metainfo in the repo), described as a patch release preparing for 2.0; 1.0.0 came out in Aug 2020 (LinuxMusicians thread, search result)"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "A standalone drum machine with its own pattern sequencer and song editor, so whole drum tracks are written inside it rather than in a DAW."
   - text: "Free and open source (GPLv2 or later), with builds for Linux, macOS and Windows."

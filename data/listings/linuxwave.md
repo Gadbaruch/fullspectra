@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 0.4.0, 21 Apr 2026 (GitHub releases)"
 added: 2026-12-17
+peers_checked: 2026-12-24
 keywords:
   - k: generative
     why: "Random data picks the notes, so each default run comes out different."

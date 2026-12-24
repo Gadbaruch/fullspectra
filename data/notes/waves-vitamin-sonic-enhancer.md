@@ -41,3 +41,4 @@ For data/listings/waves-vitamin-sonic-enhancer.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new bleass-phase-mutant: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peers JD Crusher and JD Low Parallel; no change.

@@ -1,0 +1,15 @@
+# JD Crusher: curator notes
+
+For data/listings/jdmeet-crusher.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the maker’s build article is dated 25 Aug 2026; the exact launch day was not found.
+- Its starting code is attributed by the maker to CrushClone, an MIT-licensed project (github.com/doxiedevops/CrushClone).
+- The installer was not run.
+- Searches were partial: one web search and one YouTube search for the maker, no Reddit, Equipboard or full famous-use set. No independent mentions or demo videos found.
+
+## History
+- 2026-12-24 created and published by the agent loop from a site suggestion; filed under Saturation & distortion: the maker calls it a distortion and saturation effect, not a bitcrusher.

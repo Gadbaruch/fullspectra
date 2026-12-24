@@ -19,3 +19,4 @@ For data/listings/toaster.md. Never shown on the site.
 - 2026-12-17 filed under toys/musical-toys: “A music visualizer that writes what it hears as live code” (README). Code › Live coding was the alternative, but you don’t write the code yourself
 - 2026-12-18 differentiators re-checked against new peer Eigendrum; all still hold (agent loop)
 - 2026-12-19 differentiators re-checked against new shelf peer Harmony Hands (Mohamed Mosa); all hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.

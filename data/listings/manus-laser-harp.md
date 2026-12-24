@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "v1.0.3, 14 Dec 2026 (App Store)"
 added: "2026-12-16"
-peers_checked: 2026-12-19
+peers_checked: 2026-12-24
 differentiators: [{"text": "Played in the air: the camera follows your hands, and pinching thumb and finger plucks one of eight laser beams on screen."}, {"text": "A theremin mode sweeps a talkbox voice through vowels as you raise and lower your hand."}, {"text": "Sends MIDI to a connected synth and follows MIDI clock, so a drum machine can lead it."}, {"text": "Four riffs and three songs to play along with, scored on every catch."}]
 tags: []
 keywords: [{"k": "playful", "why": "Pinch beams of light in the air, or follow a riff and get a score."}, {"k": "hands-on", "why": "Your hands are the controller, tracked by the camera."}, {"k": "visual", "why": "Six looks, from a woodcut to liquid chrome, are drawn behind your hands."}, {"k": "live", "why": "Has a setlist, MIDI out and MIDI clock in for a short set."}]

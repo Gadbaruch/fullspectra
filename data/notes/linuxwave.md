@@ -15,3 +15,4 @@ For data/listings/linuxwave.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under toys/generative-pieces: the README’s own line is "Generate music from the entropy of Linux"
 - 2026-12-17 differentiators compared with the live listings in toys/generative-pieces
+- 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.

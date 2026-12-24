@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "v1.0.2, 17 Dec 2026 (App Store); Windows build updated 18 Dec 2026 (Microsoft Store)"
 added: "2026-12-19"
+peers_checked: 2026-12-24
 differentiators: [{"text": "You draw the strings yourself: pinch with both hands and pull apart, and a line's length sets its pitch, short for high and long for low."}, {"text": "A drum mode plays circles drawn in the air, larger ones lower, and a beats desk of 30 loops is layered by picking beats up by hand and placing them on dolls."}, {"text": "Made for children aged 4 to 16; the developer says hand tracking runs on the device and camera images are never recorded, saved or sent."}, {"text": "Runs on Windows through the Microsoft Store as well as on iPhone, iPad and Mac, with a one-time purchase on each."}]
 tags: []
 keywords: [{"k": "hands-on", "why": "Played with your hands in the air in front of a camera, no touch or keys."}, {"k": "playful", "why": "Made as active play for children and families."}, {"k": "visual", "why": "The strings you draw glow over the camera picture while you play them."}, {"k": "scale-locked", "why": "Strings play in a chosen major, minor, pentatonic or chromatic scale."}, {"k": "loop-based", "why": "Beat loops are layered under what you play."}]

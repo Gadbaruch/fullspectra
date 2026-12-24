@@ -14,3 +14,4 @@ For data/listings/keykey.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from site suggestion form; filed under Musical Toys: the developer says it "is not trying to replace music apps or instruments" and makes typing feel creative (App Store description).
+- 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.

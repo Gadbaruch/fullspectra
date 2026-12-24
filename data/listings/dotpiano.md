@@ -32,7 +32,7 @@ differentiators:
   - text: "Record a performance and it gets its own link that replays the notes and the dots, along with when and where it was recorded."
   - text: "A Listen mode plays other people's recorded songs one after another, with shuffle and skip, like a radio."
   - text: "A physical version was installed at Cooper Hewitt, Smithsonian Design Museum in New York, in the exhibition Hear, See, Play: Designing with Sound."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

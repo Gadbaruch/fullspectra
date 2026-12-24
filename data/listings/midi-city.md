@@ -32,7 +32,7 @@ differentiators:
   - text: "A drum row loops one of 28 house, techno, downtempo, old-skool and Latin patterns made from Groove Monkee MIDI files while you play a second instrument over it."
   - text: "Drums sit on the number keys and notes on the letter rows, so one computer keyboard plays both at once; a MIDI keyboard works in Chrome."
   - text: "There is no recording, export or sharing: it is made for playing live over the beat."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

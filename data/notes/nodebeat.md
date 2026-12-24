@@ -19,3 +19,4 @@ For data/listings/nodebeat.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (abundant-music); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.

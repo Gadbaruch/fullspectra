@@ -16,3 +16,4 @@ For data/listings/eastwest-drumx.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed: Drum samplers: EastWest calls it a drum machine made of deeply sampled hardware; it has pads and a sequencer
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.

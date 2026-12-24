@@ -22,7 +22,7 @@ differentiators:
   - text: "Recreates the early-1980s LinnDrum sound with 100 refined samples, raw and processed kits."
   - text: "Twelve channels, each with up to three sounds and its own pitch, decay, filters and delay and reverb sends."
   - text: "Over 70 MIDI pattern files of classic grooves, plus a three-slot master effects chain."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Sounds of the early-1980s LinnDrum."

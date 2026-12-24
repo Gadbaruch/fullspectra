@@ -16,3 +16,4 @@ For data/listings/goodhertz-tupe.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Facts from the product, manual and downloads pages.
 - 2026-12-24 comparative claims checked against the new bleass-phase-mutant: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peers JD Crusher and JD Low Parallel; no change.

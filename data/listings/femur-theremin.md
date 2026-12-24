@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "The web app's script was last modified 20 Nov 2026 on the developer's server (a server date, no changelog). The iOS app's last update is version 2.2.0, 21 Apr 2019 (App Store)"
 added: 2026-12-14
-peers_checked: 2026-12-19
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "Made for swiping around and making sci-fi swoops and noise, with no notes or settings to learn."

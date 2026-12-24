@@ -84,6 +84,7 @@ mentions:
   date: 2026-01
   note: 'Pre-order article, written from the prototype video: how touch shapes timing and accents.'
 added: 2026-12-22
+peers_checked: 2026-12-24
 community:
   channels:
   - label: YouTube

@@ -12,3 +12,4 @@ For data/listings/bleass-phase-mutant.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Saturation & distortion: BLEASS says it creates "harmonic distortions" and compares it with phase distortion plug-ins; its shop only says "creative effects".
+- 2026-12-24 comparative claims checked against new category peers JD Crusher and JD Low Parallel; no change.

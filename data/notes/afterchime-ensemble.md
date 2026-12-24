@@ -16,3 +16,4 @@ For data/listings/afterchime-ensemble.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from site suggestion form; filed under Musical Toys: the developer calls it a "free browser instrument" to "make music with light", built for play and exploration rather than production. Generative pieces was the alternative.
+- 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.

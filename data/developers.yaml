@@ -7708,3 +7708,29 @@ luke-bradford:
   about: "Developer of the iPad and iPhone synth app Waveboard."
   checked: false
   source: https://apps.lukebradford.xyz/waveboard/
+
+jdmeet:
+  name: JDMEET
+  site: https://jdmeetmusic.com/
+  kind: indie
+  based: Bangkok, Thailand
+  about: "DJ and producer John Dmitriev, who gives away Mac plug-ins made for hard techno."
+  checked: false
+  source: https://jdmeetmusic.com/plugins
+
+luma-experiments:
+  name: LUMA Experiments
+  site: https://lumaairstrings.com/
+  kind: indie
+  about: "Makes LUMA, a page of browser music toys played with a camera, mouse or touch."
+  checked: false
+  source: https://lumaairstrings.com/
+
+byallmeans:
+  name: ByAllMeans
+  site: https://byallmeans.co/
+  kind: company
+  based: Prague, Czechia
+  about: "Design and development agency; makes the focus music app Drift."
+  checked: false
+  source: https://byallmeans.co/

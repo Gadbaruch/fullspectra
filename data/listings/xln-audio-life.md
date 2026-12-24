@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "1.3.4 on 25 Jun 2026 (XLN release notes)."
 added: 2026-12-14
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: generative
     why: "Turns one recording into new beats on every Randomize."

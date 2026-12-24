@@ -14,3 +14,4 @@ For data/listings/abundant-music.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 audit: last update 2017-03 → 2017-10 (last commit to the project folder); MIT licence named (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.

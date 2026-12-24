@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Year = when it was confirmed on sale (Dec 2026); no dated changelog found"
 added: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: "vintage"
     why: "Built from recordings of ten drum machines, from the TR-808 to the SP-12."

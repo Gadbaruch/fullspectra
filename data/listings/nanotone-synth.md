@@ -22,7 +22,7 @@ differentiators:
   - text: "A microtonal synth and tuner for exploring equal temperaments."
   - text: "Compares intervals against just ratios."
   - text: "Use it to tune an instrument to quarter tones."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-24
 keywords:
   - k: educational
     why: "Compare tunings."

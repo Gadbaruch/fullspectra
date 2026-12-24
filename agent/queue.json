@@ -17371,8 +17371,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "listed",
+   "added": "2026-12-24",
+   "slug": "jdmeet-kickbuilder-studio"
   },
   {
    "name": "JD Crusher",
@@ -17381,8 +17382,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "listed",
+   "added": "2026-12-24",
+   "slug": "jdmeet-crusher"
   },
   {
    "name": "JD Low Parallel",
@@ -17391,8 +17393,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "listed",
+   "added": "2026-12-24",
+   "slug": "jdmeet-low-parallel"
   },
   {
    "name": "Vibero Studio",
@@ -17401,8 +17404,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "viberostudio.com robots.txt disallows ClaudeBot and anthropic-ai (24 Dec 2026)"
   },
   {
    "name": "LUMA Air Strings",
@@ -17411,8 +17415,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "listed",
+   "added": "2026-12-24",
+   "slug": "luma-air-strings"
   },
   {
    "name": "Slow · Flip the loop",
@@ -17421,8 +17426,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "a promotional page for one song (eight bars of its own loop to rearrange), not a tool (24 Dec 2026); the same artist’s free Windows plug-ins (Electric Chair, Voidmass, Dusk) could be candidates"
   },
   {
    "name": "Gesture Synth Online",
@@ -17431,8 +17437,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "one of many near-identical \"gesture synth\" sites around another maker’s idea; operator known only by a handle, site built with a site generator, paid MIDI export (24 Dec 2026)"
   },
   {
    "name": "Drift: Focus Music",
@@ -17441,8 +17448,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "listed",
+   "added": "2026-12-24",
+   "slug": "drift-focus-music"
   },
   {
    "name": "StageMate",
@@ -17451,8 +17459,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "held for Gad: a sheet music reader, and no category fits (24 Dec 2026)"
   },
   {
    "name": "Relative Train",
@@ -17461,8 +17470,9 @@
    "why": "site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 10,
-   "status": "queued",
-   "added": "2026-12-24"
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "held for Gad: Spanish-language ear training course, and no category fits; the maker is not named on the pages read (24 Dec 2026)"
   },
   {
    "name": "Song Mashup Maker",

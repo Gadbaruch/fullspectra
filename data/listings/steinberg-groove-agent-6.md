@@ -30,7 +30,7 @@ differentiators:
   - text: "Five sampled acoustic kits played by session drummers, with kicks, snares and toms that can be layered or replaced from 47 extra pieces."
   - text: "A Style Player and more than 1,000 MIDI grooves and patterns; Punch Kit presets add drummer-played intros, outros and groove variations."
   - text: "Separate Acoustic, Beat and Percussion Agents, plus hardware mapping for playing it from an e-drum kit."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: []
 industry_use: none found
 risk_label: none

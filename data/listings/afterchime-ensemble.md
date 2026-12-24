@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Afterchime released 10 Dec 2026 (developer press page); the Ensemble page has no separate version or date"
 added: 2026-12-19
+peers_checked: 2026-12-24
 keywords:
   - k: generative
     why: "A cellular-automaton rule grows answering notes from the lights you place."
