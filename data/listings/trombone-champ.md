@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Update 1.30C (19 Mar 2026) added tracks to the UNDERTALE+DELTARUNE DLC, per the Steam news feed"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "A comedy rhythm game: you honk famous tunes on a trombone and are scored from 'nasty' to 'perfecto'."

@@ -20,6 +20,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "iOS app 2.2.4 (10 Dec 2025, bug fixes); 2.2.3 (Nov 2025) refreshed the Incredimods list. Latest musical version: V9 Wekiddy (2023)"
 added: 2026-12-09
+peers_checked: 2026-12-24
 differentiators:
   - text: "Builds a song by dragging sound icons onto seven beatboxer characters, each looping one a cappella part: beats, effects, melodies or voices."
   - text: "Nine versions, each a different musical style; finding the right sound combinations unlocks animated bonus clips."

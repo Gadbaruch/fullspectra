@@ -1,0 +1,18 @@
+# SUPER-80: curator notes
+
+For data/listings/denversynthlabs-super-80.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Regular price after the introductory offer.
+- Charlie Clouser co-developed it and is quoted on the product page; no specific project is named, so it is in the summary and not a "used by" claim.
+- About 40 more plug-ins by the same maker are not listed yet.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one general or YouTube search and the launch coverage. The full famous-use set, Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Analog-style: a circuit model of the Roland MKS-80
+- 2026-12-23 comparative claims ("only", "unlike", "most") of the live listings in the same category checked against it

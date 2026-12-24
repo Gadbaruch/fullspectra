@@ -17,3 +17,4 @@ For data/listings/oddada.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Music games: Steam calls it "a music maker with endless freedom to play" in which you "move your tune-train from level to level, crafting a musical track", and trailers call it a "music-making roguelike game". Facts from the Steam page, YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).

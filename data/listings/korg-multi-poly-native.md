@@ -23,7 +23,7 @@ differentiators:
   - text: "Each voice has a Virtual Voice Card modelling component variation, drift and free-running envelopes and oscillators."
   - text: "Envelope curve presets modelled on the Mono/Poly, MS-20, ARP Odyssey and other classic synths."
   - text: "Kaoss Physics and Motion Sequencing 2.0 add movement beyond a classic analogue synth."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Analogue-modelled voices with per-voice variation and drift."

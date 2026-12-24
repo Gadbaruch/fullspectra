@@ -22,7 +22,7 @@ differentiators:
   - text: "Recreates Roland's RS-505 Paraphonic string machine, with its strings, synth and bass sections."
   - text: "Adds a choir-like human-voice source, stereo output and a modulation matrix the original lacked."
   - text: "A quadruple bucket-brigade chorus ensemble, plus phaser and reverb."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Modelled on a late-1970s Roland string machine."

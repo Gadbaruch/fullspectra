@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Two oscillators that each switch between 26 modes, from FM to microsound."
   - text: "BYOME's 40-plus effects built in."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

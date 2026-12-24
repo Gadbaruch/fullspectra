@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Aligns subwoofers and tops in PA systems with no access to the system processor."
   - text: "For FOH engineers."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: detailed
     why: "Phase alignment analysis."

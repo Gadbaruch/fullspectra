@@ -22,7 +22,7 @@ differentiators:
   - text: "Solving maze puzzles on cube-shaped planets writes the music: each solved face adds a loop to the planet's piece."
   - text: "Each planet is a music style, from Ethiopian jazz and gamelan to 70s German electronics, with a short note on its history."
   - text: "Free to try on iOS and Android with a one-time $4.99 unlock; $14.99 on Steam and also on Nintendo Switch."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "A puzzle game first: you draw paths through mazes on cube-shaped planets."

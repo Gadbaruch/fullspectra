@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "checked": 150,
  "total": 2373,
  "items": [
   {
-   "url": "https://www.oculus.com/experiences/quest/5719805344724551/",
-   "checked": "2026-12-23",
+   "url": "https://www.rocksmith.com/",
+   "checked": "2026-12-24",
    "status": 200,
-   "final": "https://www.meta.com/experiences/paradiddle/5719805344724551/",
+   "final": "https://www.ubisoft.com/it-it/game/rocksmith/plus",
    "slugs": [
-    "paradiddle"
+    "rocksmith-plus"
    ],
    "fails": 0
   }

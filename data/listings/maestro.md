@@ -29,7 +29,7 @@ differentiators:
   - text: "You conduct existing orchestral pieces with hand-tracked gestures for tempo, cues and dynamics, rather than building a track of your own."
   - text: "The only game in this category played in VR (Quest, PS VR2, Pico, SteamVR), with a separate motion-control version for Switch and Switch 2."
   - text: "Its set list of about 30 pieces runs from Beethoven and Vivaldi to Star Wars and Harry Potter themes, partly sold as DLC packs."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

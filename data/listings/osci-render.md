@@ -50,6 +50,7 @@ links:
   - {label: "Developer", url: "https://osci-render.com/"}
   - {label: "Source code (GitHub)", url: "https://github.com/jameshball/osci-render"}
   - {label: "sosci, the oscilloscope-only plug-in", url: "https://osci-render.com/sosci/"}
+  - {label: "osci-motion, the animation app for oscilloscopes", url: "https://osci-render.com/motion/"}
 images:
   - src: /images/tools/osci-render/screen-1.webp
     alt: "osci-render: three green wireframe cubes on a simulated oscilloscope beside a grid of audio effects"

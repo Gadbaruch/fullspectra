@@ -23,7 +23,7 @@ differentiators:
   - text: "Hundreds of player-made modes and skins on Steam Workshop, and every official mode ships with its script source to start from."
   - text: "Includes puzzle modes and a spike-dodging Ninja mode as well as the block-collecting Mono mode, with leaderboards per song."
   - text: "Runs on Windows, macOS and Linux via Steam, with a free demo."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: audiovisual
     why: "Each song becomes a moving, colour-changing visual track you ride through."

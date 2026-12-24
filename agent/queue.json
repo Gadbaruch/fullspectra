@@ -16760,8 +16760,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "level-mirror"
   },
   {
    "name": "fades no. 01",
@@ -16786,8 +16787,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "denversynthlabs-super-80"
   },
   {
    "name": "Phynth",
@@ -16799,8 +16801,9 @@
     "https://apps.apple.com/us/app/phynth-physics-fm-synth/id6764072690"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "fingerlab-phynth"
   },
   {
    "name": "osci-motion",
@@ -16811,8 +16814,9 @@
     "https://www.synthtopia.com/content/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "skipped",
+   "added": "2026-12-23",
+   "reason": "an animation app for oscilloscope visuals, not a music tool, and no shelf fits; linked from osci-render instead (23 Dec 2026)"
   },
   {
    "name": "Waveboard",
@@ -16877,8 +16881,9 @@
    ],
    "score": 5,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "moment-a-clockwork-melody"
   },
   {
    "name": "Noteahead",
@@ -17227,8 +17232,9 @@
     "https://www.gearnews.com/schmidt-vi-synth/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "schmidt-vi"
   },
   {
    "name": "Droid",

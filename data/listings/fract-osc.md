@@ -29,7 +29,7 @@ differentiators:
   - text: "A first-person exploration game where solving sound puzzles restores a world and unlocks the parts of an in-game synthesizer studio."
   - text: "The unlocked studio has synth and drum sequencers whose patterns and songs you can save, export and share."
   - text: "Its sounds are synthesised live by in-game oscillators, the 'OSC' of the title, rather than played from recorded loops."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

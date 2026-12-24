@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "New music packs still released"
 added: 2026-12-09
+peers_checked: 2026-12-24
 differentiators:
   - text: "A VR rhythm game: slash coloured blocks in the right direction with two light sabers, in time to the music."
   - text: "Music packs from artists such as Coldplay and hip hop mixtapes, plus an included soundtrack."

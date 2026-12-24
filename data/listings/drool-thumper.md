@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2020"
 last_update_note: "Ports to Stadia and mobile around 2020"
 added: 2026-12-09
+peers_checked: 2026-12-24
 differentiators:
   - text: "A 'rhythm violence' game: steer a metal beetle down a track, hitting turns and pads on the beat."
   - text: "Dark, heavy industrial soundtrack and visuals, with boss fights."

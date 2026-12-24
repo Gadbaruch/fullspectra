@@ -17,3 +17,4 @@ none
 - 2026-12-19 created and published by agent (agent loop). Filed under Synths > Analog-style: the manual calls it "a virtual analog synthesizer" and AAS sells it as its "analog synthesizer plug-in". Differentiators written after reading the 125 analog-style peers' differentiators; no "only" claims. 7 demos checked with YouTube oEmbed; 3 official images from the product page.
 - 2026-12-20 peers re-checked against new listing tal-software-tal-j-8: no differentiator needed rewriting.
 - 2026-12-22 comparative claims checked against the new BOY-8: still hold (agent loop).
+- 2026-12-23 comparative claims checked against the new SUPER-80 and Schmidt Vi: still hold (agent loop).

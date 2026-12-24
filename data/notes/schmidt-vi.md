@@ -1,0 +1,18 @@
+# Schmidt Vi: curator notes
+
+For data/listings/schmidt-vi.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The hardware’s multimode is left out; the maker suggests running several copies instead.
+- Month of the Amazona article is taken from its content (UJAM sale), not a visible date.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one general or YouTube search and the launch coverage. The full famous-use set, Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Analog-style: the maker calls it a virtual recreation of the analogue Schmidt synthesizer
+- 2026-12-23 developer set to Schmidt Synthesizer (UJAM built it with them and also sells it)
+- 2026-12-23 comparative claims ("only", "unlike", "most") of the live listings in the same category checked against it

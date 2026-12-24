@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Steam release 17 Nov 2026, update 28 Nov 2026; the first version was a Ludum Dare 51 game made in 3 days (itch.io)"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: collaborative
     why: "Every song is layered from short loops recorded by you and other players."

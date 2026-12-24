@@ -21,3 +21,4 @@ For data/listings/mastering-the-mix-reference-3.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Halo Vision: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Youlean Loudness Meter 2: still hold (agent loop).
 - 2026-12-23 differentiators re-checked against DialogCheck: no change (agent loop)
+- 2026-12-23 comparative claims checked against the new Level Mirror: still hold (agent loop).

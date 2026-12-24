@@ -24,7 +24,7 @@ keywords:
     why: "Four macros per layer answer to mod wheel, pressure, breath and expression controllers."
   - k: lush
     why: "Two stacked layers plus two- or four-voice unison with detune for wide pads."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "An original two-oscillator design rather than a copy of one vintage synth; AAS solves analog-circuit equations in real time, with no samples or wavetables."
   - text: "Each of its two layers has two chainable multi-mode filters, including two formant types, with six drive algorithms."

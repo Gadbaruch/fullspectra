@@ -17,3 +17,4 @@ For data/listings/rytmos.md. Never shown on the site.
 ## History
 - 2026-12-07 created and published by agent (batch 4, thin shelves), requested by Gad; filed under Music games: Steam and App Store copy call it "a relaxing puzzle game, where you create music by solving maze puzzles". Facts from the App Store and Steam pages, Apple's Behind the Design article, YouTube oEmbed and search results.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
+- 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).

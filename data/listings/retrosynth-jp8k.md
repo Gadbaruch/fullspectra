@@ -84,7 +84,7 @@ approved_by:
 - claude
 risk_label: none
 added: '2026-12-15'
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 approved_on: '2026-12-15'
 ---
 

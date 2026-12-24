@@ -24,7 +24,7 @@ differentiators:
   - text: "Up to 16 voices with per-voice panning, plus a Vintage control for analogue drift."
   - text: "Chord mode with a built-in scaler and an arpeggiator; original 1979 switches can be restored in settings."
   - text: "X-LFO and X-ADSR modulators pre-wired to almost every parameter, plus four macros."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Big eighties pads and unison stacks are what it is known for."

@@ -30,7 +30,7 @@ differentiators:
   - text: "A 2023 rebuild of GForce's 2005 Minimonsta, with 800+ presets in its browser, including the original's patches."
   - text: "Click any control to give it its own X-LFO and X-ADSR amount, so almost every panel knob can be modulated without routing."
   - text: "Front and rear panels open on their own or side by side; the rear holds delay, Matrix reverb, velocity and aftertouch."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -20,3 +20,4 @@ For data/listings/discodsp-retromulator.md. Never shown on the site.
 - 2026-12-22 filed under Analog-style: the core list is led by virtual-analogue and analogue synths
 - 2026-12-22 industry-use search: no sourced use found
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-23 comparative claims checked against the new SUPER-80 and Schmidt Vi: still hold (agent loop).

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2014-10"
 last_update_note: "Left Steam Early Access on 30 Oct 2014; no later Steam announcements"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "Reviewers describe it as a humorous music toy more than a challenging game."

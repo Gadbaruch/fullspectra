@@ -23,7 +23,7 @@ differentiators:
   - text: "Levels try to throw you off with visual tricks, from screen glitches to moving and shrinking the game window."
   - text: "Includes a level editor for making and sharing levels to your own music, with 50+ visual effects."
   - text: "Has a Linux version (via Steam), which most games in this category don't."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "A story game about curing patients by keeping their heartbeat in rhythm."

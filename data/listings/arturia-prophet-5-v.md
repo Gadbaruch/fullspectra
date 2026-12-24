@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Sequential Prophet-5 Rev 2, with Poly-Mod and voice-to-voice variation."
   - text: "Arturia adds modulation and effects."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Analog-modelled polysynth tone."

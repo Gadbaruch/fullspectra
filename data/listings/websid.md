@@ -32,7 +32,7 @@ differentiators:
   - text: "Has a drum section built in: WebTIA, Atari VCS-style kick, snare and hat sounds on a 16-step grid, with four patterns, a metronome and tempo control."
   - text: "Records what you play and overdubs on top, saves songs on your device and shares them by link, all in the browser and offline once loaded."
   - text: "Its synth engine is also available as VSTSID, a free VST and Audio Unit plug-in from the same developer, for use in a DAW."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

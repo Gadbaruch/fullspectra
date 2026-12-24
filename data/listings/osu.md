@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "osu!(lazer) 2026.1117.0 on the download page"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: playful
     why: "A rhythm game: click circles, follow sliders and spin spinners in time with the song."

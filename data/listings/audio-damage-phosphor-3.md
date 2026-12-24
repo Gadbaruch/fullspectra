@@ -21,7 +21,7 @@ differentiators:
   - text: "Additive synth modelled on the alphaSyntauri, an early-1980s synth that ran on an Apple II."
   - text: "Two voices per note, each with 16, 32 or 64 partials you draw as bars."
   - text: "Vintage modes for low-resolution wavetables, plus MPE and MTS-ESP microtuning."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Models an early-80s computer synth."

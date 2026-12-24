@@ -23,7 +23,7 @@ differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1984 JUNO-106: one DCO with a sub-oscillator, the high-pass and low-pass filters and the two-mode chorus."
   - text: "Adds what the original lacked: velocity sensitivity, a second envelope, extended oscillator range and a tempo-synced arpeggiator with six types."
   - text: "Effects add distortion, a crusher and a phaser to the JUNO chorus modes, plus panning delay and six reverb types."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Classic analogue JUNO pads and basses."

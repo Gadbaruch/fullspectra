@@ -23,7 +23,7 @@ differentiators:
   - text: "Its song library is thousands of licensed master recordings by artists such as Metallica, Coldplay and Billie Eilish, with new songs added each month."
   - text: "Changes a song's difficulty while you play, removing notes when you struggle and adding them as you improve."
   - text: "Free to start with lessons and 20 songs; a monthly, three-month or yearly subscription unlocks the full catalogue."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: educational
     why: "A music-learning service with video lessons, a skills profile and practice tools such as Riff Repeater."

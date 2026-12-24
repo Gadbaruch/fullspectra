@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the RSF PolyKobol 2, a French polysynth of which only 30 were built."
   - text: "Three oscillators that morph continuously from triangle to saw to pulse, under modulation."
   - text: "A 128-step polyphonic sequencer, two mod matrices and per-voice XY modulators."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Emulates a rare 1980s French polysynth."

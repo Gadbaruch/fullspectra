@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Released 29 Mar 2026; hotfix 1.0.2 on 31 Mar 2026"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: loop-based
     why: "Music is made on a loop machine built from a spinning vinyl record."

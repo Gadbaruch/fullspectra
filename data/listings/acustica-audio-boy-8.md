@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "First release, December 2026 (Rekkerd, 21 Dec 2026)"
 added: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Inspired by American polysynths from the turn of the 1980s."

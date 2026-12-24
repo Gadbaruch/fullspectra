@@ -1,0 +1,17 @@
+# Level Mirror: curator notes
+
+For data/listings/level-mirror.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Production Expert also covered the launch; seen as a search result only, so not used as a mention.
+- Reference 3’s REFSEND also does loudness-matched A/B of a chain, so no "only" claim is made.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one general or YouTube search and the launch coverage. The full famous-use set, Reddit and Equipboard were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-23 filed: Metering & analysis: it measures loudness before and after processing and corrects only the gain
+- 2026-12-23 differentiators compared with the 27 live listings in the same category

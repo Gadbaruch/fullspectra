@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 2.5.15; the installer was uploaded in September 2026"
 added: 2026-12-22
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: visual
     why: "Loudness, true peak and distribution are drawn as graphs over time."

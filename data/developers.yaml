@@ -7646,3 +7646,38 @@ qsynthi:
   about: "Arthur Freye and Jannis Müller, who turned their research on sonifying the Schrödinger equation into a synth."
   checked: false
   source: https://arxiv.org/abs/2402.01773
+
+tokyomeltdown:
+  name: tokyomeltdown
+  site: https://tokyomeltdown.github.io/
+  kind: indie
+  about: A mixing engineer's plug-ins and Mac apps for people who work with sound.
+  checked: false
+  source: https://tokyomeltdown.github.io/
+
+denversynthlabs:
+  name: DenverSynthLabs
+  site: https://store.denversynth.com/
+  kind: indie
+  based: Denver, USA
+  size: small
+  about: Shane Etter and Landon; synths and effects modelled on hardware, sold direct.
+  checked: false
+  source: https://store.denversynth.com/faq
+
+schmidt-synthesizer:
+  name: Schmidt Synthesizer
+  site: https://shop.schmidt-synthesizer.com/
+  kind: company
+  based: Germany
+  about: Makes the Schmidt Eightvoice analogue synthesizer and its software version.
+  checked: false
+  source: https://shop.schmidt-synthesizer.com/products/c-vi
+
+cat-two-games:
+  name: CAT TWO GAMES
+  site: https://store.steampowered.com/app/5375520/
+  kind: indie
+  about: Game studio behind the musical puzzle game MOMENT.
+  checked: false
+  source: https://store.steampowered.com/app/5375520/

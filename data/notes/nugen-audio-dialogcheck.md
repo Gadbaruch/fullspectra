@@ -17,3 +17,4 @@ For data/listings/nugen-audio-dialogcheck.md. Never shown on the site.
 - 2026-12-23 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: Metering & analysis: NUGEN Audio calls it a dialog intelligibility meter
 - 2026-12-23 differentiators compared with the live listings in the same category
+- 2026-12-23 comparative claims checked against the new Level Mirror: still hold (agent loop).

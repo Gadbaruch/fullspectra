@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A signal generator that runs as a plug-in (VST3, AU, AAX) inside a DAW or mixer, for testing and ringing out systems."
   - text: "Works alone or inside the eMotion LV1 mixer."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: minimal
     why: "One job."

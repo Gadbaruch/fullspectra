@@ -16,3 +16,4 @@ For data/listings/acustica-audio-boy-8.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Analog-style: the product page calls it an "eight-voice virtual analog synthesizer"
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-23 comparative claims checked against the new SUPER-80 and Schmidt Vi: still hold (agent loop).

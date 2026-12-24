@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "iOS 5.45.0 (early Dec 2026); updates roughly every two weeks"
 added: 2026-12-09
+peers_checked: 2026-12-24
 keywords:
   - k: educational
     why: "A guided path of lessons and exercises by music teachers, from first chord to improvisation."

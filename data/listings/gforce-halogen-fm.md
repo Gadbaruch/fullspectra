@@ -20,7 +20,7 @@ differentiators:
   - text: "Four-operator FM modelled on a lesser-known Japanese FM synth, with its own tonal character."
   - text: "A Spark button generates new patches, with a per-parameter chance setting for how much changes."
   - text: "Five macro knobs (Timbre, Modulation, two envelopes, FX) for shaping sounds without FM programming; poly aftertouch and pitch bend."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: glassy
     why: "FM bells, keys and glassy textures."
