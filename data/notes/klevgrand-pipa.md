@@ -14,3 +14,4 @@ For data/listings/klevgrand-pipa.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Facts from the product page and the App Store lookup API.
+- 2026-12-24 comparative claims checked against new category peer BLEASS Megalit; no change.

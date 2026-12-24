@@ -23,7 +23,7 @@ differentiators:
   - text: "50 Chinese percussion instruments (drums, gongs, cymbals, blocks and bowls) recorded with the Gufeng Percussion Ensemble."
   - text: "Up to 13 articulations per instrument with velocity layers and round robins."
   - text: "A percussion version of the Riffer sequencer for building patterns, and a mixer with the separate microphones of each instrument."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: realistic
     why: "Sampled ensemble instruments."

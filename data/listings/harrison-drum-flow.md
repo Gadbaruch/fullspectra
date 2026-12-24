@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025"
 last_update_note: "Version 2.1.0 (macOS, Windows) per KVR, which shows a user review of 2.0.1 dated Feb 2025; exact 2.1.0 date not found"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: detailed
     why: "Attack and tail of each drum hit get their own EQ."

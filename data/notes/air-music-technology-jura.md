@@ -30,3 +30,4 @@ For data/listings/air-music-technology-jura.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new BOY-8: still hold (agent loop).
 - 2026-12-23 comparative claims checked against the new SUPER-80 and Schmidt Vi: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Mercury-6: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Oddity3; no change.

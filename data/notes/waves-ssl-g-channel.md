@@ -41,3 +41,4 @@ For data/listings/waves-ssl-g-channel.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `ssl-4k-g`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Drum Flow (Harrison Audio); all hold (agent loop).
 - 2026-12-22 comparative claims checked against the new BritStrip: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer SSL 4K B; no change.

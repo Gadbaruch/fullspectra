@@ -26,3 +26,4 @@ For data/listings/auxdemux-v-gr1d.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) microwave-sampler: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) auxy-studio, james-milton-poly-2: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 differentiators checked against the new Droid: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Egoist; no change.

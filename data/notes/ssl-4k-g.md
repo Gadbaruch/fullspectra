@@ -19,3 +19,4 @@ For data/listings/ssl-4k-g.md. Never shown on the site.
 - 2026-12-16 differentiators compared with the live listings in effects/channel-strips
 - 2026-12-19 differentiators re-checked against new shelf peer Drum Flow (Harrison Audio); all hold (agent loop).
 - 2026-12-22 comparative claims checked against the new BritStrip: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer SSL 4K B; no change.

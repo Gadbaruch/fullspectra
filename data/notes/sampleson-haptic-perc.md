@@ -15,3 +15,4 @@ For data/listings/sampleson-haptic-perc.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Real instruments › Percussion: the page says it makes objects "sound like a conga, a djembe" and aims at the "authentic touch of real instruments"; Physical modelling is the alternative
 - 2026-12-22 differentiators compared with the live listings in Percussion
+- 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.

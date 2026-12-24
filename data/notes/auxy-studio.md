@@ -16,3 +16,4 @@ For data/listings/auxy-studio.md. Never shown on the site.
 - 2026-12-22 filed under Grooveboxes: the maker describes a “loop-based music app”
 - 2026-12-22 differentiators compared with the live listings in Grooveboxes
 - 2026-12-24 differentiators checked against the new Droid: still hold (agent loop).
+- 2026-12-24 comparative claims checked against new category peer Egoist; no change.

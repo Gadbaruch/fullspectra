@@ -1,0 +1,16 @@
+# Oddity3: curator notes
+
+For data/listings/gforce-oddity3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US list price not found on GForce’s store (it showed euros); sister synths list at $119.99.
+- Release month: MusicRadar’s news and Gearnews’s review are both dated 1 Nov 2022, so it may have come out days earlier.
+- Two of the “used by” claims are about earlier versions, as stated in each.
+- KVR and its forum were closed to our tools.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Analog-style: GForce calls it "analog modelling" of the ARP Odyssey.

@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2022-06"
 last_update_note: "No later update information found; SINE player updates are separate"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: gritty
     why: "Built around the balafon's natural buzz: Orchestral Tools describes a raspy, reedy edge."

@@ -15691,7 +15691,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 24 Dec 2026: waproduction.com’s robots.txt blocks ClaudeBot"
   },
   {
    "name": "Malfunction v3",
@@ -15720,7 +15721,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 24 Dec 2026: guessed product addresses are 404; SSL’s site menu lists “Native Channel Strip 2”, so take the link from there"
   },
   {
    "name": "VISION 4X",
@@ -15872,7 +15874,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 24 Dec 2026: ikmultimedia.com’s robots.txt blocks ClaudeBot"
   },
   {
    "name": "Inertia v3",
@@ -16284,8 +16287,9 @@
     "https://www.musicradar.com/reviews/solid-state-logic-ssl-4k-b"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "ssl-4k-b"
   },
   {
    "name": "Recirculate",
@@ -16311,8 +16315,9 @@
     "https://www.musicradar.com/reviews/air-music-technology-sprite-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "air-music-technology-sprite"
   },
   {
    "name": "Oddity3",
@@ -16324,8 +16329,9 @@
     "https://www.musicradar.com/reviews/gforce-software-oddity3"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "gforce-oddity3"
   },
   {
    "name": "BLEASS Megalit",
@@ -16337,8 +16343,9 @@
     "https://www.musicradar.com/reviews/bleass-megalit"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "bleass-megalit"
   },
   {
    "name": "Egoist",
@@ -16350,8 +16357,9 @@
     "https://www.soundonsound.com/reviews/sugar-bytes-egoist"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sugar-bytes-egoist"
   },
   {
    "name": "Groovemate ONE",
@@ -16363,8 +16371,9 @@
     "https://bedroomproducersblog.com/2024/11/08/ujam-groovemate-one-free/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "ujam-groovemate-one"
   },
   {
    "name": "Sandstorm",

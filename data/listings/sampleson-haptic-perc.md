@@ -76,6 +76,7 @@ mentions:
   note: 'Review: finds the triggering sensitive and accurate, and suggests feeding it drum loops; misses a wet/dry control.'
 community: {}
 added: 2026-12-22
+peers_checked: 2026-12-24
 tags: []
 industry_use: none found
 risk_label: none

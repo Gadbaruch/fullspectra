@@ -36,6 +36,7 @@ first_release_confidence: high
 last_update: 2022-09
 last_update_note: iPad version 1.0.2 (16 Sep 2022, App Store); the desktop version is 1.0.6, undated
 added: 2026-12-24
+peers_checked: 2026-12-24
 differentiators:
 - text: Its wavetables all come from recordings of real voices, with male, female or mixed voices.
 - text: Plays its wavetables back as overlapping grains, so vowel, dynamics and pitch can glide without steps.

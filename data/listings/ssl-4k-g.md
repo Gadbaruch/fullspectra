@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2025-07
 last_update_note: Launch, July 2025 (Gearnews); no dated later version found
 added: 2026-12-16
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: Models the SL 4000 G console introduced in 1987.

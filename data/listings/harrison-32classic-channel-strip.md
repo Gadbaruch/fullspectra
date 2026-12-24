@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the channel strip of Harrison’s 32 Series console: four-band EQ, filters, compressor and gate."
   - text: "A Drive control adds the console preamp’s transformer saturation."
   - text: "Compressor with Comp, Level and Limit modes; reorder gate, compressor and EQ."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Classic console sound."

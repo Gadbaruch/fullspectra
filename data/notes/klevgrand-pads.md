@@ -13,3 +13,4 @@ For data/listings/klevgrand-pads.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Facts from the product and bundle pages and the App Store lookup API. Filed under Wavetable: the developer says "it consists of a wavetable synth".
+- 2026-12-24 comparative claims checked against new category peer BLEASS Megalit; no change.

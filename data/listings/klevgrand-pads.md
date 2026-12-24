@@ -36,6 +36,7 @@ first_release_confidence: high
 last_update: 2021-11
 last_update_note: iOS version 1.2.0 (22 Nov 2021, App Store); the desktop version is 1.2.2, undated
 added: 2026-12-24
+peers_checked: 2026-12-24
 differentiators:
 - text: 'Makes only pads: two waves and a morph slider, one filter, one simple envelope and a chorus.'
 - text: Its grit comes from a recording of a Hammond organ with a broken tone wheel, blended with noise on an XY pad.

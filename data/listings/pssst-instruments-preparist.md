@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.6 (10 Sep 2026, KVR news) made it a native plug-in; KVR product page lists 1.6.2"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: cinematic
     why: "Built for scoring: clusters, hits and creaks for tension and trailers."

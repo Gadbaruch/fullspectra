@@ -1,0 +1,17 @@
+# SSL 4K B: curator notes
+
+For data/listings/ssl-4k-b.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- macOS minimum differs between shops (Thomann 10.15, Plugin Boutique 11), so none is given.
+- The date SSL began selling it outright was not found.
+- Formats: SSL’s support page was blocked to our tools; VST3/AU/AAX read on Plugin Boutique, which also lists VST2.
+- A $10 sonible add-on (automatic settings) needs this plug-in, so it is not listed separately.
+- “Used by” comes only from SSL’s own video.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Channel strips: SSL calls it a "Channel Strip Plug-in". Plugin Boutique files it under Compressor.

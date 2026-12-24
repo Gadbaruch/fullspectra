@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Version 1.6 made it a native plug-in (developer page); release month not found"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: cinematic
     why: "Wooden percussion and looped textures for scoring."

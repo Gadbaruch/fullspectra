@@ -30,7 +30,7 @@ differentiators:
   - text: "A free instrument devoted to one tuned steel tongue drum with a three-octave range, rather than a percussion collection."
   - text: "Its Cycle x3 option stretches each note's round robin from 4 to 12 samples, and Double plays different samples on the left and right channels."
   - text: "The download has not changed since v1.01 in December 2017, although the product page now describes a newer edition."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

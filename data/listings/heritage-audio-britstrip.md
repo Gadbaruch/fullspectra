@@ -29,7 +29,7 @@ differentiators:
   - text: "Comes as two plug-ins: BritStrip MP adds a modelled 73-style preamp, and the lighter BritStrip leaves it out."
   - text: "One button puts the compressor before the EQ, and a blend knob mixes in the dry signal for parallel compression."
   - text: "Switches between a desktop view and a slim 1U rack view."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: []
 industry_use: none found
 risk_label: none
