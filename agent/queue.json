@@ -15022,8 +15022,9 @@
     "https://www.musicradar.com/news/mastering-the-mix-reso-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "mastering-the-mix-reso"
   },
   {
    "name": "XV-5080",
@@ -15113,7 +15114,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "checked 24 Dec 2026: guessed address on airmusictech.com is 404 and its virtual instruments page has no Boom link"
   },
   {
    "name": "DRUM",
@@ -15626,8 +15628,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-bassist-royal-mellow-rowdy"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "ujam-royal-2"
   },
   {
    "name": "Custom Opto",
@@ -15640,8 +15643,9 @@
     "https://www.soundonsound.com/reviews/slate-digital-custom-opto"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "reason": "single-host add-on: slatedigital.com says it is built for, and used inside, Virtual Mix Rack (24 Dec 2026)"
   },
   {
    "name": "U73b Compressor",
@@ -15655,7 +15659,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 24 Dec 2026: guessed address on audified.com is 404; the product is in the site menu, find its page"
   },
   {
    "name": "Dragon Fire",
@@ -15699,8 +15704,9 @@
     "https://www.musicradar.com/news/sinevibes-malfunction-ii-plugin-is-so-wrong-that-its-right"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "sinevibes-malfunction"
   },
   {
    "name": "SSL Native Channel Strip 2",
@@ -15728,7 +15734,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 24 Dec 2026: excite-audio.com robots.txt names ClaudeBot; read its rules before fetching"
   },
   {
    "name": "BLEASS Phase Mutant",
@@ -15741,8 +15748,9 @@
     "https://www.musicradar.com/reviews/bleass-phase-mutant"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "bleass-phase-mutant"
   },
   {
    "name": "Bite Harder",
@@ -15772,8 +15780,9 @@
     "https://bedroomproducersblog.com/2013/02/13/pancake-2-by-cableguys/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "cableguys-pancake-2"
   },
   {
    "name": "Transient Shaper",
@@ -15800,8 +15809,9 @@
     "https://www.soundonsound.com/reviews/ujam-finisher-boost"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "ujam-finisher-boost"
   },
   {
    "name": "Finisher DYNAMO",
@@ -16161,7 +16171,8 @@
    "new_maker": true,
    "note": "auroradsp.com robots.txt blocks ClaudeBot (22 Dec 2026); needs another official source",
    "status": "queued",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "reason": "checked 24 Dec 2026: auroradsp.com robots.txt blocks ClaudeBot"
   },
   {
    "name": "Eidolophone MELODY",

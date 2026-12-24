@@ -15,3 +15,4 @@ For data/listings/excite-audio-dream-fx-rack.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-24 filed under Multi-FX: maker calls it its "flagship effects plugin" with 25 effects modules
+- 2026-12-24 comparative claims checked against the new ujam-finisher-boost: still hold (agent loop).

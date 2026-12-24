@@ -15,3 +15,4 @@ For data/listings/rob-papen-rp-eq.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Facts from the product, features, compatibility, buy and demo pages.
+- 2026-12-24 comparative claims checked against the new mastering-the-mix-reso and sinevibes-malfunction: still hold (agent loop).

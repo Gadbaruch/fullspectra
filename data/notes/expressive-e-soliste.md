@@ -20,3 +20,4 @@ For data/listings/expressive-e-soliste.md. Never shown on the site.
 - 2026-12-10 7 demos added after YouTube oEmbed checks (3 official); 2 official interface images (one composite split in two)
 - 2026-12-10 differentiators re-checked against new shelf peers `ample-guitar-m`, `ik-multimedia-modo-bass-2`, `magory-magnetic-strings`, `orchestral-tools-lyra` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-24 comparative claims checked against the new ujam-royal-2: still hold (agent loop).

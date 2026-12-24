@@ -31,3 +31,4 @@ For data/listings/waves-b360-ambisonics-encoder.md. Never shown on the site.
 - 2026-12-22 "the only plugin here that encodes into Ambisonics" no longer holds: Energy Panner 2 and Brightness Panner 2 also output Ambisonics; rewritten (agent loop).
 - 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).
 - 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new cableguys-pancake-2: still hold (agent loop).

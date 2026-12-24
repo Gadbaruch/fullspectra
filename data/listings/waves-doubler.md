@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two- or four-voice doubling with delay, pitch modulation and detuning."
   - text: "Width without recording doubles."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Thickening and doubling."

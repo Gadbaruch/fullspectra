@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "The control room of Germano Studios (formerly The Hit Factory) over headphones."
   - text: "For mixing on headphones."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Accurate reference."

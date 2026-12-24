@@ -12,3 +12,4 @@ For data/listings/magory-magnetic-strings.md. Never shown on the site.
 - 2026-12-09 created and published by Claude from the discovery queue (100-candidate run requested by Gad); filed under Strings: modelled solo and orchestral strings.
 - 2026-12-10 differentiators re-checked against new shelf peer `expressive-e-soliste` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-24 comparative claims checked against the new ujam-royal-2: still hold (agent loop).

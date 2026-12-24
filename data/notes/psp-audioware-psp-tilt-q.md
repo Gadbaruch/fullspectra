@@ -17,3 +17,4 @@ For data/listings/psp-audioware-psp-tilt-q.md. Never shown on the site.
 - 2026-12-23 filed: EQ & filter: PSPaudioware calls it a tilt and contour equalizer
 - 2026-12-23 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Air and RP-EQ: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new mastering-the-mix-reso and sinevibes-malfunction: still hold (agent loop).

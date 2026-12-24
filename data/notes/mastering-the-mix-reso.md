@@ -1,0 +1,16 @@
+# RESO: curator notes
+
+For data/listings/mastering-the-mix-reso.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US price is the store’s "regular price"; the UK store shows £59.
+- First release from the store page’s publish date (Oct 2021) and MusicRadar’s Nov 2021 news.
+- Current version number not found.
+- Used by: quotes on the developer’s product page only.
+- No Reddit search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under EQ & filter with the other resonance suppressors (Smooth Operator Pro, Anina): developer calls it a "dynamic resonance suppressor".

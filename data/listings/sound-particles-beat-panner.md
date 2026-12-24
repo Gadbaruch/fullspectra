@@ -32,6 +32,7 @@ differentiators:
   - text: "Glide smooths the jumps, Float adds movement within a step and Diverge varies each position slightly."
   - text: "Its movement can be copied as automation onto object tracks in an immersive session."
 tags: []
+peers_checked: 2026-12-24
 industry_use: none found
 risk_label: none
 reality_confidence: high

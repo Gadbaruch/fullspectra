@@ -34,3 +34,4 @@ For data/listings/waves-um225-um226.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Energy Panner 2, Brightness Panner 2: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Panoramic: still hold (agent loop).
 - 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new cableguys-pancake-2: still hold (agent loop).

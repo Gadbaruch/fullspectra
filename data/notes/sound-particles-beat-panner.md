@@ -17,3 +17,4 @@ For data/listings/sound-particles-beat-panner.md. Never shown on the site.
 - 2026-12-23 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: Stereo & imaging: Sound Particles calls it a panning sequencer; sits with its sibling panners
 - 2026-12-23 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new cableguys-pancake-2: still hold (agent loop).

@@ -35,6 +35,7 @@ keywords:
 - k: vintage
   why: Aims at the tubes and tape machines of 1960s records.
 tags: []
+peers_checked: 2026-12-24
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

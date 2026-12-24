@@ -45,3 +45,4 @@ For data/listings/arturia-bus-exciter-104.md. Never shown on the site.
 - 2026-12-22 differentiators re-checked against new listings in the category (softube-weiss-eq-mp); no change
 - 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new Air and RP-EQ: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new mastering-the-mix-reso and sinevibes-malfunction: still hold (agent loop).

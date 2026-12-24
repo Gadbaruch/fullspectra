@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A dedicated encoder: turns mono, stereo and surround tracks into Ambisonics B-format for 360° audio."
   - text: "For YouTube 360, Facebook 360 and VR projects."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: spacey
     why: "360° Ambisonics mixes."

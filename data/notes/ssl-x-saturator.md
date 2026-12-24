@@ -17,3 +17,4 @@ For data/listings/ssl-x-saturator.md. Never shown on the site.
 - 2026-12-20 shelf peers' differentiators read against it; no "only" claim affected (agent loop).
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new bleass-phase-mutant: still hold (agent loop).

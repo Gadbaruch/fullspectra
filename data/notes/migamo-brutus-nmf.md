@@ -21,3 +21,4 @@ For data/listings/migamo-brutus-nmf.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
 - 2026-12-24 critic: the reason for `hardware-like` was about sequencing; now names the modelled hardware. Price, formats and features re-read, unchanged.
 - 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new bleass-phase-mutant: still hold (agent loop).

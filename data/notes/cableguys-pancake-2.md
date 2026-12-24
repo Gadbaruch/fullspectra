@@ -1,0 +1,14 @@
+# PanCake 2: curator notes
+
+For data/listings/cableguys-pancake-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- MusicRadar (Mar 2025) called the free offer one-day-only; Cableguys’ page still says it is completely free on 24 Dec 2026.
+- First release year from a Computer Music quote dated August 2011 on the product page; version 2 came out in Feb 2013.
+- No Reddit search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Stereo imaging with PanShaper: Cableguys describes it as panning modulation.
