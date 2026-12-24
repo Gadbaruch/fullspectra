@@ -7669,6 +7669,7 @@ schmidt-synthesizer:
   name: Schmidt Synthesizer
   site: https://shop.schmidt-synthesizer.com/
   kind: company
+  founded: 2012   # year the Eightvoice was first shown (Musikmesse); company registration year not checked
   based: Germany
   about: Makes the Schmidt Eightvoice analogue synthesizer and its software version.
   checked: false

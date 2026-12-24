@@ -16,3 +16,4 @@ For data/listings/schmidt-vi.md. Never shown on the site.
 - 2026-12-23 filed: Analog-style: the maker calls it a virtual recreation of the analogue Schmidt synthesizer
 - 2026-12-23 developer set to Schmidt Synthesizer (UJAM built it with them and also sells it)
 - 2026-12-23 comparative claims ("only", "unlike", "most") of the live listings in the same category checked against it
+- 2026-12-24 developer year set to 2012, when the hardware was first shown; the page had said "started in 2026", worked out from this listing alone (agent loop).
