@@ -14,3 +14,4 @@ For data/listings/nikolozi-mela.md. Never shown on the site.
 
 ## History
 - 2026-12-18 created and published by agent loop (listings run, queue item from App Store search). Filed under Workstations › Modular & patching: the developer calls it "a modular music-making tool" for building synths, effects and MIDI processors. Facts from nikolozi.com/mela/ and App Store lookup data (price, version 8.2, release 10 May 2023, rating), YouTube oEmbed for demos.
+- 2026-12-24 differentiators checked against Nallely; no change

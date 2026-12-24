@@ -17009,8 +17009,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "skipped",
+   "added": "2026-12-23",
+   "reason": "single-host add-on: a Haskell library that is played through TidalCycles (24 Dec 2026)"
   },
   {
    "name": "pattrns",
@@ -17034,8 +17035,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "mango"
   },
   {
    "name": "Nallely",
@@ -17047,8 +17049,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "nallely"
   },
   {
    "name": "Anklang",
@@ -17060,8 +17063,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "anklang"
   },
   {
    "name": "FluidSynth",
@@ -17073,8 +17077,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "fluidsynth"
   },
   {
    "name": "TinySoundFont",
@@ -17086,8 +17091,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "tinysoundfont"
   },
   {
    "name": "VocalShaper",
@@ -17100,7 +17106,8 @@
    "score": 2,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "reason": "checked 24 Dec 2026: GitHub has builds up to v0.3.5, but the README still says \"Under development, not released\"; recheck when that line goes"
   },
   {
    "name": "Fragmenta",
@@ -17112,8 +17119,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "fragmenta"
   },
   {
    "name": "Schrammel OJD",

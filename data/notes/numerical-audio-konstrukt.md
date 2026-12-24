@@ -14,3 +14,4 @@ For data/listings/numerical-audio-konstrukt.md. Never shown on the site.
 ## History
 - 2026-12-18 created and published by agent loop (listings) from the scout queue. Facts from https://numericalaudio.com/konstrukt/ (formerly MIDIRack, 1.2 free update), the US App Store page and lookup API (1.0 on 20 Aug 2026, 1.3 on 19 Nov 2026, $14.99; Graph Editor Unlock $14.99), Synthtopia 1.2 news. Images: official screenshots from the developer's product page. Peers: the 29 modular-patching listings read for "only" claims (PatchWorld VR, Kyma hardware); none affected.
 - 2026-12-23 critic: price note had only the $14.99 list price; the app and its editor unlock are both $7.99 at the moment (agent loop, audit).
+- 2026-12-24 differentiators checked against Nallely; no change

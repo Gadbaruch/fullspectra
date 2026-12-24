@@ -22,3 +22,4 @@ For data/listings/just-a-sample.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new RX1200: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Reformer Pro: still hold (agent loop).
 - 2026-12-24 differentiators checked against the new fades no. 01: still hold (agent loop).
+- 2026-12-24 differentiators checked against FluidSynth; no change

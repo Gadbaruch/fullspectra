@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Steam release, 21 Oct 2026; no later update date found"
 added: 2026-12-24
+peers_checked: 2026-12-24
 differentiators:
   - text: "Every song has the same five parts (melody, two accompaniments, bass and drums), written as patterns of up to 16 bars and chained into sections."
   - text: "A from-scratch reimagining of Melody Raiser, the 1999 MIDI composer remembered by RPG Maker users as Music Mucker."

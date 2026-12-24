@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Web version 472, 18 Dec 2026 (synthmaker.com/whats-new). The new SynthMaker, written from scratch, was announced in November 2026 (Synthtopia, 17 Nov 2026); its creator also made the original SynthMaker of the 2000s."
 added: 2026-12-18
-peers_checked: 2026-12-18
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Circuits, physics models and DSP modules are patched together with cables, including the Filament modular case."

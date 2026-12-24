@@ -15,3 +15,4 @@ For data/listings/ujam-finisher-dynamo.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under Multi-FX with the other UJAM Finishers; mode and algorithm counts from Gearnews and UJAM’s page.
 - 2026-12-24 comparative claims checked against new category peer Sprite; no change.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
+- 2026-12-24 comparative claims checked against Mango; no change

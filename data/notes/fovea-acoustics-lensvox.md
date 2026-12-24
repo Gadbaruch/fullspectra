@@ -23,3 +23,4 @@ For data/listings/fovea-acoustics-lensvox.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Finisher DYNAMO: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer Sprite; no change.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
+- 2026-12-24 comparative claims checked against Mango; no change

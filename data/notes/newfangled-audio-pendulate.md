@@ -12,3 +12,4 @@ For data/listings/newfangled-audio-pendulate.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/experimental next to its sibling Generate, which uses the same kind of chaotic oscillator.
+- 2026-12-24 differentiators checked against Fragmenta; no change

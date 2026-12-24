@@ -20,7 +20,7 @@ first_release_confidence: medium
 last_update: "2026-08"
 last_update_note: "Latest changes to the code, Aug 2026 (GitHub); there are no numbered releases"
 added: 2026-12-17
-peers_checked: 2026-12-18
+peers_checked: 2026-12-24
 keywords:
 - k: modular
   why: "Every synth, effect and sequencer is a node you connect in a graph."

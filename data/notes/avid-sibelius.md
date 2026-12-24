@@ -19,3 +19,4 @@ For data/listings/avid-sibelius.md. Never shown on the site.
 - 2026-12-20 created and published by the agent loop from the scout queue (Steam round follow-up: notation editors were missing); filed under New & experimental beside Dorico, MuseScore Studio and Crescendo, the notation editors already there. Prices, editions and requirements read on avid.com/sibelius, /sibelius/free, /sibelius/comparison and the App Store page, 20 Dec 2026.
 - 2026-12-22 differentiators re-checked against new shelf peer(s) tutteo-flat: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 comparative claims checked against the new Eidolophone MELODY: still hold (agent loop).
+- 2026-12-24 differentiators checked against Anklang; no change

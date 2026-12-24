@@ -15,3 +15,4 @@ For data/listings/patchies.md. Never shown on the site.
 - 2026-12-18 created and published by the agent loop (listings task), from the scout's queue (GitHub topics search)
 - 2026-12-18 filed under workstations/modular-patching. Facts from the GitHub README and repository data (AGPL-3.0, created 19 Jul 2025, last push 27 Nov 2026); patchies.app robots.txt sets no rules for us. Differentiators checked against all 27 modular-patching listings: Neon Patcher and NoiseCraft are also browser patchers, but with fixed synth nodes; SynthMaker has a code view, but for circuits. No peer claim changed. Demo verified with YouTube oEmbed (posted by the developer's channel). Image: official repo screenshot, not cropped.
 - 2026-12-18 differentiators re-checked against new peer Mela; all still hold (agent loop)
+- 2026-12-24 differentiators checked against Nallely; no change

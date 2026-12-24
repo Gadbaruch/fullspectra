@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 8.2 on 1 Dec 2026, adding the Multi-Band module (App Store)"
 added: 2026-12-18
+peers_checked: 2026-12-24
 differentiators:
   - text: "No cables: a patch is a tree of nested modules, each running its submodules in series or parallel, so the layout on screen is the signal flow."
   - text: "One app loads as an AUv3 instrument, audio effect or MIDI processor, with MIDI modules such as a Euclidean sequencer, strummer, chord and quantiser."

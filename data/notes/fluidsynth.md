@@ -1,0 +1,16 @@
+# FluidSynth: curator notes
+
+For data/listings/fluidsynth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the old change log starts in May 2001 while preparing version 0.0.1; the exact release date was not found.
+- The shell screenshot is undated and probably from an old version; the site shows no newer one.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one or two general searches per tool. The full famous-use set, Equipboard and Reddit were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Samplers: the developer calls it a real-time software synthesizer based on SoundFont 2, next to sfizz and SimpleSF2 (could also sit under Code › Audio & analysis libraries)

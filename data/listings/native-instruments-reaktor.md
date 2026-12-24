@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Many NI instruments are Reaktor ensembles sold on their own."
   - text: "A large free User Library of community ensembles."
-peers_checked: 2026-12-18
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Build instruments from modules and wires, or patch rack-style Blocks."

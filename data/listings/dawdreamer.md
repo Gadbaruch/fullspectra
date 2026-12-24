@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-08"
 last_update_note: "Version 0.9.0, 12 Aug 2026 (GitHub release and PyPI)"
 added: 2026-12-16
-peers_checked: 2026-12-17
+peers_checked: 2026-12-24
 keywords:
   - k: automatic
     why: "Renders many variations of a session from a script."

@@ -21,3 +21,4 @@ For data/listings/osci-render.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new QSynthi: still hold (agent loop).
 - 2026-12-23 link added to osci-motion, the same maker’s animation app (not listed itself: it makes visuals, not music).
 - 2026-12-24 comparative claims checked against the new Pendulate: still hold (agent loop).
+- 2026-12-24 differentiators checked against Fragmenta; no change

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.3, 19 Nov 2026 (App Store); 1.2 renamed MIDIRack to Konstrukt and added audio"
 added: 2026-12-18
+peers_checked: 2026-12-24
 differentiators:
   - text: "You lay out your own playing surface from keyboards, chord pads, MPE strips, drum pads, knobs, faders and XY pads, then bind them to anything in the patch."
   - text: "One graph carries both MIDI and audio, with 80+ node kinds including Game of Life, Turing machine, Markov chain and Lorenz attractor pattern generators."

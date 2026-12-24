@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Latest changes to the code, Sep 2026 (GitHub); there are no numbered releases"
 added: 2026-12-16
-peers_checked: 2026-12-18
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Synths are built by wiring oscillators, filters and sequencers together."

@@ -7770,3 +7770,51 @@ tzfm:
   about: "Develops Rustel, a native live-coding engine for Strudel and Tidal patterns."
   checked: false
   source: https://github.com/tzfm/rustel
+
+fx-mechanics:
+  name: FX-Mechanics
+  site: https://fx-mechanics.com/
+  kind: open-source
+  about: "Olivier Doaré’s free, open-source plug-ins for synthesis, spatial audio and rhythm."
+  checked: false
+  source: https://fx-mechanics.com/plugins.html
+
+dr-schlange:
+  name: Dr Schlange
+  site: https://dr-schlange.github.io/nallely-midi/
+  kind: open-source
+  about: "Develops Nallely, an open-source patching environment for MIDI gear."
+  checked: false
+  source: https://github.com/dr-schlange/nallely-midi
+
+anklang-project:
+  name: Anklang Project
+  site: https://tim-janik.github.io/anklang/
+  kind: open-source
+  about: "Tim Janik and Stefan Westerfeld’s free music program for Linux, after their earlier work on BEAST."
+  checked: false
+  source: https://anklang.testbit.eu/
+
+fluidsynth:
+  name: FluidSynth
+  site: https://www.fluidsynth.org/
+  kind: open-source
+  about: "Open-source SoundFont synthesizer started by Peter Hanappe and maintained by Tom Moebert."
+  checked: false
+  source: https://www.fluidsynth.org/
+
+bernhard-schelling:
+  name: Bernhard Schelling
+  site: https://github.com/schellingb
+  kind: open-source
+  about: "Author of TinySoundFont, a SoundFont player in one C header file."
+  checked: false
+  source: https://github.com/schellingb/TinySoundFont
+
+misagh-azimi:
+  name: Misagh Azimi
+  site: https://misaghazimi.com/
+  kind: open-source
+  about: "Artist and AI music researcher who makes Fragmenta."
+  checked: false
+  source: https://misaghazimi.com/fragmenta

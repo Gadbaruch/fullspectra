@@ -12,3 +12,4 @@ For data/listings/devious-machines-texture.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: the maker calls it a sound layering effect; sits with its Infiltrator, and Plugin Boutique also files it as a multi-effect.
+- 2026-12-24 comparative claims checked against Mango; no change

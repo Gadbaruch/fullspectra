@@ -1,0 +1,17 @@
+# Mango: curator notes
+
+For data/listings/mango.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Bedroom Producers Blog (15 Aug 2026) and KVR have Mango pages, but both refuse our requests, so neither is listed as a mention.
+- The README names VST3, AU and Standalone; the maker’s plug-in page and the build files add CLAP.
+- The screenshot shows version 0.2.0; the current one is 0.2.3.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one or two general searches per tool. The full famous-use set, Equipboard and Reddit were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Multi-FX: the developer calls it a modular sound glitcher that runs audio through a chain of step-sequenced effect lanes
