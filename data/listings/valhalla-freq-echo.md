@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Puts a frequency shifter together with an analog echo, free."
   - text: "Barberpole phasing and endless rising or falling echoes."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Bode-style frequency shifter in an echo loop for runaway glissandos."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Time-stretch and pitch-shift in real-time and offline modes."
   - text: "Draw how pitch changes over time."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Change key or tempo while keeping the sound natural."

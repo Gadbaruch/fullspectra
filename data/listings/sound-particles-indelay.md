@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Version 1.5.1, 29 Jul 2026 (Pro Tools wet-signal fix); 1.5 (15 May 2025) added Aux mode, low/high-pass filters, swing and filter and movement links; per the developer's release notes"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: immersive
     why: "Every echo is placed in 3D, out to surround, Dolby Atmos layouts, Ambisonics or binaural."

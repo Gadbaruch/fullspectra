@@ -21,7 +21,7 @@ differentiators:
   - text: "Up to eight layers of an SH-101-inspired voice, each with its own sequencer and arpeggiator."
   - text: "A mixer with EQ, compression and three effect sends per layer."
   - text: "Successor to LuSH-101, rebuilt with a resizable interface and new expansions."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Analog-modelled oscillators and filter."

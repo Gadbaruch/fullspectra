@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Three ways to tune: a two-step Simple mode, an Advanced mode and a Graphical mode for drawing notes."
   - text: "A zero-latency Live mode and automatic scale detection."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none

@@ -23,7 +23,7 @@ differentiators:
   - text: "Copies timing, pitch, vibrato and level from a guide take onto other takes, then lets you edit each note's pitch, timing and level by hand."
   - text: "Makes doubles from a single take; SmartPitch decides whether a harmony follows the guide's notes or is tuned to the nearest semitone or scale note."
   - text: "Also aimed at dialogue: Synchro Arts pitches it for syncing ADR to production audio as well as for vocals and instruments."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: automatic
     why: "Matches timing, pitch and level across takes, and aligns dubs to a guide, without manual editing."

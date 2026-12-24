@@ -13,3 +13,4 @@ For data/listings/rob-papen-rp-reverse.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/delay: it buffers audio and plays it back later beside the dry signal, like Sinevibes’ Skew in the same category.
+- 2026-12-25 differentiators checked against the new AIR Delay Pro: still hold (agent loop).

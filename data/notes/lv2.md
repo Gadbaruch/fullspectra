@@ -18,3 +18,4 @@ For data/listings/lv2.md. Never shown on the site.
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Plugin & app frameworks: lv2plug.in calls it "an extensible open standard for audio plugins", alongside CLAP and the VST3 SDK on this shelf. Facts from lv2plug.in (home, Why LV2, Developing, Host compatibility, Projects), the repo README and NEWS (GitHub mirror via raw.githubusercontent.com), search results and YouTube oEmbed.
 - 2026-12-24 differentiators checked against CPLUG, YUP; no change
+- 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).

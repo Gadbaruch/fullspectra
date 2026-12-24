@@ -1,0 +1,16 @@
+# Voloco Producer: curator notes
+
+For data/listings/voloco-producer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch date not found. 2024-09 is when its first Help Center articles were created, so it may be older.
+- No press coverage found; KVR blocks our requests.
+- voloco.com quotes three producers (BRYVN, Khoury Howell, Haris Mehmedović), but none describes using it on a track, so they aren’t listed as “used by”.
+- Two sites on pages.dev use the product’s name with download links and aren’t Resonant Cavity’s; never link them.
+- Reddit not searched beyond the official community linked from the site.
+
+## History
+- 2026-12-25 created and published by the agent loop from the discovery queue; filed under Pitch & vocal, next to the Voloco app: its page describes pitch correction, harmony and vocal effects.

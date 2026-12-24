@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Based on the H910 Harmonizer, with dual-voice shifting."
   - text: "An LFO and envelope follower move the pitch."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: glitchy
     why: "Digital H910 grit and artefacts."

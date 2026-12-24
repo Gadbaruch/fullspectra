@@ -1,0 +1,15 @@
+# RES-09: curator notes
+
+For data/listings/audiothing-res-09.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- AudioThing shows prices in euros only; launch coverage gave $59 as the regular US price (web search result).
+- The hardware’s external audio input isn’t in the plug-in, according to a reviewer’s video description.
+- Used by: no sourced use found. Reddit not searched.
+- Could also sit with organs under Real instruments › Keys; filed as a synth because AudioThing calls it an “organ & strings synth”.
+
+## History
+- 2026-12-25 created and published by the agent loop from the discovery queue; filed under Analog-style: AudioThing calls it a faithful emulation of an analog organ and strings machine.

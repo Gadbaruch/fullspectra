@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 2.0.1, 21 Nov 2026 (GitHub releases)"
 added: 2026-12-17
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
 - k: vintage
   why: "It mimics the way early analogue subtractive synths work."

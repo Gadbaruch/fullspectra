@@ -33,7 +33,7 @@ differentiators:
   - text: "Animated bubbles on the panel react to the clicks it catches, and the display size is adjustable."
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
 tags: []
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: none found
 risk_label: none
 reality_confidence: high

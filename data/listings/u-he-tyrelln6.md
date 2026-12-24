@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, from an Amazona hardware concept that was never built."
   - text: "Loopable envelopes and a twin filter related to an early Diva."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Classic two-oscillator analogue architecture."

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2025-11"
 last_update_note: "Latest commit on the main branch, 18 Nov 2025; version 1.1 in the changelog"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "low-level"
     why: "A thin layer over the plug-in formats’ own C interfaces."

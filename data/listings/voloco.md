@@ -32,7 +32,7 @@ differentiators:
   - text: "Detects the key of the beat you load, including free in-app beats from the BeatStars library, and tunes the voice to it."
   - text: "Records several vocal layers in one project and adds vocal separation from songs, Auto Mix, Auto Master and lyric writing in the same app."
   - text: "Free to use with ads; subscriptions are bought in the app, and the presets also load in the free Voloco Performer plug-in on Mac and PC."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: none found
 risk_label: none
 reality_confidence: high
@@ -107,27 +107,6 @@ mentions:
     url: https://bedroomproducersblog.com/2019/10/24/voloco-pitch-correction/
     date: "2019-10"
     note: "News of the first desktop plug-in version, noting that Voloco began as a mobile-only app."
-community:
-  places:
-    - type: subreddit
-      status: official
-      url: https://www.reddit.com/r/voloco/
-      note: "linked from voloco.com"
-    - type: discord
-      status: none-found
-    - type: forum
-      status: none-found
-  channels:
-    - label: "YouTube"
-      url: https://www.youtube.com/@Voloco
-    - label: "Instagram"
-      url: https://www.instagram.com/volocoapp
-    - label: "TikTok"
-      url: https://www.tiktok.com/@volocoapp
-    - label: "X"
-      url: https://x.com/VolocoApp
-    - label: "Facebook"
-      url: https://www.facebook.com/VolocoApp
 used_by: []
 ---
 

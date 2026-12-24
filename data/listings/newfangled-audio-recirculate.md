@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Released Jan 2024; no dated later version found"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "The first echo has its own time, separate from the repeats, so a part can echo only on the upbeats or shuffle."
   - text: "The Stem Display draws every repeat as a stem you drag to set time and feedback."

@@ -1335,6 +1335,27 @@ resonant-cavity:
   about: "Maker of the Voloco vocal app and its Voloco Performer and Producer plug-ins."
   checked: false
   source: https://voloco.com/
+  community:
+    places:
+    - type: subreddit
+      status: official
+      url: https://www.reddit.com/r/voloco/
+      note: linked from voloco.com
+    - type: discord
+      status: none-found
+    - type: forum
+      status: none-found
+    channels:
+    - label: YouTube
+      url: https://www.youtube.com/@Voloco
+    - label: Instagram
+      url: https://www.instagram.com/volocoapp
+    - label: TikTok
+      url: https://www.tiktok.com/@volocoapp
+    - label: X
+      url: https://x.com/VolocoApp
+    - label: Facebook
+      url: https://www.facebook.com/VolocoApp
 
 riffle:
   name: Riffle
@@ -7866,3 +7887,12 @@ naomi-aro:
   about: "Author of Waveform Playlist, a multitrack audio editor for web pages."
   checked: false
   source: https://github.com/naomiaro/waveform-playlist
+
+mike-oliphant:
+  name: Mike Oliphant
+  site: https://github.com/mikeoliphant
+  kind: open-source
+  size: solo
+  about: "Makes AudioPlugSharp, a C# framework for plug-ins, and the open-source ChartPlayer and Stompbox."
+  checked: false
+  source: https://github.com/mikeoliphant/AudioPlugSharp

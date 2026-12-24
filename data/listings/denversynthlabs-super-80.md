@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Launch month (Synthtopia, 22 Dec 2026)"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "vintage"
     why: "Models a 1984 Roland rack synth, with both of its hardware revisions."

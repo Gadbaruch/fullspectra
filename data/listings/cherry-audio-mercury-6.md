@@ -50,7 +50,7 @@ used_by:
   - { who: "Rich Tozzoli and Bruce MacPherson", what: "Used it while recording TV cues in St. John, USVI (Mix, July 2023)", source_url: "https://www.mixonline.com/technology/reviews/others/cherry-audio-gx-80-mercury-6-review" }
   - { who: "John Massari", what: "Film and TV composer; says he used it on recent projects (quoted by Cherry Audio)", source_url: "https://cherryaudio.com/products/mercury-6" }
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 risk_label: "none"
 reality_confidence: "high"
 status: "approved"

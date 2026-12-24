@@ -15,3 +15,4 @@ For data/listings/cplug.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Plugin & app frameworks: the developer calls it a wrapper API for the VST3, Audio Unit v2 and CLAP plug-in formats
+- 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).

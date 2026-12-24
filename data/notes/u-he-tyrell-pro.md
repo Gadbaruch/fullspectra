@@ -26,3 +26,4 @@ For data/listings/u-he-tyrell-pro.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Mercury-6: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Polymode, TAL-Mod, Hillman: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Predator-3, Model 77: still hold (agent loop).
+- 2026-12-25 differentiators checked against the new PROMARS, Oberheim OB-E and RES-09: still hold (agent loop).

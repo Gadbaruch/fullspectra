@@ -29,7 +29,7 @@ keywords:
     why: Every envelope is a curve you draw on screen.
   - k: experimental
     why: The DNA control mutates each bass engine into new variants.
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Shapes the bass with 12 envelopes you draw by hand, then play and loop, in place of a fixed ADSR set."
   - text: "A DNA control mutates each bass engine, picked by a seed number, to find new versions of the same sound."

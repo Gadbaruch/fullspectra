@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2025-10"
 last_update_note: "Version 1.0.3 (Rekkerd, 21 Oct 2025); Rob Papen also posted a video of new presets for May 2026"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: aggressive
     why: "Distortion before the filter and eleven more distortion modes at the amp."

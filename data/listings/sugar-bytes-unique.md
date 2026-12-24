@@ -28,7 +28,7 @@ keywords:
     why: "An x/y pad and vowel filter to perform with."
   - k: warm
     why: "Classic analog-style tones."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: none found
 risk_label: none
 reality_confidence: high

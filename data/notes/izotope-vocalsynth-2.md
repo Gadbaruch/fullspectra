@@ -34,3 +34,4 @@ For data/listings/izotope-vocalsynth-2.md. Never shown on the site.
 - 2026-12-23 comparative claims checked against VOXCRAFT: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new HalfTime: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).
+- 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).

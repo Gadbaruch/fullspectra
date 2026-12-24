@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2016-07"
 last_update_note: "Native plug-in launch; later 2.7 versions added Apple Silicon support, with no dates in the release notes"
 added: 2026-12-15
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Eventide's own emulation of its 1970s H910, including the analogue signal path, drifting clocks and the random pitch glitches later units removed."
   - text: "H910 Dual, included, runs two units in parallel with cross-feedback, for the one-side-up, one-side-down widening trick."

@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "TrapTune Core released 22 June 2026 (KVR news); the full plug-in's latest version date wasn't found (v1.2 with the Second-Hand Edition, November 2022)"
 added: 2026-12-20
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: automatic
     why: "Tunes the voice live to a key, from subtle correction to the hard-tuned effect."

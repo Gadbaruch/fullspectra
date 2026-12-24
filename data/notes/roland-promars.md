@@ -1,0 +1,16 @@
+# PROMARS: curator notes
+
+For data/listings/roland-promars.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: Roland’s pages don’t show it without the app. $99 comes from a web search result for Musician’s Friend (their site refused our request); Andertons (£93) and Scan (£102.41) results agree with it. Check it.
+- Which Roland Cloud tier includes it: a Roland note says Ultimate, but its date wasn’t confirmed, so the listing only says membership.
+- No date found for updates after launch, though today’s page asks for macOS 12 and VST 3.7, so there have been some.
+- Sonicstate’s robots.txt blocks our crawler and MusicTech returned 403, so neither is linked. Reddit not searched.
+- “Used by” is one claim; the Equipboard entries for Promars are about the hardware.
+
+## History
+- 2026-12-25 created and published by the agent loop from the discovery queue; filed under Analog-style: Roland’s page describes a recreation of a 1979 analog synth, modelled circuit by circuit.

@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 3.0.0, 15 Dec 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "real-time"
     why: "Built for live audio and graphics running together."

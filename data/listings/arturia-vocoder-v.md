@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only vocoder in this category: 16 bands with a built-in synth."
   - text: "Patch bay routing, 11 effects and a sample player."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Classic analog vocoder sound."

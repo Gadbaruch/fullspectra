@@ -16,3 +16,4 @@ For data/listings/psp-audioware-psp-bbdelay.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).
+- 2026-12-25 differentiators checked against the new AIR Delay Pro: still hold (agent loop).

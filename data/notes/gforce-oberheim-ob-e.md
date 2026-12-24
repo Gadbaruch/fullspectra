@@ -1,0 +1,15 @@
+# Oberheim OB-E: curator notes
+
+For data/listings/gforce-oberheim-ob-e.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US list price not confirmed: GForce’s store shows us euros only. MusicRadar gave $200 as the regular price in 2022, Sound On Sound $199.99 in 2021.
+- MusicTech’s reviews returned 403, so they aren’t linked. Reddit not searched.
+- GForce’s page says 700 patches; the 2021 reviews say 600.
+- “Used by” is one claim, from the maker’s own site.
+
+## History
+- 2026-12-25 created and published by the agent loop from the discovery queue; filed under Analog-style next to GForce’s other Oberheim models: GForce calls it an emulation of the Oberheim 8-Voice.

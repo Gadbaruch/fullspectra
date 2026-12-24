@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four delay lines in two groups with resonators, a transient designer and granular effects."
   - text: "Runs on Linux and as CLAP."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: spacey
     why: "From textured echoes to huge reverb-like spaces."

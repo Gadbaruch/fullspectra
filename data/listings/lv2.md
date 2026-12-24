@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-02"
 last_update_note: "1.18.11 (NEWS, 8 Feb 2026, marked unstable); the download page offers 1.18.10 (Sep 2022) as the stable release"
 added: 2026-12-10
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A plugin standard rather than a toolkit: a C API plus Turtle (RDF) metadata files that hosts read without loading any plugin code."
   - text: "Successor to the Linux LADSPA and DSSI formats; its core header, lv2.h, is essentially LADSPA's with extension hooks added."

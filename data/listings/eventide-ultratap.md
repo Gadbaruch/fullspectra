@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2024-03"
 last_update_note: "iOS 2.7.21, 6 Mar 2024 (App Store); no dated desktop version found"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Spreads up to 64 taps over one delay; Spread bunches or stretches their spacing and Taper fades them in or out."
   - text: "Slurm smears the taps with detuning, modulation and diffusion until they read as a reverb; Chop cuts them with an LFO or envelope."

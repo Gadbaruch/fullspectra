@@ -10396,8 +10396,9 @@
     "https://www.gforcesoftware.com/product/ob-ez/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "gforce-oberheim-ob-e"
   },
   {
    "name": "Boberg 700",
@@ -14833,8 +14834,9 @@
     "https://voloco.com"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "voloco-producer"
   },
   {
    "name": "Mewlure",
@@ -15203,8 +15205,9 @@
     "https://www.gearnews.com/audiothing-res-09-synth/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "audiothing-res-09"
   },
   {
    "name": "RAW-2",
@@ -17217,8 +17220,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "audioplugsharp"
   },
   {
    "name": "Mercury-6",
@@ -17272,8 +17276,9 @@
     "https://www.soundonsound.com/reviews/roland-mrs2-promars-retrozone"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "roland-promars"
   },
   {
    "name": "Bass Master",
@@ -17286,7 +17291,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "reason": "checked 25 Dec 2026: loopmasters.com has no plugins page (404); Plugin Boutique sells it with its expansions (€100.66) and says macOS 11+ and Apple Silicon are not officially supported; find an official page, or skip"
   },
   {
    "name": "Delay Pro",
@@ -17298,8 +17304,9 @@
     "https://www.soundonsound.com/reviews/air-music-technology-air-delay-pro"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "air-music-technology-delay-pro"
   },
   {
    "name": "Vocoder",

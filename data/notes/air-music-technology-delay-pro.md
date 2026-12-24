@@ -1,0 +1,15 @@
+# AIR Delay Pro: curator notes
+
+For data/listings/air-music-technology-delay-pro.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- AIR’s page loads its price separately and showed none to us. $99 comes from a web search result for Native Instruments’ store; €100.65 was read on Plugin Boutique.
+- The interface image is small (794 px wide); it is the largest clean one on AIR’s page.
+- System requirements on AIR’s page stop at macOS 14 and Windows 11 21H2; newer systems not confirmed.
+- Used by: only the maker’s testimonials found. Reddit not searched.
+
+## History
+- 2026-12-25 created and published by the agent loop from the discovery queue; filed under Delay: AIR sells it as a delay plug-in.

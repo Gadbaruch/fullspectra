@@ -10,7 +10,7 @@ git add -A
 if git diff --cached --quiet; then echo "Nothing to publish."; exit 0; fi
 git commit -qm "$MSG
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 for i in 1 2 3; do
   if git push -q origin HEAD:main; then echo "Pushed $(git rev-parse --short HEAD) to main."; exit 0; fi
   git fetch -q origin main

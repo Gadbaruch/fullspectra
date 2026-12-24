@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Five delay modes, including granular and reverse."
   - text: "An 8-step sequencer, freeze and groove controls."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none

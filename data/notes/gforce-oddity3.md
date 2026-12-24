@@ -16,3 +16,4 @@ For data/listings/gforce-oddity3.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under Analog-style: GForce calls it "analog modelling" of the ARP Odyssey.
 - 2026-12-24 comparative claims checked against the new Polymode, TAL-Mod, Hillman: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Predator-3, Model 77: still hold (agent loop).
+- 2026-12-25 differentiators checked against the new PROMARS, Oberheim OB-E and RES-09: still hold (agent loop).

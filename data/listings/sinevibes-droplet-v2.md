@@ -23,7 +23,7 @@ differentiators:
   - text: "Draws a new random seed each time it loads, so no two instances sound exactly the same."
   - text: "With short ranges and high feedback it turns from a delay into reverb- and resonator-like sounds."
   - text: "Its sine modulator runs in opposite polarity on odd and even delay lines, adding detune and vibrato."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Random scattered echoes rather than steady repeats."

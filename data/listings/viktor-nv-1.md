@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Arpeggiator and tempo control added Feb 2026 (README, release 2.0.0, listed as unreleased but live on the site); site last updated 13 Nov 2026 (GitHub gh-pages)"
 added: 2026-12-13
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: hardware-like
     why: "One fixed panel of knobs and sliders between wooden end cheeks, laid out like a 1970s keyboard synth."

@@ -21,7 +21,7 @@ differentiators:
   - text: "Models the Elka Synthex, a rare 1981 Italian polysynth."
   - text: "Two-part multitimbral: two patches split or layered across the keyboard."
   - text: "Keeps the Synthex's step sequencer and adds effects and user-adjustable oversampling."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Model of a 1981 Italian polysynth."

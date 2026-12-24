@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Roland RE-201 Space Echo, including its spring reverb."
   - text: "Wobbly, saturated repeats for dub."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Tape-saturated repeats."

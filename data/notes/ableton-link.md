@@ -20,3 +20,4 @@ For data/listings/ableton-link.md. Never shown on the site.
 - 2026-12-10 audit: re-verified against ableton.com/link and GitHub releases; latest Link-5.0b3 (26 Nov 2026), stable 4.1.1; no changes (Claude)
 - 2026-12-10 differentiators re-checked against new shelf peer `lv2` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-24 differentiators checked against CPLUG, YUP; no change
+- 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).
