@@ -16,3 +16,4 @@ For data/listings/sync-audio-megamorph.md. Never shown on the site.
 - 2026-12-22 filed under Modulation: the maker's page calls it “an MSEG Envelope that attaches to the bottom of your existing plug-ins”
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).

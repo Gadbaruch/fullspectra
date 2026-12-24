@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four parallel processors around the delay: reverb, distortion, doubler and phaser."
   - text: "Designed with Manny Marroquin."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Delay with reverb and doubling."

@@ -22,7 +22,7 @@ differentiators:
   - text: "Plays incoming audio back in reversed chunks synced to the host tempo, from 1/32 note to 16 bars."
   - text: "Warps playback speed along 12 non-linear curves, bending pitch into rewinds, slides, scratches and vibrato."
   - text: "Three playheads (one for feedback, two for playback) keep the pitch bends the same on every repeat."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: experimental
     why: "Reversed, pitch-bent repeats rather than plain echoes."

@@ -1,0 +1,14 @@
+# Recirculate: curator notes
+
+For data/listings/newfangled-audio-recirculate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by comes from testimonials on Eventide’s page; no independent source found.
+- Newfangled’s page gives macOS 10.9+, Eventide’s 10.14+; Eventide’s used.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Delay: Newfangled Audio calls it a "feedback delay plugin". Taken in place of Bililitz (see the queue).

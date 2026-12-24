@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free: a one-button chorus from Super VHS."
   - text: "Darker and more detuned than the Juno chorus that inspired it; also runs as AUv3 on iOS."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: [minimal]
 keywords:
   - k: lush

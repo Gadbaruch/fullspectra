@@ -20,6 +20,7 @@ differentiators:
   - text: "Makes risers, impacts and transitions out of the audio already on a track, instead of adding a riser sample."
   - text: "Follows the DAW’s playhead: choose a phrase of 2, 4 or 8 bars and the beat it peaks on, and it lands there wherever you press play."
   - text: "Turning the Finisher knob negative filters out the dry signal, leaving only the effect."
+peers_checked: 2026-12-24
 keywords:
   - k: automatic
     why: "Times the build-up to the bar for you."

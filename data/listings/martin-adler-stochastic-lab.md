@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2026-09
 last_update_note: 1.0 (App Store)
 added: 2026-12-15
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: Generates notes from six probability distributions and Markov chains, after the methods composer Iannis Xenakis used.
   - text: Draws each layer as a graphic score of points and lines in the style of Xenakis, which you can edit by hand or export as an image.

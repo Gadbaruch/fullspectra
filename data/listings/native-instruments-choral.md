@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four chorus modes, from clean to synth unison, string-machine BBD and rack chorus."
   - text: "A Scatter feedback mode smears it into a reverb-like wash."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Wide, shimmering chorus for pads and synths."

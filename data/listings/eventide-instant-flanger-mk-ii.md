@@ -23,7 +23,7 @@ differentiators:
   - text: "Recreates Eventide's own 1975 Instant Flanger rackmount (FL 201), with its Shallow, Deep and Wide modes."
   - text: "A Bounce control imitates a tape machine's capstan overshooting after a hand-pressed tape flange is let go."
   - text: "The sweep can come from an oscillator, an envelope follower with external side-chain, a big manual knob or the mod wheel."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: vintage
     why: "Models a 1975 studio rackmount flanger, down to its panel."

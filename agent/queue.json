@@ -15824,8 +15824,9 @@
     "https://www.soundonsound.com/reviews/ujam-finisher-dynamo"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "ujam-finisher-dynamo"
   },
   {
    "name": "V-Rack",
@@ -15884,8 +15885,9 @@
     "https://www.synthtopia.com/content/2015/12/23/sinevibes-inertia-2-0-envelope-sequencer-for-os-x/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "sinevibes-inertia"
   },
   {
    "name": "Ensoniq ESQ-1 Synthesizer",
@@ -16184,8 +16186,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "eidolophone-melody"
   },
   {
    "name": "Vortex DJ",
@@ -16225,7 +16228,8 @@
    "score": 2,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "reason": "checked 24 Dec 2026: the Steam page now describes a music generator, but the same app was a roguelike game earlier in 2026, and the maker's itch.io page still sells Bililitz as that game (its \"8-bit and 16-bit Music Generator\" is a separate item there). Confirm what a Steam buyer gets before listing; the itch.io generator could be listed instead"
   },
   {
    "name": "Layers",
@@ -16237,8 +16241,9 @@
     "https://www.gearnews.com/softube-layers-plugin-studio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "softube-layers"
   },
   {
    "name": "UltraTap",
@@ -16250,8 +16255,9 @@
     "https://www.soundonsound.com/reviews/eventide-ultratap-delay"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "eventide-ultratap"
   },
   {
    "name": "Blackstar JJN 50",
@@ -16291,8 +16297,9 @@
     "https://www.soundonsound.com/reviews/newfangled-audio-recirculate"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "newfangled-audio-recirculate"
   },
   {
    "name": "Sprite",

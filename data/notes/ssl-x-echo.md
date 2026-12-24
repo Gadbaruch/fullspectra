@@ -16,3 +16,4 @@ For data/listings/ssl-x-echo.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Delay: SSL calls it a “vintage tape delay”
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).

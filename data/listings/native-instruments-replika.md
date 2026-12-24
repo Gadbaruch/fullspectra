@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free, as part of Native Instruments' Komplete Start."
   - text: "Three algorithms with a filter and phaser on the repeats."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Modern mode gives clean, precise repeats."

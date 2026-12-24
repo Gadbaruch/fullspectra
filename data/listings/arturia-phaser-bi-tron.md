@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Mu-Tron Bi-Phase: two sweep generators and two 12-stage phasers."
   - text: "Flexible routing between the two phasers."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: spacey
     why: "Arturia calls it space age."

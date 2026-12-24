@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A rhythmic auto-panner partly modelled on the Spanner and PanScan."
   - text: "The music's dynamics can trigger the panning."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: spacey
     why: "Sweeps, hops and swirling stereo motion."

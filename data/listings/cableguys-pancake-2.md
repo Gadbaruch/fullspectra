@@ -21,6 +21,7 @@ differentiators:
   - text: "Free: you draw the panning path yourself as a curve, over a live view of the left and right signal."
   - text: "The curve can loop in time with the song, run freely up to audio rate, or restart from MIDI notes."
   - text: "One band and one Mix knob, where its paid sibling PanShaper splits the sound into three bands."
+peers_checked: 2026-12-24
 keywords:
   - k: visual
     why: "The panning is a curve you draw."

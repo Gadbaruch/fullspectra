@@ -27,3 +27,4 @@ For data/listings/cableguys-timeshaper.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new MegaMorph: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).
 - 2026-12-24 critic: MIDI triggering was missing. Price and requirements re-read, unchanged.
+- 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).

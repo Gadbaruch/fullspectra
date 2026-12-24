@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Linked AM, FM and rotation modulators."
   - text: "Chorus, vibrato and rotary-like textures."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Tranquil modulation."

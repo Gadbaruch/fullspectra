@@ -20,7 +20,7 @@ differentiators:
   - text: "A gate sequencer: up to 32 on/off steps that mute and unmute audio in time with the host."
   - text: "Eight patterns with their own lengths for polymetric rhythms, and swing that stays correct on odd lengths."
   - text: "An analog-style lag filter shapes each gate from snappy to smooth."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: minimal
     why: "A grid of on/off steps."

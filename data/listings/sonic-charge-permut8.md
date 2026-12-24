@@ -22,7 +22,7 @@ differentiators:
   - text: "A 12-bit delay line run by a small programmable processor whose 'firmware' turns it into very different effects."
   - text: "Variable sample rate from 0 to 352 kHz, for pitch-dropping and aliasing on purpose."
   - text: "Firmware includes a speech synth (Reciter) and stutter and ping-pong machines."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: glitchy
     why: "Bit operations on the delay buffer."

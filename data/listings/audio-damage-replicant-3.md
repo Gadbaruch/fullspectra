@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2023-03"
 last_update_note: "Current version is 3.1.1 (store page and App Store); the App Store dates 3.1.0 and 3.1.1 as 28 Feb and 4 Mar without a year, so only 3.0.7 (23 Mar 2023) is dated for sure."
 added: 2026-12-14
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: glitchy
     why: "Built to stutter, reverse and re-slice beats."

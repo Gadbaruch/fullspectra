@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Models the 1978 Lexicon Prime Time, whose Multiply knob trades sample rate for delay time."
   - text: "Freeze captures up to 2.5 seconds to loop and mangle."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

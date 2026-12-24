@@ -19,7 +19,7 @@ last_update_note: "Release date; no later version found on the product page"
 added: "2026-12-16"
 differentiators: [{"text": "Modelled on one vintage Echoplex, serial number 34553, down to the sliding echo-time control on its panel."}, {"text": "Left and right each have their own echo-time slider, which can run free, linked or synced to the DAW."}, {"text": "A Tape knob runs from fresh to worn, making the repeats darker and dirtier."}, {"text": "Free for owners of Heritage Audio's i73 PRO audio interfaces."}]
 tags: ["emulation"]
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords: [{"k": "vintage", "why": "A model of a classic tape echo unit."}, {"k": "warm", "why": "Tape colour and slight harmonic distortion on the repeats."}, {"k": "gritty", "why": "A hot mic input, high recording level and worn tape push the echoes into distortion."}, {"k": "hardware-like", "why": "The interface copies the original unit's case and front panel."}]
 industry_use: "none found"
 risk_label: "none"

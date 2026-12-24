@@ -29,6 +29,7 @@ differentiators:
   - text: "Six modes change what happens to the repeats: Filter, Reverb, BBD, Tape, Pan and Lo-fi."
   - text: "Each mode’s modulation is drawn as a trail behind every dot, showing changes in pan, timing and volume."
   - text: "A limiter keeps the feedback below -6 dB, and a ducker with an external sidechain input lowers the echoes under the dry sound."
+peers_checked: 2026-12-24
 tags: []
 industry_use: none found
 risk_label: none

@@ -20,3 +20,4 @@ For data/listings/heritage-audio-tapeoplex.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer numerical-audio-re-1 (RE-1 Tape Machine); all still hold.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-boink, blok-slap: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new SSL Native X-Echo: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).

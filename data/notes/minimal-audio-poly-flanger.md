@@ -18,3 +18,4 @@ For data/listings/minimal-audio-poly-flanger.md. Never shown on the site.
 - 2026-12-20 shelf peers read; closest is native-instruments-flair (note-tuned flanger with up to four comb voices); differentiators written against it and the scale-aware Tetrasonic.
 - 2026-12-22 comparative claims checked against the new MegaMorph: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).

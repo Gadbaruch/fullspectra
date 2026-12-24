@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Behaves like real tape when you change time, or time-stretches smoothly."
   - text: "Up to six filters and effects inside the feedback loop; also AUv3 on iPad."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Vintage-sounding tape delay with analog-style filters in the feedback path."

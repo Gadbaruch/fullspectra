@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four tempo-synced rhythm engines drive filters, delay, distortion, compression and reverb."
   - text: "An XY pad controls up to 152 parameters live."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: experimental
     why: "Turns static parts into rhythmic, morphing patterns."

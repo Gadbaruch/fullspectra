@@ -34,6 +34,7 @@ differentiators:
 - text: The same score opens in a browser, on Mac and Windows, and on iPhone, iPad and Android.
 - text: Turns a PDF or photo of sheet music into an editable score, paid for with page credits.
 - text: Guitar parts can be entered on an on-screen fretboard, with tablature shown below the staff.
+peers_checked: 2026-12-24
 url: https://flat.io/pricing
 stores:
 - label: App Store

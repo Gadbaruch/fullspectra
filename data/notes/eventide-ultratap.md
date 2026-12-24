@@ -1,0 +1,14 @@
+# UltraTap: curator notes
+
+For data/listings/eventide-ultratap.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by comes only from Eventide’s own artist list; no independent source found.
+- MusicTech and a second Sound On Sound review cover the hardware pedal, so they are left out.
+- No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Delay: Eventide calls it a "unique multi-tap delay".

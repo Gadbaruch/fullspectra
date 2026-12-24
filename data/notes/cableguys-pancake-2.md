@@ -12,3 +12,4 @@ For data/listings/cableguys-pancake-2.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Stereo imaging with PanShaper: Cableguys describes it as panning modulation.
+- 2026-12-24 comparative claims checked against the new Layers: still hold (agent loop).

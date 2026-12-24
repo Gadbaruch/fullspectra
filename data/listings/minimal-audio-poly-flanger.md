@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "release February 2026 (Sound On Sound, rekkerd.org); no later version date found"
 added: 2026-12-20
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "A polyphonic comb filter with up to 8 flanger voices that snap to a chosen root and scale, so sweeps become in-key arpeggios and stacked chords."
   - text: "12 voicing modes (triads, 7ths, sus, power chords, pentatonic and more) limit which scale degrees the voices may play."

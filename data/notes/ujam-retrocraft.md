@@ -19,3 +19,4 @@ For data/listings/ujam-retrocraft.md. Never shown on the site.
 - 2026-12-23 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Dream FX Rack: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new ujam-finisher-boost: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Finisher DYNAMO: still hold (agent loop).

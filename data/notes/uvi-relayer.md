@@ -21,3 +21,4 @@ For data/listings/uvi-relayer.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-boink, blok-slap: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 differentiators re-checked against new shelf peer `sound-particles-indelay`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new SSL Native X-Echo: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).
