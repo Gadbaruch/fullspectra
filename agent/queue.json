@@ -16385,8 +16385,9 @@
     "https://www.soundonsound.com/reviews/sampleson-sandstorm"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sampleson-sandstorm"
   },
   {
    "name": "Alienize",
@@ -16398,8 +16399,9 @@
     "https://www.soundonsound.com/reviews/sampleson-alienize"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sampleson-alienize"
   },
   {
    "name": "FG-Stress",
@@ -16411,8 +16413,9 @@
     "https://www.musicradar.com/reviews/slate-digital-fg-stress"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "reason": "single-host add-on: a Virtual Mix Rack module; slatedigital.com's own screenshot shows it in the rack's module list, and MusicRadar says it can't be loaded on its own (24 Dec 2026)"
   },
   {
    "name": "Rough Rider 3",
@@ -16424,8 +16427,9 @@
     "https://www.synthtopia.com/content/2017/06/18/audio-damage-rough-rider-2-compressor-now-free-for-ios/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "audio-damage-roughrider3"
   },
   {
    "name": "Blend",
@@ -16437,8 +16441,9 @@
     "https://cdm.link/sinevibes-blend-v2/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sinevibes-blend"
   },
   {
    "name": "Eternal v2",
@@ -16450,8 +16455,9 @@
     "https://www.synthtopia.com/content/2021/05/29/sinevibes-eternal-barber-pole-infinite-flanger-effect-for-macos/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "sinevibes-eternal"
   },
   {
    "name": "HOFA System Basic",
@@ -16478,8 +16484,9 @@
     "https://www.musicradar.com/reviews/bleass-fusion-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "bleass-fusion"
   },
   {
    "name": "Krush",

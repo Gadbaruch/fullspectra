@@ -1,0 +1,14 @@
+# Sandstorm: curator notes
+
+For data/listings/sampleson-sandstorm.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: none found.
+- The Feel `dark` rests on the layer list and the developer's 'tense ambient' example, not on listening.
+- No Reddit search (blocked for our tools) and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Hybrid: orchestral samples, analog-style synths, granular and wavetable modules together.

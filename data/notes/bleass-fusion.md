@@ -1,0 +1,15 @@
+# Fusion: curator notes
+
+For data/listings/bleass-fusion.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: none found.
+- iOS list price: $9.99 comes from a search result for the US App Store page; Apple's lookup showed $4.99 on 24 Dec 2026, read as a sale because the desktop version was also half price. Recheck.
+- MusicRadar's review counts 67 wavetables; BLEASS and MusicTech say 58.
+- No Reddit search (blocked for our tools) and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Saturation & distortion: the developer calls it a wavetable distortion.

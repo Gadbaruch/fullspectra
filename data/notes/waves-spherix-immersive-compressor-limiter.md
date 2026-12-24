@@ -42,3 +42,4 @@ For data/listings/waves-spherix-immersive-compressor-limiter.md. Never shown on 
 - 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new RoughRider3: still hold (agent loop).

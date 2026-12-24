@@ -1,0 +1,15 @@
+# Alienize: curator notes
+
+For data/listings/sampleson-alienize.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: none found.
+- Filed under Hybrid because it mixes synthesis and samples; Granular or Experimental were not chosen.
+- Native Apple Silicon support is not stated on the page.
+- No Reddit search (blocked for our tools) and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Hybrid: the developer lists granular, subtractive, wavetable and sample playback engines.

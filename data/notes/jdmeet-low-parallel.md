@@ -12,3 +12,4 @@ For data/listings/jdmeet-low-parallel.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from a site suggestion; filed under Saturation & distortion: the maker calls it parallel distortion.
+- 2026-12-24 comparative claims checked against the new Fusion: still hold (agent loop).

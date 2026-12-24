@@ -1,0 +1,14 @@
+# RoughRider3: curator notes
+
+For data/listings/audio-damage-roughrider3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Desktop version number and release date: a search result for KVR says 3.3.0; KVR's own page was not read.
+- The first release date is for the original Rough Rider (MusicRadar, 26 Sep 2008); version 3 reached the App Store on 27 Jan 2020.
+- No Reddit search (blocked for our tools) and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Dynamics: the developer calls it a compressor.

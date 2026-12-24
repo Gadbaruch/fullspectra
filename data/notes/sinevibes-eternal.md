@@ -1,0 +1,13 @@
+# Eternal v2: curator notes
+
+For data/listings/sinevibes-eternal.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: none found.
+- No Reddit search (blocked for our tools) and no full famous-use set. Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under Modulation: the developer calls it a barber-pole flanger.

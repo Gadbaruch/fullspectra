@@ -23,3 +23,4 @@ For data/listings/kern-audio-push.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
 - 2026-12-24 "The most bands in this category" removed: the new Lens goes up to 64 (agent loop).
+- 2026-12-24 comparative claims checked against the new RoughRider3: still hold (agent loop).

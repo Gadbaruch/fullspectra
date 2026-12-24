@@ -38,3 +38,4 @@ For data/listings/arturia-rotary-cls-222.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new MegaMorph: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Blend v2, Eternal v2: still hold (agent loop).
