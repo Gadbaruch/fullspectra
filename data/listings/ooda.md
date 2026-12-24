@@ -20,7 +20,7 @@ first_release: 2022-04
 first_release_confidence: high
 last_update: 2026-11
 last_update_note: Version 1.1.1 on 2 Nov 2026, SDK and support-link updates (App Store)
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Any step can be joined to any other by a "wormhole", a jump that fires always, on set passes or by chance.
 - text: The step grid and the four voices run separately, so you can change the melody live without upsetting the rhythm.
@@ -42,7 +42,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://rygrob.com/ooda/
 stores:
 - label: App Store

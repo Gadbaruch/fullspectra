@@ -24,7 +24,7 @@ first_release: 2022-09
 first_release_confidence: high
 last_update: 2026-02
 last_update_note: 'Version 1.4 (11 Feb 2026, Auburn Sounds blog): mouse wheel support, larger interface, fixes'
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Works in 18 to 64 bands, chosen with a Selectivity control, instead of a few bands split by crossovers.
 - text: Two mirrored EQs, one feeding the detector and one on the output, can be moved together to shift between compression and plain EQ.
@@ -46,7 +46,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://www.auburnsounds.com/products/Lens.html
 stores:
 - label: itch.io

@@ -23,7 +23,7 @@ first_release: 2016-03
 first_release_confidence: high
 last_update: 2023-11
 last_update_note: 'Version 1.5.2 (changelog): CLAP and Linux versions, macOS 14 support'
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Built only for hi-hats and cymbals, with separate short and long envelopes for closed and open sounds.
 - text: Mixes synthesised metallic noise from six square-wave oscillators with a sample layer that also loads your own files.
@@ -45,7 +45,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://www.audiothing.net/instruments/hats/
 links:
 - label: Developer

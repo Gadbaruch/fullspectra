@@ -20,7 +20,7 @@ first_release: 2017-12
 first_release_confidence: high
 last_update: 2017-12
 last_update_note: Added to Roland Cloud in Dec 2017 (Synth Anatomy, Rekkerd); later version dates not found
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Keeps the 1994 module's 448 original waveforms and factory patches, and adds more for a total of over 1,000.
 - text: 'Goes beyond the hardware''s effects: 78 multi-effect types instead of 40, with extra reverb and chorus algorithms.'
@@ -43,7 +43,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://www.roland.com/global/products/rc_jv-1080/
 links:
 - label: Developer

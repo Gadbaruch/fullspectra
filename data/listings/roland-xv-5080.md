@@ -20,7 +20,7 @@ first_release: 2019-12
 first_release_confidence: high
 last_update: 2019-12
 last_update_note: Released on Roland Cloud 10 Dec 2019 (Roland press release); later version dates not found
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Comes with over 900 presets, from orchestral and acoustic sounds to retro game tones and basses.
 - text: Models Roland's 2000 follow-up to the JV-1080 and JV-2080, with 1,083 waveforms to build tones from.
@@ -43,7 +43,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://www.roland.com/global/products/rc_xv-5080/
 links:
 - label: Developer

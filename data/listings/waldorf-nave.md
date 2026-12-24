@@ -33,7 +33,7 @@ first_release: 2013-06
 first_release_confidence: high
 last_update: 2018-08
 last_update_note: iPad version 1.8 (App Store); the desktop plug-in's current version and date weren't found
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: A built-in speech synthesizer makes wavetables, so patches can talk and sing.
 - text: The spectrum of a wave moves independently of pitch, and from periodic to noisy, for vowel-like formant sounds.
@@ -55,7 +55,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://waldorfmusic.com/nave-plugin-en/
 stores:
 - label: Waldorf shop

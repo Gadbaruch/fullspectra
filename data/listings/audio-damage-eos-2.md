@@ -38,7 +38,7 @@ first_release: 2017-05
 first_release_confidence: medium
 last_update: 2026-03
 last_update_note: 'Version 2.5.0 (iOS, 27 Mar 2026, App Store): adds the Random Plate algorithm; also in the desktop version'
-added: &id001 2026-12-24
+added: 2026-12-24
 differentiators:
 - text: Four of its five algorithms were custom designed for Audio Damage by Valhalla DSP.
 - text: An Infinite switch holds whatever is in the reverb until you turn it off, for drones and pads.
@@ -60,7 +60,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-24
 url: https://www.audiodamage.com/products/ad034-eos-2
 stores:
 - label: App Store (iPhone and iPad)
