@@ -22,3 +22,4 @@ For data/listings/gforce-map.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.
 - 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 differentiators checked against the new Waveboard: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new TimewARP 2600: still hold (agent loop).

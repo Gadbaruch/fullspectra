@@ -12,3 +12,4 @@ For data/listings/eventide-ultratap.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Delay: Eventide calls it a "unique multi-tap delay".
+- 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).

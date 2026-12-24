@@ -15,3 +15,4 @@ For data/listings/psp-audioware-psp-bbdelay.md. Never shown on the site.
 - 2026-12-22 filed: Delay: PSPaudioware calls it an analog-inspired delay and ambience processor
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).

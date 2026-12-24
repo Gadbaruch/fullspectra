@@ -1,0 +1,15 @@
+# Polymode: curator notes
+
+For data/listings/cherry-audio-polymode.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sound On Sound’s launch news gave $49 as the standard price; the product page shows $39 without marking it as a sale.
+- “Used by” rests on testimonials on Cherry Audio’s own page.
+- Current version number and date not found.
+- No Reddit search and no full famous-use set (one search across seven outlets per product). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style, with XILS-lab’s PolyM and Cherry Audio’s other synth models.

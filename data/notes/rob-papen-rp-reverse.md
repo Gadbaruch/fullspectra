@@ -1,0 +1,15 @@
+# RP-Reverse: curator notes
+
+For data/listings/rob-papen-rp-reverse.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Could also sit under Multi-FX; Rob Papen’s menu only says “Virtual effects”.
+- Equipboard names Ferry Corsten as a user (seen in a search result only, entry not read), so he is not listed.
+- Current version number and date not found.
+- No Reddit search and no full famous-use set (one search across seven outlets per product). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/delay: it buffers audio and plays it back later beside the dry signal, like Sinevibes’ Skew in the same category.

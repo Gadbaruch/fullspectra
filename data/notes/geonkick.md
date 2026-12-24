@@ -20,3 +20,4 @@ For data/listings/geonkick.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-logdrum, migamo-rhythm-machine: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-23 differentiators re-checked against Cherry Audio CR-78: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new Hats: still hold (agent loop).
+- 2026-12-24 all differentiators checked against the new Hand Clapper: still hold (agent loop).

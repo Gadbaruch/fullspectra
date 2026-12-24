@@ -14,3 +14,4 @@ For data/listings/waveboard.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-24 filed under Modular synths: maker calls it "a modular synthesizer toolkit for iPad"
 - 2026-12-24 peers: all differentiators in the category read, none affected
+- 2026-12-24 comparative claims checked against the new TimewARP 2600: still hold (agent loop).

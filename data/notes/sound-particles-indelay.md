@@ -25,3 +25,4 @@ For data/listings/sound-particles-indelay.md. Never shown on the site.
 - 2026-12-19 created and published by agent (agent loop, from the scout queue); filed under effects/delay: developer product copy ("a modern delay plugin") and Plugin Boutique section Effects › Delay. Differentiators checked against all 48 live listings in effects/delay: none outputs surround or Ambisonics; the most taps elsewhere are 32 (Valhalla UberMod, Sinevibes Droplet).
 - 2026-12-22 comparative claims checked against the new SSL Native X-Echo: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).

@@ -16,3 +16,4 @@ For data/listings/softube-echoes.md. Never shown on the site.
 - 2026-12-22 filed: Delay: the manual calls it a pattern delay with up to ten taps
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new UltraTap and Recirculate: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).

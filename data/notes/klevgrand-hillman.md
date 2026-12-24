@@ -1,0 +1,15 @@
+# Hillman: curator notes
+
+For data/listings/klevgrand-hillman.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Could also sit under Real instruments › Keys next to the combo organ models, but Klevgrand calls it a “synthlike instrument” and doesn’t aim to copy an organ.
+- VST3 is not named on Klevgrand’s page (“VST”), so it is left out of the formats; KVR lists VST3 in a search result.
+- The iPad app has not had the 1.1 update.
+- No Reddit search and no full famous-use set (one search across seven outlets per product). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style: Klevgrand describes a “synthlike instrument” with an “analog approach”, and no realism aim.

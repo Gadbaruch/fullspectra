@@ -16,3 +16,4 @@ For data/listings/cherry-audio-cr-78.md. Never shown on the site.
 - 2026-12-23 filed: Drum synths: Cherry Audio says it uses modelled synthesis, not samples
 - 2026-12-23 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Hats: still hold (agent loop).
+- 2026-12-24 all differentiators checked against the new Hand Clapper: still hold (agent loop).

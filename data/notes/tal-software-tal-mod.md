@@ -1,0 +1,15 @@
+# TAL-Mod: curator notes
+
+For data/listings/tal-software-tal-mod.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: no dated first version on TAL’s page; MusicRadar called it TAL’s latest in July 2018.
+- Could also sit under Modular synths: TAL’s videos call it modular, but only the modulation is patched.
+- The first screenshot shows version 1.9.0; the current version is 2.0.1.
+- No Reddit search and no full famous-use set (one search across seven outlets per product). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style: TAL calls it “a virtual analog synthesizer”.

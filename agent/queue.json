@@ -16612,8 +16612,9 @@
     "https://www.musicradar.com/reviews/rob-papen-rp-reverse"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "rob-papen-rp-reverse"
   },
   {
    "name": "Youlean Loudness Meter",
@@ -16640,8 +16641,9 @@
     "https://www.musicradar.com/reviews/tech/audiothing-hand-clapper-633828"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "audiothing-hand-clapper"
   },
   {
    "name": "Polymode",
@@ -16653,8 +16655,9 @@
     "https://www.gearnews.com/cherry-audio-polymode-polymoog-synthesizer/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "cherry-audio-polymode"
   },
   {
    "name": "TimewARP 2600",
@@ -16666,8 +16669,9 @@
     "https://www.attackmagazine.com/features/interview/air-timewarp-2600-sonic-explorations-with-lisa-bella-donna/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "air-music-technology-timewarp-2600"
   },
   {
    "name": "TAL-Mod",
@@ -16679,8 +16683,9 @@
     "https://www.musicradar.com/reviews/togu-audio-line-tal-mod"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "tal-software-tal-mod"
   },
   {
    "name": "Hillman",
@@ -16692,8 +16697,9 @@
     "https://www.synthtopia.com/content/2019/12/10/klevgrand-hillman-inspired-by-vintage-combo-synths/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "klevgrand-hillman"
   },
   {
    "name": "Predator-3",
@@ -16719,7 +16725,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "reason": "checked 24 Dec 2026: page readable, free (newfangledaudio.com/pendulate); not yet written"
   },
   {
    "name": "Jussi",
@@ -16732,7 +16739,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "reason": "checked 24 Dec 2026: page readable; on desktop sold only in bundles, iOS app $8.99 (App Store id1151014469)"
   },
   {
    "name": "QSynthi",
