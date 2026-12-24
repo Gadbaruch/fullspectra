@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Still sold on the developer’s site in December 2026; date of the last version not found; year = when it was confirmed on sale"
 added: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: hands-on
     why: "You perform the sounds with your voice, a mic or a keyboard."

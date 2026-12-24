@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "1.0.4 on the App Store (16 Dec 2026): Dub, Reverse and Wavey effects, .mws project sharing between iOS and Android"
 added: 2026-12-20
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: loop-based
     why: "Chops one sample into 15 pads and builds scenes from them."

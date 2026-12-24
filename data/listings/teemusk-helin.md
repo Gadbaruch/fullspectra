@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 1.0.1, 10 Dec 2026 (App Store version history)
 added: 2026-12-18
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
 - k: modular
   why: Every part of the sound is a node you connect with cables on a canvas.

@@ -21,7 +21,7 @@ differentiators:
   - text: "Modelled on the Neve 33609, a rack compressor and limiter that shapes dynamics with a diode bridge."
   - text: "Can compress the middle and the sides of a mix separately, or run linked, dual mono or mono."
   - text: "Adds what the hardware lacks: a side-chain EQ, look-ahead, a wet/dry mix and a calibration control that brings in more colour."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Diode-bridge analog colour."

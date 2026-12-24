@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Version 1.5.16 on Pulsar's page and KVR; a KVR user review in June 2026 used 1.5.11, so 1.5.16 is later in 2026 (exact date not found)"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: [emulation]
 differentiators:
   - text: "Locked to the 1176's all-buttons-in mode, with no ratio, attack or release controls: only input, output and a mix knob."

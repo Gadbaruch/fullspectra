@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Rides vocal gain against a target range like an engineer on a fader, rather than compressing."
   - text: "Follows the music through a sidechain and can write its moves as DAW automation."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Rides levels like a fader, without compression artefacts."

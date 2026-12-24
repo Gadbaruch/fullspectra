@@ -20,7 +20,7 @@ differentiators:
   - text: "Multiband compression with up to six bands, each doing upward and downward compression at once."
   - text: "Adaptive time and spectral tilt so it can follow the material without much tweaking."
   - text: "Mid-side and channel-link options and 40+ presets."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: visual
     why: "Bands and gain shown over a live spectrum."

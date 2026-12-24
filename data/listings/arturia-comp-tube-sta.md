@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only model of the 1950s Gates STA-Level tube compressor in this category."
   - text: "Made for smooth, coloured compression on bass and vocals rather than clean control."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Vacuum-tube colour."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A vocal chain built with producer Butch Vig, aimed at hyped rock vocals."
   - text: "Made for characterful, cutting vocals rather than clean polish."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: gritty
     why: "Hyped, characterful rock vocal sound."

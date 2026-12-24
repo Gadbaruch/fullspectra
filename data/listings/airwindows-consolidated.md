@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Desktop build of 13 Dec 2026 (GitHub); rebuilt whenever a new effect comes out"
 added: 2026-12-17
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
 - k: minimal
   why: "Every effect is a short column of knobs: no meters, graphs or pictures of hardware."

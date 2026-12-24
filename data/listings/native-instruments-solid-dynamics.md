@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A console-style channel dynamics section: compressor plus expander/gate in one plugin."
   - text: "Sidechain and a parallel mix control."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Clean channel compression and gating."

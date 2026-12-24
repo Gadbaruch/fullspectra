@@ -19,3 +19,4 @@ For data/listings/tal-sampler.md. Never shown on the site.
 - 2026-12-22 differentiators re-checked against new shelf peer(s) pitch-innovations-loop2kit: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Bloom Mura Masa: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Reformer Pro: still hold (agent loop).
+- 2026-12-24 differentiators checked against the new fades no. 01: still hold (agent loop).

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Jack Joseph Puig's parallel vocal chain, run from a handful of faders."
   - text: "Recreates his processing on records by Lady Gaga, John Mayer and Keith Urban."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Parallel compression and effects for a big vocal."

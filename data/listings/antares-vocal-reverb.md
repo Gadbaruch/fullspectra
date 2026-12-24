@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Sold on the AutoTune site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "A reverb made for vocals: AI Assist suggests settings from the voice and the style of song you choose."
   - text: "Auto-EQ uses Auto-Tune's pitch tracking to clean up the reverb tail around the singer's notes."

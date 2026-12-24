@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Year = when it was confirmed on sale (Dec 2026); version 1.1.0 or newer"
 added: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: "aggressive"
     why: "Pushes attacks forward on drums and full mixes."

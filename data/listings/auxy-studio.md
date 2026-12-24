@@ -120,6 +120,7 @@ used_by:
   source_url: https://www.musicradar.com/music-tech/weve-been-working-on-something-different-auxy-launches-macos-version-of-mobile-music-making-app-and-teases-forthcoming-hardware-instrument
 tags: []
 added: 2026-12-22
+peers_checked: 2026-12-24
 risk_label: none
 reality_confidence: high
 status: approved

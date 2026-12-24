@@ -22,7 +22,7 @@ differentiators:
   - text: "You fill four oscillator slots and eight modulator slots with the types you want, then connect them on one page."
   - text: "Serial or parallel filters with free routing and four reorderable effect slots."
   - text: "A randomiser where you pick which parameters and groups may change, and by how much."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Choose and connect oscillators, modulators and filters."

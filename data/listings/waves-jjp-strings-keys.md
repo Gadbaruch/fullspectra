@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Made for strings, string samples, pads and keyboards."
   - text: "Jack Joseph Puig's chain from records by Green Day and John Mayer."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Big strings and pads."

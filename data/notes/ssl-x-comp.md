@@ -15,3 +15,4 @@ For data/listings/ssl-x-comp.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed: Dynamics: SSL sells it under compressor plug-ins and calls it a stereo compressor
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).

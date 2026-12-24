@@ -48,3 +48,4 @@ For data/listings/waves-abbey-road-tg-mastering-chain.md. Never shown on the sit
 - 2026-12-22 comparative claims checked against the new HOFA SYSTEM: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Macula: still hold (agent loop).
 - 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new Dream FX Rack: still hold (agent loop).

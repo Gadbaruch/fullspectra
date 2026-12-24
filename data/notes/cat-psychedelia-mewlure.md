@@ -23,3 +23,4 @@ For data/listings/cat-psychedelia-mewlure.md. Never shown on the site.
 - 2026-12-19 differentiators written after reading all 75 live Effects › Reverb listings; peers re-checked, none changed (closest: Waves OneKnob Wetter and BLOK Space, also single-knob; their differentiators still hold).
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).

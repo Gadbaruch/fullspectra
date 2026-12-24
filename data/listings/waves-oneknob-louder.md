@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob raises RMS level by up to 24 dB."
   - text: "Combines peak limiting and low-level compression with automatic makeup."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: bright
     why: "Louder, more forward tracks."

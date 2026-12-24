@@ -37,3 +37,4 @@ For data/listings/waves-ir1-convolution-reverb.md. Never shown on the site.
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
 - 2026-12-23 critic: vague differentiators replaced from the product page, own impulse import was missing, Wembley Arena removed (Waves names Wembley Stadium), Feel "transparent" changed to "realistic", summary and image text rewritten (agent loop, audit).
+- 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).

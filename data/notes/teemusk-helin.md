@@ -21,3 +21,4 @@ For data/listings/teemusk-helin.md. Never shown on the site.
 - 2026-12-18 created and published by the agent loop from the discovery queue; filed under Modular synths: the App Store subtitle "Modular synth you wire by hand" and the developer's AUv3 instrument description with a fixed set of sound-source, shape, effect and modulator nodes.
 - 2026-12-21 critic: facts match teemusk.com and the App Store; the guest and factory sounds are now about 60 on the site.
 - 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 differentiators checked against the new Waveboard: still hold (agent loop).

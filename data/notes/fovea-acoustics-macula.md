@@ -18,3 +18,4 @@ For data/listings/fovea-acoustics-macula.md. Never shown on the site.
 - 2026-12-22 filed under Multi-FX: the maker calls it an “all-in-one vocal chain”, same category as its offshoot LensVox
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new Dream FX Rack: still hold (agent loop).

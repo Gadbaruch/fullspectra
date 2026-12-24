@@ -22,7 +22,7 @@ differentiators:
   - text: "Blends your sound with 300+ in-house foley loops and impulse responses, laid out on a map by similarity."
   - text: "Each texture can be trimmed, retuned, stretched and squeezed flat in dynamics."
   - text: "Two LFOs, an envelope follower, sample-rate and spectral gate filters, in a reorderable chain."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: lo-fi
     why: "Sample-rate reduction and recorded textures."

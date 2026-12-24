@@ -16774,8 +16774,9 @@
    ],
    "score": 6,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "thephonoloop-fades-no-01"
   },
   {
    "name": "SUPER-80",
@@ -16829,8 +16830,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "waveboard"
   },
   {
    "name": "EQ Mirror",
@@ -17141,8 +17143,9 @@
     "https://www.gearnews.com/review-cherry-audio-mercury-6-the-wait-is-over/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "cherry-audio-mercury-6"
   },
   {
    "name": "Hybrid 3",
@@ -17155,7 +17158,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "reason": "checked 24 Dec 2026: the guessed product address on airmusictech.com is 404 and no Hybrid link was found on its instruments page; find the official page"
   },
   {
    "name": "Hybrid 6000",
@@ -17167,8 +17171,9 @@
     "https://www.gearnews.com/uvi-goes-infinite-with-falcon-2-hybrid-synthesizer/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "skipped",
+   "added": "2026-12-23",
+   "reason": "runs only inside UVI Player or Falcon (UVI specs, 24 Dec 2026): single-host add-on"
   },
   {
    "name": "PROMARS",
@@ -17246,8 +17251,9 @@
    ],
    "score": 5,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "wavea-droid"
   },
   {
    "name": "MORG Vintage 83609",
@@ -17260,7 +17266,8 @@
    "score": 5,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "reason": "checked 24 Dec 2026: no official Evertone Project page found, only Plugin Boutique's"
   },
   {
    "name": "MORG Vintage 2A",
@@ -17273,7 +17280,8 @@
    "score": 5,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "reason": "checked 24 Dec 2026: no official Evertone Project page found, only Plugin Boutique's"
   },
   {
    "name": "Tiger Bus Compressor",
@@ -17284,8 +17292,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18631-Tiger-Bus-Compressor"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "safari-audio-tiger-bus-compressor"
   },
   {
    "name": "OPEN",
@@ -17296,8 +17305,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/18596-OPEN"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "kern-audio-open"
   },
   {
    "name": "Dream FX Rack",
@@ -17308,8 +17318,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17614-Dream-FX-Rack"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "excite-audio-dream-fx-rack"
   }
  ]
 }

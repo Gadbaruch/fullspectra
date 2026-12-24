@@ -16,3 +16,4 @@ For data/listings/softube-tube-tech-cl-1b-mk-ii.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed: Dynamics: Softube calls it optical compression for vocals, bass and guitar
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).

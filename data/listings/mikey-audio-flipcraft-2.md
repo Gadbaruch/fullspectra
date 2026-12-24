@@ -26,7 +26,7 @@ differentiators:
   - text: 128 pads in four banks, with a Dual mode that puts two different samples in one kit.
   - text: Records a microphone, an instrument or another DAW track straight into the plugin, ready to chop.
   - text: Keyboard Mode spreads one slice across the pads in any of 77 scales, and Vinyl Mode lets you scratch the waveform.
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: hands-on
     why: Tap slices in by ear, scratch the waveform and map pads and knobs to hardware.

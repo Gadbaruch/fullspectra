@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2023-12"
 last_update_note: "Last commit to the GitHub repo on 1 Dec 2023 (pushed 5 Dec 2023); no version numbers or changelog. Site live on 14 Dec 2026"
 added: 2026-12-14
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: glitchy
     why: "Built to turn a drum loop into broken, stuttering breakcore beats."

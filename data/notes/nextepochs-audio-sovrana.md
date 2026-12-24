@@ -16,3 +16,4 @@ For data/listings/nextepochs-audio-sovrana.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new 64klang: still true (agent loop).
 - 2026-12-18 differentiators re-checked against new shelf peer Helin (Tanel Teemusk); all hold.
 - 2026-12-22 differentiators re-checked against new shelf peer `virsyn-tera-pro`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 differentiators checked against the new Waveboard: still hold (agent loop).

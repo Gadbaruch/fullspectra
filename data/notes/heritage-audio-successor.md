@@ -16,3 +16,4 @@ For data/listings/heritage-audio-successor.md. Never shown on the site.
 - 2026-12-22 filed under Dynamics: the maker calls it a “British diode-bridge compressor”
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).

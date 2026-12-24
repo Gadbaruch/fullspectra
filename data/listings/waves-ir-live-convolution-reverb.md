@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A convolution reverb made for live sound as well as the studio."
   - text: "Halls, rooms, plates and cathedrals with time, pre-delay, size and damping controls."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Real-world sampled spaces."

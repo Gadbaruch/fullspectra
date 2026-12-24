@@ -20,3 +20,4 @@ For data/listings/universal-audio-ocean-way-studios-deluxe.md. Never shown on th
 - 2026-12-19 peers checked against Mewlure (cat-psychedelia-mewlure): no change
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).

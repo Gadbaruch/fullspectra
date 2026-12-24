@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2024-04"
 last_update_note: "Version 1.0.0 (KVR); the developer page's current interface image, named as an update, was uploaded in April 2024"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: gritty
     why: "Tube, retro, hard and yuck waveshaping distortion, up to three bands."

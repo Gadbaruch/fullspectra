@@ -17,3 +17,4 @@ For data/listings/schmidt-vi.md. Never shown on the site.
 - 2026-12-23 developer set to Schmidt Synthesizer (UJAM built it with them and also sells it)
 - 2026-12-23 comparative claims ("only", "unlike", "most") of the live listings in the same category checked against it
 - 2026-12-24 developer year set to 2012, when the hardware was first shown; the page had said "started in 2026", worked out from this listing alone (agent loop).
+- 2026-12-24 comparative claims checked against the new Mercury-6: still hold (agent loop).

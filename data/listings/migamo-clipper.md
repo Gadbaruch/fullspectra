@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No release date on the developer page (read 19 Dec 2026); the developer calls it the Clipper from Polymachine 19.0"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "4x oversampled, anti-aliased clipping to a true-peak ceiling."

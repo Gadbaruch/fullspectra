@@ -16,3 +16,4 @@ For data/listings/virsyn-tera-pro.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Modular synths: the maker calls it a "modular analog/digital polysynth"
 - 2026-12-22 differentiators compared with the live listings in Modular synths
+- 2026-12-24 differentiators checked against the new Waveboard: still hold (agent loop).

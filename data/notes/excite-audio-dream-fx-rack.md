@@ -1,0 +1,17 @@
+# Dream FX Rack: curator notes
+
+For data/listings/excite-audio-dream-fx-rack.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: the $99 figure is from a search result for the Plugin Boutique page; the page itself showed us euros (€100.65 struck through, €59.99 until 31 Dec).
+- Release day not found; the store’s introductory offer and the first videos date from December 2026.
+- The two videos marked official are embedded on the maker’s page but posted by Plugin Boutique.
+- Rekkerd has launch news; its robots.txt blocks us, so it is not cited.
+- Demo videos checked by title and channel only (YouTube oEmbed), not watched. Reddit and Equipboard not searched; the full famous-use search was not run.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-24 filed under Multi-FX: maker calls it its "flagship effects plugin" with 25 effects modules

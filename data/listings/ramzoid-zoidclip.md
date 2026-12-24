@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 1.0.3 per the product page footer, read 19 Dec 2026; release date not published"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: aggressive
     why: "Built to push a beat loud: clipping, density drive and a hard ceiling."

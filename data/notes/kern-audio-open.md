@@ -1,0 +1,16 @@
+# OPEN: curator notes
+
+For data/listings/kern-audio-open.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Demos: none found on YouTube; the product and docs pages have audio A/B clips.
+- The only official image shows the interface at an angle; swap for a straight screenshot if one appears.
+- Demo videos checked by title and channel only (YouTube oEmbed), not watched. Reddit and Equipboard not searched; the full famous-use search was not run.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-24 filed under Reverb: maker calls it an "algorithmic reverb for electronic music"
+- 2026-12-24 peers: comparative claims in the category read, none affected

@@ -20,7 +20,7 @@ added: 2026-12-06
 differentiators:
   - text: "Free, and as much a delay as a reverb: Delay and Warp controls turn its modes into long, endless feedback echoes."
   - text: "23 modes for both reverb and endless feedback echoes, with new modes added nearly every year."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: spacey
     why: "Built for massive delays and reverbs; modes are named after galaxies and stars."

@@ -17,3 +17,4 @@ For data/listings/ujam-retrocraft.md. Never shown on the site.
 - 2026-12-23 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: Multi-FX: UJAM’s launch text calls it a creative multi-effect plugin
 - 2026-12-23 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new Dream FX Rack: still hold (agent loop).

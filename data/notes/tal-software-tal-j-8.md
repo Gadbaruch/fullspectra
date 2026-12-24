@@ -19,3 +19,4 @@ For data/listings/tal-software-tal-j-8.md. Never shown on the site.
 - 2026-12-20 created and published by Claude (agent loop) from the scout queue. Filed under Instruments > Synths > Analog-style: TAL calls it a synthesizer plug-in that emulates the Jupiter-8, with sounds generated in real time. Differentiators written after reading every analog-style peer (closest: arturia-jup-8-v, roland-jupiter-8, cherry-audio-mercury-8). Image: TAL product page. Demos checked with YouTube oEmbed.
 - 2026-12-22 comparative claims checked against the new BOY-8: still hold (agent loop).
 - 2026-12-23 comparative claims checked against the new SUPER-80 and Schmidt Vi: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Mercury-6: still hold (agent loop).

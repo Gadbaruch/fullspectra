@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 4 (Bedroom Producers Blog, 16 Nov 2026; Tone Empire’s product page)"
 added: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: "transparent"
     why: "Rides levels slowly, without the distortion of the original unit."

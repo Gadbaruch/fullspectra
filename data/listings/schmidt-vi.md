@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Launch month (Synthtopia, 11 Nov 2026)"
 added: 2026-12-24
+peers_checked: 2026-12-24
 keywords:
   - k: "hardware-like"
     why: "The whole front panel of the original is on screen."

@@ -18,3 +18,4 @@ For data/listings/calfnxt.md. Never shown on the site.
 - 2026-12-22 industry-use search: nothing found
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-23 comparative claims checked against RETROCRAFT: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new Dream FX Rack: still hold (agent loop).

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built with the classic DSP approach and tuned by ear like vintage digital reverbs."
   - text: "Waves' newest algorithmic reverb."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Depth and dimension inside full mixes."

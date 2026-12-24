@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A bus processor with three signal paths, VCA compression and four kinds of saturation."
   - text: "Made to glue and thicken drum, music or mix busses, rather than as a creative effects rack."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Saturation for depth and weight."

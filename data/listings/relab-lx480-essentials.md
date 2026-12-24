@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "Still sold; page updated 2022"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "Four algorithms from Relab's LX480 reverb, after a famous late-80s studio unit: Fat Plate, Medium Hall, Small Ambience and Large Wood Room."
   - text: "Five faders, like the original's remote: time, low and high frequency, pre-delay and mix."

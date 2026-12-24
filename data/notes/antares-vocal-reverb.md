@@ -24,3 +24,4 @@ For data/listings/antares-vocal-reverb.md. Never shown on the site.
 - 2026-12-22 differentiators re-checked against new shelf peer `klevgrand-rum`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Sparkverb: still hold (agent loop).
 - 2026-12-23 facts re-verified: product page moved to /vocal-mixing/, trial is 3 days (agent loop, audit).
+- 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).

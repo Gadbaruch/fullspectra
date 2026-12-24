@@ -22,7 +22,7 @@ differentiators:
   - text: "Only plays SF2 and SFZ files, with a searchable preset list and no instrument editor to learn."
   - text: "Filter, two envelopes and glide; follows MIDI program changes for General MIDI files."
   - text: "Optional paid unlock for 16 channels and effects."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lightweight
     why: "A small player."

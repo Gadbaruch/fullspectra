@@ -20,3 +20,4 @@ For data/listings/polymachine.md. Never shown on the site.
 - 2026-12-19 created and published by agent from social find sent by Gad. Facts from https://migamo.digital/ and the US App Store page + lookup API (released 5 Apr 2026, v18.2 on 11 Dec 2026, free, PRO $5.99/month, $34.99/year, $99.99 forever). Filed under Grooveboxes: developer's "DAW / beatmaker" pitch built around pads, drum machine and 808s. Images: official App Store iPad screenshots, cropped to the interface. Peers: all 33 Grooveboxes listings read; no peer "only" claim affected.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) microwave-sampler: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) auxy-studio, james-milton-poly-2: still hold; `peers_checked` updated (agent loop).
+- 2026-12-24 differentiators checked against the new Droid: still hold (agent loop).

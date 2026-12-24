@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Desktop 1.1.4 (Whiteverb improved, Sugar Bytes page, undated); iPad 1.1.14 on 27 Oct 2026 (App Store)"
 added: 2026-12-14
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: evolving
     why: "Four sequencers, looping envelopes and sample and hold keep patches moving."

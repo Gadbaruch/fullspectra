@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A five-band peak limiter with linear-phase crossovers."
   - text: "Balances the bands automatically as it limits."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Linear-phase crossovers for clean maximising."

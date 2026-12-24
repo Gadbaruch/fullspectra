@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A hybrid of FIR-based reverb and analogue-modelled character."
   - text: "Modulation, dynamics and filtering, with artist presets."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: lush
     why: "Rich, tweakable tails."

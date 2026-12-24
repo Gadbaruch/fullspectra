@@ -1,0 +1,18 @@
+# Mercury-6: curator notes
+
+For data/listings/cherry-audio-mercury-6.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: Gearnews gave $69 as the list price at launch in 2023; the maker now shows $59 with no struck-through price (its Mercury-8 page shows $69 struck through, $39 sale).
+- John Massari’s quote is a testimonial on the maker’s page.
+- MusicTech’s review came up in search but was not read, so it is not cited.
+- Current version number and date not found.
+- Demo videos checked by title and channel only (YouTube oEmbed), not watched. Reddit and Equipboard not searched; the full famous-use search was not run.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
+- 2026-12-24 filed under Synths › Analog-style: maker calls it a recreation of the JP-6 analog synthesizer, next to Mercury-4 and Mercury-8
+- 2026-12-24 peers: comparative claims in the category read; no other Jupiter-6 model found

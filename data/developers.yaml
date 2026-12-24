@@ -7682,3 +7682,29 @@ cat-two-games:
   about: Game studio behind the musical puzzle game MOMENT.
   checked: false
   source: https://store.steampowered.com/app/5375520/
+
+thephonoloop:
+  name: thephonoloop
+  site: https://thephonoloop.com/
+  kind: indie
+  about: "Makes sampled instruments from tape, cassettes and home-built sound sources, sold direct."
+  checked: false
+  source: https://thephonoloop.com/
+
+wavea:
+  name: Wavea
+  site: https://www.wavea.co/
+  kind: indie
+  about: "Founded by Sharooz Raoofi (Sample Magic) and Milan van der Meer, who earlier made the synth Astra; makes Flite and Droid."
+  checked: false
+  source: https://www.wavea.co/about/
+
+luke-bradford:
+  name: Luke Bradford
+  site: https://apps.lukebradford.xyz/
+  kind: indie
+  size: solo
+  founded: 2012   # year Waveboard first appeared on the App Store
+  about: "Developer of the iPad and iPhone synth app Waveboard."
+  checked: false
+  source: https://apps.lukebradford.xyz/waveboard/
