@@ -23,3 +23,4 @@ For data/listings/ace-studio.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
 - 2026-12-19 audit: pricing page now readable: list Artist $20.73/month and Artist Pro $27.50/month billed yearly ($16.58 / $22 were the 20% holiday price), so `price_usd` 199 → 20.73 (cheapest plan's monthly list price, v14 subscription rule); lifetime prices not on the page, kept from SOS. Last update → 2.1.9 (Oct 2026, Rekkerd; no official dated changelog found). Two images added from the official docs (Tour the Interface: Clip Editor, Canvas) (agent loop).
+- 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).

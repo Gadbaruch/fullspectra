@@ -17,3 +17,4 @@ For data/listings/cherry-audio-mercury-6.md. Never shown on the site.
 - 2026-12-24 filed under Synths › Analog-style: maker calls it a recreation of the JP-6 analog synthesizer, next to Mercury-4 and Mercury-8
 - 2026-12-24 peers: comparative claims in the category read; no other Jupiter-6 model found
 - 2026-12-24 comparative claims checked against the new Polymode, TAL-Mod, Hillman: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Predator-3, Model 77: still hold (agent loop).

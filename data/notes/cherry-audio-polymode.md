@@ -13,3 +13,4 @@ For data/listings/cherry-audio-polymode.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style, with XILS-lab’s PolyM and Cherry Audio’s other synth models.
+- 2026-12-24 comparative claims checked against the new Predator-3, Model 77: still hold (agent loop).

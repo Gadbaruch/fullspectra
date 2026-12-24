@@ -35,3 +35,4 @@ For data/listings/spitfire-audio-artist-collaborations.md. Never shown on the si
 - 2026-12-19 differentiators re-checked against new shelf peer STIMMVERK (Alex Knip / Volgastimme); all hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Pedal Synth: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new QSynthi: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pendulate: still hold (agent loop).

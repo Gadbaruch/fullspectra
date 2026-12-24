@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2021-05"
 last_update_note: "Pre-order from 21 Apr 2021, download from 5 May 2021 (Noizefield and KVR news, via search results); no later content update found"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 differentiators:
   - text: "Combines a 16-voice choir with a 14-player chamber string orchestra and two church organs, all recorded in the same church, St Nicholas' (Niguliste) in Tallinn."
   - text: "Choir sustains are sung on 12 syllables drawn from Estonian, with evolving 'dynamic wave' sustains, murmurs and whispers, rather than Latin or typed lyrics."

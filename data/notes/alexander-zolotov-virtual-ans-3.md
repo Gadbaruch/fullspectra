@@ -28,3 +28,4 @@ For data/listings/alexander-zolotov-virtual-ans-3.md. Never shown on the site.
 - 2026-12-22 audit: warmplace.ru read for the first time. The desktop version is a free download (one zip for Windows, macOS and Linux), so the price is now per platform and freemium; Android terms and version added.
 - 2026-12-22 comparative claims checked against the new Pedal Synth: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new QSynthi: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pendulate: still hold (agent loop).

@@ -1,0 +1,17 @@
+# Predator-3: curator notes
+
+For data/listings/rob-papen-predator-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Rob Papen’s product page says both “over 6200” and “7000+” presets; the listing uses the features page (over 7,000).
+- Images: robots.txt on robpapen.com closes its /images/ folder to automated tools, so the interface comes from Rekkerd.
+- Rob Papen calls it a hybrid of analog-style and wavetable sounds, so it could also sit under Wavetable.
+- Equipboard names more users of the original Predator (Steve Angello, Matthew Bellamy); seen only in search results, not used.
+- The official May 2026 preset video was found, but no matching version number.
+- No Reddit search and no full famous-use set (one search across seven outlets). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style: analog-modelled oscillators and filters come first in Rob Papen’s own feature list.

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "No version history seen; Gainway was promoting it on Instagram by 26 Nov 2026"
 added: 2026-12-15
+peers_checked: 2026-12-24
 differentiators:
   - text: "Sings typed lyrics live as you play chords, moving to the next syllable with each new attack, rather than from notes drawn in an editor."
   - text: "Three voice layers (Male, Female, Child) switch in and out of one blend, and each can go to its own stereo output in hosts with multiple outputs."

@@ -23,7 +23,7 @@ differentiators:
   - text: Can clone a voice from your own recordings and convert a sung take into another voice.
   - text: Renders its voices and AI instruments on its servers, so it needs an internet connection while you work.
   - text: Sold as rent-to-own, monthly or yearly, turning into a lifetime licence after two years.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 tags: [ai]
 instrument: [voice, choir, bowed-strings, brass, woodwind]
 keywords:

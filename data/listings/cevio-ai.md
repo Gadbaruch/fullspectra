@@ -24,7 +24,7 @@ added: 2026-12-08
 differentiators:
   - text: Runs on Windows 11 only; every other tool in this category also runs on macOS.
   - text: Has a separate Talk Editor and talk voices for speech, alongside the Song Editor for singing.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 keywords:
   - k: realistic
     why: "Its deep-learning voices are built to sound like the human singers and speakers they are modelled on."

@@ -28,7 +28,7 @@ keywords:
     why: "Generates the transition from a short description."
   - k: high-level
     why: "You describe the result in words instead of programming a synth."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "You describe a rise in words, with its length in bars and tempo, and it generates tempo-synced takes to preview."
   - text: "Generated rises and transitions can be dragged into the DAW as audio."

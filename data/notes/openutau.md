@@ -22,3 +22,4 @@ For data/listings/openutau.md. Never shown on the site.
 - 2026-12-08 differentiator 1 reworded by agent (batch 8): "the only one here that runs on Linux" no longer holds now that NEUTRINO (also Linux) is on the shelf; NEUTRINO and CeVIO AI added to every `vs`.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
+- 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).

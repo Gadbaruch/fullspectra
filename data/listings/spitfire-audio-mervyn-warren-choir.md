@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 20-voice choir celebrating the Black choral tradition, produced by Mervyn Warren."
   - text: "Body-percussion kits for film, pop, jazz and R&B."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Rich Black choral tone, gospel-rooted."

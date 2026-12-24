@@ -13,3 +13,4 @@ For data/listings/audiothing-hand-clapper.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/drums-percussion/drum-synths: AudioThing calls it “a drum synthesizer plugin dedicated to claps sounds”.
+- 2026-12-24 comparative claims checked against the new Nithonat 2: still hold (agent loop).

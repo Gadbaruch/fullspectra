@@ -35,3 +35,4 @@ For data/listings/waves-vocal-bender.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer(s) `united-plugins-traptune`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-23 comparative claims checked against VOXCRAFT: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new HalfTime: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).

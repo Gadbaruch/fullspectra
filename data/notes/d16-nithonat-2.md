@@ -1,0 +1,14 @@
+# Nithonat 2: curator notes
+
+For data/listings/d16-nithonat-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The first Nithonat came out in 2009; first_release is version 2’s launch.
+- No official Nithonat 2 video was found.
+- No Reddit search and no full famous-use set (one search across seven outlets). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/drums-percussion/drum-synths next to D16’s Drumazon 2: D16 calls it a drum machine that emulates the hardware circuits.

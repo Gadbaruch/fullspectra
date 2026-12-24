@@ -13,3 +13,4 @@ For data/listings/audiothing-hats.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Filed under Drum synths: AudioThing calls it "a drum synthesizer plugin dedicated to hi hats and cymbals sounds". Facts from the product page, its price feed and the Computer Music review.
 - 2026-12-24 all differentiators checked against the new Hand Clapper: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Nithonat 2: still hold (agent loop).

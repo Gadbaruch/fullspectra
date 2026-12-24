@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "npm version 1.4.1, published 5 May 2026; last GitHub commit the same day"
 added: 2026-12-14
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: chiptune
     why: "Square, saw, sine and noise blips in the 8-bit game tradition."

@@ -17,3 +17,4 @@ For data/listings/voisona.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 10b, thin shelves), requested by Gad; filed under Real instruments › Voices next to CeVIO AI and Synthesizer V: the site says it "realistically reproduces human singing". Tagged [ai] (the site calls it "AI singing software"). Facts from voisona.com (song page, SELENA price table), the App Store (iOS app, in-app prices, version notes), search results (dates) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
+- 2026-12-24 the new Jussi also runs on iPhone and iPad, so the platform differentiator now says “only lyric-singing editor” (agent loop).

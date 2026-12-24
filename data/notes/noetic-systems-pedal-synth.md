@@ -19,3 +19,4 @@ For data/listings/noetic-systems-pedal-synth.md. Never shown on the site.
 - 2026-12-22 risk label set: new maker, version 0.2.6, no independent reviews
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new QSynthi: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pendulate: still hold (agent loop).

@@ -24,7 +24,7 @@ differentiators:
   - text: Small neural models turn the pitch and loudness of MIDI notes or incoming audio into an instrument's timbre, as a synth and as an effect.
   - text: Free and open source under the Apache 2.0 licence, from Google's Magenta research team; the code was archived in October 2024.
   - text: You can train your own model from a few minutes of audio with a free web trainer and load it in the plug-in.
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: experimental
     why: "Neural audio synthesis that turns one sound into another instrument."

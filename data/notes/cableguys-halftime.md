@@ -13,3 +13,4 @@ For data/listings/cableguys-halftime.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/pitch-vocal: half-speed playback lowers the pitch; filed next to Cableguys’ own TimeStop, the closest tool.
+- 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).

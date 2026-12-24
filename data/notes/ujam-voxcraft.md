@@ -16,3 +16,4 @@ For data/listings/ujam-voxcraft.md. Never shown on the site.
 - 2026-12-23 filed: Pitch & vocal: UJAM describes it as a tool for vocal manipulation
 - 2026-12-23 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new HalfTime: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).

@@ -21,10 +21,10 @@ last_update: "2026"
 last_update_note: "Voice libraries keep being added (MECHASUZUKA in July 2026, per search results of voisona.com news); the iOS app's latest notes add compressed MusicXML and PC-project (.tssln) import; exact app version date not read"
 added: 2026-12-08
 differentiators:
-  - text: Unlike the others in this category, it also runs on iPhone and iPad, as a standalone app and an AUv3 plug-in.
+  - text: The only lyric-singing editor in this category that also runs on iPhone and iPad, as a standalone app and an AUv3 plug-in.
   - text: The editor and the Chis-A voice are free; other voices are rented monthly or yearly or bought outright, and each can be tried on 10 seconds of a song.
   - text: You move the start of each phoneme on the timeline and draw pitch, vibrato, volume and huskiness freehand over the AI's curves.
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 keywords:
   - k: realistic
     why: "AI voice synthesis aimed at reproducing human singing, with falsetto and vowel drops entered as lyric symbols."

@@ -16218,7 +16218,8 @@
    "score": 2,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "reason": "read 24 Dec 2026: numbered/staff notation with MusicXML, but mostly a practice and teaching tool ($0.99, Windows); held until Gad decides whether score and ear-training tools fit"
   },
   {
    "name": "Bililitz",
@@ -16711,8 +16712,9 @@
     "https://www.musicradar.com/news/rob-papen-predator-3-vst-plugin-synth"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "rob-papen-predator-3"
   },
   {
    "name": "Pendulate",
@@ -16724,9 +16726,9 @@
     "https://www.gearnews.com/newfangled-audio-pendulate-chaotic-monosynth-based-on-a-swinging-double-pendulum-for-free/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-22",
-   "reason": "checked 24 Dec 2026: page readable, free (newfangledaudio.com/pendulate); not yet written"
+   "slug": "newfangled-audio-pendulate"
   },
   {
    "name": "Jussi",
@@ -16738,9 +16740,9 @@
     "https://www.synthtopia.com/content/2016/09/25/klevgrand-intros-jussi-vocal-synthesizer-for-ios-mac/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-22",
-   "reason": "checked 24 Dec 2026: page readable; on desktop sold only in bundles, iOS app $8.99 (App Store id1151014469)"
+   "slug": "klevgrand-jussi"
   },
   {
    "name": "QSynthi",
@@ -16767,8 +16769,9 @@
     "https://www.synthtopia.com/content/2024/09/06/softube-intros-model-77-dual-layer-synth-inspired-by-the-yamaha-cs-80-the-sound-of-blade-runner/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "softube-model-77"
   },
   {
    "name": "RX1200",
@@ -16810,8 +16813,9 @@
     "https://www.musicradar.com/news/d16-group-nithonat-2"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-22"
+   "status": "listed",
+   "added": "2026-12-22",
+   "slug": "d16-nithonat-2"
   },
   {
    "name": "Level Mirror",
@@ -17287,8 +17291,9 @@
     "https://www.gearnews.com/softube-vocoder-20-band-vocoder-plug-in-with-6-voice-carrier-synth/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "softube-vocoder"
   },
   {
    "name": "Schmidt Vi",

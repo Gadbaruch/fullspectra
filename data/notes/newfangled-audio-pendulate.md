@@ -1,0 +1,14 @@
+# Pendulate: curator notes
+
+For data/listings/newfangled-audio-pendulate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The need to register comes from Gearnews (2020); the current download steps were not tried.
+- Bedroom Producers Blog also covered the launch, but its page is behind a security check, so it isn’t cited.
+- No Reddit search and no full famous-use set (one search across seven outlets). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under instruments/experimental next to its sibling Generate, which uses the same kind of chaotic oscillator.

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2021"
 last_update_note: "Version 1.3 added wavefolders and Apple Silicon support"
 added: 2026-12-09
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: "Eight chaotic generators (pendulums and other systems) fade each oscillator from a sine wave to total chaos."
   - text: "A wavefolder and a low-pass gate shape the result; virtual circuit-bending options."

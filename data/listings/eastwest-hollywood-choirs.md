@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2018"
 last_update_note: "Released 2018 with WordBuilder 2 (reviews from May and October 2018); later moved into the Opus player with individual downloads, custom keyswitches and MIDI tools; no content update date found"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-24
 differentiators:
   - text: "A recorded choir, not an AI or synthesised voice, that still sings any typed word or phrase through its WordBuilder 2 phoneme editor."
   - text: "Ships 781 pre-built phrases in English, German, Italian, Spanish and Latin that you can string together and rewrite."

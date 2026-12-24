@@ -1,0 +1,14 @@
+# Vocoder: curator notes
+
+For data/listings/softube-vocoder.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- It first came out in 2018 for Universal Audio’s UAD platform (MusicTech); first_release is the native version.
+- The manual still describes the UAD version in places.
+- No Reddit search and no full famous-use set (one search across seven outlets). Demo videos checked by title and channel, not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop from the queue; filed under effects/pitch-vocal next to the other vocoders: Softube calls it a MIDI-controlled effect.

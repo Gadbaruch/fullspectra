@@ -17,3 +17,4 @@ For data/listings/neutrino.md. Never shown on the site.
 - 2026-12-08 created and published by agent (batch 8, thin shelves), requested by Gad; filed under Real instruments › Voices: the about page calls it "最新の歌声生成AIを搭載した歌声シンセサイザー" (a singing-voice synthesizer with the latest singing-generation AI). Facts from studio-neutrino.com (about, FAQ, downloads, Orbit, both news notices, terms), search results for mentions, and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
+- 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).

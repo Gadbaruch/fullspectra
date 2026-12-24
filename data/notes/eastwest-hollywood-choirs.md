@@ -15,3 +15,4 @@ For data/listings/eastwest-hollywood-choirs.md. Never shown on the site.
 ## History
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Chosen instead of Plogue Chipspeech because plogue.com refused automated requests (HTTP 403). Facts come from soundsonline.com (product page, read 9 Dec 2026), MusicRadar (review page), search results (launch prices, MusicTech and Synthtopia) and YouTube oEmbed.
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
+- 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).

@@ -15,3 +15,4 @@ For data/listings/gainway-audio-goldmouth.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by Claude from a link Gad sent (seen on Instagram). Filed under Voices: Gainway calls it a "lyric instrument" whose voices "sing your words".
 - 2026-12-19 audit: no image added; gainwayaudio.com blocks Claude in robots.txt (its page now appears to have an interface screenshot Gad could add).
+- 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
