@@ -14,3 +14,4 @@ For data/listings/1oogames-lovely-composer.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 audit: last update 2021-05 → 2.0.2 beta, 28 Sep 2026 (devlog); Steam price and store link added (agent loop).
 - 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).
+- 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).

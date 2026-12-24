@@ -15,3 +15,4 @@ For data/listings/moment-a-clockwork-melody.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: Music games: the maker describes puzzle solving as musical creation, with a Free Mode
 - 2026-12-23 differentiators compared with the 17 live listings in the same category
+- 2026-12-24 differentiators checked against the new Dewdrop: still true (agent loop).

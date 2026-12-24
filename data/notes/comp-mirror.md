@@ -1,0 +1,16 @@
+# Comp Mirror: curator notes
+
+For data/listings/comp-mirror.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found on YouTube.
+- KVR has a product page and forum post, but served a bot challenge, so nothing from it was used.
+- The site also holds text for a free offer that ended on 8 Dec 2026; the list price is $29.
+- Searches were partial: one general search and one YouTube search per tool. The full famous-use set and Equipboard were not searched, and Reddit blocks our search tool.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Metering & analysis: the developer says it measures gain reduction from the sound; it does no compression

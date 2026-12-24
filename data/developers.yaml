@@ -7654,6 +7654,10 @@ tokyomeltdown:
   about: A mixing engineer's plug-ins and Mac apps for people who work with sound.
   checked: false
   source: https://tokyomeltdown.github.io/
+  community:
+    channels:
+      - {label: "X", url: "https://x.com/tokyomeltdownJP"}
+      - {label: "YouTube", url: "https://www.youtube.com/@tokyomeltdownJP"}
 
 denversynthlabs:
   name: DenverSynthLabs
@@ -7734,3 +7738,35 @@ byallmeans:
   about: "Design and development agency; makes the focus music app Drift."
   checked: false
   source: https://byallmeans.co/
+
+second-state-games:
+  name: Second State Games
+  site: https://secondstategames.com/
+  kind: indie
+  about: "Game studio behind Dewdrop, a physics-based music puzzle game."
+  checked: false
+  source: https://secondstategames.com/dewdrop/
+
+jussi-lind:
+  name: Jussi Lind
+  site: https://juzzlin.github.io/Noteahead/
+  kind: open-source
+  about: "Develops Noteahead, a free tracker and music studio for Linux."
+  checked: false
+  source: https://github.com/juzzlin/Noteahead
+
+0b5vr:
+  name: 0b5vr
+  site: https://0b5vr.com/
+  kind: open-source
+  about: "Shader programmer who makes Wavenerd, a browser app for live coding music in GLSL."
+  checked: false
+  source: https://github.com/0b5vr/wavenerd
+
+tzfm:
+  name: TZFM
+  site: https://rustel.cc/
+  kind: open-source
+  about: "Develops Rustel, a native live-coding engine for Strudel and Tidal patterns."
+  checked: false
+  source: https://github.com/tzfm/rustel

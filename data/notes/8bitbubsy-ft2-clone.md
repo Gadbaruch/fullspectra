@@ -21,3 +21,4 @@ For data/listings/8bitbubsy-ft2-clone.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 audit: last update is now v2.31, 12 Dec 2026 (download page); price, platforms and requirements still match (agent loop).
 - 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).
+- 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).

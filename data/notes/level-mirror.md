@@ -15,3 +15,4 @@ For data/listings/level-mirror.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: Metering & analysis: it measures loudness before and after processing and corrects only the gain
 - 2026-12-23 differentiators compared with the 27 live listings in the same category
+- 2026-12-24 differentiators checked against the new EQ Mirror and Comp Mirror: still true (agent loop).

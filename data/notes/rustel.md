@@ -1,0 +1,16 @@
+# Rustel: curator notes
+
+For data/listings/rustel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: a young project (first release Oct 2026) installed by a shell script, with no signing information found.
+- Strudel compatibility has limits, listed in the project’s docs; the site says "fully compatible".
+- No demo video of Rustel found on YouTube; the site has its own clips.
+- Searches were partial: one general search and one YouTube search per tool. The full famous-use set and Equipboard were not searched, and Reddit blocks our search tool.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Live coding: the developer calls it a native live-coding music engine

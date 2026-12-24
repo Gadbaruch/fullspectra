@@ -1,0 +1,16 @@
+# EQ Mirror: curator notes
+
+For data/listings/eq-mirror.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Production Expert, Rekkerd and KVR covered it, but the first two block our crawler in robots.txt and KVR served a bot challenge, so no mentions were added.
+- The Oct 2026 demo video gives $18; the site now says $29 with no sale wording, so $29 is taken as the list price.
+- Demo videos were checked for title and channel, not watched.
+- Searches were partial: one general search and one YouTube search per tool. The full famous-use set and Equipboard were not searched, and Reddit blocks our search tool.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Metering & analysis: the developer says it measures the curve an EQ applies; it is not an EQ itself

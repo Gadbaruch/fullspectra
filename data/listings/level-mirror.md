@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.0 (developer’s site)"
 added: 2026-12-24
+peers_checked: 2026-12-24
 keywords:
   - k: "minimal"
     why: "Two main buttons: match the level, and hear the before."
@@ -58,10 +59,6 @@ mentions:
     url: "https://www.synthtopia.com/content/2026/12/22/level-mirror-plugin-compares-audio-before-and-after-processing-at-matched-levels/"
     date: "2026-12"
     note: "Launch news on how the pair of plug-ins works."
-community:
-  channels:
-    - {label: "X", url: "https://x.com/tokyomeltdownJP"}
-    - {label: "YouTube", url: "https://www.youtube.com/@tokyomeltdownJP"}
 used_by: []
 ---
 

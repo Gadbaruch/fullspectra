@@ -22,3 +22,4 @@ For data/listings/yousician.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (beat-games-beat-saber, drool-thumper); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers from the Steam round (10-second-mixtape, cosmic-dj, mukke-music-machine): still hold, `vs` updated (Claude).
 - 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).
+- 2026-12-24 differentiators checked against the new Dewdrop: still true (agent loop).

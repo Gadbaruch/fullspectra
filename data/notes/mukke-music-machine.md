@@ -13,3 +13,4 @@ For data/listings/mukke-music-machine.md. Never shown on the site.
 - 2026-12-09 created and published by agent from Steam (Audio Production tag / 'make music' search) sent by Gad; filed under Music games: APETENSE calls it 'a story-driven music RPG' and 'a mixture of music creation tool and narrative game'. Facts from the Steam API and news, apetense.itch.io, YouTube oEmbed and search results.
 - 2026-12-09 link check: the A MAZE. 2025 award page did not resolve, so the mention was removed (Claude).
 - 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).
+- 2026-12-24 differentiators checked against the new Dewdrop: still true (agent loop).

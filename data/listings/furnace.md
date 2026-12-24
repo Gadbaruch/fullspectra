@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Emulates many classic sound chips within their real limits, as free, open-source software (GPLv2 or later)."
   - text: "Export for the original hardware, without a paid licence."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-24
 tags: [open-source]
 industry_use: none found
 risk_label: none

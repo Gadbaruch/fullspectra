@@ -16,3 +16,4 @@ For data/listings/livecodelab.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent loop (listings task) from the queue (GitHub topics search). Filed under Code › Live coding: the developer calls it an "on-line live coding environment" for 3D visuals and sounds. Facts from livecodelab.net, the GitHub README, docs/intros/internals.md (autocoder, last-stable-program fallback), src/app/sound, toplap.org/livecodelab and YouTube oEmbed.
+- 2026-12-24 differentiators checked against the new Wavenerd and Rustel: still true (agent loop).

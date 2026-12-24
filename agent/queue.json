@@ -16911,8 +16911,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "eq-mirror"
   },
   {
    "name": "Comp Mirror",
@@ -16924,8 +16925,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "comp-mirror"
   },
   {
    "name": "Dewdrop",
@@ -16937,8 +16939,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "dewdrop"
   },
   {
    "name": "MOMENT: A Clockwork Melody",
@@ -16964,8 +16967,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "noteahead"
   },
   {
    "name": "Wavenerd",
@@ -16977,8 +16981,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "wavenerd"
   },
   {
    "name": "rustel",
@@ -16990,8 +16995,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "rustel"
   },
   {
    "name": "The Harmonic Algorithm",

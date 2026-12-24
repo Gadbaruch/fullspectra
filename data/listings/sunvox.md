@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A modular synth joined to a tracker sequencer."
   - text: "Runs on phones and old handhelds as well as desktops."
-peers_checked: 2026-12-17
+peers_checked: 2026-12-24
 keywords:
   - k: modular
     why: "Synths and effects are built by wiring modules together."

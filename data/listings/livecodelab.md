@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v2.6 commit on GitHub, 1 Dec 2026 (fixes animations freezing until the browser allows audio)"
 added: 2026-12-19
+peers_checked: 2026-12-24
 differentiators:
   - text: "Visuals come first: a short line like box or ball draws 3D shapes as you type, and sound comes from a built-in sample bank played by x-and-dash patterns at a set bpm."
   - text: "Its own small language runs code as soon as it parses, and falls back to the last stable program when new code fails, so a typo mid-performance doesn't stop the show."

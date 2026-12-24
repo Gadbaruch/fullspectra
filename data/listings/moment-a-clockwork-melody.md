@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Released 21 Dec 2026 (Steam)"
 added: 2026-12-24
+peers_checked: 2026-12-24
 keywords:
   - k: "playful"
     why: "You make music by bouncing balls between moving machines."

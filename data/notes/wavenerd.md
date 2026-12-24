@@ -1,0 +1,16 @@
+# Wavenerd: curator notes
+
+For data/listings/wavenerd.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the GitHub repository dates from May 2020; no dated first version was found.
+- No demo video of Wavenerd itself was found. 0b5vr’s “0mix” is a related GLSL music piece, but nothing read says it was made in Wavenerd.
+- The app was opened and its interface checked; its sound was not listened to.
+- Searches were partial: one general search and one YouTube search per tool. The full famous-use set and Equipboard were not searched, and Reddit blocks our search tool.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Live coding: the developer calls it a GLSL music live coding environment

@@ -14,3 +14,4 @@ For data/listings/efflux.md. Never shown on the site.
 ## History
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under workstations/trackers: “Efflux is a tracker” (developer README); Browser DAWs was the other option
+- 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).
