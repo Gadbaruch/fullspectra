@@ -6,9 +6,10 @@ developer: GForce Software
 category: instruments/synths/analog-style
 platforms: [macOS, Windows]
 formats: [Standalone, VST3, AU, AAX]
+price_usd: 119.99
 price_eur: 121.99
 price_model: paid
-price_note: "€121.99 list on GForce’s store, on sale for €60.99 (24 Dec 2026) · one-time purchase · 14-day trial"
+price_note: "$119.99 / €121.99 list on GForce’s store, on sale at about half price (24 Dec 2026) · one-time purchase · 14-day trial"
 difficulty: intermediate
 difficulty_reason: "The Odyssey panel is dense with sliders, and almost every one can have its own modulation."
 first_release: "2022-11"

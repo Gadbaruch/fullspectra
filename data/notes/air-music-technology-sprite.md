@@ -6,7 +6,7 @@ For data/listings/air-music-technology-sprite.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- US list price: launch price was $79.99, and search results show $99 at retailers; neither confirmed on AIR’s page.
+- The $99 US list price comes from search results for AIR’s own page, B&H and KVR; AIR’s page did not show prices to our tools. It was $79.99 at launch.
 - The euro price probably includes VAT.
 - “Used by” comes only from testimonials on AIR’s page.
 - System requirements read on Plugin Boutique.

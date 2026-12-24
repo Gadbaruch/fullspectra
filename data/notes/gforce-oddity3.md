@@ -6,7 +6,7 @@ For data/listings/gforce-oddity3.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- US list price not found on GForce’s store (it showed euros); sister synths list at $119.99.
+- The store showed us euros; the $119.99 US list price comes from search results for GForce’s own page and Sweetwater. KVR lists $129.99.
 - Release month: MusicRadar’s news and Gearnews’s review are both dated 1 Nov 2022, so it may have come out days earlier.
 - Two of the “used by” claims are about earlier versions, as stated in each.
 - KVR and its forum were closed to our tools.
