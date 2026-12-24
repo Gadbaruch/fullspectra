@@ -17363,6 +17363,183 @@
    "status": "listed",
    "added": "2026-12-23",
    "slug": "excite-audio-dream-fx-rack"
+  },
+  {
+   "name": "JD KickBuilder Studio",
+   "developer": "JDMEET",
+   "url": "https://jdmeetmusic.com/plugins/jd-kick-builder-studio",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "JD Crusher",
+   "developer": "JDMEET",
+   "url": "https://jdmeetmusic.com/plugins/jdmeet-crusher",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "JD Low Parallel",
+   "developer": "JDMEET",
+   "url": "https://jdmeetmusic.com/plugins/jd-low-parallel",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Vibero Studio",
+   "developer": "Vibero Studio",
+   "url": "https://www.viberostudio.com/dawV2/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "LUMA Air Strings",
+   "developer": "LUMA",
+   "url": "https://lumaairstrings.com/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Slow · Flip the loop",
+   "developer": "ATYPICALGHOST",
+   "url": "https://atypicalghost.com/slow/flip/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Gesture Synth Online",
+   "developer": "",
+   "url": "https://gesturesynthonline.com/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Drift: Focus Music",
+   "developer": "ByAllMeans",
+   "url": "https://driftmusic.co",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "StageMate",
+   "developer": "",
+   "url": "https://stagemate.site/en",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Relative Train",
+   "developer": "Relative",
+   "url": "https://relative-app.com/train",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "queued",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Song Mashup Maker",
+   "developer": "",
+   "url": "https://song-mashup-maker.com/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "generic web utility (plays two files together), no named developer"
+  },
+  {
+   "name": "Wingplot",
+   "developer": "",
+   "url": "https://wingplot.deed.page/planner.html",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "theatre wireless-mic swap planner, not music software"
+  },
+  {
+   "name": "Hopumi audio visualizer",
+   "developer": "",
+   "url": "https://hopumi.fr/en/audio-visualizer/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "part of a generic converter/visualizer web-utility site"
+  },
+  {
+   "name": "Random Melody Generator (soundtools.app)",
+   "developer": "",
+   "url": "https://soundtools.app/random-melody-generator/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "anonymous operator, SEO tool network (same as the soundtools.app stem splitter, already skipped)"
+  },
+  {
+   "name": "Riffovia Remix Studio",
+   "developer": "",
+   "url": "https://aisongremix.com/studio",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "generic web utility (three preset effects), no named developer"
+  },
+  {
+   "name": "Vocal Range Meter",
+   "developer": "",
+   "url": "https://vocalrangemeter.com/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "SEO-style vocal range test, no named developer"
+  },
+  {
+   "name": "CueMint",
+   "developer": "",
+   "url": "https://cuemint-studio.billchau1206.chatgpt.site/",
+   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "sources": [],
+   "score": 10,
+   "status": "skipped",
+   "added": "2026-12-24",
+   "reason": "storefront for commissioned intro music, not a tool"
   }
  ]
 }
