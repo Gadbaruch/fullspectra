@@ -16,3 +16,4 @@ For data/listings/supriya.md. Never shown on the site.
 - 2026-12-17 created and published by the agent loop (listings task), from the scout’s queue
 - 2026-12-17 filed under code/audio-analysis-libraries; the docs call it “a Python API for SuperCollider”
 - 2026-12-24 differentiators checked against TinySoundFont; no change
+- 2026-12-24 differentiators checked against MidiTok; no change

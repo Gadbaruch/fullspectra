@@ -24,7 +24,7 @@ differentiators:
   - text: "Plays the notation back in the browser with its own synth and chord accompaniment, and can export MIDI files."
   - text: "Built around standard music notation written as ABC text, rather than audio processing, playback or MIDI messages."
   - text: "Can transpose a tune and return new ABC text in another key."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-24
 keywords:
   - k: visual
     why: "Its main output is readable sheet music drawn as SVG."

@@ -2,9 +2,9 @@
 title: "Build your own plugin: frameworks and SDKs"
 status: approved
 group: tech
-premise: "From C++ to Rust, D, JavaScript and DSP languages: the toolkits people use to make their own instruments and effects."
+premise: "From C and C++ to Rust, D, JavaScript and DSP languages: the toolkits people use to make their own instruments and effects."
 how_picked: "Open-source frameworks, SDKs and languages that export real plugin formats (VST3, AU, CLAP and more) or web plugins. We note the licence where it decides what you can ship."
-updated: 2026-12-08
+updated: 2026-12-24
 sections:
   - heading: C++ frameworks
     picks:
@@ -16,8 +16,12 @@ sections:
         why: "A small framework popular in Linux audio: exports LV2, VST, CLAP and more, with a standalone JACK mode for testing without a host. Permissive ISC licence."
       - tool: vst3-sdk
         why: "Steinberg's official VST 3 toolkit, with a validator and test host. MIT-licensed since 3.8, so closed-source plugins need no separate agreement."
+      - tool: yup
+        why: "A young C++20 framework grown from JUCE 7’s permissive parts: CLAP and VST3 on Mac and Windows, Audio Unit on Mac. ISC licence, so closed-source plugins are fine."
   - heading: Other languages
     picks:
+      - tool: cplug
+        why: "Plain C and very little of it: wraps VST3, Audio Unit and CLAP, and leaves sound and graphics to you. MIT or public domain, apart from the VST3 files."
       - tool: nih-plug
         why: "Build VST3 and CLAP plugins in Rust with a deliberately small API. The original author keeps it in maintenance mode; a community fork continues."
       - tool: dplug

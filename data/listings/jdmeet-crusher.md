@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 0.3.0, noted in the maker’s article updated 15 Dec 2026"
 added: 2026-12-24
+peers_checked: 2026-12-24
 differentiators:
   - text: "Written as a stand-in for CamelCrusher on current Macs: the same kind of Tube and Mech drive, filter, compressor and Phat switch, under its own plug-in ID."
   - text: "20 of its 27 presets reuse CamelCrusher’s factory control values; the maker says to expect differences in sound."

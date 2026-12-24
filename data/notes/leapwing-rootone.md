@@ -12,3 +12,4 @@ For data/listings/leapwing-rootone.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/saturation-distortion: generates harmonics and subharmonics, like bx_subsynth and Submarine in the same category.
+- 2026-12-24 comparative claims checked against Schrammel OJD; no change

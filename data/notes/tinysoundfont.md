@@ -14,3 +14,4 @@ For data/listings/tinysoundfont.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Audio & analysis libraries: the developer calls it a SoundFont2 synthesizer library in a single C/C++ file; the category holds libraries called from code
+- 2026-12-24 differentiators checked against MidiTok; no change

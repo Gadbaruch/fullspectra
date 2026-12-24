@@ -1,0 +1,18 @@
+# Schrammel OJD: curator notes
+
+For data/listings/schrammel-ojd.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer does not name the pedal he modelled, only hints at it; MOD Audio’s forum post names the Fulltone OCD.
+- The site still says “AAX coming soon”; the 0.9.9 changelog describes an unsigned AAX build left out of the installer, so AAX is not listed as a format.
+- The README calls it a late, mostly stable beta.
+- The screenshots may predate 0.9.9, which moved the knobs and LED slightly.
+- Bedroom Producers Blog also covered it but serves a bot check, and Rekkerd’s robots.txt blocks ClaudeBot, so neither is listed.
+- Searches were partial: one or two per tool. The full famous-use set, Equipboard and Reddit were not searched.
+
+## History
+- 2026-12-24 created and published by the agent loop (listings task), from the queue
+- 2026-12-24 filed: Saturation & distortion: the developer calls it a guitar overdrive pedal plug-in, used before an amp simulator, so not Amp sims

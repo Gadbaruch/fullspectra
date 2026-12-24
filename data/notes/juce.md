@@ -19,3 +19,4 @@ For data/listings/juce.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiokit); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (clap); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `lv2` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-24 differentiators checked against CPLUG, YUP; no change

@@ -17133,8 +17133,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "schrammel-ojd"
   },
   {
    "name": "audio/ui",
@@ -17146,8 +17147,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "audio-ui"
   },
   {
    "name": "CPLUG",
@@ -17159,8 +17161,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "cplug"
   },
   {
    "name": "MidiTok",
@@ -17172,8 +17175,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "miditok"
   },
   {
    "name": "YUP",
@@ -17185,8 +17189,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "yup"
   },
   {
    "name": "Waveform Playlist",
@@ -17198,8 +17203,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "waveform-playlist"
   },
   {
    "name": "AudioPlugSharp",

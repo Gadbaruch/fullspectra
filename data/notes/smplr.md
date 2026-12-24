@@ -19,3 +19,4 @@ For data/listings/smplr.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-23 first image added: a screenshot of the official demo site (agent loop, audit).
+- 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change

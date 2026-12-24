@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Latest code change, 16 Nov 2026 (GitHub); the header calls itself version 0.9"
 added: 2026-12-24
+peers_checked: 2026-12-24
 keywords:
   - k: "lightweight"
     why: "One header file that needs only the standard C library."

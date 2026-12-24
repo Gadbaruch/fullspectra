@@ -7818,3 +7818,51 @@ misagh-azimi:
   about: "Artist and AI music researcher who makes Fragmenta."
   checked: false
   source: https://misaghazimi.com/fragmenta
+
+schrammel:
+  name: Schrammel
+  site: https://schrammel.io/
+  kind: open-source
+  about: "Janos Buttgereit’s open-source audio project, made beside his job as a developer at sonible."
+  checked: false
+  source: https://schrammel.io/
+
+ouest-labs:
+  name: Ouest Labs
+  site: https://www.audio-ui.dev/
+  kind: open-source
+  about: "Makes audio/ui, open-source audio controls for web apps created by Cécé Lucien Loua."
+  checked: false
+  source: https://www.audio-ui.dev/llms.txt
+
+tremus:
+  name: Trémus
+  site: https://github.com/Tremus
+  kind: open-source
+  about: "Tré Dudman, author of CPLUG, a C library for building plug-ins."
+  checked: false
+  source: https://github.com/Tremus/CPLUG
+
+nathan-fradet:
+  name: Nathan Fradet
+  site: https://github.com/Natooz
+  kind: open-source
+  about: "Author of MidiTok, a Python library that prepares MIDI files for AI models."
+  checked: false
+  source: https://github.com/Natooz/MidiTok
+
+kunitoki:
+  name: kunitoki
+  site: https://github.com/kunitoki
+  kind: open-source
+  about: "Develops YUP, an open-source C++ framework for audio apps and plug-ins."
+  checked: false
+  source: https://github.com/kunitoki/yup
+
+naomi-aro:
+  name: Naomi Aro
+  site: https://naomiaro.com/
+  kind: open-source
+  about: "Author of Waveform Playlist, a multitrack audio editor for web pages."
+  checked: false
+  source: https://github.com/naomiaro/waveform-playlist

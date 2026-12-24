@@ -18,3 +18,4 @@ For data/listings/meyda.md. Never shown on the site.
 - 2026-12-08 differentiators re-checked against new shelf peer(s) abcjs, Peaks.js (batch 11); still hold, slug(s) added to vs (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (audiomotion-analyzer); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change

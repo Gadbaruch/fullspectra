@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Turns Csound code into plugins, with interfaces built in HTML, CSS and JavaScript."
   - text: "Exports from inside VS Code."
-peers_checked: 2026-12-10
+peers_checked: 2026-12-24
 keywords:
   - k: high-level
     why: "Write a Csound instrument, add a web UI, export a plugin, all without C++."

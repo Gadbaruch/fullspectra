@@ -18,3 +18,4 @@ For data/listings/abcjs.md. Never shown on the site.
 - 2026-12-10 differentiator reworded after VexFlow joined the shelf (it also renders notation): no longer "the only" notation library (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-22 audit: image added (screenshot of the official editor example).
+- 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change

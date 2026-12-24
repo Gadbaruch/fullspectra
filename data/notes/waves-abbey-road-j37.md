@@ -43,3 +43,4 @@ For data/listings/waves-abbey-road-j37.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new bleass-phase-mutant: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peers JD Crusher and JD Low Parallel; no change.
 - 2026-12-24 comparative claims checked against the new RootOne: still hold (agent loop).
+- 2026-12-24 comparative claims checked against Schrammel OJD; no change

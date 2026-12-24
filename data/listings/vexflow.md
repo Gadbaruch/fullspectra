@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "5.11.0 (24 Nov 2026, What's New report on vexflow.com); 5.0.0 was 5 Mar 2025"
 added: 2026-12-10
+peers_checked: 2026-12-24
 differentiators:
   - text: "Engraves notation from JavaScript calls, through the short EasyScore syntax or the native API, and draws it to SVG or an HTML canvas."
   - text: "Also renders scores in Node.js, for example a command-line script that saves a PDF."
