@@ -21,7 +21,7 @@ differentiators:
   - text: "Grew out of a filter bug that made a harsh distortion; the developers kept it and built a plugin around it."
   - text: "Version 2 adds six distortions, five noise algorithms and a tuned resonant reverb to the original TOO MUCH and TOO MOST modes."
   - text: "Two morphing filters around the distortion, with LFO and envelope modulation."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: aggressive
     why: "Built for extreme distortion."

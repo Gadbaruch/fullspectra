@@ -23,7 +23,7 @@ differentiators:
   - text: "Blends two of its 60 distortion curves at once, then runs them through a convolution stage with over 600 impulse responses."
   - text: "An envelope follower moves the drive, the blend between curves and the output filter as the input changes."
   - text: "Has a free cut-down version, Trash Lite, and an iPad app."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: aggressive
     why: "Built for heavy distortion and mangling, up to its 'scream' filter."

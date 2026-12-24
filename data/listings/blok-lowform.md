@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.2.10 (beta), October 2026 (BLOK catalogue data)"
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Generated harmonics add body to the low end."

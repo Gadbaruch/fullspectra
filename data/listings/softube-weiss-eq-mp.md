@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes); no changelog for this plug-in alone found"
 added: 2026-12-22
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: "transparent"
     why: "Meant to change balance without adding colour."

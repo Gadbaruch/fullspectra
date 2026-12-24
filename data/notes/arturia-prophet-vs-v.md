@@ -34,3 +34,4 @@ For data/listings/arturia-prophet-vs-v.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) alobend-synth: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 differentiators re-checked against new tools in the category: no change
 - 2026-12-24 comparative claims checked against the new Nave: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pipa and Pads: still hold (agent loop).

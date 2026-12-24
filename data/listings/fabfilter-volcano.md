@@ -22,7 +22,7 @@ differentiators:
   - text: "Up to four analog-style filters in flexible routings, each with drive and self-oscillation."
   - text: "Envelopes, LFOs, XLFOs and envelope followers modulate everything by drag and drop."
   - text: "Also runs as AUv3 on iPad."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: warm
     why: "Vintage-style filters with drive and non-linear behaviour."

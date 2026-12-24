@@ -16,3 +16,4 @@ For data/listings/riverflux-audio-magnetic-matter.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the queue
 - 2026-12-22 filed under Saturation & distortion: the shop page calls it "a free saturation plugin"
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).

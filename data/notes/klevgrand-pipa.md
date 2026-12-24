@@ -1,0 +1,16 @@
+# Pipa: curator notes
+
+For data/listings/klevgrand-pipa.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Wavetable: the developer calls it "a crossover between a wavetable- and a granulating synthesizer" and says it does not aim to cover all aspects of a real voice, so not Real instruments › Voices.
+- The desktop changelog gives no dates.
+- The official interface image shows version 1.0.0; the changelog lists zoom and font changes since then.
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts from the product page and the App Store lookup API.

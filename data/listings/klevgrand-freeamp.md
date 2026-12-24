@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2019-03
 last_update_note: Launch month; the current version is 1.0.7, which Klevgrand lists without a date
 added: 2026-12-15
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 differentiators:
   - text: Tape and tube modelling run at the same time in one fixed profile, blended from the developer's favourites in its paid REAMP plugin.
   - text: Drive goes down as well as up, from -24 to +24 dB, and the level is compensated automatically.

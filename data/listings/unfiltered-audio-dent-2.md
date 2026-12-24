@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Distorts the waveform digitally, with no attempt to sound like analog hardware."
   - text: "A sample-rate reducer feeds up to three stages from ten clipping algorithms."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-24
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

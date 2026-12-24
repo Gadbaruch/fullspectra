@@ -3,8 +3,8 @@ title: "Your track sounds flat: width, depth and movement"
 status: approved
 group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
-how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free."
-updated: 2026-12-22
+how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free, and one has a free edition."
+updated: 2026-12-24
 sections:
   - heading: Width
     picks:
@@ -16,8 +16,6 @@ sections:
         why: "Detunes and delays each side slightly, in three styles modelled on the Eventide H3000 and AMS DMX. A Focus knob keeps the lows and mids in the centre."
       - tool: brainworx-bx-stereomaker
         why: "Builds a synthetic side signal from a mono track, so it gets wider without reverb or chorus and still folds back to mono cleanly."
-      - tool: roland-juno-60-chorus
-        why: "Roland's model of the JUNO-60's stereo chorus: three buttons that spread anything wide."
   - heading: Depth
     picks:
       - tool: waves-trueverb
@@ -28,6 +26,8 @@ sections:
         why: "Built to set how far back a sound sits: Depth pushes it away with reverb and delay that react to the input, and Tone colours the distance from warm and close to dark. Mac only for now."
       - tool: eva-instruments-virtual-stage-fx
         why: "Drag a dot around a drawing of a room: forward or back for distance, left or right for position. Early reflections, width and room sound follow."
+      - tool: sound-particles-air
+        why: "Dial in a distance and it dulls the highs and lowers the level the way real air does, with no added reverb. The Music Edition, for up to 150 metres, is free."
   - heading: Movement
     picks:
       - tool: output-movement

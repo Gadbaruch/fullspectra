@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Seven bands mixing vintage and modern console-inspired filter types."
   - text: "A keyboard for picking frequencies by note, plus mid-side mode."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Modern, surgical filters."

@@ -1,0 +1,17 @@
+# Air: curator notes
+
+For data/listings/sound-particles-air.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under EQ & filter: the developer describes it as simulating distance "through high frequency attenuation". Stereo imaging was the alternative, because it is about placing sounds.
+- First release: the Doppler + Air bundle dates from 2018 (KVR forum thread title and search results, not opened); Air was sold on its own from 30 June 2020 (Mix); the Music Edition followed in November 2022 (MusicTech).
+- The date of version 1.1.9 is not given; the year comes from the Pro Tools version it supports.
+- The interface image of the full version shows 1.1.4, not 1.1.9.
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts and dollar and euro prices from the two official product pages, read in the browser.

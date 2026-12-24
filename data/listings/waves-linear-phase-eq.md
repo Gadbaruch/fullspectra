@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A linear-phase EQ that changes tone without phase shift."
   - text: "Made for masters and buses, keeping balance and transients intact."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 keywords:
   - k: transparent
     why: "Linear-phase filters avoid phase smear."

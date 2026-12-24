@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Splits off the low end at a set frequency and treats it with one of five modes: Saturate, Resonate, Octave, Synthesize, Overfold."
   - text: "Toggles for common bass mixing tricks; also runs as AUv3 on iPad and iPhone."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

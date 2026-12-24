@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Launch release, announced 1 Dec 2026 (KVR); no version number or changelog published
 added: 2026-12-15
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 differentiators:
   - text: "A ten-band resonant EQ you can ping: a short hit makes the bands ring like struck objects."
   - text: Pushes into self-oscillation, so the bands can make tones of their own.

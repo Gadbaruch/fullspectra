@@ -20,3 +20,4 @@ For data/listings/ik-multimedia-tascam-388.md. Never shown on the site.
 - 2026-12-19 lead review: dropped the "no tape speed selector" part of differentiator 3 (sources disagree; see Missing).
 - 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).

@@ -1,0 +1,17 @@
+# Tupe: curator notes
+
+For data/listings/goodhertz-tupe.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The words about the Stones album in Sound On Sound come right after a passage credited to engineer Paul LaMalfa; Goodhertz's site credits them to Andrew Watt. Both are named.
+- Goodhertz's page also names Tupe on recordings by Olivia Rodrigo (Songline session), Hovvdy, Rex Orange County and the Fearless Flyers; seen only there, so not claimed.
+- Version 3.15's date not found.
+- The product page says ten tape models; its feature list still mentions older counts in places.
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts from the product, manual and downloads pages.

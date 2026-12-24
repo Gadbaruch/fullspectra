@@ -39,3 +39,4 @@ For data/listings/baby-audio-taip.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-21 audit: iOS price was $9.99 / €9.99, now $19.99 / €22.99 (nightly App Store price check, 20 Dec 2026); desktop $99 / €89 unchanged.
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).

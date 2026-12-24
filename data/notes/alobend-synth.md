@@ -20,3 +20,4 @@ For data/listings/alobend-synth.md. Never shown on the site.
 - 2026-12-21 critic: facts match the Gumroad page; no errors.
 - 2026-12-22 differentiators re-checked against new tools in the category: no change
 - 2026-12-24 comparative claims checked against the new Nave: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pipa and Pads: still hold (agent loop).

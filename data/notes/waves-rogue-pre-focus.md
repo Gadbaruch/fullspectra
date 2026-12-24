@@ -39,3 +39,4 @@ For data/listings/waves-rogue-pre-focus.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer `ssl-x-saturator`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-21 critic: the 2 differentiators were thin (one only named the series); replaced with the six named models, Bass Relief and the free Rogue Rack, checked against the shelf. Summary now names the controls; `ai` tag added (Waves: neural network modelling). Source: waves.com product page, readable today.
 - 2026-12-22 comparative claims checked against the new Magnetic Matter: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Tupe: still hold (agent loop).

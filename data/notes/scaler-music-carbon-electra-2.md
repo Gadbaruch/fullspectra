@@ -17,3 +17,4 @@ For data/listings/scaler-music-carbon-electra-2.md. Never shown on the site.
 - 2026-12-22 filed: Wavetable, from the maker’s page (wave terrain and wavetable oscillators lead the feature list)
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Nave: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Pipa and Pads: still hold (agent loop).

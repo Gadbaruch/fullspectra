@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Each of its six bands is modelled on a different console EQ, from SSL 9080 to Neve 1073 and API 550B."
   - text: "Designed with mixer Manny Marroquin."
-peers_checked: 2026-12-23
+peers_checked: 2026-12-24
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

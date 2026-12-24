@@ -1,0 +1,15 @@
+# Pads: curator notes
+
+For data/listings/klevgrand-pads.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The desktop changelog gives no dates.
+- $24.99 is the Kanvas Synth Bundle's price in Klevgrand's store (its five synths add up to $124.95). The bundle page says VST and AU; the Pads page also lists AAX support.
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts from the product and bundle pages and the App Store lookup API. Filed under Wavetable: the developer says "it consists of a wavetable synth".

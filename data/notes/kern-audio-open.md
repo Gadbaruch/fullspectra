@@ -15,3 +15,4 @@ For data/listings/kern-audio-open.md. Never shown on the site.
 - 2026-12-24 filed under Reverb: maker calls it an "algorithmic reverb for electronic music"
 - 2026-12-24 peers: comparative claims in the category read, none affected
 - 2026-12-24 comparative claims checked against the new Eos 2: still hold (agent loop).
+- 2026-12-24 comparative claims checked against the new Dawn: still hold (agent loop).

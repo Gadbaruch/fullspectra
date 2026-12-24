@@ -1,0 +1,16 @@
+# Dawn: curator notes
+
+For data/listings/wave-alchemy-dawn.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: Wave Alchemy's own site shows pounds only. The euro list price was read at Plugin Boutique from Italy, so it probably includes VAT; the dollar price is the site's estimate.
+- No changelog found; KVR lists version 1.0.1 (from search results).
+- "The only EMT 250 model in this category" was checked by searching every listing for EMT 250.
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts from the product page and manual.

@@ -16,3 +16,4 @@ For data/listings/bleass-peaks.md. Never shown on the site.
 - 2026-12-23 created and published by the agent loop (listings task), from the queue
 - 2026-12-23 filed: EQ & filter: BLEASS calls it a playable polyphonic filter
 - 2026-12-23 differentiators compared with the live listings in the same category
+- 2026-12-24 comparative claims checked against the new Air and RP-EQ: still hold (agent loop).

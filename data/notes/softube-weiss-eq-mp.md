@@ -16,3 +16,4 @@ For data/listings/softube-weiss-eq-mp.md. Never shown on the site.
 - 2026-12-22 filed under EQ & filter: Softube describes an equalizer
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)
+- 2026-12-24 comparative claims checked against the new Air and RP-EQ: still hold (agent loop).

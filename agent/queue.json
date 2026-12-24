@@ -14947,8 +14947,9 @@
     "https://www.gearnews.com/trk-01-play-and-other-christmas-treats-from-native-instruments/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "single-host add-on: runs only inside Reaktor or the free Reaktor Player (native-instruments.com, 24 Dec 2026)"
   },
   {
    "name": "JV-1080",
@@ -15006,8 +15007,9 @@
     "https://bedroomproducersblog.com/2022/11/10/sound-particles-air/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "sound-particles-air"
   },
   {
    "name": "RESO",
@@ -15064,8 +15066,9 @@
     "https://www.gearnews.com/klevgrand-pipa-youve-found-your-voice-with-this-singing-synthesizer/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "klevgrand-pipa"
   },
   {
    "name": "DUST",
@@ -15094,8 +15097,9 @@
     "https://www.synthtopia.com/content/2016/12/16/klevgrand-intros-pads-synth-for-ios-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "klevgrand-pads"
   },
   {
    "name": "Boom",
@@ -15138,8 +15142,9 @@
     "https://www.synthtopia.com/content/2015/09/28/rob-papen-rp-eq-not-a-bread-and-butter-equalizer/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "rob-papen-rp-eq"
   },
   {
    "name": "Dawn",
@@ -15152,8 +15157,9 @@
     "https://www.soundonsound.com/news/dawn-reverb-plug-wave-alchemy"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "wave-alchemy-dawn"
   },
   {
    "name": "Tupe",
@@ -15166,8 +15172,9 @@
     "https://www.gearnews.com/goodhertz-tupe-hybrid-tube-and-tape-saturation-plug-in-takes-off-at-last/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "goodhertz-tupe"
   },
   {
    "name": "LOW",

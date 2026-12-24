@@ -1,0 +1,17 @@
+# RP-EQ: curator notes
+
+For data/listings/rob-papen-rp-eq.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Images: the official screenshots sit under robpapen.com/images/, which the site's robots.txt closes to automated tools. Synthtopia's copy of the launch screenshot is used; its lower edge is cut off. Official places checked: product page, features page, FastSpring store.
+- That screenshot dates from the 2015 launch; not compared with the current build.
+- Version number and date not found (the release-notes and video addresses return the site's general page).
+- Launch price was $89 / €79 (MusicRadar).
+- Reddit (blocked for us) and Equipboard not read; press searches covered the main outlets but not the full famous-use set.
+- Demo videos checked by title and channel (YouTube oEmbed), not watched.
+
+## History
+- 2026-12-24 created and published by the agent loop (queue). Facts from the product, features, compatibility, buy and demo pages.
