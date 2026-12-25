@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "v3.2.0, 17 Dec 2025 (AAS version history): redesigned Settings panel and fixes"
 added: 2026-12-09
-peers_checked: 2026-12-16
+peers_checked: 2026-12-25
 instrument: [percussion, mallets]
 differentiators:
   - text: "A physically modelled percussion synth: a mallet or noise excites pairs of resonators (strings, plates, membranes, tubes, beams)."

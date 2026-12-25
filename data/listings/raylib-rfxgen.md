@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2017-03"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [open-source]
 differentiators:
   - text: "A sound-effect generator based on Dr Petter’s classic sfxr: coins, jumps, lasers, explosions."

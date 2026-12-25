@@ -13,3 +13,4 @@ For data/listings/rob-papen-wirepluck.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Physical modelling: Rob Papen describes a "Wire" source that sounds like hitting a wire and a "custom Karplus physical modelling" string, and says it does not recreate real acoustic instruments.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).

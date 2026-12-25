@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-03"
 last_update_note: "Version 1.7.5, 1 Mar 2026 (Newfangled Audio’s release notes)"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: chaotic
     why: "The oscillator follows the physics of a double pendulum."

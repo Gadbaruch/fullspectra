@@ -25,3 +25,4 @@ For data/listings/anukari.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-23 facts re-verified: rent-to-own plan added, version 1.1.5 (agent loop, audit).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).

@@ -35,7 +35,7 @@ differentiators:
   - text: "Three plug-ins share one data format: the same data set can be a melody, a synth tone or an effect setting."
   - text: "Also reads your own spreadsheets, images, text, audio and video, or live sensor data sent over OSC."
   - text: "Data Synth has 16 voices with MPE and can use data as a single waveform cycle or as a set of harmonics."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [experimental, generative]
 industry_use: none found
 risk_label: none

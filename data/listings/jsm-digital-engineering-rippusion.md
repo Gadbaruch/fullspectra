@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Steam release 27 Sep 2026; 5 Oct 2026 news announces 2.5 in development (Infinite Radio, SFX generator, model upgrade)"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Generates whole tracks up to two minutes long from a text prompt, as a standalone Windows app rather than a plug-in."
   - text: "Marks every file as AI-generated in its audio tags and with a signed C2PA Content Credential, for distributors that ask."

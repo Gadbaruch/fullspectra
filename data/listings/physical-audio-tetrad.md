@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "v1.15 (KVR lists 1.1.5) added MTS-ESP and a resizable interface, 27 Nov 2025 (KVR news)"
 added: 2026-12-09
-peers_checked: 2026-12-16
+peers_checked: 2026-12-25
 tags: [experimental]
 differentiators:
   - text: "Four oscillators run through a 4×4 matrix mixer into four busses, each with amplitude modulation, a granulator and its own modelled metal plate."

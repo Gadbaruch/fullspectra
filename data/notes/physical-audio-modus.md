@@ -15,3 +15,4 @@ For data/listings/physical-audio-modus.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by agent loop (queue: Plugin Boutique catalogue). Filed under Physical modelling: developer describes a "physical modelling engine" with collision modelling of strings, plates, springs and rattles. Peers' differentiators read (incl. Preparation 2 and Tetrad): none broken.
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).

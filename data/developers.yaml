@@ -7946,3 +7946,29 @@ full-bucket-music:
   about: "Björn Arlt’s free plug-ins, many of them models of classic synths."
   checked: false
   source: https://www.fullbucket.de/music/vst.html
+
+soniclab:
+  name: sonicLAB
+  site: https://www.sonic-lab.com/
+  kind: indie
+  based: United Kingdom
+  size: small
+  about: "Sinan Bökesoy's studio; makes experimental synths and processors, including Thermo, Cosmosf and PolyNodes."
+  checked: false
+  source: https://www.sonic-lab.com/thermospatial
+
+virtualrobot:
+  name: VirtualRobot
+  site: https://www.virtualrobot.net/
+  kind: indie
+  about: "Makes small free VST3 plug-ins for Windows, with the source code on GitHub."
+  checked: false
+  source: https://www.virtualrobot.net/
+
+mntra-instruments:
+  name: MNTRA Instruments
+  site: https://shop.mntra.io/
+  kind: indie
+  about: "Makes instruments recorded from rare and ceremonial sources, the MNDALA 2 player they run in, and effects."
+  checked: false
+  source: https://shop.mntra.io/

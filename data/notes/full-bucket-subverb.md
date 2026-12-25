@@ -13,3 +13,4 @@ For data/listings/full-bucket-subverb.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Reverb: the developer calls it “a crude algorithmic reverb plug-in”.
+- 2026-12-25 comparative claims checked against the new Borealis: still hold (agent loop).

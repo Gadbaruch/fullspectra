@@ -17684,8 +17684,9 @@
     "https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/"
    ],
    "score": 5,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "xfer-shrub"
   },
   {
    "name": "Polyscape Analogue MK2",
@@ -17696,8 +17697,9 @@
     "https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "karanyi-sounds-polyscape-analogue-mk2"
   },
   {
    "name": "Full Bucket Subverb",
@@ -17723,9 +17725,10 @@
     "https://apps.apple.com/us/app/thermospatial/id6830393154"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-thermospatial"
   },
   {
    "name": "Thermo3",
@@ -17736,9 +17739,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-thermo3"
   },
   {
    "name": "SSNN",
@@ -17814,9 +17818,10 @@
     "https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "virtualrobot-chime"
   },
   {
    "name": "Beat",
@@ -18595,9 +18600,10 @@
     "https://www.soundonsound.com/reviews/mntra-borealis"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mntra-borealis"
   },
   {
    "name": "ReverbShaper",

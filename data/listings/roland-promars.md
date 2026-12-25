@@ -33,6 +33,7 @@ differentiators:
 - text: Two oscillators, each with its own sub-oscillator, can be detuned against each other for unison-style basses and leads.
 - text: Loads into Roland’s SYSTEM-1, SYSTEM-1m and SYSTEM-8 synths as a PLUG-OUT, so it plays without a computer.
 - text: Adds a random LFO wave, a tempo-synced arpeggiator, delay, reverb and a bit-crusher to the original design.
+peers_checked: 2026-12-25
 tags:
 - emulation
 industry_use: used by notable artists

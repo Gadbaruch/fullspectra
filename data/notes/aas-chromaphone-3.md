@@ -15,3 +15,4 @@ For data/listings/aas-chromaphone-3.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 audit: last update 2025-10 (a sound pack) → v3.2.0, 17 Dec 2025, from the resources page; sound-pack bundle price added (agent loop).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).

@@ -1,0 +1,16 @@
+# Thermo3: curator notes
+
+For data/listings/soniclab-thermo3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Three of the four videos show Thermo1 or Thermo2; only the first shows version 3.
+- The dollar and euro prices are what the store shows for US and Austrian visitors; the maker’s home price is £99.
+- Exact macOS minimum isn’t stated.
+- Demo videos checked by title and channel, not watched.
+- “Used by”: none found. One or two searches, not the full famous-use set; Reddit is closed to our search tool.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/experimental from the developer’s own description.

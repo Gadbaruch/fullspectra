@@ -15,3 +15,4 @@ For data/listings/fragmenta.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Experimental: a playable AI instrument by the brief’s rule (the developer describes generation, training and a four-channel live sampler; could also sit under Workstations › New & experimental)
+- 2026-12-25 comparative claims checked against the new ThermoSpatial and Thermo3: still hold (agent loop).

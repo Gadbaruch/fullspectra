@@ -23,7 +23,7 @@ differentiators:
   - text: "Models two strings that collide with a rattle and a dynamic fret, the way a prepared piano's objects do."
   - text: "Strings can be plucked, bowed (force on pitch bend, position on mod wheel) or excited by side-chained audio."
   - text: "Comes from Edinburgh University research on collision modelling; supports MPE and MTS-ESP microtuning."
-peers_checked: 2026-12-16
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Prepared-string sounds no real instrument makes."

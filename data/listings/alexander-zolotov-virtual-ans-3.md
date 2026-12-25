@@ -20,7 +20,7 @@ first_release_confidence: low
 last_update: "2025-12"
 last_update_note: "3.0.4b for Android, 16 Dec 2025; 3.0.4 on every system, 3 Oct 2025 (developer changelog). Version 3.0 came out in June 2019."
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [emulation]
 differentiators:
   - text: "Recreates the ANS, Evgeny Murzin's 1938–1958 Soviet photoelectronic synthesizer, on which music is drawn as a spectrogram played by banks of pure tones."

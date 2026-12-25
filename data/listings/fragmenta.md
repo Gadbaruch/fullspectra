@@ -32,6 +32,7 @@ differentiators:
   - text: "Performance Mode is a four-channel sampler: each channel has its own prompt, clips and effects, launched in time or synced by Ableton Link."
   - text: "Up to four trained add-ons can be stacked at once, each with its own strength."
   - text: "After the setup downloads it runs offline, and your recordings and training stay on your computer."
+peers_checked: 2026-12-25
 tags: [ai]
 industry_use: none found
 risk_label: use at your own risk

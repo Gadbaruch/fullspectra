@@ -38,3 +38,4 @@ For data/listings/baby-audio-crystalline.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Eos 2: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Dawn: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Full Bucket Subverb: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Borealis: still hold (agent loop).

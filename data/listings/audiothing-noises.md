@@ -22,7 +22,7 @@ differentiators:
   - text: "Plays 36 banks of noise recorded by Hainbach from vintage test gear, tape machines, synths and field recordings."
   - text: "A large central dial scans through each bank, with an 8-step sequencer to turn noises into rhythms."
   - text: "Runs on Linux and iOS as well as Mac and Windows, as VST3, AU, AAX, CLAP and AUv3 plug-ins."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Instrument built around noise."

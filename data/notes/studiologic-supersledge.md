@@ -15,3 +15,4 @@ For data/listings/studiologic-supersledge.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Wavetable: Studiologic describes classic waveforms plus PPG wavetables and calls it a “complete hybrid synthesizer”.
+- 2026-12-25 comparative claims checked against the new Shrub: still hold (agent loop).

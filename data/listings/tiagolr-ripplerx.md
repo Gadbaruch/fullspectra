@@ -36,6 +36,7 @@ differentiators:
   - text: The developer says its controls and models follow AAS Chromaphone almost one to one, and adds inharmonicity and ratio.
   - text: Takes audio in, so another track can excite the resonators while you hold keys, and follows MTS-ESP microtuning.
   - text: reFX sells a larger synth, Rippler, built on the same core models; this one stays free.
+peers_checked: 2026-12-25
 tags: []
 industry_use: none found
 risk_label: use at your own risk

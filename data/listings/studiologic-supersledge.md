@@ -31,6 +31,7 @@ differentiators:
   - text: "Six oscillators per voice work in three pairs, and each pair has its own filter, envelopes, chorus, delay and reverb."
   - text: "Also opens inside Studiologic’s free Numa Player, where it can be layered with the company’s pianos and other sounds."
   - text: "Runs on Linux, as a VST3 plug-in or standalone, as well as on macOS and Windows."
+peers_checked: 2026-12-25
 tags: []
 industry_use: none found
 risk_label: none

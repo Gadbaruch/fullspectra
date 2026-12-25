@@ -16,3 +16,4 @@ For data/listings/rob-papen-predator-3.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style: analog-modelled oscillators and filters come first in Rob Papen’s own feature list.
 - 2026-12-25 differentiators checked against the new PROMARS, Oberheim OB-E and RES-09: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Polyscape Analogue MK2: still hold (agent loop).

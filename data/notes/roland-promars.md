@@ -14,3 +14,4 @@ For data/listings/roland-promars.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop from the discovery queue; filed under Analog-style: Roland’s page describes a recreation of a 1979 analog synth, modelled circuit by circuit.
+- 2026-12-25 comparative claims checked against the new Polyscape Analogue MK2: still hold (agent loop).

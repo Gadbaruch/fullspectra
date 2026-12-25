@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Small, low-cost libraries each made with one artist, such as Hainbach and Lea Bertucci."
   - text: "$29–49 each."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Each library is an artist’s own sound world."

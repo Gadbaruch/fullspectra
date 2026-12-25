@@ -16,3 +16,4 @@ For data/listings/tiagolr-ripplerx.md. Never shown on the site.
 - 2026-12-16 filed under instruments/synths/physical-modelling from the README: physically modeled synth
 - 2026-12-16 differentiators compared with the live listings in instruments/synths/physical-modelling
 - 2026-12-17 critic: audio input and microtuning, both in the README, were missing; they replace the platform and licence differentiator, which the facts already show (agent loop).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).

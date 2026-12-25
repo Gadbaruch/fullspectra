@@ -1,0 +1,17 @@
+# Borealis: curator notes
+
+For data/listings/mntra-borealis.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 1.1.0 on the product page; its date wasn’t found, so last update holds the launch month: correct it when a changelog turns up.
+- Sound On Sound says the free edition has one algorithm; the developer’s page now lists two.
+- The product page’s videos of musicians are the maker’s own promotion, not independent “used by”.
+- VI-Control has a user thread (search result only, not read).
+- Demo videos checked by title and channel, not watched.
+- “Used by”: none found. One or two searches, not the full famous-use set; Reddit is closed to our search tool.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/reverb from the developer’s own description.

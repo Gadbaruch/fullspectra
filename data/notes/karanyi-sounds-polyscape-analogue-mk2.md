@@ -1,0 +1,17 @@
+# Polyscape Analogue MK2: curator notes
+
+For data/listings/karanyi-sounds-polyscape-analogue-mk2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The videos show the first version; the maker says MK2 keeps its sound on a new engine.
+- The artist quotes on the product page are about Karanyi Sounds’ plug-ins in general, so they aren’t listed as “used by”.
+- Bedroom Producers Blog covered MK2 on 24 Dec 2026; not read (bot check).
+- Whether the 25 synth models are sampled or calculated isn’t stated.
+- Demo videos checked by title and channel, not watched.
+- “Used by”: none found. One or two searches, not the full famous-use set; Reddit is closed to our search tool.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/analog-style from the developer’s own description.

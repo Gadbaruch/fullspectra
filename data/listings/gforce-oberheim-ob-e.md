@@ -35,6 +35,7 @@ differentiators:
 - text: A third oscillator in each of the eight modules can also work as an audio-rate LFO; the hardware had two.
 - text: Drum Mode gives each module its own key, so the synth and its eight-step sequencer work as an analog-style drum machine.
 - text: Polyphonic aftertouch and MPE across all eight voices, and a licence for the simpler OB-EZ is included.
+peers_checked: 2026-12-25
 tags:
 - emulation
 industry_use: used by notable artists

@@ -27,7 +27,7 @@ keywords:
   - k: lush
     why: "Dense, shimmering tails."
 differentiators:
-  - text: "The only granular reverb in this category: control grain size, shape, speed, pitch and spread."
+  - text: "Granular throughout, not as one mode among several: you control grain size, shape, speed, pitch and spread."
   - text: "3D panning modes; also runs as AUv3 on iPad and iPhone."
 peers_checked: 2026-12-25
 tags: [experimental]

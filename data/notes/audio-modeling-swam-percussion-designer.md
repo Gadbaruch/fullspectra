@@ -18,3 +18,4 @@ For data/listings/audio-modeling-swam-percussion-designer.md. Never shown on the
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 17 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-14 differentiators re-checked against new shelf peer `physical-audio-modus`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-16 differentiators re-checked against new shelf peer(s) `tiagolr-ripplerx`: still hold; `peers_checked` updated (agent loop).
+- 2026-12-25 comparative claims checked against the new Chime: still hold (agent loop).
