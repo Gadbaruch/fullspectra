@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
 how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
-updated: 2026-12-09
+updated: 2026-12-25
 sections:
   - heading: Echoes
     picks:
@@ -30,14 +30,14 @@ sections:
         why: "The Grampian 636 spring reverb with its saturated germanium preamp. Zingy springs and fuzzy drive for dub."
       - tool: u-he-twangstrom
         why: "Three modelled amp spring tanks with drive and filter, and you can shake the virtual springs for the crash."
+      - tool: black-rooster-audio-ro-spr
+        why: "Six spring tanks, a 1960s dub tube spring among them, with a dry mute so it can sit on a send and take throws."
   - heading: Sweeps and sirens
     picks:
       - tool: soundtoys-filterfreak
         why: "Resonant analog-style filters with LFO, envelope follower and a rhythm editor, and saturation so they break up like hardware. For sweeps across the whole mix."
       - tool: arturia-korg-ms-20-v
         why: "The MS-20 with its aggressive filters and patch bay: route an LFO to pitch and you have a siren to play into the echoes."
-      - tool: eventide-undulator
-        why: "The H3000 modulated tremolo with feedback and detuned echoes, for pulsing, swaying throws."
       - tool: tekit-audio-dubsiren
         why: "Nine siren shapes with echo and clipping."
 ---

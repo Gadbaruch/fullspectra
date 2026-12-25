@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Manual revision 1.0.1, December 2026"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: detailed
     why: "Each band can be aimed at mid or side, and at transients or sustain."

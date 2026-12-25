@@ -47,3 +47,4 @@ For data/listings/arturia-comp-diode-609.md. Never shown on the site.
 - 2026-12-23 critic: removed the Feel "transparent" (Arturia calls its limiter the opposite of transparent), replaced two thin differentiators and the summary from the product page, described the images (agent loop, audit).
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).

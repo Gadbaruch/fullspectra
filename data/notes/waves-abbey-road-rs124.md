@@ -42,3 +42,4 @@ For data/listings/waves-abbey-road-rs124.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Panomatrix: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).

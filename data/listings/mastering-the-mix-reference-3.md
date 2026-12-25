@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 3 launch (KVR news, 7 Apr 2026); KVR lists version 1.2.3 with no date"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: educational
     why: "Mix Instructor writes out what to change, band by band."

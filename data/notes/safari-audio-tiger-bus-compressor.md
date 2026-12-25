@@ -16,3 +16,4 @@ For data/listings/safari-audio-tiger-bus-compressor.md. Never shown on the site.
 - 2026-12-24 filed under Dynamics: manual calls it "a bus compressor built to pull a mix together"
 - 2026-12-24 peers: comparative claims in the category read, none affected
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).

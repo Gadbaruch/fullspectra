@@ -1,0 +1,17 @@
+# VLA-FET: curator notes
+
+For data/listings/black-rooster-audio-vla-fet.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar list price not shown on the maker’s page, only euros.
+- Version 3.0.0 (Apr 2025) covered the whole catalogue; later point releases not found.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+- “Used by”: none found. One search of Sound On Sound, MusicTech, MusicRadar, Mix, Tape Op, Attack and Equipboard together, not the full famous-use set.
+- KVR forum users find its release slower than other 1176 models (search summary only, not read).
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics from the developer’s own description (“FET compressor”).

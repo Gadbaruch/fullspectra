@@ -23,7 +23,7 @@ differentiators:
   - text: "Roland's own circuit-level (ACB) model of its 1980 TR-808 drum machine."
   - text: "Programmed like the original with 16 step keys; an edit view adds a per-drum grid with flams, sub-steps and variations A–H."
   - text: "Works with Roland's TR-8S and TR-08 hardware drum machines."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "A model of the 1980 drum machine behind decades of hip-hop, electro and dance music."

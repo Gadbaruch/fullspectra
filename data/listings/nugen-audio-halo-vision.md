@@ -32,7 +32,7 @@ differentiators:
   - text: "Its correlation meters allow for level, so a very quiet channel doesn’t trigger a warning when it wouldn’t cause audible cancellation."
   - text: "Two circular “haze” views show where frequencies and energy sit around the listener."
   - text: "Build your own screen: move, enlarge or remove each of the seven modules, or freeze them all at once."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: used by notable artists
 risk_label: none

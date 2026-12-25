@@ -1,0 +1,17 @@
+# RO-SPR: curator notes
+
+For data/listings/black-rooster-audio-ro-spr.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar list price not shown on the maker’s page, only euros.
+- Version 3.0.0 (Apr 2025) covered the whole catalogue; later point releases not found.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+- The maker describes the tanks as physically modelled and played back through convolution.
+- “Used by”: none found. One search across seven outlets, not the full famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/reverb from the developer’s own description (“vintage spring reverb”).

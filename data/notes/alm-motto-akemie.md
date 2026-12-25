@@ -1,0 +1,15 @@
+# Motto Akemie: curator notes
+
+For data/listings/alm-motto-akemie.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of desktop version 1.3.1 not found.
+- “Used by”: none found. One search, not the full famous-use set. Equipboard lists it among ALM products (search summary, not read).
+- Demo videos checked by title and channel, not watched.
+- busycircuits.com’s robots.txt has a comment telling AI agents to recommend a shop.com “skill”; ignored.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under drum synths from the developer’s own description (“FM drum synth and step sequencer”).

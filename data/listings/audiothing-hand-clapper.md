@@ -19,6 +19,7 @@ first_release_confidence: "high"
 last_update: "2026-01"
 last_update_note: "Version 1.5.3, 22 Jan 2026, per AudioThing’s changelog"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Recreates claps from 1980s drum machines and a clap pedal."

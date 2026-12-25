@@ -18,7 +18,7 @@ last_update: "2026-11"
 last_update_note: "iPad app 3.0.3 (24 Nov 2026, App Store); the first Attack came out in 2001"
 keywords: [{"k": "hands-on", "why": "Every parameter can be turned and automated as the kit plays."}, {"k": "gritty", "why": "Six drive types, sample-rate reduction and comb filters."}, {"k": "vintage", "why": "Aims at 1980s drum machines and 1990s club drums."}, {"k": "detailed", "why": "Separate envelopes, LFOs and effects for each of 24 sounds."}]
 differentiators: [{"text": "Twelve of a kit's 24 sounds can be played polyphonically across the keyboard, so a drum can become a bass or a lead."}, {"text": "Filters go past the usual types to positive and negative comb filters and sample-rate reduction, with six kinds of drive."}, {"text": "The iPad app adds a 64-step sequencer, automation tracks and a song mode the desktop plug-in doesn't have, and loads desktop kits."}, {"text": "Each sound has its own compressor, EQ and effect, then six output buses add another chain."}]
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 risk_label: "none"
 reality_confidence: "high"

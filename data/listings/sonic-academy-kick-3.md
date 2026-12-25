@@ -22,7 +22,7 @@ differentiators:
   - text: "Drop in a kick sample or a whole song and it isolates the kick and resynthesises its low end."
   - text: "Builds a kick from separate click and sub layers, with pitch, level, harmonics and distortion drawn as node envelopes."
   - text: "Links to Sonic Academy's SideKick plug-in through Sonic LINK."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: detailed
     why: "Kick pitch, amplitude, harmonics and distortion are drawn as node envelopes across five click and sub layers."

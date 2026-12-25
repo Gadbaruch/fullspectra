@@ -16802,9 +16802,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-22",
-   "reason": "checked 22 Dec 2026: busycircuits.com answers 429 (rate limit)"
+   "slug": "alm-motto-akemie"
   },
   {
    "name": "Nithonat 2",
@@ -17753,9 +17753,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-ssnn"
   },
   {
    "name": "StarWaves 3",
@@ -18064,9 +18065,10 @@
     "https://audiobpmcalculator.com/batch/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audio-bpm-calculator"
   },
   {
    "name": "Hollywood Strings 2",
@@ -18325,9 +18327,10 @@
     "https://www.musicradar.com/news/black-roosters-vla-fet-plugin-models-one-of-the-most-famous-levelling-amps-in-history"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "black-rooster-audio-vla-fet"
   },
   {
    "name": "KH-COMP1",
@@ -18339,9 +18342,10 @@
     "https://www.soundonsound.com/reviews/black-rooster-audio-kh-comp1"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "black-rooster-audio-kh-comp1"
   },
   {
    "name": "PSP Xenon",
@@ -18641,9 +18645,10 @@
     "https://www.musicradar.com/news/black-rooster-audio-ro-spr"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "black-rooster-audio-ro-spr"
   },
   {
    "name": "The Orb",
@@ -18683,7 +18688,8 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 25 Dec 2026: mok.com robots.txt disallows everything for all but Google"
   }
  ]
 }

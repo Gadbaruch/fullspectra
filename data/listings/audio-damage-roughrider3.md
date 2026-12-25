@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2020-02"
 last_update_note: "iOS 3.0.1, Feb 2020 (App Store); no dated changelog found for the desktop version"
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Free on Mac, Windows, Linux and iOS alike, with no email address asked for on the desktop download."
   - text: "The ratio runs up to 1000:1, and a built-in warming filter darkens the sound unless Full Bandwidth is switched on."

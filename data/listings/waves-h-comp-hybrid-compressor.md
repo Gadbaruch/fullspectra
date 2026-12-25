@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models transformer, tube and transistor behaviour in one compressor, with selectable analogue character."
   - text: "Tempo-synced release and a punch control."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Modelled transformers, tubes and transistors."

@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Shows peak and RMS side by side with the dynamic range between them."
   - text: "Left/right or mid/side mode, for spotting over-compression."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none

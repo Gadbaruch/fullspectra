@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.1.1, 12 Dec 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "visual"
     why: "Draws gain reduction over time and the shape of a typical hit."

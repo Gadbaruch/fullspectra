@@ -1,0 +1,18 @@
+# KH-COMP1: curator notes
+
+For data/listings/black-rooster-audio-kh-comp1.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar list price not shown on the maker’s page, only euros.
+- Version 3.0.0 (Apr 2025) covered the whole catalogue; later point releases not found.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+- Launch date: the maker’s news post is dated 16 Apr 2020, but Gearnews covered the launch on 8 June 2020 and there was a pre-sale page.
+- “Used by”: Koen Heldens co-designed it, so he isn’t listed as a user. The maker’s page also quotes producer EJ Recourt; not added, as no credits were given to check. Heldens’ Sound On Sound Inside Track (Oct 2023) was read and doesn’t name it.
+- No official demo video found.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics from the developer’s own description (“compressor”).

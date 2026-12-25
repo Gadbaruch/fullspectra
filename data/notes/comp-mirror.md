@@ -14,3 +14,4 @@ For data/listings/comp-mirror.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Metering & analysis: the developer says it measures gain reduction from the sound; it does no compression
+- 2026-12-25 differentiators read against the new Audio BPM Calculator: still hold (agent loop).

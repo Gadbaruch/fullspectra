@@ -1,0 +1,16 @@
+# Audio BPM Calculator: curator notes
+
+For data/listings/audio-bpm-calculator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Owner not named: the site says only that it is an independent site run by its owner.
+- Launch date unknown: “2026” is a low-confidence reading of the sitemap, whose oldest page date is 20 Dec 2026.
+- No press, videos, reviews or community found in one search.
+- Tried on 25 Dec 2026 with the site’s own samples only: 140 BPM for its 140 trap loop, 124 and 140 for its test loops, and 101 BPM, A major with medium confidence for its Funkorama excerpt. Accuracy on other audio not tested.
+- Sample management was the alternative category, for the batch renaming.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; added with + by a visitor; filed under metering & analysis from the site’s own name and description (a BPM calculator).

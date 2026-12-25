@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Switchable feedback or feedforward topology and hard, medium or soft knee."
   - text: "A Thrust sidechain filter, and it can run as two mono channels."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

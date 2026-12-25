@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Three controls made for vocals: gate, compression and output."
   - text: "Automatic makeup gain."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Smooth vocal levelling."

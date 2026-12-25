@@ -14,3 +14,4 @@ For data/listings/newfangled-audio-pendulate.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/experimental next to its sibling Generate, which uses the same kind of chaotic oscillator.
 - 2026-12-24 differentiators checked against Fragmenta; no change
 - 2026-12-25 comparative claims checked against the new ThermoSpatial and Thermo3: still hold (agent loop).
+- 2026-12-25 differentiators read against the new SSNN: still hold (agent loop).

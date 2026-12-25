@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "18 analog-modelled drum engines and no samples at all."
   - text: "A generative sequencer, and drag hits straight into your DAW."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: aggressive
     why: "Built for hard, deep synthesized kicks and drums."

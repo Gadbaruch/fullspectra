@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.13.12, published 19 Dec 2026 (BLOK catalogue data); renamed from LEVELR to SMASH in December 2026"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: minimal
     why: "One Amount knob."

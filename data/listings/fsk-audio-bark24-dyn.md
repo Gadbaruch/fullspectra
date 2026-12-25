@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Version 1.1 (auto gain, group editing, output limiter), announced March 2026 per Magnetic Magazine; news on Sound On Sound and Rekkerd in April 2026"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: detailed
     why: "Threshold, gain, solo, mute and bypass on each of 24 bands."

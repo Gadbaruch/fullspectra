@@ -21,3 +21,4 @@ For data/listings/roland-tr-727.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Hats: still hold (agent loop).
 - 2026-12-24 all differentiators checked against the new Hand Clapper: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Nithonat 2: still hold (agent loop).
+- 2026-12-25 differentiators read against the new Motto Akemie: still hold (agent loop).

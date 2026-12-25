@@ -7972,3 +7972,30 @@ mntra-instruments:
   about: "Makes instruments recorded from rare and ceremonial sources, the MNDALA 2 player they run in, and effects."
   checked: false
   source: https://shop.mntra.io/
+
+black-rooster-audio:
+  name: Black Rooster Audio
+  site: https://blackroosteraudio.com/
+  kind: indie
+  founded: 2012
+  based: "Nessetal-Goldbach, Germany"
+  about: "Founded by André Kirchner and Reimund Dratwa; makes plug-ins modelled on vintage studio gear."
+  checked: true
+  source: https://blackroosteraudio.com/en/about
+
+alm-busy-circuits:
+  name: ALM Busy Circuits
+  site: https://busycircuits.com/
+  kind: indie
+  based: United Kingdom
+  about: "Eurorack module maker, also behind a small range of plug-ins."
+  checked: false
+  source: https://busycircuits.com/pages/alm-pg002
+
+loopbatch:
+  name: LoopBatch
+  site: https://audiobpmcalculator.com/
+  kind: indie
+  about: "Independent site of small browser tools for loops and tempo; its owner isn’t named."
+  checked: false
+  source: https://audiobpmcalculator.com/

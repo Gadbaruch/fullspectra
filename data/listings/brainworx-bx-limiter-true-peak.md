@@ -28,7 +28,7 @@ differentiators:
   - text: "Built around true-peak limiting, so inter-sample peaks stay under the ceiling after conversion."
   - text: "Filters, XL saturation and Foundation filters for final tone shaping inside the limiter."
   - text: "Loudness, correlation and mid/side monitoring built in."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

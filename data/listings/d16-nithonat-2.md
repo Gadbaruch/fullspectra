@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2024"
 last_update_note: "Version 2.0.2 (D16’s changelog, undated)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: hardware-like
     why: "Laid out as a drum machine with knobs per drum and a pattern grid."

@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Sold on AudioThing’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A small analogue-style drum machine with six Latin percussion voices: bass drum, low and high conga, bongo, claves and maracas."
   - text: "Built-in step sequencer with patterns, plus drive and reverb."

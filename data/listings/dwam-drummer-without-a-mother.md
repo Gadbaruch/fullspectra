@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Updated on itch.io 2026-12"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A percussion synth with two oscillators, noise and envelopes per voice."
   - text: "Built-in step sequencer."

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A detector tuned for single vocals, or an Allround mode that works as a high-frequency limiter on full mixes."
   - text: "Wide-band or linear-phase split-band processing, and you can audition exactly what it triggers on."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Developer copy and reviews centre on removing esses without dulling the voice."

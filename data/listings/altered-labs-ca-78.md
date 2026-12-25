@@ -22,7 +22,7 @@ differentiators:
   - text: "A fourteen-voice drum machine with its own synthesis engine, inspired by the Roland CR-78, and seven kinds of drive on every voice."
   - text: "Preset rhythms on coloured caps like the 1978 original, plus a step sequencer the original never had."
   - text: "Each lane has its own length and rate, so patterns slip against each other; four skins change how you play it."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Inspired by a 1978 rhythm box."

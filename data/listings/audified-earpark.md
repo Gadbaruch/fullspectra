@@ -21,7 +21,7 @@ first_release: "2026-12"
 first_release_confidence: high
 last_update: "2026-12"
 last_update_note: Version 1.0.0, the first release (release notes); announced 8 Dec 2026
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
 - text: "Measures the listener’s load, not the mix: loudness, dynamics, tonal balance and time add up to one Ear Fatigue Score."
 - text: Mutes the DAW when a break is due, and waits until recording stops in hosts that report it.

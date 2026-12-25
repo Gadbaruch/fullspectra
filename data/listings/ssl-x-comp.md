@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Still sold on SSL’s store in December 2026; version and date not found; year = when it was confirmed on sale"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "transparent"
     why: "Can hold levels without being heard, with a very soft knee."

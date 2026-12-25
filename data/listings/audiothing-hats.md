@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2023-11
 last_update_note: 'Version 1.5.2 (changelog): CLAP and Linux versions, macOS 14 support'
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
 - text: Built only for hi-hats and cymbals, with separate short and long envelopes for closed and open sounds.
 - text: Mixes synthesised metallic noise from six square-wave oscillators with a sample layer that also loads your own files.
