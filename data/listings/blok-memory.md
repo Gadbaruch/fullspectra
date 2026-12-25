@@ -21,7 +21,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Version 0.15.22 dated 13 Oct 2026 in BLOK's catalogue (web player shows no version)."
 added: 2026-12-19
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: evolving
     why: "Turns a loop or live input into textures that keep moving."

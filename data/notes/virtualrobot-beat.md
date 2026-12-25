@@ -9,7 +9,7 @@ For data/listings/virtualrobot-beat.md. Never shown on the site.
 - Labelled “use at your own risk”: a one-person project, no signing information, and a plug-in file downloaded straight from the code repository. Not installed or tested.
 - Release date: the code went public in January 2026 and the download was added in March; no announcement date read.
 - No demo video found (one search).
-- VirtualRobot’s PinchFX, Breathalyzer and Cutter aren’t listed yet.
+- VirtualRobot’s Cutter isn’t listed yet.
 - “Used by”: none found, not searched in depth.
 - Demo videos checked by title and channel, not watched.
 - Reddit is closed to our search tool, so no sentiment recorded.

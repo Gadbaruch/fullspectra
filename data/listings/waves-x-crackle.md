@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Removes low-level crackle and surface noise from records."
   - text: "A restoration tool rather than a creative effect."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Removes crackle while keeping the music."

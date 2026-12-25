@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Rebuilds any track as grain clouds, stutters or pitched grain delays from a circular XY pad."
   - text: "Granular textures without loading samples into a synth."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: spacey
     why: "Turns any input into clouds, shimmer and grain delays."

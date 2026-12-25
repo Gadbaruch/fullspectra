@@ -22,7 +22,7 @@ first_release: 2026-04
 first_release_confidence: high
 last_update: "2026"
 last_update_note: 1.2.0 on the developer's page; 1.1.0 with Flow came in June 2026 (Rekkerd)
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: spacey
     why: Grains feed long reverbs that turn single notes into beds.

@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2025-12"
 last_update_note: "v1.9.2, released 30 Dec 2025 (bome.com download section). The Pro edition's public beta was covered by CDM in 2008."
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 differentiators:
   - text: "Translates between MIDI, keystrokes, mouse moves, timers, serial-port data and AppleScript, with rules and variables deciding what is sent."
   - text: "Its projects can run with no computer on Bome's BomeBox MIDI, USB and Wi-Fi hardware hub."

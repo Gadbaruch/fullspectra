@@ -17781,9 +17781,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-polynodes"
   },
   {
    "name": "Cosmosf Saturn 9s",
@@ -17794,9 +17795,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-cosmosf-saturn-9s"
   },
   {
    "name": "Oceanic",
@@ -17848,9 +17850,10 @@
     "https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "virtualrobot-pinchfx"
   },
   {
    "name": "Breathalyzer",
@@ -17861,9 +17864,10 @@
     "https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "virtualrobot-breathalyzer"
   },
   {
    "name": "oneTHNG: Fidelity Theory",
@@ -17898,9 +17902,10 @@
     "https://www.rapidflow.shop/products/omnigrid"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rapid-flow-omnigrid"
   },
   {
    "name": "Omniclock",
@@ -17911,9 +17916,10 @@
     "https://www.rapidflow.shop/products/omniclock"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rapid-flow-omniclock"
   },
   {
    "name": "ModulAir",

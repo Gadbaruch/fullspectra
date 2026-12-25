@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 0.4.0, 7 Nov 2026 (GitHub releases)"
 added: 2026-12-17
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 keywords:
   - k: visual
     why: "Draws the two halves in different colours as a spectrum, level history or waveform."

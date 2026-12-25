@@ -1,0 +1,18 @@
+# PinchFX: curator notes
+
+For data/listings/virtualrobot-pinchfx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Labelled “use at your own risk”: a one-person project, no signing information, and a plug-in file downloaded straight from the code repository. Not installed or tested.
+- Synthtopia calls it open source, but the repository states no licence, so the price model is “free”.
+- Release date: the repository opened in February 2026 and the download was added on 21 March; no announcement date read.
+- No demo video found (one search).
+- Saturation & distortion and EQ & filter were the alternatives.
+- It sums the input to mono before the resonators, and the README describes a synth-style use; works on single notes, not tested on chords.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: the developer describes pitch-tracked harmonic resonators, and the resonator effect Resonate is filed there.

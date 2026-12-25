@@ -32,7 +32,7 @@ differentiators:
   - text: "Sends and receives audio over the computer's Ethernet port as a device on a Dante network, rather than linking apps on one computer."
   - text: "Handles up to 64x64 channels, or 128x128 with the DVS Pro subscription, at sample rates up to 192 kHz."
   - text: "Sold as a single-machine, transferable or yearly Pro licence; only Pro may be installed on virtual machines."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 industry_use: none found
 risk_label: none
 reality_confidence: high

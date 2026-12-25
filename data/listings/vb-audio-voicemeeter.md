@@ -21,7 +21,7 @@ first_release_confidence: low
 last_update: "2026-09"
 last_update_note: "Standard 1.1.3.0, Banana 2.1.3.0, Potato 3.1.3.0 (Sep 2026): Windows Audio Map view, Yellow and Green limiter effects, VBAN-Frame"
 added: 2026-12-09
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 differentiators:
   - text: "A standalone Windows mixing console with its own virtual audio devices and virtual ASIO drivers, so apps, mics and a DAW can be mixed and routed to any output."
   - text: "Comes in three editions (Standard, Banana, Potato) from 3 to 8 inputs and 2 to 8 buses, each free to use as donationware with a pay-what-you-want licence."

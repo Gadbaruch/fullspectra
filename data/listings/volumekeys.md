@@ -30,6 +30,7 @@ differentiators:
   - text: "Switches between speaker pairs on different interface outputs with a short fade, each pair keeping its own remembered level."
   - text: "Has mix-check switches built in: mono, Bass Focus (below 150 Hz only), Bass Night (less deep bass) and left/right balance."
   - text: "Falls back to the Mac speakers at a low level if the interface disconnects, and starts new interfaces at 10% volume."
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none
