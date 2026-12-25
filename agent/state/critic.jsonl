@@ -70,3 +70,11 @@
 {"date":"2026-12-24","slug":"dhplugins-halo-2","errors":[{"kind":"differentiator","what":"\"more than 50 Reese-tagged basses\" is not on the maker's page or the store page","fixed":true,"rule":"skill: never invent anything"}],"gap":"Is it still updated? No version date is published"}
 {"date":"2026-12-24","slug":"cableguys-timeshaper","errors":[{"kind":"other","what":"MIDI triggering missing","fixed":true,"rule":"skill research step: facts from the developer's page"}],"gap":"Should I buy this or the full ShaperBox bundle?"}
 {"date":"2026-12-24","slug":"orchestral-tools-tom-holkenborgs-percussion","errors":[{"kind":"price","what":"dollar price was a guess; the same error was in 12 more listings","fixed":true,"rule":"skill Step 4 prices: never convert one yourself"}],"gap":"What does it cost in dollars?"}
+{"date":"2026-12-25","slug":"cableguys-crushshaper","errors":[],"gap":"Is it worth buying alone, or is the ShaperBox 3 bundle the better deal?"}
+{"date":"2026-12-25","slug":"naturl-audio-al-1","errors":[],"gap":"How much latency and CPU does it add?"}
+{"date":"2026-12-25","slug":"migamo-home-bass","errors":[],"gap":"What does it sound like? There is no demo"}
+{"date":"2026-12-25","slug":"cableguys-pancake-2","errors":[],"gap":""}
+{"date":"2026-12-25","slug":"psp-audioware-psp-bbdelay","errors":[],"gap":"What is the longest delay time? (800 ms, 1600 ms in x2 mode)"}
+{"date":"2026-12-25","slug":"pssst-instruments-preparist","errors":[{"kind":"price","what":"price note still gave the ended $29 offer and a pack price no longer on the page","fixed":true,"rule":"none"}],"gap":"Do I need this if I own Avant-Gardist?"}
+{"date":"2026-12-25","slug":"izotope-stutter-edit-2","errors":[{"kind":"dates","what":"gave the 2020 launch; release notes list v2.1.0, Nov 2022","fixed":true,"rule":"skill Step 2.2 release history"},{"kind":"used-by","what":"\"none found\", but the product page quotes Claptone on version 2","fixed":true,"rule":"skill Step 2.8 famous use"},{"kind":"platforms","what":"system requirements missing","fixed":true,"rule":"skill Step 2.1 developer page"}],"gap":"Is it still being developed? The last release is from 2022"}
+{"date":"2026-12-25","slug":"dublive","errors":[],"gap":"Is there an iPhone app, and where do I get it?"}

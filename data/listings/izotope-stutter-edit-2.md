@@ -5,17 +5,17 @@ slug: izotope-stutter-edit-2
 developer: iZotope
 category: effects/multi-fx
 platforms: [macOS, Windows]
-platforms_note: "Mac and Windows plugin; gestures are triggered from MIDI notes"
+platforms_note: "macOS 14.7 to 26 (Intel and Apple Silicon) · Windows 10 and 11 · 64-bit only, no VST2 · gestures are triggered from MIDI notes or Auto mode"
 formats: [VST3, AU, AAX]
 price_usd: 199
 price_model: paid
-price_note: "$199 list at launch (often heavily discounted, e.g. $10 in a 2022 deal)"
+price_note: "$199 on izotope.com (read 25 Dec 2026) · free trial · has been heavily discounted, e.g. $10 in a 2022 deal"
 difficulty: intermediate
 difficulty_reason: "Auto mode and presets give results at once; designing gestures and routing MIDI triggers takes learning."
 first_release: "2020-06"
 first_release_confidence: high
-last_update: "2020-06"
-last_update_note: "Version 2 launched June 2020; later updates not checked"
+last_update: "2022-11"
+last_update_note: "v2.1.0 (22 Nov 2022), the latest in iZotope's release notes"
 added: 2026-12-08
 differentiators:
   - text: "Each MIDI key triggers a gesture: a timed sequence of stutters, buffer repeats, filters and delays that sweep over its length."
@@ -29,7 +29,7 @@ keywords:
     why: "Played live from a keyboard or controller."
   - k: chaotic
     why: "Gestures pile up repeats, filters and tape stops."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -37,10 +37,12 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://www.izotope.com/en/products/stutter-edit.html
+url: https://www.izotope.com/products/stutter-edit
 links:
   - label: Developer
-    url: https://www.izotope.com/en/products/stutter-edit.html
+    url: https://www.izotope.com/products/stutter-edit
+  - label: Release notes
+    url: https://www.izotope.com/pages/release-notes/stutter-edit
 images:
   - src: /images/tools/izotope-stutter-edit-2/ui-1.webp
     alt: "Stutter Edit 2 editor with stutter and buffer rows, effect list and curve editor"
@@ -76,7 +78,11 @@ mentions:
     url: https://www.musicradar.com/reviews/izotope-stutter-edit-2
     date: "2020-11"
     note: "Review."
-used_by: []
+used_by:
+  - who: "Claptone (producer and DJ)"
+    what: "Describes playing its glitches from a keyboard, as a small extra for listeners and dancers (developer's site)."
+    source_url: https://www.izotope.com/products/stutter-edit
+used_by_note: "From a testimonial on the developer's site."
 ---
 
 ## Summary

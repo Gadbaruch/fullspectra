@@ -57,3 +57,4 @@ For data/listings/arturia-efx-ambient.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer Sprite; no change.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
 - 2026-12-24 comparative claims checked against Mango; no change
+- 2026-12-25 re-verified: price still $79; its page asks for macOS 10.13+, not the 11+ in Arturia's shared note, so it now has its own platforms note. Version not re-read. (agent loop)

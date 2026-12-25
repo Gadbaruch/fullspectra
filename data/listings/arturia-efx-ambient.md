@@ -5,6 +5,7 @@ slug: arturia-efx-ambient
 developer: Arturia
 category: effects/multi-fx
 platforms: [macOS, Windows]
+platforms_note: "macOS 10.13+ · Windows 10+ (not ARM) · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX]
 price_usd: 79
 price_eur: 79

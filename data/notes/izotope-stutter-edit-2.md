@@ -49,3 +49,4 @@ For data/listings/izotope-stutter-edit-2.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer Sprite; no change.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
 - 2026-12-24 comparative claims checked against Mango; no change
+- 2026-12-25 critic: re-read the product page and release notes. Fixed last update (v2.1.0, Nov 2022; was the 2020 launch), system requirements, price date, moved product link; added the Claptone testimonial as "used by" (was "none found"). The page also quotes Bedrock and Butch Vig on "Stutter Edit" without a version, left out. (agent loop)

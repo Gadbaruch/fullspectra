@@ -11,7 +11,7 @@ platforms_note: "Windows 10 or later, 64-bit · macOS 10.13 or later · AAX need
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 49
 price_model: paid
-price_note: "$49 list (ex. tax); $29 when read (pssst-instruments.com, 19 Dec 2026) · $108 list with Destruktor, $168 with Avant-Gardist · includes 440 WAV one-shots and 30 loops"
+price_note: "$49 (ex. tax) on pssst-instruments.com (25 Dec 2026; it was $29 on 19 Dec) · with Destruktor $88, list $108 · includes 440 WAV one-shots and 30 loops"
 difficulty: beginner
 difficulty_reason: "One preset maps the sounds across the keyboard; dice, round robin modes and effects are on two simple pages."
 first_release: "2025-07"

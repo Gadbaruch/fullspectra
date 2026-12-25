@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "checked": 150,
- "total": 2373,
- "items": [
-  {
-   "url": "https://www.rocksmith.com/",
-   "checked": "2026-12-24",
-   "status": 200,
-   "final": "https://www.ubisoft.com/it-it/game/rocksmith/plus",
-   "slugs": [
-    "rocksmith-plus"
-   ],
-   "fails": 0
-  }
- ]
+ "total": 2490,
+ "items": []
 }
