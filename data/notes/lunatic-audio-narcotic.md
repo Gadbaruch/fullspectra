@@ -1,0 +1,17 @@
+# Narcotic: curator notes
+
+For data/listings/lunatic-audio-narcotic.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- What the free “Microdose” version includes or leaves out isn’t stated on the page, so the listing stays “paid”.
+- No changelog found, so the last update is the launch date; the maker’s product page still shows a 2021 intro-offer countdown.
+- A KVR user review (seen in search results only) reports crashes; not verified.
+- The maker’s page carries quotes from composers and artists (Jordan Rudess, Charlie Clouser, The Crystal Method and others). They are endorsements and don’t name a project, so they aren’t listed as “used by”. One shared search found nothing independent.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/multi-fx: the developer calls it a multi-effect.

@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Release notes from 10 Sep 2026; Steam release 24 Sep 2026; version 3.6 with pads, Pixel Control and Learn mode on 20 Nov 2026"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: visual
     why: "A keyboard visualiser first: 14 designs show velocity, pressure, bend and timbre on every key."

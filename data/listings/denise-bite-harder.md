@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "v1.3 on the legacy downloads page; its date isn't given"
 added: 2026-12-20
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: gritty
     why: "Sample-rate and bit reduction with a drive stage."

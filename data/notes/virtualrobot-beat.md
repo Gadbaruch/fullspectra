@@ -1,0 +1,18 @@
+# Beat: curator notes
+
+For data/listings/virtualrobot-beat.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Labelled “use at your own risk”: a one-person project, no signing information, and a plug-in file downloaded straight from the code repository. Not installed or tested.
+- Release date: the code went public in January 2026 and the download was added in March; no announcement date read.
+- No demo video found (one search).
+- VirtualRobot’s PinchFX, Breathalyzer and Cutter aren’t listed yet.
+- “Used by”: none found, not searched in depth.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under utilities/midi-tools: the developer calls it a MIDI generator.

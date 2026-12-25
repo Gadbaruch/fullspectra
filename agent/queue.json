@@ -17767,9 +17767,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soniclab-starwaves-3"
   },
   {
    "name": "PolyNodes",
@@ -17833,9 +17834,10 @@
     "https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "virtualrobot-beat"
   },
   {
    "name": "PinchFX",
@@ -18766,8 +18768,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "aberrant-dsp-digitalis"
   },
   {
    "name": "Sugar",
@@ -18779,8 +18782,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "process-audio-sugar"
   },
   {
    "name": "BACKMASK",
@@ -18792,8 +18796,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "freakshow-industries-backmask"
   },
   {
    "name": "Narcotic",
@@ -18805,8 +18810,9 @@
    ],
    "score": 4,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "lunatic-audio-narcotic"
   },
   {
    "name": "BB Tubes",

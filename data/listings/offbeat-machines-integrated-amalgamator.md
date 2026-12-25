@@ -41,7 +41,7 @@ approved_by:
 - claude
 approved_on: '2026-12-18'
 added: '2026-12-18'
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 url: https://offbeatmachines.com/integrated-amalgamator/
 stores: []
 links:

@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Hard-tuned voices, stutters, skips and everything pushed a little too loud."
 how_picked: "Tools that do the obvious-on-purpose moves: robotic and pitched vocals, stutter edits and broken-playback artefacts, blown-out distortion and loudness, and a couple of ways to write it all. Two are free."
-updated: 2026-12-09
+updated: 2026-12-25
 sections:
   - heading: Voices
     picks:
@@ -26,8 +26,8 @@ sections:
         why: "Draw speed shifts, stutter steps and direction changes on a graph and the granular engine follows. Tape stops and glitch edits on anything."
       - tool: unfiltered-audio-lo-fi-af
         why: "Four degradation modules, from broken-mic convolution to MP3 artefacts, bit crushing and CD skips. Digital damage on purpose."
-      - tool: soundtoys-crystallizer
-        why: "Slices audio, reverses and pitch-shifts the pieces and feeds them back into shimmering or glitchy textures, after the Eventide H3000's Crystal Echoes."
+      - tool: aberrant-dsp-digitalis
+        why: "Lost data, crushed bits and random beat repeats in three windows you can reorder, with a step sequencer to set the damage in time."
       - tool: cableguys-timeshaper
         why: "Draw a curve for playback time and get stutters, half-time, reverse and tape stops, per frequency band."
   - heading: Too loud

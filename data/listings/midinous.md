@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2024-03"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A non-linear MIDI sequencer: notes are points connected by paths, with no fixed timeline."
   - text: "Logic-gate style branching makes complex looping sequences."

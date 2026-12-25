@@ -31,6 +31,7 @@ differentiators:
   - text: "Each of the four voices sounds from its own horn in spatial audio, so leaning in or turning the plate moves a voice closer."
   - text: "Plays in your own room, a power station turbine hall or a disused steelworks in Dortmund."
   - text: "Swaps preset banks with Thermo3, the desktop synth it shares an engine with."
+peers_checked: 2026-12-25
 tags: [experimental]
 industry_use: none found
 risk_label: none

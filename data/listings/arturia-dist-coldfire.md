@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A dual-engine distortion with over 150 presets."
   - text: "Aimed at aggressive sound design on drums, synths and basses."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [funky-design]
 keywords:
   - k: gritty

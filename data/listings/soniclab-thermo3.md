@@ -32,6 +32,7 @@ differentiators:
   - text: "Six injection modes push the system off balance on purpose, from capturing and feeding back a moment to scattering short grains."
   - text: "A heat stage inside the feedback loop has its own heat, cooling, noise and strength controls."
   - text: "Oscillators can run on feedback alone, with no waveform of their own, and each voice can leave on a separate mono output."
+peers_checked: 2026-12-25
 tags: [experimental]
 industry_use: none found
 risk_label: none

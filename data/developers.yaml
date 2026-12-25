@@ -7999,3 +7999,36 @@ loopbatch:
   about: "Independent site of small browser tools for loops and tempo; its owner isn’t named."
   checked: false
   source: https://audiobpmcalculator.com/
+
+aberrant-dsp:
+  name: Aberrant DSP
+  site: https://aberrantdsp.com/
+  kind: indie
+  about: "Makes character effects with hand-drawn interfaces, including SketchCassette, ShapeShifter and Lair."
+  checked: false
+  source: https://aberrantdsp.com/plugins/
+
+process-audio:
+  name: Process.Audio
+  site: https://process.audio/
+  kind: indie
+  about: "Plug-in arm of the audio training site Puremix, led by mix engineer Fab Dupont."
+  checked: false
+  source: https://process.audio/en/about
+
+freakshow-industries:
+  name: Freakshow Industries
+  site: https://freakshowindustries.com/
+  kind: indie
+  size: small
+  about: "Small company making strange effects for sound designers and experimental producers, including Mishby and Dumpster Fire."
+  checked: false
+  source: https://freakshowindustries.com/about
+
+lunatic-audio:
+  name: Lunatic Audio
+  site: https://lunaticaudio.com/
+  kind: indie
+  about: "Makes the effects Narcotic and Rocket Fuel, and Retro Pong, a playable Pong inside a plug-in."
+  checked: false
+  source: https://lunaticaudio.com/plug-ins/narcotic/

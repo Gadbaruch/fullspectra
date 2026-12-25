@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Four vacuum-tube stages in series and parallel add saturation and density."
   - text: "Makes tracks fuller and louder at the same peak level."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

@@ -1,0 +1,17 @@
+# Backmask: curator notes
+
+For data/listings/freakshow-industries-backmask.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Image: the official product page only has small partial artwork and a 216-pixel-wide video, so the Gearnews screenshot from 2017 is used; the current 1.03 may look slightly different.
+- How the modes, hold switch and chunk knob work comes from search excerpts of Bedroom Producers Blog and KVR; the BPB page itself didn’t open for us.
+- The maker’s site jokingly calls its no-pay licence “stealing”. It is the maker’s own offer, not a crack.
+- “Used by”: none found. One shared search, not the full famous-use set.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/delay: the developer calls it a “chaotic reverser” and tags it reverser and delay; the other reverse delay, Skew v2, is filed there too.

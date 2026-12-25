@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 1.1.0 on the product page, 24 Dec 2026; the maker’s 19 Dec guide covers it"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Two filtered drive paths, each with its own drive type, low and high cut, level and width, are mixed under an untouched dry signal."
   - text: "Sub Return leaves the first 74 ms of a kick alone, then lifts the deep bass of its tail and pulls it back before the next hit."

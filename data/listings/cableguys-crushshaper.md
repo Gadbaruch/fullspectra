@@ -23,7 +23,7 @@ differentiators:
   - text: "Splits the sound into up to three bands, so you can crush only the hats, or only the bass, of a full loop."
   - text: "Curves can restart from MIDI notes or from hits in the audio, and envelope followers tie the crushing to how loud the input is."
   - text: "Jitter, dither, a pre-filter and a treble control steer it between raw aliasing and a smoother vintage digital tone."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: lo-fi
     why: "Lower bit depth and sample rate, down to 8-bit and below."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021-08"
 last_update_note: "v1.3 (Aug 2021, KVR), the latest release found"
 added: 2026-12-15
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Locks the pitch wheel to a scale, so every bend lands on a note in the key you chose."
   - text: "Bends whole chords from a normal keyboard by turning MIDI into MPE, with each note moving to its own place in the scale."

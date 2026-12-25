@@ -22,7 +22,7 @@ differentiators:
   - text: "Delay and flanger modes use the virtual tape heads."
   - text: "Compander models of five noise-reduction systems can decode old encoded cassettes, or be misused as an effect."
   - text: "Runs on Linux as well as macOS and Windows, which few plugins in this category do."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Tape saturation, transient smoothing and compression."

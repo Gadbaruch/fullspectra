@@ -91,7 +91,7 @@ mentions:
     date: "2024-09"
     note: "Suite review: overlaps with IK's tape models but puts retro degradation on one panel."
 used_by: []
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 ---
 
 ## Summary

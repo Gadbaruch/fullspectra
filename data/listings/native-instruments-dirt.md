@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two analogue-modelled distortion stages in series or parallel, with a blend between them."
   - text: "Wavefolding, bias and tilt controls."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: gritty
     why: "Stompbox distortion from subtle drive to full fuzz."

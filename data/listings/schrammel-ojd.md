@@ -29,6 +29,7 @@ differentiators:
   - text: "Models the circuit of one overdrive pedal, named as the Fulltone OCD by MOD Audio, which offers OJD on its own pedalboards."
   - text: "Looks like the pedal: Volume, Drive and Tone knobs, an LP/HP switch and a bypass, with no presets or modes to learn."
   - text: "Open source under the GPL, so you can read the pedal model’s code or build the plug-in yourself."
+peers_checked: 2026-12-25
 tags: [open-source, emulation]
 industry_use: none found
 risk_label: none

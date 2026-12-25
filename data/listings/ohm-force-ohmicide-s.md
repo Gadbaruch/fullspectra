@@ -33,7 +33,7 @@ keywords:
     why: "Odd algorithms and per-band feedback push sounds into unpredictable territory."
   - k: detailed
     why: "Separate processing on every frequency band, with an analyser across the top."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

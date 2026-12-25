@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2022-04"
 last_update_note: "iOS 1.1 in Apr 2022; BLEASS’s desktop screenshot shows 1.3.0, date not found"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Distorts by frequency modulation: an oscillator that tracks the input’s pitch modulates it, or is modulated by it."
   - text: "A third algorithm lets the input modulate itself, as phase distortion does."

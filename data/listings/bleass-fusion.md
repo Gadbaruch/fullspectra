@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2023-10"
 last_update_note: "iOS 1.2, 11 Oct 2023 (App Store); BLEASS’s desktop screenshot also shows 1.2.0"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "The distortion curve is read from a wavetable: 58 are included, and you can add your own files."
   - text: "Moving through the wavetable or folding its shape changes the distortion while it plays, by hand or by modulation."

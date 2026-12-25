@@ -1,0 +1,18 @@
+# Sugar: curator notes
+
+For data/listings/process-audio-sugar.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar list price not shown on the page we read, only euros.
+- MusicRadar’s review date is taken from its July 2019 review round-up.
+- “Used by” quotes come from the maker’s own page, not from independent interviews; no independent use found in one shared search.
+- The maker’s spec table still says “VST”; CLAP was added in 2.0.4 (Sept 2026) and VST3 is named by Gearnews.
+- MusicTech reviewed it, but its robots.txt blocks ClaudeBot, so the review wasn’t read or linked.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: the developer calls it a “multiband harmonic enhancer” built on saturation.

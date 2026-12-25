@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Three sections: wow and flutter, tape aging with crinkle, and a resonant filter."
   - text: "Modelled on NEOLD's own approach to tape modulation."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

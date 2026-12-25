@@ -25,7 +25,7 @@ differentiators:
   - text: "MPE output bends each voice from one chord to the next, live or from the sequencer."
   - text: "Sold as a desktop plug-in and a separate low-cost iPad app (AUv3 and standalone) that sends MIDI to hardware and syncs over Ableton Link."
 tags: [generative]
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: generative
     why: "Chords, voicings and progression patterns come from user-guided randomisation."

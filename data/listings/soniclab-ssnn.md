@@ -34,6 +34,7 @@ differentiators:
   - text: "The audio you feed in does two jobs: its spectrum sets the network’s connections, and its samples become the material the engines rework."
   - text: "A bundled plug-in, NNnotes, turns the neurons’ spikes into MIDI notes, so the network can play other instruments."
   - text: "Spikes can be snapped to a rhythmic grid, with an arpeggiator and Scala tunings to pull the network towards notes and patterns."
+peers_checked: 2026-12-25
 tags: [experimental]
 industry_use: none found
 risk_label: none

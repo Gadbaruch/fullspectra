@@ -1,0 +1,17 @@
+# Digitalis: curator notes
+
+For data/listings/aberrant-dsp-digitalis.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 1.1.1 for Linux has no date in the update log; the file sits in a November 2026 folder.
+- Multi-FX was the alternative; the maker calls it a “multi-effect digital degradation and glitch tool”, and degradation is the point.
+- MusicTech reviewed it, but its robots.txt blocks ClaudeBot, so the review wasn’t read or linked.
+- “Used by” comes from one search across several outlets, not the full famous-use set.
+- Demo videos checked by title and channel, not watched.
+- Reddit is closed to our search tool, so no sentiment recorded.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/lo-fi-degrade: the developer calls it a “digital degradation and glitch tool”.

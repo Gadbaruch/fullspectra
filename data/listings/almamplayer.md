@@ -19,7 +19,7 @@ first_release_confidence: low
 last_update: "2023-02"
 last_update_note: "Latest itch.io development post, 26 Feb 2023; the code on GitHub was last changed in Oct 2024"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [open-source]
 differentiators:
   - text: "A MIDI visualiser that turns MIDI files into colourful scrolling-note videos."

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Softube's catalogue-wide version 2.6.48 (released 11 Nov 2026, Softube release notes; KVR lists Harmonics at 2.6.48); no Harmonics-specific changelog found"
 added: 2026-12-14
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: gritty
     why: "Distortion from subtle saturation up to heavy drive on drums, guitars, bass and synths."

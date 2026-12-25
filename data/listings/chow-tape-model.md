@@ -24,7 +24,7 @@ differentiators:
   - text: "Open source, and free on every platform it runs on, including Linux and iPhone or iPad."
   - text: "A physical model of how tape magnetises, from a 2019 DAFx research paper, with a choice of solver modes."
   - text: "Sets the tape's physics directly: head gap, tape thickness, spacing, azimuth and speed, plus a section for worn, degraded tape."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Tape saturation and head bump on anything from single tracks to the mix."

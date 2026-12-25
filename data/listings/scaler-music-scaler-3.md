@@ -22,7 +22,7 @@ differentiators:
   - text: "Suggests chords and progressions by genre and mood, and can detect the key and chords of audio or MIDI you play into it."
   - text: "Hosts your own VST and AU instruments and effects on its chord tracks and MIDI lanes."
   - text: "Arranges chords, melody, bass and phrases on a multi-lane timeline before you drag them to your DAW."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: educational
     why: "Shows scales, chord relationships and voice leading as you work."

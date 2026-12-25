@@ -29,6 +29,7 @@ differentiators:
   - text: "A Focus bar on nine of the 12 effects limits each one to a frequency range, so drive or delay can leave the low end alone."
   - text: "A Time shift module moves the track up to 40 ms earlier or later inside the chain."
   - text: "Includes a tuner with its own reference pitch and a mute for playing live, next to the 12 effects."
+peers_checked: 2026-12-25
 tags: []
 industry_use: none found
 risk_label: none
