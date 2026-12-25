@@ -12,3 +12,4 @@ For data/listings/sinevibes-inertia.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Modulation beside Sinevibes Switch; Sinevibes calls it an "envelope sequencer effect plugin".
+- 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).

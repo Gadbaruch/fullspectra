@@ -1,0 +1,17 @@
+# Gong Amp: curator notes
+
+For data/listings/audiothing-gong-amp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: Amp sims, because AudioThing calls it an “Experimental Amplifier Plugin”. Reverb was the alternative, since it’s used much like a resonant space.
+- App Store price: $9.99 on 25 Dec 2026. Synth Anatomy gave $15.99 as the regular iOS price in Aug 2023, so $9.99 may be a sale price. Recheck.
+- Hainbach co-designed it, so they aren’t listed under “used by”.
+- Not checked: Eowave’s current version of the hardware (CDM said in 2021 it was coming back).
+- “Used by”: two shared searches across producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/amp-sims: AudioThing calls it an “Experimental Amplifier Plugin”.

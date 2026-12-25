@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Tremolo modelled on the Fender Vibrolux and Wurlitzer, extended into a beat-synced auto-gate."
   - text: "A rhythm editor with swing and accents for chopping patterns."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Waveshapes measured from a Fender Vibrolux and a Wurlitzer, through an analog mode."

@@ -17,3 +17,4 @@ For data/listings/uvi-thorus-xt.md. Never shown on the site.
 - 2026-12-22 filed under Modulation: UVI calls it an “extended chorus designer”
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).
+- 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).

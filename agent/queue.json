@@ -18263,15 +18263,16 @@
   {
    "name": "Gong Amp",
    "developer": "AudioThing",
-   "url": "",
+   "url": "https://www.audiothing.net/effects/gong-amp/",
    "why": "discovery candidate: 2 outlets (CDM, Gearnews); Plugin Boutique Instruments / Virtual Instruments",
    "sources": [
     "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8471-Gong-Amp",
     "https://cdm.link/gong-amp-simulates-metallic-resonator-in-plug-in-by-audiothing-and-hainbach-hands-on/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "audiothing-gong-amp"
   },
   {
    "name": "MetaPiano",
@@ -18410,15 +18411,16 @@
   {
    "name": "Tekturon",
    "developer": "D16 Group",
-   "url": "",
+   "url": "https://d16.pl/tekturon",
    "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Delay",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/3371-Tekturon",
     "https://www.musicradar.com/reviews/d16-group-tekturon"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "d16-tekturon"
   },
   {
    "name": "RP-Delay",
@@ -18462,15 +18464,16 @@
   {
    "name": "Antresol",
    "developer": "D16 Group",
-   "url": "",
+   "url": "https://d16.pl/antresol",
    "why": "discovery candidate: 2 outlets (Synthtopia, Bedroom Producers Blog); Plugin Boutique Effects / Flanger",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/12-Flanger/1580-Antresol",
     "https://bedroomproducersblog.com/2015/08/14/d16-antresol-review/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "d16-antresol"
   },
   {
    "name": "BLEASS Arpeggiator",
@@ -18674,28 +18677,30 @@
   {
    "name": "The Orb",
    "developer": "AudioThing",
-   "url": "",
+   "url": "https://www.audiothing.net/effects/the-orb/",
    "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Effects / Filter",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/2888-The-Orb",
     "https://www.musicradar.com/reviews/audiothing-the-orb"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "audiothing-the-orb"
   },
   {
    "name": "Filterjam",
    "developer": "AudioThing",
-   "url": "",
+   "url": "https://www.audiothing.net/effects/filterjam/",
    "why": "discovery candidate: 2 outlets (Synthtopia, Bedroom Producers Blog); Plugin Boutique Effects / Filter",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/3022-Filterjam",
     "https://www.synthtopia.com/content/2022/11/12/audiothing-releases-filterjam-as-a-free-download-for-linux/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "audiothing-filterjam"
   },
   {
    "name": "Filtryg",
@@ -18903,8 +18908,10 @@
     "https://www.gearnews.com/d16-group-release-decimort-2-high-quality-bit-crusher/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "d16-decimort-2",
+   "url": "https://d16.pl/decimort2"
   },
   {
    "name": "Spinn",

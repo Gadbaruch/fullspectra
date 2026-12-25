@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Just one low-pass or high-pass filter, taken from FabFilter's One synth."
   - text: "An envelope follower moves the cutoff, and the gain controls push it into saturation and self-oscillation."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Uses the analog-sounding filter from FabFilter One, described as smooth and creamy."

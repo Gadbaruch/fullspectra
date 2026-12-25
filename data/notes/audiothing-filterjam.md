@@ -1,0 +1,15 @@
+# Filterjam: curator notes
+
+For data/listings/audiothing-filterjam.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Interface image: an iPad App Store screenshot from Dec 2022, cropped; version 1.3.4 may look slightly different.
+- The email form also asks for consent to AudioThing’s newsletter.
+- “Used by”: two shared searches across producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/eq-filter: AudioThing calls it a “Multiband Resonant Filter”.

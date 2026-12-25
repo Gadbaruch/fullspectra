@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Six floating bands, each with its own EQ plus compression or expansion."
   - text: "Mid-side processing, sidechain and a real-time analyser."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Surgical dynamic EQ that only acts when needed."

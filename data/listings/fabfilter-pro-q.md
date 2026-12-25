@@ -22,7 +22,7 @@ differentiators:
   - text: "Up to 24 bands with dynamic and spectral-dynamic modes, drawn on a large spectrum display."
   - text: "The only EQ in this category that handles Dolby Atmos up to 9.1.6."
   - text: "Zero latency, linear phase or Natural Phase, plus EQ Match; also runs as AUv3 on iPad."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Zero-latency, Natural Phase and linear-phase modes leave the signal uncoloured."

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A six-band console-style EQ with two switchable curve characters."
   - text: "High- and low-pass filters, for anything from subtle shading to aggressive shaping."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: bright
     why: "Shelving and bell curves to add presence and air."

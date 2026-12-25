@@ -42,3 +42,4 @@ For data/listings/xfer-djmfilter.md. Never shown on the site.
 - 2026-12-23 comparative claims checked against PSP Tilt-Q and BLEASS Peaks: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new Air and RP-EQ: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new mastering-the-mix-reso and sinevibes-malfunction: still hold (agent loop).
+- 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).

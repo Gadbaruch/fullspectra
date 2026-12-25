@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-04"
 last_update_note: "2.1.4, 15 Apr 2024 (Sinevibes updates page)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Up to 16 chorus layers, each with its own modulation generator and its own feedback line."
   - text: "Three quality settings change the character: Lo-Fi steps and aliases, Vintage is darker, and Modern is the clean one."

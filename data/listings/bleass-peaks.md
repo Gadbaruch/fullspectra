@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Launch month; the App Store still shows version 1.0 (26 Mar 2026)"
 added: 2026-12-23
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "hands-on"
     why: "You play the filter from a keyboard, with MPE support."

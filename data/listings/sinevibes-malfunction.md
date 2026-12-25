@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "3.0.0, 29 Oct 2026 (Sinevibes updates page)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A filter model wired wrongly on purpose, so it screams, chokes and self-oscillates instead of filtering cleanly."
   - text: "Two bend modes: A is the original character, B adds a heavier, bassier one."

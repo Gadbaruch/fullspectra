@@ -19,7 +19,7 @@ last_update: "2023-12"
 last_update_note: "launch (Sound On Sound, 20 Dec 2023); a later version 1.1.0 exists but its date was not found"
 keywords: [{"k": "vintage", "why": "Comes from the stereo 'vibrato' of 1970s Rhodes pianos."}, {"k": "hardware-like", "why": "Models one circuit and shows it as one small panel."}, {"k": "minimal", "why": "A single panel with five controls and sync."}]
 differentiators: [{"text": "Models the Vari-Pan circuit of the Rhodes MK8, the current version of the suitcase piano's stereo 'vibrato'."}, {"text": "One fader morphs the pan wave from square through sine and triangle to ramp, with Slew and Smooth to round or bend it."}, {"text": "The pan rate reaches audio speed, where movement turns into ring-modulation tones."}]
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: ["emulation"]
 risk_label: "none"
 reality_confidence: "high"

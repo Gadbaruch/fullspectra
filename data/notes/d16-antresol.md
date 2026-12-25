@@ -1,0 +1,16 @@
+# Antresol: curator notes
+
+For data/listings/d16-antresol.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- D16’s page says only “classic stomp box” and “Mistress”; the Electric Mistress is named by MusicRadar.
+- The 1024-stage length and Depth x2 are new in 1.4.0; the videos show older versions.
+- “Used by” is a testimonial on D16’s own page, not independent. David Guetta’s quote there is about D16 plug-ins in general, so it’s left out.
+- “Used by”: two shared searches across producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/modulation: D16 calls it an “Analog BBD Stereo Flanger”.

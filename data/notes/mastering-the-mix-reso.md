@@ -14,3 +14,4 @@ For data/listings/mastering-the-mix-reso.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under EQ & filter with the other resonance suppressors (Smooth Operator Pro, Anina): developer calls it a "dynamic resonance suppressor".
+- 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).

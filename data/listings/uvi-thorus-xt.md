@@ -30,7 +30,7 @@ differentiators:
   - text: "Two chorus engines, a clean digital one and a modelled bucket-brigade one, share the same controls, so you can switch and hear the same movement."
   - text: "The number of voices sweeps smoothly from one to eight, with the last voice fading in or out."
   - text: "Opens up what chorus hardware keeps fixed: alias filtering, clock rate, compander and per-voice variation."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

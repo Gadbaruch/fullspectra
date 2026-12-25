@@ -1,0 +1,17 @@
+# The Orb 2: curator notes
+
+For data/listings/audiothing-the-orb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page is titled “The Orb 2”; the App Store and manual say “The Orb”. The slug has no number because version 2 is a free update of the same product.
+- The videos (2016 onwards) appear to show version 1; no official version 2 video found.
+- “Used by” is a testimonial on AudioThing’s own page, probably about version 1.
+- A Computer Music edition (The Orb CM) was given away with the magazine; not checked whether it’s still available.
+- “Used by”: two shared searches across producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/eq-filter: AudioThing calls it a “Formant Filter Plugin”.

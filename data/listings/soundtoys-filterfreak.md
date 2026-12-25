@@ -20,7 +20,7 @@ differentiators:
   - text: "A programmable rhythm editor with groove drives the filter, alongside LFO, envelope follower, ADSR and sample-and-hold."
   - text: "Seven saturation styles let the filters break up like hardware."
   - text: "Comes as FilterFreak 1 (one filter) and FilterFreak 2 (two filters)."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Resonant analog-style sweeps that self-oscillate."

@@ -11,3 +11,4 @@ For data/listings/sinevibes-malfunction.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under EQ & filter: Sinevibes calls it a "circuit-bent filter effect"; Saturation & distortion was the alternative.
+- 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).

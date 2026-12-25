@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-22
+updated: 2026-12-25
 sections:
   - heading: Sample and chop
     picks:
@@ -22,8 +22,8 @@ sections:
     picks:
       - tool: unfiltered-audio-needlepoint
         why: "Physically models the record, stylus and turntable rather than looping noise, from subtle record colour to warped playback."
-      - tool: waves-rogue-samptone
-        why: "Six vintage digital sampler circuits, each with its own quirks, from crunchy and dusty to punchy and fat. Made for beatmakers."
+      - tool: d16-decimort-2
+        why: "Copies the converters of early Akai and E-mu samplers, with an MPC60 preset. Anthony Kilhoffer, a producer for Kanye West and Jay-Z, calls it a favourite secret plugin (MusicRadar)."
       - tool: xln-audio-rc-20-retro-color
         why: "Noise, wobble, distortion and bit-crush modules with one Magnitude knob; version 2 adds an echo."
   - heading: Drums that knock

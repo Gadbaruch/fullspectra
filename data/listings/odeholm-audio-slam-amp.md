@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "On sale since 23 Sep 2026 (developer's store); no dated later version found"
 added: 2026-12-16
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 keywords:
   - k: aggressive
     why: "Built for breakdowns and low-tuned metal riffs."

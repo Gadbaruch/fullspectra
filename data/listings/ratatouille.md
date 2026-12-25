@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "v0.9.12, 15 Nov 2026 (GitHub releases)"
 added: 2026-12-18
-peers_checked: 2026-12-19
+peers_checked: 2026-12-25
 keywords:
   - k: realistic
     why: "Blends neural captures of real amps through cabinet impulse responses."

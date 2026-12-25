@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Draw an LFO curve for volume, filter or pan, mostly used for sidechain pumping without a kick."
   - text: "Switch between 12 graphs by MIDI note, or send the curve out as MIDI CC."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: visual
     why: "You draw the volume, filter and pan curves and see them move."

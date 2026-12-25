@@ -1,0 +1,17 @@
+# Tekturon: curator notes
+
+For data/listings/d16-tekturon.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Gearnews (9 May 2017) gives 15 May 2017 as the planned date; the actual day wasn’t confirmed.
+- Last update: the changelog has no date for 1.2.2. Antresol’s 1.3.2, with nearly the same list of changes, is dated 6 Feb 2023, so Feb 2023 is inferred.
+- “Used by” is a testimonial on D16’s own page, not independent.
+- Bonedo’s page was read only in part; its delay round-up of 2024 (search excerpt) calls the plug-in dated.
+- “Used by”: two shared searches across producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/delay: D16 calls it a “Multitap Sequenced Delay”.

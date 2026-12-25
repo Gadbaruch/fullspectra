@@ -23,7 +23,7 @@ differentiators:
   - text: "Six dynamic bands with six sidechain options, plus Global Dynamics for the transient and tonal layers that run before or after the EQ."
   - text: "Bands can be panned: each targets left, right, mid, side or a continuous pan/width position."
   - text: "Tracking Bypass switches off processing in every instance at once for low-latency recording."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: detailed
     why: "Separate control over the attack and the sustained tone of each band."

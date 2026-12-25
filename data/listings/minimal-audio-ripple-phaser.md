@@ -21,7 +21,7 @@ differentiators:
   - text: "Seven modes: classic, inverted and clean phasing, lowpass, highpass and bandpass phaser-filter hybrids, and an all-pass Disperse mode."
   - text: "Up to 24 notches placed with Center, Spread and a Bend control that skews them toward the lows or highs; the LFO can sweep Bend for barber-pole effects."
   - text: "Left-right cross-feedback and a stereo frequency offset for wide stereo phasing, with an output soft clipper to tame resonance."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Disperse and filter modes go from phasing to modal resonances and complex spectra."

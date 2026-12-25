@@ -31,7 +31,7 @@ differentiators:
   - text: "40 filter models in one plug-in, two of them neural models learned from real Eurorack modules: an analog band-pass and a four-band resonator."
   - text: "A parameter-lock sequencer of 8 to 64 steps can lock a different setting, or a different filter model, to every step, with probability and conditions."
   - text: "A second filter runs in series, parallel or stereo split, and STRIKE plucks the resonator models from transients, a tempo division or by hand."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [ai, emulation]
 industry_use: "none found"
 risk_label: none

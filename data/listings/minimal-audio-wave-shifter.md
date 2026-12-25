@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "KVR lists version 1.4.0 in December 2026; its date wasn't found; year = when it was confirmed listed"
 added: 2026-12-14
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Frequency shifting, ring modulation and amp modulation in one, in stereo or mid/side, with the oscillator set in Hz, tuned to MIDI notes or synced to tempo."
   - text: "The shifting oscillator can itself be frequency-modulated by a sine, noise, the input, its own output or an external sidechain, with soft sync for harmonic distortion."

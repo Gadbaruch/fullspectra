@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A dynamic EQ whose M/S Cross-Feed lets the mid trigger processing on the sides, or the other way round."
   - text: "For example, lifting room sound only on snare hits."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

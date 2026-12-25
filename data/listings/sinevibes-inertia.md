@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "3.1.0, 28 Sep 2026 (Sinevibes updates page)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "An envelope sequencer for volume: up to 32 steps, each with its own envelope type, divisions, polarity and level."
   - text: "More than 50 envelope shape variations, smoothed by an analog-style lag filter before they reach the level."

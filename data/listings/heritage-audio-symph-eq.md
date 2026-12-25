@@ -73,7 +73,7 @@ mentions:
     date: 2024-12
     note: Launch news listing every band frequency, the gain steps, formats and price.
 used_by: []
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 ---
 
 ## Summary

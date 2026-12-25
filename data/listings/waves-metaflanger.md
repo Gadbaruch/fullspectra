@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Vintage tape-style flanging, phasing and chorus."
   - text: "From gentle chorus to jet sweeps."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Vintage tape flanging."
