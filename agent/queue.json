@@ -18690,6 +18690,412 @@
    "added": "2026-12-25",
    "new_maker": true,
    "reason": "checked 25 Dec 2026: mok.com robots.txt disallows everything for all but Google"
+  },
+  {
+   "name": "OpenBand",
+   "developer": "iltempe",
+   "url": "https://www.openband.it",
+   "why": "GitHub topic search 2026-12-25: free, open-source browser and desktop music studio (MIT)",
+   "sources": [
+    "https://github.com/iltempe/openband"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Re-Rebirth",
+   "developer": "varyform",
+   "url": "https://rb.varyform.info",
+   "why": "GitHub topic search 2026-12-25: free browser tribute to ReBirth RB-338, opens original .rbs songs; check licence (GitHub shows \"other\")",
+   "sources": [
+    "https://github.com/varyform/re-rebirth"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Twill Studio",
+   "developer": "LiminalKid",
+   "url": "https://liminalkid.github.io/TwillStudio/",
+   "why": "GitHub topic search 2026-12-25: free, open-source groovebox for D-pad handhelds and the browser (GPL-3.0)",
+   "sources": [
+    "https://github.com/LiminalKid/TwillStudio"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "FM-1 emulator",
+   "developer": "joakimeriksson",
+   "url": "https://joakimeriksson.github.io/fm1-emu/",
+   "why": "GitHub topic search 2026-12-25: free, open-source emulator of the M-VAVE FM-1 synth: browser, desktop, AU/VST3 (MIT)",
+   "sources": [
+    "https://github.com/joakimeriksson/fm1-emu"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Universal Plug-In",
+   "developer": "Ink & Switch",
+   "url": "https://github.com/inkandswitch/universal-plugin",
+   "why": "GitHub topic search 2026-12-25: free, open-source macOS Audio Unit you live-program in JavaScript (MIT); check the maker name",
+   "sources": [
+    "https://github.com/inkandswitch/universal-plugin"
+   ],
+   "score": 2,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Digitalis",
+   "developer": "Aberrant DSP",
+   "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.musicradar.com/news/aberrant-dsp-digitalis-plugin",
+    "https://www.gearnews.com/aberrant-dsp-digitalis-digital-degradation-plugin/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Sugar",
+   "developer": "PROCESS.AUDIO",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.soundonsound.com/reviews/process-audio-sugar",
+    "https://www.gearnews.com/process-audio-sugar-a-new-all-in-one-sweetener-plug-in-for-your-mixes/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "BACKMASK",
+   "developer": "Freakshow Industries",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Gearnews); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.gearnews.com/legally-steal-backmask-freakshow-industries-reverser-mangle-box-plug/",
+    "https://www.synthtopia.com/content/2017/07/05/freakshow-industries-intros-backmask-plugin/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Narcotic",
+   "developer": "Lunatic Audio",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://www.soundonsound.com/reviews/lunatic-audio-narcotic",
+    "https://www.gearnews.com/lunatic-audio-narcotic-this-sequenced-multi-effect-plug-in-is-addictive/"
+   ],
+   "score": 4,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "BB Tubes",
+   "developer": "Waves",
+   "why": "discovery candidate: 2 outlets (MusicRadar, Sound on Sound); Plugin Boutique Effects / Saturation",
+   "sources": [
+    "https://www.soundonsound.com/reviews/waves-bb-tubes",
+    "https://www.soundonsound.com/news/waves-bb-tubes-saturation-plug",
+    "https://www.musicradar.com/news/waves-bb-tubes-saturation-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Gatekeeper",
+   "developer": "Polyverse",
+   "why": "discovery candidate: 2 outlets (Bedroom Producers Blog, Sound on Sound); Plugin Boutique Effects / Gate",
+   "sources": [
+    "https://www.soundonsound.com/news/namm-2018-polyverse-gatekeeper",
+    "https://bedroomproducersblog.com/2018/01/13/polyverse-music-gatekeeper-review/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "poltergate",
+   "developer": "Denise Audio",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Gate",
+   "sources": [
+    "https://www.soundonsound.com/reviews/denise-audio-poltergate",
+    "https://www.gearnews.com/denise-audio-poltergate-gating-transient-design-and-de-bleeding-in-one/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Freezr",
+   "developer": "Audiomodern",
+   "why": "discovery candidate: 2 outlets (Bedroom Producers Blog, MusicRadar); Plugin Boutique Effects / Sequencer",
+   "sources": [
+    "https://bedroomproducersblog.com/2023/11/05/audiomodern-freezr-free/",
+    "https://www.musicradar.com/news/audiomodern-freezr-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Whirl",
+   "developer": "Sinevibes",
+   "why": "discovery candidate: 2 outlets (CDM, Synthtopia); Plugin Boutique Effects / Phaser",
+   "sources": [
+    "https://cdm.link/sinevibes-whirl-phaser-now-has-sync/",
+    "https://www.synthtopia.com/content/2018/05/29/sinevibes-whirl-creates-barber-pole-infinite-phaser-effects/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Decimort 2",
+   "developer": "D16 Group",
+   "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Bit Crusher",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/d16-group-decimort-2-636143",
+    "https://www.gearnews.com/d16-group-release-decimort-2-high-quality-bit-crusher/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Spinn",
+   "developer": "Klevgrand",
+   "why": "discovery candidate: 2 outlets (MusicRadar, Sound on Sound); Plugin Boutique Effects / Modulator",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-spinn",
+    "https://www.musicradar.com/reviews/klevgrand-spinn"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Inner Pitch",
+   "developer": "Auburn Sounds",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Bedroom Producers Blog); Plugin Boutique Effects / Pitch Shifter",
+   "sources": [
+    "https://bedroomproducersblog.com/2023/10/07/auburn-inner-pitch/",
+    "https://www.synthtopia.com/content/2023/10/07/auburn-sounds-intros-inner-pitch-a-free-fun-to-use-pitch-shifting-effect/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Couture",
+   "developer": "Auburn Sounds",
+   "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Effects / Transient Shaper",
+   "sources": [
+    "https://www.musicradar.com/reviews/auburn-sounds-couture",
+    "https://www.synthtopia.com/content/2018/08/19/auburn-sounds-intros-couture-transient-shaper-saturator/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Pitch Monster",
+   "developer": "Devious Machines",
+   "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Pitch Shifter",
+   "sources": [
+    "https://www.gearnews.com/devious-machines-pitch-monster-is-a-beast-of-a-vocal-processor-plug-in/",
+    "https://www.musicradar.com/news/devious-machines-pitch-monster-plugin-can-create-big-harmonies-or-completely-change-your-voice"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Quantum",
+   "developer": "Wavesfactory",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Transient Shaper",
+   "sources": [
+    "https://www.soundonsound.com/reviews/wavesfactory-quantum",
+    "https://www.gearnews.com/wavesfactory-quantum-transient-shaping-on-a-whole-new-level/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "God Mode",
+   "developer": "Denise Audio",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Effects / Saturation",
+   "sources": [
+    "https://www.soundonsound.com/reviews/denise-audio-god-mode",
+    "https://www.gearnews.com/god-mode-creative-multi-band-saturation-plug-in-by-denise-audio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "DAW LP",
+   "developer": "Klevgrand",
+   "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Effects / Saturation",
+   "sources": [
+    "https://www.synthtopia.com/content/2018/06/21/klevgrand-intros-daw-lp-vinyl-player-simulation-for-ios-macos-windows/",
+    "https://www.musicradar.com/news/klevgrand-bring-you-the-sound-of-vinyl-in-desktop-and-ios-plugin-with-daw-lp"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Graindad",
+   "developer": "Sugar Bytes",
+   "why": "discovery candidate: 2 outlets (Gearnews, MusicRadar); Plugin Boutique Effects / Granular FX",
+   "sources": [
+    "https://www.gearnews.com/we-welcome-sugar-bytes-graindad-to-the-family/",
+    "https://www.musicradar.com/news/sugar-bytes-graindad-granular-fx-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Wires",
+   "developer": "AudioThing",
+   "why": "discovery candidate: 2 outlets (CDM, Gearnews); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://cdm.link/wires-from-hainbach-audiothing-turns-a-soviet-wire-recorder-into-a-plugin/",
+    "https://www.gearnews.com/audiothing-wires-plug-in-a-russian-wire-tone-recorder-from-hainbach/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "I Wish",
+   "developer": "Polyverse",
+   "why": "discovery candidate: 2 outlets (Bedroom Producers Blog, Gearnews); Plugin Boutique Effects / Multi-Effect",
+   "sources": [
+    "https://bedroomproducersblog.com/2017/02/14/polyverse-music-i-wish-review/",
+    "https://www.gearnews.com/polyverse-music-and-infected-mushrooms-secret-weapon-i-wish/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "VolumeShaper 7",
+   "developer": "Cableguys",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Bedroom Producers Blog); Plugin Boutique Effects / Envelope Shaper",
+   "sources": [
+    "https://bedroomproducersblog.com/2012/03/10/bpb-review-cableguys-volumeshaper-3/",
+    "https://www.synthtopia.com/content/2012/02/23/cableguys-volumeshaper-3-adds-midi-triggering-oscilloscope/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Octavox",
+   "developer": "Eventide",
+   "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Effects / Harmonizer",
+   "sources": [
+    "https://www.musicradar.com/news/tech/eventide-just-made-its-octavox-harmonising-plugin-available-on-its-own-634424",
+    "https://www.synthtopia.com/content/2016/02/02/eventide-octavox-harmonizer-now-available-as-aax-au-vst-plugin/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Brusfri",
+   "developer": "Klevgrand",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Sound on Sound); Plugin Boutique Studio Tools / Audio Restoration",
+   "sources": [
+    "https://www.soundonsound.com/reviews/klevgrand-brusfri",
+    "https://www.synthtopia.com/content/2017/10/16/klevgrand-intros-brusfri-noise-reducer-for-ios-mac-windows/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "UNFILTER",
+   "developer": "Zynaptiq",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Sound on Sound); Plugin Boutique Studio Tools / Audio Restoration",
+   "sources": [
+    "https://www.soundonsound.com/reviews/zynaptiq-unfilter-unchirp",
+    "https://www.synthtopia.com/content/2013/06/10/zynaptiq-unfilter-removes-filtering-effects/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "deCoda",
+   "developer": "zplane",
+   "why": "discovery candidate: 2 outlets (Gearnews, Sound on Sound); Plugin Boutique Studio Tools / Music Theory Tools",
+   "sources": [
+    "https://www.soundonsound.com/reviews/zplane-decoda",
+    "https://www.gearnews.com/zplane-decoda-helps-you-transcribe-and-learn-songs/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "EXPOSE 2",
+   "developer": "Mastering The Mix",
+   "why": "discovery candidate: 2 outlets (Bedroom Producers Blog, Gearnews); Plugin Boutique Studio Tools / Referencing Tools",
+   "sources": [
+    "https://bedroomproducersblog.com/2024/06/15/mastering-the-mix-expose/",
+    "https://www.gearnews.com/mastering-the-mix-expose-2-this-software-finds-errors-in-your-mixes/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "BLEASS Voices",
+   "developer": "BLEASS",
+   "why": "discovery candidate: 2 outlets (Synthtopia, MusicRadar); Plugin Boutique Effects / Vocal Processing",
+   "sources": [
+    "https://www.musicradar.com/reviews/bleass-voices-review",
+    "https://www.synthtopia.com/content/2023/06/14/bleass-intros-voices-the-ultimate-vocal-harmonizer/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Stereoizer",
+   "developer": "NUGEN Audio",
+   "why": "discovery candidate: 2 outlets (Synthtopia, Sound on Sound); Plugin Boutique Effects / Stereo Width",
+   "sources": [
+    "https://www.soundonsound.com/news/namm-2021-nugen-stereoizer-elements-announced",
+    "https://www.synthtopia.com/content/2007/09/03/nugen-audio-updates-stereoizer-to-version-26/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-25"
   }
  ]
 }
