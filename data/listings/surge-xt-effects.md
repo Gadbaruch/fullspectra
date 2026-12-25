@@ -16,8 +16,8 @@ difficulty: intermediate
 difficulty_reason: "One effect at a time with clear controls, but there are many algorithms with technical parameters (tape hysteresis, spectral, etc.)."
 first_release: "2022-01"
 first_release_confidence: medium
-last_update: "2024-08"
-last_update_note: "Ships with Surge XT 1.3.4 (11 Aug 2024); nightlies continue"
+last_update: "2026-12"
+last_update_note: "Ships with Surge XT 1.4.0 (21 Dec 2026), which adds the Floaty Delay and Convolution effects"
 added: 2026-12-07
 differentiators:
   - text: "Free and open source, and one of the few plugins in this category that run on Linux."

@@ -6,6 +6,8 @@ For data/listings/bandlab.md. Never shown on the site.
 (none: all keywords are from the Workstations feels set)
 
 ## Missing / to check
+- **On or after 22 Jan 2027:** Studio leaves the free plan. Change price_model and price_usd to the Pro price, and take BandLab out of (or reword it in) the list never-made-music.
+- The help article shows a bot check, so it was read through a web search only.
 - first_release: BandLab launched around 2015-2016; not verified.
 - App Store and Google Play links not recorded.
 - Membership regular price not recorded (Black Friday price only).
@@ -23,3 +25,4 @@ For data/listings/bandlab.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)
+- 2026-12-25 BandLab announced that Studio leaves the free plan on 22 Jan 2027 (BandLab Help article, seen through a web search; Bedroom Producers Blog headline 25 Dec 2026): price note, difficulty reason, summary, link (agent loop, scout).

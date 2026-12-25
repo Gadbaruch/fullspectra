@@ -7,7 +7,7 @@ category: effects/lo-fi-degrade
 platforms:
   - macOS
   - Windows
-platforms_note: macOS 11 or later, Apple Silicon and Intel · Windows 10 or later, 64-bit · no iLok
+platforms_note: macOS 11 or later, Apple Silicon and Intel · Windows 10 or later, 64-bit · no iLok · a separate MPC edition runs on standalone Akai MPC and Force hardware
 formats:
   - VST3
   - AU

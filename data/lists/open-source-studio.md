@@ -23,7 +23,7 @@ sections:
   - heading: Instruments
     picks:
       - tool: surge-xt
-        why: "A hybrid synth with two layers of three oscillators from 12 types, MPE and microtuning built in, and 2,800+ patches."
+        why: "A hybrid synth with two layers of three oscillators from 12 types, MPE and microtuning built in, and 3,500+ patches."
       - tool: ob-xf
         why: "An OB-X-inspired polysynth that carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift. For brassy pads, leads and 80s polysynth sounds."
       - tool: dexed

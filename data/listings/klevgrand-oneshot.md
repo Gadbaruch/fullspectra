@@ -5,18 +5,18 @@ slug: klevgrand-oneshot
 developer: Klevgrand
 developer_note: "Swedish maker of quirky plugins and iOS apps (DAW Cassette, Haaze, Brusfri)"
 category: instruments/drums-percussion/drum-samplers
-platforms: [macOS, Windows]
-platforms_note: "64-bit Mac (Intel or Apple Silicon) and Windows · also VST2 · internet needed for install and activation · optional Motion Controller app (iPhone to macOS only)"
-formats: [VST3, AU, AAX]
+platforms: [macOS, Windows, iOS]
+platforms_note: "64-bit Mac (Intel or Apple Silicon) and Windows · also VST2 · internet needed for install and activation · optional Motion Controller app (iPhone to macOS only) · iPad: a separate App Store app, standalone and AUv3"
+formats: [VST3, AU, AAX, AUv3, Standalone]
 price_usd: 199.99
 price_model: paid
-price_note: "$199.99 list for OneShot2 (retailers; often heavily discounted) · upgrade from OneShot 1 available"
+price_note: "$199.99 list for OneShot2 (retailers; often heavily discounted) · upgrade from OneShot 1 available · the iPad app is sold separately, $19.99 on the US App Store as a 50% introductory offer (25 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Load a kit and play; per-slot shaping, mixer and the Motion engine reward time."
 first_release: "2023-03"
 first_release_confidence: high
-last_update: "2026-03"
-last_update_note: "OneShot2 (Motion engine) released March 2026, per Klevgrand's page"
+last_update: "2026-12"
+last_update_note: "iPad version (Dec 2026, Synthtopia); OneShot2 with the Motion engine came out in March 2026"
 added: 2026-12-08
 differentiators:
   - text: "Multi-sampled drum kits with velocity layers, round robins and humanize controls, focused on realistic dynamics."
@@ -42,6 +42,8 @@ url: https://klevgrand.com/products/oneshot
 links:
   - label: Developer
     url: https://klevgrand.com/products/oneshot
+  - label: App Store (iPad)
+    url: https://apps.apple.com/us/app/oneshot2-drum-sampler/id6808267765
 images:
   - src: /images/tools/klevgrand-oneshot/interface.webp
     alt: "Klevgrand OneShot2 interface with nine drum slots, two effect busses and an output meter"
@@ -57,6 +59,11 @@ demos:
     source: "Klevgrand (YouTube)"
     official: true
 mentions:
+  - outlet: "Synthtopia"
+    title: "Klevgrand OneShot2 Drum Sampler Arrives On iPad"
+    url: https://www.synthtopia.com/content/2026/12/24/klevgrand-oneshot2-drum-sampler-arrives-on-ipad/
+    date: "2026-12"
+    note: "News on the iPad version, a separate app from the desktop plugin."
   - outlet: "MusicRadar"
     title: "Klevgrand OneShot review"
     url: https://www.musicradar.com/reviews/klevgrand-oneshot-review

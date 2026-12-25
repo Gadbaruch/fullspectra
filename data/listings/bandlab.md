@@ -10,9 +10,9 @@ platforms_note: "Browser studio plus iOS and Android apps; projects sync through
 formats: [Standalone]
 price_usd: 0
 price_model: freemium
-price_note: "Studio, unlimited projects and cloud storage are free · optional BandLab Membership adds extra tools and services (Black Friday price $5.80/month on 7 Dec 2026)"
+price_note: "Studio leaves the free plan on 22 January 2027 (already in some regions): recording, editing and mixing will then need a paid Pro or Max membership · the free account stays, without Studio · BandLab Membership also adds extra tools and services (Black Friday price $5.80/month on 7 Dec 2026)"
 difficulty: beginner
-difficulty_reason: "Free, runs in a browser or on a phone, and starts with loops and presets."
+difficulty_reason: "Runs in a browser or on a phone, and starts with loops and presets."
 first_release: "2016"
 first_release_confidence: low
 last_update: "2026"
@@ -42,6 +42,8 @@ stores: []
 links:
   - label: "Developer"
     url: https://www.bandlab.com/creation-features
+  - label: "Changes to the free plan (BandLab Help)"
+    url: https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan
   - label: "Membership"
     url: https://www.bandlab.com/membership
 images:
@@ -76,4 +78,4 @@ used_by: []
 ---
 
 ## Summary
-A free music-making studio that runs in the browser and on iPhone and Android, with multitrack recording, virtual instruments, loops and effects. Projects live in the cloud, so you can switch devices and invite up to 50 collaborators. It's also a social platform for sharing and remixing music; a paid membership adds extra tools and services.
+A music-making studio that runs in the browser and on iPhone and Android, with multitrack recording, virtual instruments, loops and effects. Projects live in the cloud, so you can switch devices and invite up to 50 collaborators. It's also a social platform for sharing and remixing music; the studio is free until 22 January 2027 (some regions have already changed), then needs a paid Pro or Max membership.

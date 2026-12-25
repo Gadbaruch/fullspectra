@@ -39,3 +39,4 @@ For data/listings/surge-xt.md. Never shown on the site.
 - 2026-12-20 peers re-checked against new listing tracktion-collective: no differentiator needed rewriting.
 - 2026-12-22 comparative claims checked against the new COVEN: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).
+- 2026-12-25 updated to 1.4.0 (GitHub release 21 Dec 2026, official changelog): last_update, patch count 3,500+ from the product page (was 2,800+), changelog link (agent loop, scout). Three lists that quoted the old count updated too.

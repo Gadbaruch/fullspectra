@@ -22,3 +22,4 @@ For data/listings/klevgrand-oneshot.md. Never shown on the site.
 - 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change
 - 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.
+- 2026-12-25 iPad app added (App Store page, Klevgrand page, Synthtopia 24 Dec 2026): iOS, AUv3 and Standalone, separate price, link, mention (agent loop, scout). Standalone refers to the iPad app.

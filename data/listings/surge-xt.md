@@ -13,16 +13,16 @@ price_model: open-source
 price_note: "Free and open source (GPL-3.0)"
 licence: "GPL-3.0"
 difficulty: advanced
-difficulty_reason: "Two scenes, 12 oscillator types, 12 LFOs and a dense panel; reviewers call it too technical for beginners, though 2,800 presets help."
+difficulty_reason: "Two scenes, 12 oscillator types, 12 LFOs and a dense panel; reviewers call it too technical for beginners, though 3,500 presets help."
 first_release: "2022-01"
 first_release_confidence: high
-last_update: "2024-08"
-last_update_note: "Stable 1.3.4 (GitHub, 11 Aug 2024); nightly builds continue (latest seen 29 Nov 2026)"
+last_update: "2026-12"
+last_update_note: "1.4.0 (GitHub, 21 Dec 2026): Lua wavetable script editor, new Floaty Delay and Convolution effects, more factory patches"
 added: 2026-12-07
 differentiators:
   - text: "Free and open source, with Linux packages (deb, RPM, OBS) alongside Mac and Windows."
   - text: "Two layers of three oscillators from 12 types, with MPE, microtuning and OSC built in."
-  - text: "Ships with 2,800+ patches; also CLAP and LV2."
+  - text: "Ships with over 3,500 patches; also CLAP and LV2."
 peers_checked: 2026-12-24
 keywords:
   - k: cold
@@ -46,6 +46,8 @@ links:
     url: https://surge-synth-team.org/surge-xt/
   - label: Downloads
     url: https://surge-synth-team.org/surge-xt/downloads
+  - label: "What's new in 1.4.0"
+    url: https://surge-synth-team.org/surge-xt/changelog/1.4.0/
   - label: Manual
     url: https://surge-synth-team.org/surge-xt/manual/
   - label: Source code (GitHub)
@@ -138,4 +140,4 @@ used_by_note: "None found in SOS / MusicRadar / MusicTech searches. The team hig
 ---
 
 ## Summary
-A free, open-source hybrid synth with two full layers per patch, each with three oscillators drawn from 12 types (classic, wavetable, FM, string modelling, a Eurorack-inspired Twist oscillator and more), two filters in eight routings, 12 LFOs including MSEGs and Lua formulas, and a large effects section. MPE, microtuning and OSC control are built in, and it ships with 2,800+ patches. A deep sound-design tool that costs nothing.
+A free, open-source hybrid synth with two full layers per patch, each with three oscillators drawn from 12 types (classic, wavetable, FM, string modelling, a Eurorack-inspired Twist oscillator and more), two filters in eight routings, 12 LFOs including MSEGs and Lua formulas, and a large effects section. MPE, microtuning and OSC control are built in, and it ships with over 3,500 patches. A deep sound-design tool that costs nothing.

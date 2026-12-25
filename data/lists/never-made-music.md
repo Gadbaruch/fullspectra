@@ -31,7 +31,7 @@ sections:
       - tool: apple-garageband
         why: "Free on every Mac, iPhone and iPad. Loops, touch instruments and a virtual drummer, and projects open in Logic Pro if you go further."
       - tool: bandlab
-        why: "A free studio in the browser and on any phone, Android included. Record, add loops and instruments, and invite friends into the same project."
+        why: "A studio in the browser and on any phone, Android included. Free until 22 January 2027 (some regions have already changed), then it needs a paid membership. Record, add loops and instruments, and invite friends into the same project."
       - tool: fl-studio-web
         why: "FL Studio's step sequencer in the browser, with lessons built in. The way into the DAW a lot of beatmakers end up using."
   - heading: Beats in your pocket

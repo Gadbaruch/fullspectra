@@ -53,3 +53,4 @@ For data/listings/surge-xt-effects.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer Sprite; no change.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
 - 2026-12-24 comparative claims checked against Mango; no change
+- 2026-12-25 updated to Surge XT 1.4.0 (21 Dec 2026): last_update (agent loop, scout). The two new effects come from a web search of the release coverage, not from trying the plugin.
