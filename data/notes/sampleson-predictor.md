@@ -17,3 +17,4 @@ For data/listings/sampleson-predictor.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer Blink (Mercurial Tones); all hold (agent loop).
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).

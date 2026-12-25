@@ -18,3 +18,4 @@ For data/listings/virsyn-tera-pro.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in Modular synths
 - 2026-12-24 differentiators checked against the new Waveboard: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new TimewARP 2600: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new ModulAir: still hold (agent loop).

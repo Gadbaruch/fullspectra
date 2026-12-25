@@ -14,3 +14,4 @@ For data/listings/gforce-oberheim-ob-e.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop from the discovery queue; filed under Analog-style next to GForce’s other Oberheim models: GForce calls it an emulation of the Oberheim 8-Voice.
 - 2026-12-25 comparative claims checked against the new Polyscape Analogue MK2: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new FB-3300 and Fury-800: still hold (agent loop).

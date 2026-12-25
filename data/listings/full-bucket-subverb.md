@@ -58,12 +58,6 @@ mentions:
     url: "https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html"
     date: "2026-12"
     note: "A tour of the controls and a short first impression."
-community:
-  channels:
-    - {label: "YouTube", url: "https://www.youtube.com/user/TheFullBucket"}
-    - {label: "Mastodon", url: "https://ravenation.club/@fullbucket"}
-    - {label: "SoundCloud", url: "https://soundcloud.com/full-bucket"}
-    - {label: "Bandcamp", url: "https://fullbucket.bandcamp.com/"}
 used_by: []
 ---
 

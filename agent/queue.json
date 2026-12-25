@@ -17811,7 +17811,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 25 Dec 2026: no Oceanic link found in the HTML of sonic-lab.com; find its product page"
   },
   {
    "name": "Chime",
@@ -17930,9 +17931,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-modulair"
   },
   {
    "name": "WhispAir",
@@ -17943,9 +17945,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-whispair"
   },
   {
    "name": "SequencAir",
@@ -17956,9 +17959,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-sequencair"
   },
   {
    "name": "FB-3300",
@@ -17969,9 +17973,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-fb-3300"
   },
   {
    "name": "FB-7999",
@@ -17982,9 +17987,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-fb-7999"
   },
   {
    "name": "Fury-800",
@@ -17995,9 +18001,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-fury-800"
   },
   {
    "name": "Tricent mk III",

@@ -1,0 +1,16 @@
+# SequencAir: curator notes
+
+For data/listings/full-bucket-sequencair.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The standalone app cannot sync to outside MIDI clock; the manual says to use the plug-in for that.
+- Instruments › Synths was the alternative; the manual calls the built-in synth “very primitive”, there only so you can hear a sequence.
+- “Used by”: none found with a source we could read. One shared search across the producer columns and Equipboard, not the full famous-use set; Reddit is closed to our search tool, so no sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- Rekkerd (blocks our crawler), KVR and Bedroom Producers Blog (bot checks) were not opened.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under utilities/midi-tools: the developer calls it a “software step sequencer/synthesizer”, and its manual says the synth is only there for convenience.

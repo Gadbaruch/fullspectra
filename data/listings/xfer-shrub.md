@@ -29,6 +29,7 @@ differentiators:
   - text: "The same synth runs on the M-VAVE FM-1 and SMK-37 keyboards, and the plug-in can edit them live over USB."
   - text: "A synthesized 12-voice drum machine and a bass monosynth sit beside the two wavetable oscillators."
   - text: "One filter is shared by every note, up to eight at once, a limit carried over from the hardware."
+peers_checked: 2026-12-25
 tags: []
 industry_use: none found
 risk_label: none

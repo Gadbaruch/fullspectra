@@ -1,0 +1,16 @@
+# FB-3300: curator notes
+
+For data/listings/full-bucket-fb-3300.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by”: a search result quotes Stephen Hindman on Equipboard about using a Full Bucket synth for bass. The page refused us (403) and no primary source was found, so it is not listed.
+- The maker also has the smaller FB-3100 and FB-3200, not listed yet.
+- “Used by”: none found with a source we could read. One shared search across the producer columns and Equipboard, not the full famous-use set; Reddit is closed to our search tool, so no sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- Rekkerd (blocks our crawler), KVR and Bedroom Producers Blog (bot checks) were not opened.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/analog-style: the developer says it simulates the KORG PS-3300 analog synthesizer.

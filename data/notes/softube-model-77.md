@@ -14,3 +14,4 @@ For data/listings/softube-model-77.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/analog-style: Softube describes a circuit model of three 1977 synthesizers.
 - 2026-12-25 differentiators checked against the new PROMARS, Oberheim OB-E and RES-09: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Polyscape Analogue MK2: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new FB-3300 and Fury-800: still hold (agent loop).

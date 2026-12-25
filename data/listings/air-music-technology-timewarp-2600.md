@@ -31,6 +31,7 @@ differentiators:
   - text: "Also works as an effect: route other sounds through its preamp, filter, envelope follower and ring modulator."
   - text: "Keeps to the ARP 2600’s own modules and adds eight-voice polyphony, patch memory and stackable cables."
   - text: "Version 2 adds stereo input and output, a resizable window and a choice of panel colours."
+peers_checked: 2026-12-25
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

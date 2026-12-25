@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2018-04"
 last_update_note: "webmodular.js last modified 19 Apr 2018 (server date), page dated 2 Jan 2017; no changelog. A separate rewrite, Web Modular 2, was put on GitHub in Oct–Nov 2025"
 added: 2026-12-13
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: modular
     why: "Nothing sounds until you drag patch cables between the modules' jacks."

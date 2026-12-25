@@ -23,3 +23,4 @@ For data/listings/audial-synth.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer BLEASS Megalit; no change.
 - 2026-12-25 comparative claims checked against the new SuperSledge: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Shrub: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new WhispAir and FB-7999: still hold (agent loop).

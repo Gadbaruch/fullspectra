@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Commits to github.com/rain-sk/synth.kitchen on 12 Dec 2026; the live site's index page was last modified the same day"
 added: 2026-12-14
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: modular
     why: "You build every sound by placing modules on a canvas and wiring them with cables."

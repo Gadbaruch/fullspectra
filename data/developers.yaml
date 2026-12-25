@@ -7946,6 +7946,16 @@ full-bucket-music:
   about: "Björn Arlt’s free plug-ins, many of them models of classic synths."
   checked: false
   source: https://www.fullbucket.de/music/vst.html
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/TheFullBucket
+      - label: Mastodon
+        url: https://ravenation.club/@fullbucket
+      - label: SoundCloud
+        url: https://soundcloud.com/full-bucket
+      - label: Bandcamp
+        url: https://fullbucket.bandcamp.com/
 
 soniclab:
   name: sonicLAB
