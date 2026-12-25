@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "An AI model builds an editable patch from a short audio clip."
   - text: "A free Player version plays presets with macros."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [ai]
 industry_use: none found
 risk_label: none

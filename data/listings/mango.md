@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.2.3, 19 Dec 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "glitchy"
     why: "Gates, grain loops, reversed slices and freezes switch on and off in time."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A mix bus finisher from Chris Lord-Alge with compression, EQ, drive and stereo."
   - text: "V17 adds I/O automation."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Mix-bus glue."

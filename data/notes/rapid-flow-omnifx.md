@@ -1,0 +1,16 @@
+# omniFX: curator notes
+
+For data/listings/rapid-flow-omnifx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The rating on the product page covers all of the shop’s products, not omniFX, so it isn’t mentioned.
+- The “we’ve worked with” logos are companies, not users of omniFX.
+- Side-only and mid-only processing, a sidechain, flanger, EQ, compressor and gate are announced for later versions.
+- Demo videos are embedded on the product page; checked by title and channel, not watched.
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: the developer calls it a 12-in-1 multi-effects plug-in.

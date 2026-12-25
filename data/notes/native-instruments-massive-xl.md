@@ -35,3 +35,4 @@ For data/listings/native-instruments-massive-xl.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Nave: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Pipa and Pads: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer BLEASS Megalit; no change.
+- 2026-12-25 comparative claims checked against the new SuperSledge: still hold (agent loop).

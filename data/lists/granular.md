@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Cut sound into tiny grains and rebuild it as clouds, stutters, pads or a new instrument."
 how_picked: "Granular as an effect on any track, inside delays and reverbs, and as an instrument you play. Only tools where the grain engine is a main feature, not a footnote."
-updated: 2026-12-09
+updated: 2026-12-25
 sections:
   - heading: On any track
     picks:
@@ -28,8 +28,8 @@ sections:
         why: "A granular reverb: set grain size, shape, speed, pitch and spread, with 3D panning, from natural spaces to clouds of texture."
       - tool: brainworx-bx-pulsar
         why: "A creative delay with an Aether granular mode next to tape, BBD and reverse, plus freeze and an 8-step sequencer."
-      - tool: u-he-mfm2
-        why: "Four delay lines with resonators, an MSEG and granular effects, from simple echoes to huge spaces and chopped-up rhythms."
+      - tool: pointless-audio-dustglass
+        why: "Free: one Dissolve knob fades clean echoes into a cloud of grains from the same memory, using code from the Mutable Instruments Beads module."
   - heading: As an instrument
     picks:
       - tool: baby-audio-grainferno

@@ -22,7 +22,7 @@ differentiators:
   - text: "Comes with over 340 sampled, granular and generated sources, from sine waves and vinyl crackle to crowds, water and explosions."
   - text: "Takes your own samples too, played as one-shots, loops, grains or random chops, each hit triggered by the incoming audio."
   - text: "The added layer and the original have separate EQs, and a sidechain filter picks which part of the input triggers the layer."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: detailed
     why: "Fine layers of noise, foley and ambience under a sound."

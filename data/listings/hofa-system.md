@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "ThirdPartyPluginLoader module added, August 2026 (Rekkerd)"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: modular
     why: "Effects are blocks you drag, nest and rewire inside one window."

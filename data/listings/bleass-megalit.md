@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "iOS 1.7.4, 7 Aug 2026 (App Store); no dated desktop version found"
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A Performance tab maps velocity, slide, pressure, release and an XY pad to the sound, each with a response curve saved in the patch."
   - text: "A Fold control reshapes each of the 135 wavetables on top of the usual position scan, on two oscillators next to an analogue-style third."

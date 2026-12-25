@@ -22,7 +22,7 @@ differentiators:
   - text: "Compression, saturation, transient shaping, EQ and a limiter in one chain, each with three character models."
   - text: "One central Punish knob drives all modules together, from warm to destroyed."
   - text: "Grew out of the PUNISH control in Heavyocity's cinematic Kontakt instruments."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: aggressive
     why: "Built to push drums and synths hard."

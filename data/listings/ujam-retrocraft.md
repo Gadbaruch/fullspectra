@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Launch month (Mix, 27 Jun 2026); no dated changelog found"
 added: 2026-12-23
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "vintage"
     why: "Imitates old amplifiers, tape and record players, and speakers."

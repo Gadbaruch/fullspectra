@@ -22,7 +22,7 @@ differentiators:
   - text: "Dictator mode moves all eight knobs from a single fader, each along its own drawn path, for build-ups and drops."
   - text: "In Dynamic Signal Flow mode the effects run in the order you switch them on, not in a fixed chain."
   - text: "Choose from 24 effects, loopers, slicers, vinyl effects and a vocoder among them; the iPad app adds four XY pads."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: live
     why: "Made for playing effects by hand, on stage or in a DAW."

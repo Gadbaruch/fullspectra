@@ -25,3 +25,4 @@ For data/listings/gforce-halogen-fm.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new shelf peer ALIAS (SpaceKidLabs); all still hold.
 - 2026-12-22 differentiators re-checked against new shelf peer `glitchmachines-skein`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-23 comparative claims checked against the new Phynth: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Carrier Synth: still hold (agent loop).

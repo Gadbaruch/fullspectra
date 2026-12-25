@@ -22,7 +22,7 @@ differentiators:
   - text: "Emulates the Famicom Disk System expansion sound chip."
   - text: "A 64-step wavetable combined with a 32-entry modulation table, as on the original."
   - text: "Adds modern conveniences on top of the chip behaviour."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: chiptune
     why: "FDS sound."

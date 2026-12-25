@@ -39,7 +39,7 @@ first_release_confidence: medium
 last_update: 2026-03
 last_update_note: 'Version 2.5.0 (iOS, 27 Mar 2026, App Store): adds the Random Plate algorithm; also in the desktop version'
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
 - text: Four of its five algorithms were custom designed for Audio Damage by Valhalla DSP.
 - text: An Infinite switch holds whatever is in the reverb until you turn it off, for drones and pads.

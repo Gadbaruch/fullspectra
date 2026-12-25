@@ -22,7 +22,7 @@ differentiators:
   - text: "Eventide's Blackhole algorithm from its rack and pedal hardware, with a Gravity control that can invert the decay."
   - text: "Freeze and Hotswitch, plus an expressive ribbon that morphs between two settings."
   - text: "Runs on desktop and on iPhone and iPad, and has an Immersive version for multi-channel mixes."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: spacey
     why: "Spaces far larger than any real room."

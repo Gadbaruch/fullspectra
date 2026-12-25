@@ -22,7 +22,7 @@ differentiators:
   - text: "Six lanes (slicer, looper, envelope, filter and two effect lanes) that you paint step by step and drag into a new order."
   - text: "Each step picks from 20 ready-made settings or four of your own, so patterns build up without opening an edit page."
   - text: "MIDI notes can call up whole effect patterns, and it also runs on its own and as an iPad app."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: glitchy
     why: "Rolls, stutters, reversed loops and tape stops per step."

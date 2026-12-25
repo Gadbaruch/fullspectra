@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025"
 last_update_note: "Released Apr 2025"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Combines the Stratus and Symphony engines from Exponential Audio with iZotope's adaptive unmasking."
   - text: "Works from mono up to immersive surround formats, with a Balance tab for placing the reverb in the room."

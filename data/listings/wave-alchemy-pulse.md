@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Sold on Wave Alchemy’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Recreates the sound of a classic 1984 entry-level digital reverb, Lexicon PCM60-style."
   - text: "Hardware-style program, size, time and contour buttons, with an advanced page for modern extras."

@@ -25,3 +25,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-24 comparative claims checked against the new OPEN: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Eos 2: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Dawn: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Full Bucket Subverb: still hold (agent loop).

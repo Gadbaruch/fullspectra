@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Splits the signal into three bands, each with its own chain of effect modules."
   - text: "Shared modulation across the bands, for treating lows, mids and highs completely differently."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

@@ -15,3 +15,4 @@ For data/listings/audio-damage-eos-2.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Filed under Reverb. Facts from the product page and the App Store lookup API.
 - 2026-12-24 comparative claims checked against the new Dawn: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Full Bucket Subverb: still hold (agent loop).

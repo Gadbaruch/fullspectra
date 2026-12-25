@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 2.19.0, 19 Nov 2026 (GitHub); code changes continue in December"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "visual"
     why: "Curves, spectra and scrolling histories show what each effect does."

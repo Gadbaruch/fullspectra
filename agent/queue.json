@@ -17613,9 +17613,10 @@
     "https://www.synthtopia.com/content/2026/12/24/paulk-soundworks-carrier-synth-puts-four-operator-fm-synthesis-on-one-screen/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "paulk-soundworks-carrier-synth"
   },
   {
    "name": "SuperSledge",
@@ -17626,9 +17627,10 @@
     "https://www.synthtopia.com/content/2026/12/23/studiologic-revives-the-sledge-synthesizer-as-supersledge-software-instrument/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "studiologic-supersledge"
   },
   {
    "name": "DustGlass",
@@ -17639,9 +17641,10 @@
     "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "pointless-audio-dustglass"
   },
   {
    "name": "1894 Salon Grand Piano",
@@ -17652,9 +17655,10 @@
     "https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "1894-salon-grand-piano"
   },
   {
    "name": "omniFX",
@@ -17665,9 +17669,10 @@
     "https://www.soundonsound.com/news/rapid-flow-introduce-omnifx"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rapid-flow-omnifx"
   },
   {
    "name": "Shrub",
@@ -17703,9 +17708,10 @@
     "https://bedroomproducersblog.com/2026/12/23/full-bucket-subverb/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-subverb"
   },
   {
    "name": "ThermoSpatial",

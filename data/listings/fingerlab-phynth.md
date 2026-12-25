@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Launch month (Synthtopia, 22 Dec 2026)"
 added: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: "glassy"
     why: "Bells and electric pianos in the style of 1980s FM synths."

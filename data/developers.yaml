@@ -7896,3 +7896,53 @@ mike-oliphant:
   about: "Makes AudioPlugSharp, a C# framework for plug-ins, and the open-source ChartPlayer and Stompbox."
   checked: false
   source: https://github.com/mikeoliphant/AudioPlugSharp
+
+paulk-soundworks:
+  name: Paulk Soundworks
+  site: https://paulksoundworks.com/
+  kind: indie
+  about: "Makes MidiVersel, a MIDI library organizer, and the FM synth Carrier Synth."
+  checked: false
+  source: https://paulksoundworks.com/
+
+studiologic:
+  name: Studiologic
+  site: https://www.studiologic-music.com/
+  kind: company
+  about: "Maker of stage pianos, MIDI keyboards and the Sledge synth, and of the free Numa Player app."
+  checked: false
+  source: https://www.studiologic-music.com/
+
+pointless-audio:
+  name: Pointless Audio
+  site: https://pointlessaudio.gumroad.com/
+  kind: indie
+  about: "Independent maker of vintage-minded plug-ins, including PortaTwin, BucketMan and DustGlass."
+  checked: false
+  source: https://pointlessaudio.gumroad.com/
+
+noah-benedikt-hahn:
+  name: Noah-Benedikt Hahn
+  site: https://www.noah-benedikt.de/
+  kind: indie
+  size: solo
+  about: "Musician and producer who sampled his own 1894 Blüthner grand as a free plug-in."
+  checked: false
+  source: https://www.noah-benedikt.de/piano-vst
+
+rapid-flow:
+  name: Rapid Flow
+  site: https://www.rapidflow.shop/
+  kind: indie
+  about: "Makes sequencer, drum and effect plug-ins, plus DAW templates and masterclasses."
+  checked: false
+  source: https://www.rapidflow.shop/
+
+full-bucket-music:
+  name: Full Bucket Music
+  site: https://www.fullbucket.de/music/
+  kind: indie
+  size: solo
+  about: "Björn Arlt’s free plug-ins, many of them models of classic synths."
+  checked: false
+  source: https://www.fullbucket.de/music/vst.html

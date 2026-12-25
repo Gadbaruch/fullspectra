@@ -18,7 +18,7 @@ first_release: "2026-03"
 first_release_confidence: "high"
 last_update: "2026-03"
 last_update_note: "launch (Gearnews, 5 March 2026); no later version found"
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords: [{"k": "realistic", "why": "Deep multi-samples, mechanical noise and an adjustable lid on the grand."}, {"k": "warm", "why": "Rhodes preamp, amps and a piano-voiced compressor."}, {"k": "detailed", "why": "Velocity curve and depth, tuning and noise can all be set."}]
 differentiators: [{"text": "Puts a concert grand, an upright and an electric grand with real strings and pickups behind one panel."}, {"text": "Any preset can be tried on another of the three pianos with one click, because instrument and settings are kept apart."}, {"text": "Amps and mics come from the Rhodes V8 Pro plug-in, so an acoustic piano can be played through a guitar-style amp."}, {"text": "Timbre Shift re-voices each piano, from bright to dark or the other way."}]
 tags: []

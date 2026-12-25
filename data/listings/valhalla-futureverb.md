@@ -19,7 +19,7 @@ added: 2026-12-06
 differentiators:
   - text: "Eight clean reverb modes plus an echo section of 12 modes that can sit before or after the reverb."
   - text: "Eight years in development."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Built for clean, realistic reverbs; the developer's stated goal."

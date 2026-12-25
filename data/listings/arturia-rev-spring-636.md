@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only Grampian 636 spring model here, with its saturated germanium preamp."
   - text: "Fuzzy drive and zingy springs for dub and vintage tones."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: gritty
     why: "Fuzzy germanium preamp."

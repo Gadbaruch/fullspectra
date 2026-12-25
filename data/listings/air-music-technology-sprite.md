@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2023-08"
 last_update_note: "Launch (Sound On Sound); no dated later version found"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Shows five effects as textured spheres with two controls each; an Edit button opens the full set of parameters behind them."
   - text: "An envelope follower moves delay feedback and the delay and reverb mix with the level of the incoming sound."

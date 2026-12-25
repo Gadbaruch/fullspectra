@@ -14,3 +14,4 @@ For data/listings/sugar-bytes-turnado.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: Sugar Bytes calls it a real-time multi effect.
 - 2026-12-24 comparative claims checked against Mango; no change
+- 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).

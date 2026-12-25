@@ -16,3 +16,4 @@ For data/listings/rhodes-clav-pro.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tines: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-20 differentiators re-checked against new shelf peer Mellowsound (Fingerlab): all hold (agent loop).
 - 2026-12-22 comparative claims checked against the new EARTH Electric Piano: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new 1894 Salon Grand Piano: still hold (agent loop).

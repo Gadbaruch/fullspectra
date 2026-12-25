@@ -14,3 +14,4 @@ For data/listings/bleass-megalit.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Wavetable: BLEASS lists it under Synthesizers with "advanced wavetable oscillators".
+- 2026-12-25 comparative claims checked against the new SuperSledge: still hold (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "v1.2.2 (AAX on Apple Silicon, macOS 13), KVR news Feb 2023; D16's changelog lists a later 1.2.3 fix for reverb-model installation on macOS, undated"
 added: 2026-12-15
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "Early reflections come from simulated rooms with placed stereo speakers and microphones, 114 models from booths and chambers to tunnels, chapels and towers; a delay network adds the late tail."
   - text: "A three-channel mixer sets level and stereo balance for the direct sound, early and late reflections, in left-right or mid-side depending on the model."

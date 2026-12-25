@@ -31,3 +31,4 @@ For data/listings/air-music-technology-loom-ii.md. Never shown on the site.
 - 2026-12-19 audit: re-verified on AIR's page; installer still 2.1.1 (2024), macOS 13-15 / Windows 10-11, no price shown (sale); no changes
 - 2026-12-22 differentiators re-checked against new shelf peer `glitchmachines-skein`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-23 comparative claims checked against the new Phynth: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Carrier Synth: still hold (agent loop).

@@ -1,0 +1,17 @@
+# 1894 Salon Grand Piano: curator notes
+
+For data/listings/1894-salon-grand-piano.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Labelled “use at your own risk”: a first plug-in by a musician who says he used AI-assisted coding, shared through WeTransfer, with no signing information. The recordings are his own, not AI-made.
+- The site’s WeTransfer link is dated 17 Nov 2026, so the plug-in may have been out before the December coverage.
+- Bedroom Producers Blog covered it but was not read (bot check on earlier runs).
+- The linked video is Hahn’s own piano recording session, which the page names as the start of the project; checked by title and channel, not watched.
+- WeTransfer links can expire; check the download on the next audit.
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: the page describes “a virtual instrument capturing a historic 1894 Blüthner salon grand piano”.

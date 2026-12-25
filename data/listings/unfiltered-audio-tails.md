@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Listens for transients and note changes and drops clashing material, so long tails stay consonant with the chords."
   - text: "Made with the producer BT."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none

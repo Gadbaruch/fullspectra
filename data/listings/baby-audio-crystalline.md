@@ -22,7 +22,7 @@ differentiators:
   - text: "Tempo-synced pre-delay and decay, a built-in ducker, and low-end and harshness taming."
   - text: "Spaces that ignore physics, such as huge rooms with short tails, plus freeze, shimmer and reverse."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: transparent
     why: "Built for clean, pristine algorithmic reverb."

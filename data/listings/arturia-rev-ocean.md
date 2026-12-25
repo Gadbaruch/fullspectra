@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Built on a feedback delay network, for smooth tails and vast atmospheres."
   - text: "Also runs as a standalone app on Mac and Windows, as few reverbs in this category do."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: spacey
     why: "Vast underwater-style atmospheres."

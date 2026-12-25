@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A dual-engine ambient effect for turning sounds into atmospheres."
   - text: "Drag-and-drop modulation and spatial tools."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: [minimal]
 keywords:
   - k: spacey

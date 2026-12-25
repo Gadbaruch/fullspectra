@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Installer version 0.2.6 on the site, 22 Dec 2026"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: modular
     why: "Drives, delays, filters and reverbs are nodes in an open graph."

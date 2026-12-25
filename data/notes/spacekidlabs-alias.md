@@ -15,3 +15,4 @@ For data/listings/spacekidlabs-alias.md. Never shown on the site.
 - 2026-12-18 created and published by agent loop (listings) from the scout queue (Synthtopia, 17 Dec 2026). Facts from the developer page, GitHub releases (first release v0.1.0, 11 Dec 2026) and the Synthtopia launch news. Filed under Synths › FM & additive: the developer describes notes as stacks of harmonics. Image: official developer-site screenshot. Peers on its shelf read for exclusive claims; none affected.
 - 2026-12-22 differentiators re-checked against new shelf peer `glitchmachines-skein`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-23 comparative claims checked against the new Phynth: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new Carrier Synth: still hold (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Current version 1.0.10 (KVR Audio); its date not found. User guide last updated 26 Apr 2024"
 added: 2026-12-14
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: evolving
     why: "Harmonic levels move and step over time, made for slowly changing tones."

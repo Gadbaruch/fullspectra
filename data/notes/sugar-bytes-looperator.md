@@ -13,3 +13,4 @@ For data/listings/sugar-bytes-looperator.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/multi-fx: Sugar Bytes sells it as an effect with a step matrix; it processes incoming audio, unlike Egoist, which loads samples.
 - 2026-12-24 comparative claims checked against Mango; no change
+- 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).

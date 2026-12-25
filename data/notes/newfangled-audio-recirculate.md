@@ -14,3 +14,4 @@ For data/listings/newfangled-audio-recirculate.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under Delay: Newfangled Audio calls it a "feedback delay plugin". Taken in place of Bililitz (see the queue).
 - 2026-12-24 comparative claims checked against the new RP-Reverse: still hold (agent loop).
 - 2026-12-25 differentiators checked against the new AIR Delay Pro: still hold (agent loop).
+- 2026-12-25 comparative claims checked against the new DustGlass: still hold (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "Version 7.3 per KVR (7.3.0.18 Windows, 7.3.17 macOS), undated; v7.3.0 shipped with FutzVerb on 3 Nov 2025 (McDSP press release)"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: lo-fi
     why: "Downsampling and bit reduction, placed before, after or inside the reverb."

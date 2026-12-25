@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's chain for acoustic instruments: EQ, compression, reverb, delay and chorus."
   - text: "Tuned for acoustic guitar rather than electric."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: warm
     why: "Full acoustic tone."

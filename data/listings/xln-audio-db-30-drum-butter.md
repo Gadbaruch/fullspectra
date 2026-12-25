@@ -23,7 +23,7 @@ differentiators:
   - text: "Target sliders push Shift, Saturate and More toward the transients or the sustain, and Boom adds a pitched low-end layer with an Acid mode."
   - text: "Shack layers noise and texture onto snares and hats, and Shift bends frequency and formant separately on drums."
   - text: "Sold outright or as Rent-to-Own over 13 months."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: gritty
     why: "Six saturation modes, a noise layer and a multi-stage clipper aimed at drums."

@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "KORG version updated Mar 2025"
 added: 2026-12-09
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "A 24-line delay network with 32 filters and a 256-connection feedback matrix: tails can run past 15 minutes."
   - text: "A two-way pre-delay can put the tail before the dry sound."

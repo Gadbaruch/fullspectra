@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A recreation of Yamaha's CP-70 electric grand."
   - text: "Eight dynamic layers and a 16-slot effects rig."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Models the late-1970s electric grand."

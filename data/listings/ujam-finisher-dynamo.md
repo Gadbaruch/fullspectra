@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "Released Oct 2021; no dated later version found"
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
   - text: "50 multi-effect modes about movement (step filters, delays, convolution reverbs, multiband distortion), built from 27 algorithms."
   - text: "Modes are sorted by what you feed them: Remix for whole tracks, Solo, Rhythm, Sustain and Vocal."

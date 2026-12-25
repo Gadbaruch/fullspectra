@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Reverb, delay and chorus moved automatically by a Rider that follows the performance."
   - text: "Effects that respond to the track rather than stay static."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: lush
     why: "Reverb, delay and chorus."

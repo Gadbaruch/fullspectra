@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 1.3.1, 14 Dec 2026 (changelog on the Gumroad page): MPE mode, 64-slot mod matrix, up to 8 LFOs, FX chain"
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: experimental
     why: "Retunes every chord away from equal temperament into pure ratios, microtonal detunes or your own tunings."

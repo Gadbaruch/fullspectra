@@ -21,7 +21,7 @@ differentiators:
   - text: "A new design, not a copy of one model: it blends late-80s hybrids like the ESQ-1, Kawai K series and Prophet VS."
   - text: "Three dual-wave oscillators mix analog shapes with 430 PCM waveforms, and an A/B mix control sweeps between each pair."
   - text: "Includes a separate, fully polyphonic string synth section that can be layered or split with the main synth."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Draws on mid-to-late-80s hybrid synths."

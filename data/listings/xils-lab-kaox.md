@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2021-04"
 last_update_note: "Version 1.0.3 is current on XILS-lab's store (1.0.3.1 on KVR); its date wasn't found, so this is the release date (Gearnews, Synthtopia)"
 added: 2026-12-14
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "Modelled on Yamaha's early-1980s GS1 FM synth."

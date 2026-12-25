@@ -40,7 +40,7 @@ demos:
   - { title: "25 Effects + 3rd-Party VST Hosting in One Plugin! | No Talking Demo", youtube_id: "8b_fk0UZ7LY", source: "Colorful Tones Studio (YouTube)", official: false }
   - { title: "1 Plugin, 25 Effects & More. Dream FX Rack by Excite Audio.", youtube_id: "NRRnlVDCkgY", source: "Greg Kocis (YouTube)", official: false }
 added: 2026-12-24
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: "none found"
 risk_label: "none"
 reality_confidence: "high"

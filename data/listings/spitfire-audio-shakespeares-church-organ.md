@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled pipe organ from one real church: Holy Trinity, Stratford-upon-Avon."
   - text: "Recorded with the Royal Shakespeare Company."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-25
 keywords:
   - k: vintage
     why: "A historic organ in a Grade I listed church."

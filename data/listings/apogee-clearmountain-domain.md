@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Bob Clearmountain's own effects chain: a delay, a pitch-shifted delay and three convolution reverbs of his own spaces."
   - text: "All five effects run together in one plug-in, mixed as one space."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 tags: []
 industry_use: "none found"
 risk_label: none

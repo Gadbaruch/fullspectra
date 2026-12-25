@@ -15,3 +15,4 @@ For data/listings/mango.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Multi-FX: the developer calls it a modular sound glitcher that runs audio through a chain of step-sequenced effect lanes
+- 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).

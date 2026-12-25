@@ -1,0 +1,16 @@
+# Carrier Synth: curator notes
+
+For data/listings/paulk-soundworks-carrier-synth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No image: the developer’s site, manual page and home page show only a simplified mock-up card, and Synthtopia’s picture is decorative art, not the interface. Add a real screenshot when one appears.
+- No demo video or community places found (web and YouTube search, developer’s site).
+- Exact release day not stated; Synthtopia covered 1.0.0 on 24 Dec 2026.
+- The maker’s only other product is MidiVersel; no independent reviews yet.
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under FM & additive: the developer calls it a “4-operator FM synthesizer”.

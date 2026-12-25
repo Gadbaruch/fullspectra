@@ -33,7 +33,7 @@ differentiators:
   - text: "Runs the same engine as KORG's opsix hardware, and patches move between the two through the opsix Sound Librarian."
   - text: "A polyphonic motion sequencer stores a sequence with every program, with up to six notes and six parameter changes per step."
   - text: "An operator mixer gives each of the six operators a level fader, so you change the FM sound like a mixer."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 industry_use: none found
 risk_label: none
 reality_confidence: high

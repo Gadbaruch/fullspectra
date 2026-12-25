@@ -1,0 +1,15 @@
+# Full Bucket Subverb: curator notes
+
+For data/listings/full-bucket-subverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found for Subverb.
+- Rekkerd (blocks our crawler) and Bedroom Producers Blog (bot check) also covered it; neither is linked.
+- No community place found on the developer’s site; updates come by an email list.
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Reverb: the developer calls it “a crude algorithmic reverb plug-in”.

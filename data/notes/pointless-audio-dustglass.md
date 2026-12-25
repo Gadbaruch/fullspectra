@@ -1,0 +1,16 @@
+# DustGlass: curator notes
+
+For data/listings/pointless-audio-dustglass.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found; YouTube only shows videos about the maker’s other plug-ins.
+- Bedroom Producers Blog and KVR covered the release, but neither was read this run, so they aren’t listed as mentions.
+- The maker’s own code licence isn’t stated; only the Beads code it builds on is MIT.
+- Exact release day not on the developer’s page (Bedroom Producers Blog: 25 Dec 2026).
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Delay: the developer calls it a digital delay; Spectral & granular would be the alternative.

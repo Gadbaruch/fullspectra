@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2025-08"
 last_update_note: v1.0.3, from the maker's release notes file dated Aug 2025 (per-version dates not readable)
 added: 2026-12-19
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: lush
     why: The chorus and vibrato section is aimed at warm pads.

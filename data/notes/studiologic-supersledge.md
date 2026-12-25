@@ -1,0 +1,17 @@
+# SuperSledge: curator notes
+
+For data/listings/studiologic-supersledge.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Only euro prices are published.
+- The oscillator, filter and effect details per pair come from SYNTH ANATOMY; no manual was found.
+- Could also sit under Analog-style (subtractive engine, analog-type waves); Wavetable matches Waldorf’s Blofeld and Largo, its closest relatives.
+- Standalone: stated for Linux; on Mac and Windows it opens without a DAW through Numa Player 3.
+- No Discord, forum or Reddit thread searched beyond the developer’s site and one web search.
+- “Used by”: none found. The product is days old; one or two searches per tool, no Reddit, Equipboard or famous-use set.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Wavetable: Studiologic describes classic waveforms plus PPG wavetables and calls it a “complete hybrid synthesizer”.

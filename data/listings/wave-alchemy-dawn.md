@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: '2026'
 last_update_note: Year = when it was confirmed as still offered (Dec 2026); no changelog found
 added: 2026-12-24
+peers_checked: 2026-12-25
 differentiators:
 - text: 'The only EMT 250 model in this category: its levers follow the 1976 digital reverb, with decays from 0.4 to 4.5 seconds.'
 - text: A Space mode stretches the decay until it almost never ends.

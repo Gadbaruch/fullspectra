@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2025-12"
 last_update_note: "Version 0.90.9, 30 Dec 2025 (GitHub); small fixes continue, but new development has moved to calfNXT"
 added: 2026-12-17
-peers_checked: 2026-12-24
+peers_checked: 2026-12-25
 keywords:
   - k: hardware-like
     why: "Every plug-in is drawn as a rack unit with knobs, meters and lit displays."
