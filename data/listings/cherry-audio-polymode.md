@@ -16,7 +16,7 @@ first_release_confidence: "high"
 last_update: "2021-02"
 last_update_note: "Launch date; no dated later version found on Cherry Audio’s product page"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models the Polymoog, a 1975 polysynth."

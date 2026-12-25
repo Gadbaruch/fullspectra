@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 1.0.4, 11 Feb 2026 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "Models an ARP string synth from the 1970s."

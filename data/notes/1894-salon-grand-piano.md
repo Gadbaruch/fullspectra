@@ -15,3 +15,4 @@ For data/listings/1894-salon-grand-piano.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: the page describes “a virtual instrument capturing a historic 1894 Blüthner salon grand piano”.
+- 2026-12-26 comparative claims checked against the new Reed106 and MetaPiano: still hold (agent loop).

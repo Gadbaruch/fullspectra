@@ -22,7 +22,7 @@ differentiators:
   - text: "Recreates the 1978 ARP Quadra: bass, string ensemble, poly and lead synth sections in one window, each with its own keyboard range for splits and layers."
   - text: "A multi-out instance sends each of the four sections to its own DAW channel for separate processing."
   - text: "Phaser, chorus/flanger, echo and reverb, each switched on or off per section, plus a modelled Touch Sensor aftertouch panel."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models ARP's 1978 four-in-one synth, strings and phaser included."

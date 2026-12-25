@@ -15,3 +15,4 @@ For data/listings/auburn-sounds-lens.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Filed under Dynamics: the developer calls it a "Crystal Clear Multiband Compander". Facts from the product page, release post, user guide, Mouse Wheel Update post and the itch.io store page.
 - 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).
+- 2026-12-26 comparative claims checked against the new PSP Xenon: still hold (agent loop).

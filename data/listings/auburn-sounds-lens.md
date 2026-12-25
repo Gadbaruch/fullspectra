@@ -25,7 +25,7 @@ first_release_confidence: high
 last_update: 2026-02
 last_update_note: 'Version 1.4 (11 Feb 2026, Auburn Sounds blog): mouse wheel support, larger interface, fixes'
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
 - text: Works in 18 to 64 bands, chosen with a Selectivity control, instead of a few bands split by crossovers.
 - text: Two mirrored EQs, one feeding the detector and one on the output, can be moved together to shift between compression and plain EQ.

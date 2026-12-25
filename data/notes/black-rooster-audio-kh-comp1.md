@@ -16,3 +16,4 @@ For data/listings/black-rooster-audio-kh-comp1.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics from the developer’s own description (“compressor”).
+- 2026-12-26 comparative claims checked against the new PSP Xenon: still hold (agent loop).

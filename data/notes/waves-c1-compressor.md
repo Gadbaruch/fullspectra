@@ -43,3 +43,4 @@ For data/listings/waves-c1-compressor.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Tiger Bus Compressor: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).
+- 2026-12-26 comparative claims checked against the new PSP Xenon: still hold (agent loop).

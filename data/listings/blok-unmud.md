@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 1.1.18 (beta), published 29 Oct 2026 (BLOK catalogue data)"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: minimal
     why: "Amount and Output only."

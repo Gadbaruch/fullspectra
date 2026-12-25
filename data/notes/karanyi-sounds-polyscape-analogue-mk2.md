@@ -16,3 +16,4 @@ For data/listings/karanyi-sounds-polyscape-analogue-mk2.md. Never shown on the s
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/analog-style from the developer’s own description.
 - 2026-12-25 comparative claims checked against the new FB-3300 and Fury-800: still hold (agent loop).
+- 2026-12-26 comparative claims checked against the new SkyWaves: still hold (agent loop).

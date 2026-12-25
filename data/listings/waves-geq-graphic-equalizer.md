@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A 30-band ISO graphic EQ in two filter designs, classic and modern."
   - text: "Adds a floating parametric bell, filters and an analyser."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Clean graphic EQ curves."

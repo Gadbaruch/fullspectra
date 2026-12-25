@@ -1,0 +1,16 @@
+# PSP E27: curator notes
+
+For data/listings/psp-audioware-psp-e27.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: MusicRadar reviewed it in April 2016; the exact month wasn’t found.
+- Current version number not found.
+- The five quotes on PSP’s own page (Steve Levine and others) were not used, as Tape Op is independent.
+- “Used by”: shared searches only, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: PSP calls it a “multi-stage equalizer plug-in”.

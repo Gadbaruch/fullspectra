@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Combines a limiter, a flexible clipper and a tone control in one plugin."
   - text: "Precision loudness metering built in, for work on the master or busses."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Clean limiting at moderate settings."

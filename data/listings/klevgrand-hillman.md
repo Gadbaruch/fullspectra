@@ -19,7 +19,7 @@ first_release_confidence: "high"
 last_update: "2026-04"
 last_update_note: "Version 1.1.0 (Rekkerd, 6 Apr 2026); the current desktop 1.1.1 is undated, the iPad app is at 1.0.2 from September 2022"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Inspired by combo organs and string machines."

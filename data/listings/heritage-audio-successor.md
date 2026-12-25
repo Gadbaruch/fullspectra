@@ -31,7 +31,7 @@ differentiators:
   - text: "NUKE adds 20 dB in front of the compressor for extreme squashing, with up to 20 dB of trim at the output; the hardware has no such button."
   - text: "The side-chain filter can boost around 800 Hz or 3 kHz as well as cut lows, so the compressor can react more to mids or presence."
   - text: "Attack goes down to 50 microseconds, and two of the six release settings adapt to the material."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

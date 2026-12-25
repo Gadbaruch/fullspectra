@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Modelled on the 1081 console module, with detailed high-frequency boosts."
   - text: "High- and low-pass filters included."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

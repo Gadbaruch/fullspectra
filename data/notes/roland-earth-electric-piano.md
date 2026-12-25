@@ -17,3 +17,4 @@ For data/listings/roland-earth-electric-piano.md. Never shown on the site.
 - 2026-12-22 filed under Real instruments › Keys: Roland says it “captures the full spectrum of classic electric piano sounds” with “a new level of realism and expression”
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-25 comparative claims checked against the new 1894 Salon Grand Piano: still hold (agent loop).
+- 2026-12-26 comparative claims checked against the new Reed106 and MetaPiano: still hold (agent loop).

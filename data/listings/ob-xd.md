@@ -21,7 +21,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "OB-Xd 4.3.4, Dec 2026; OB-Xd 2.20, Aug 2026 (discoDSP changelog)"
 added: 2026-12-17
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
 - k: vintage
   why: "Inspired by Oberheim’s OB-X polysynth of 1979."

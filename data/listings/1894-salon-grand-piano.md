@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "December 2026 (press coverage); no changelog found"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "realistic"
     why: "Sampled from one real piano, with its hammer, release and pedal noises."

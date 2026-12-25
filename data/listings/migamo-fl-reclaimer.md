@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No release date on the developer page (read 19 Dec 2026); the interface shows v1.0, and the home page marks it new"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: aggressive
     why: "A loudener, a soft clipper and two distortion shapers aimed at loud, clipped mixes."

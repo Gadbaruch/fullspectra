@@ -14,3 +14,4 @@ For data/listings/full-bucket-fb-3300.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/analog-style: the developer says it simulates the KORG PS-3300 analog synthesizer.
+- 2026-12-26 comparative claims checked against the new SkyWaves: still hold (agent loop).

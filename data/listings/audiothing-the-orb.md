@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 2.0, 28 Sep 2026 (changelog)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "playful"
     why: "Makes any sound seem to talk."

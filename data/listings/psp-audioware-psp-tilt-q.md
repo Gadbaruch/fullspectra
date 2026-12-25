@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Launch month (Sound On Sound, 23 Feb 2026); no dated changelog found"
 added: 2026-12-23
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "visual"
     why: "A 31-band analyser and the EQ curve share one large display."

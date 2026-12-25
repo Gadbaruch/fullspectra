@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Finds the frequencies that cause feedback and cuts them with narrow notches automatically."
   - text: "Made to shorten monitor and PA setup."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Surgical notches that remove only feedback."

@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Abbey Road's rare RS124s, modified Altec compressors heard on every Beatles recording made there."
   - text: "Two distinct unit flavours to choose between."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

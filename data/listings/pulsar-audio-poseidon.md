@@ -114,7 +114,7 @@ community:
   channels: []
 used_by: []
 used_by_note: "Artists recorded on the original Trident A-Range consoles aren't counted for the plugin."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 ---
 
 ## Summary

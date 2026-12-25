@@ -32,7 +32,7 @@ differentiators:
   - text: "One large Blend knob fades between two pairs of layers, so a single move changes the whole sound."
   - text: "Random buttons pick new sounds, envelopes, delay and reverb, for the whole patch or part of it."
   - text: "Extra preset packs are browsed and downloaded inside the plug-in."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: none found
 risk_label: none

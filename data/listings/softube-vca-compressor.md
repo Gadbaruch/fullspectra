@@ -22,7 +22,7 @@ differentiators:
   - text: "Models a 1970s VCA compressor known for its hard knee, RMS detection and punchy sound (MusicRadar compares it to dbx designs)."
   - text: "Adds new ratios, parallel mix and a detector filter to the original's controls."
   - text: "Sold alone or as part of Softube's Icons compressor collection with an opto and a FET model."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Model of a 1970s VCA compressor."

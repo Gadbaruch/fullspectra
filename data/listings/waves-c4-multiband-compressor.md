@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Four bands, each with up and down expansion, limiting and compression."
   - text: "Dynamic and static EQ alongside the dynamics, for mastering and problem frequencies."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Controls frequency-specific dynamics cleanly."

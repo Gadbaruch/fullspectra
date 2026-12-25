@@ -1,0 +1,16 @@
+# SkyWaves: curator notes
+
+For data/listings/sampleson-skywaves.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of version 1.0.4 not found.
+- Hybrid was the alternative category (three analog-style layers plus one wavetable layer; its sibling Sandstorm is there).
+- The PDF manual sits in a folder Sampleson’s robots.txt closes to crawlers, so it isn’t linked or used here.
+- “Used by”: shared searches only, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Analog-style: Sampleson calls it “Analog Cinematic Soundscapes”, built on recreated analog oscillators.

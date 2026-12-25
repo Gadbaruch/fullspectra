@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "A Steinway Model D recorded in concerto position at Maida Vale, with the BBC Symphony Orchestra's mic positions."
   - text: "Made to sit inside an orchestral mix."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: realistic
     why: "A Steinway Model D at Maida Vale, concerto position."

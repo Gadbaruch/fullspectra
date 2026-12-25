@@ -18,7 +18,7 @@ first_release: "2026-07"
 first_release_confidence: "high"
 last_update: "2026-07"
 last_update_note: "launch (Synthtopia, 30 July 2026); no later version found"
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords: [{"k": "funky", "why": "The sharp, percussive keyboard of 1970s funk."}, {"k": "vintage", "why": "Sampled from a 1977 D6."}, {"k": "gritty", "why": "Drive, amp models and a worn-in end of the Timbre Shift fader."}, {"k": "realistic", "why": "Multi-sampled, with key noise and cabinet resonance."}]
 differentiators: [{"text": "Multi-sampled from one 1977 D6 'transition' model, with the original's pickup switches, EQ and mute slider."}, {"text": "A Timbre Shift fader re-voices the instrument while you play, from clean to road-worn."}, {"text": "Adds what the hardware lacked: sustain pedal and pitch bend, for whammy-style solos."}, {"text": "An envelope and wah section with its own frequency, gain and resonance sits beside drive and compression."}]
 tags: ["emulation"]

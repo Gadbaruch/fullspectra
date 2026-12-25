@@ -22,7 +22,7 @@ differentiators:
   - text: "KORG's circuit-modelled version of its 2015 ARP Odyssey reissue, made with ARP co-founder David Friend as adviser."
   - text: "Switches between the three filter generations and three panel designs (Rev1, Rev2, Rev3)."
   - text: "Adds a polyphonic mode up to 16 voices, an arpeggiator programmable like a step sequencer, and six effects."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "A model of the 1972 duophonic ARP synth."

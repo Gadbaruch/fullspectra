@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Version 2.5.1, 24 Mar 2026 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "Models a budget polysynth from 1983."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Rides the level of bass instruments automatically instead of compressing, so the tone stays the same."
   - text: "Can write its moves as automation."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Levels the bass without compressor coloration."

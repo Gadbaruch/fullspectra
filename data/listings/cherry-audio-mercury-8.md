@@ -23,7 +23,7 @@ differentiators:
   - text: "Imports and exports SysEx in the format of the Encore Electronics MIDI retrofit, so patches can move to and from modified hardware."
   - text: "Each layer has an arpeggiator and a 16x4 polyphonic step sequencer, and three separate effect chains (per layer and global) draw on 20 effects."
   - text: "Ships the 64 original JP-8 factory patches and eight factory split and dual setups among 600+ presets."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models the 1981 Jupiter-8."

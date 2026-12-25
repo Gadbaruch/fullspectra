@@ -23,7 +23,7 @@ differentiators:
   - text: "Models the GML 8200 parametric EQ, whose bands run in parallel rather than in series."
   - text: "Adds a built-in de-esser plus tilt, Air and Sub bands and high- and low-cut filters to the five original bands."
   - text: "A curve editor and spectrum analyser sit above a hardware-style control panel."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Pulsar's own pitch: a precise, transparent EQ for the mix and master bus."

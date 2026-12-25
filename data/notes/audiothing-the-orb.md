@@ -15,3 +15,4 @@ For data/listings/audiothing-the-orb.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/eq-filter: AudioThing calls it a “Formant Filter Plugin”.
+- 2026-12-26 comparative claims checked against the new PSP E27 and GotoEQ: still hold (agent loop).

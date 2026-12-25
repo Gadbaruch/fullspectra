@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Waves' original look-ahead peak limiter from 1994."
   - text: "A high-resolution requantiser and dither built in."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Clean peak limiting at modest settings."

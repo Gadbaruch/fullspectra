@@ -22,7 +22,7 @@ differentiators:
   - text: "Takes the sound of Ableton’s popular OTT multiband preset and makes it a plugin for any DAW."
   - text: "Extra controls over the bands, upward and downward compression and output."
   - text: "Aimed at the squashed, bright, loud sound of EDM and vocal production."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: aggressive
     why: "Heavy upward and downward compression."

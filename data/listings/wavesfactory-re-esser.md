@@ -108,7 +108,7 @@ used_by:
   - who: "Bill Schnee"
     what: "Engineer and producer (Dire Straits, per Wavesfactory); quoted on the product page saying Re-Esser will replace his five de-essers."
     source_url: https://www.wavesfactory.com/audio-plugins/re-esser/
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 ---
 
 ## Summary

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Waves' long-standing simple de-esser: frequency, split or wideband mode, and threshold."
   - text: "Made for quick sibilance fixes rather than detailed control."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Smooth, natural sibilance control."

@@ -20,7 +20,7 @@ differentiators:
   - text: "You draw several EQ curves and a Morph knob moves between them, so the filter shape itself animates."
   - text: "Seven filter types, each band routable to stereo, left, right, mid or side, with Shift, Pinch, Spread and Scale moving all bands at once."
   - text: "Series or parallel routing and over 100 presets."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: evolving
     why: "Morph between EQ shapes over time."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Version 1.1.4, 17 Jan 2025 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "Models a KORG performance keyboard from 1982."

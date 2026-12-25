@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2025-11"
 last_update_note: "Announced 18 Nov 2025 (Roland press release); no later version date found"
 added: 2026-12-22
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Recreates tine, reed, clavinet and electric grand keyboards, plus early digital pianos."

@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes); no changelog for this plug-in alone found"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models three Japanese synths from 1977."

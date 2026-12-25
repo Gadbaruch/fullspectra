@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-02"
 last_update_note: "Version 2.3.2, 13 Feb 2025 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "Models a KORG analog synth from the early 1980s."

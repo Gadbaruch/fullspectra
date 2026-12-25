@@ -16,7 +16,7 @@ first_release_confidence: "medium"
 last_update: "2026-11"
 last_update_note: "Version 2.0.1, 29 Nov 2026, per the change log on TAL’s page"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: modular
     why: "Modulation is routed with virtual patch cables."

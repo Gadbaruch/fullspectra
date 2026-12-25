@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2025-04"
 last_update_note: "Version 3.0.0 across the whole catalogue, adding VST3, 11 April 2025 (developer’s news page)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "transparent"
     why: "Used in moderation it holds a level without drawing attention."

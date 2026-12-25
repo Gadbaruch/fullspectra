@@ -29,7 +29,7 @@ keywords:
     why: "Rich ensemble strings and pads."
   - k: warm
     why: "Analogue character."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 industry_use: none found
 risk_label: none
 reality_confidence: high

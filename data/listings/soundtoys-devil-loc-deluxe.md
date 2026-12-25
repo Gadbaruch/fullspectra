@@ -27,7 +27,7 @@ differentiators:
   - text: "Models the Shure Level-Loc, a 1960s podium-mic limiter, for huge, dirty, pumping drum rooms."
   - text: "Pushed hard, it gates loud hits to silence."
   - text: "Includes the original two-knob Devil-Loc as well as the Deluxe."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: staple
 risk_label: none

@@ -52,7 +52,7 @@ differentiators:
 - text: Each of the twelve notes can be tuned on its own, with global drift to make the tuning wander.
 - text: Tape echo, overdrive, phaser and spring reverb can be dragged into any order.
 - text: Runs on Linux, iPhone and iPad as well as macOS and Windows.
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags:
 - emulation
 industry_use: none found

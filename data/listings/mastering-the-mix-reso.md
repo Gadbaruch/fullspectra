@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "No dated version found; MusicRadar reviewed it in Mar 2024"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "Calculate Targets listens for a few seconds, marks the most resonant frequencies as nodes and sets their widths, and you choose which to engage."
   - text: "Frequency Sweep solos a narrow band under the mouse, so you can hunt for a ringing note by ear and drop a node on it."

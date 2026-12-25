@@ -1,0 +1,17 @@
+# Reed106: curator notes
+
+For data/listings/sampleson-reed106.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of version 1.1.0 not found.
+- The product page says VST without a number; VST3 is assumed from Sampleson’s other current instruments.
+- Synthtopia (2021) said no online activation; the product page now says it is required.
+- The page names no macOS later than Monterey and doesn’t mention Apple Silicon.
+- “Used by”: shared searches only, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Sampleson calls it “pure and realistic” and a modeled electric piano.

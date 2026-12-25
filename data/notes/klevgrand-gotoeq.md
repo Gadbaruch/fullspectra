@@ -1,0 +1,15 @@
+# GotoEQ: curator notes
+
+For data/listings/klevgrand-gotoeq.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page asks for Windows 7 SP1; Klevgrand’s separate Helper app needs Windows 10.
+- The App Store data gives iOS 18.6 as the minimum for the current iPad version; an App Store page seen in search still says iPadOS 9.1.
+- “Used by”: shared searches only, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Klevgrand calls it a “Premium Equalizer” and “Hardware-style Dynamic EQ”.

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Five bands with linear-phase crossovers, so it compresses without phase shift."
   - text: "Compressor and limiter in each band, aimed at mastering."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Linear-phase crossovers avoid phase colouration."

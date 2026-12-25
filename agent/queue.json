@@ -18257,8 +18257,9 @@
     "https://www.soundonsound.com/reviews/sampleson-reed106-electric-piano"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sampleson-reed106"
   },
   {
    "name": "Gong Amp",
@@ -18284,8 +18285,9 @@
     "https://www.soundonsound.com/news/metapiano-sampleson-launch-modelled-grand-piano"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sampleson-metapiano"
   },
   {
    "name": "SkyWaves",
@@ -18297,8 +18299,9 @@
     "https://www.musicradar.com/reviews/sampleson-skywaves-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sampleson-skywaves"
   },
   {
    "name": "Noize 2",
@@ -18379,8 +18382,9 @@
     "https://www.soundonsound.com/reviews/psp-xenon"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "psp-audioware-psp-xenon"
   },
   {
    "name": "Pluralis",
@@ -18524,8 +18528,9 @@
     "https://www.soundonsound.com/reviews/klevgrand-produktion-gotoeq"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "klevgrand-gotoeq"
   },
   {
    "name": "PSP E27",
@@ -18537,8 +18542,9 @@
     "https://www.soundonsound.com/reviews/psp-e27"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "psp-audioware-psp-e27"
   },
   {
    "name": "Infinity EQ 2",

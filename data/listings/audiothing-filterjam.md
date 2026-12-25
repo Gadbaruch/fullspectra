@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Version 1.3.4, 13 Aug 2026 (changelog)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "experimental"
     why: "Multiplies filter bands together for ring-modulator-like tones."

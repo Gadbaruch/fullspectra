@@ -1,0 +1,16 @@
+# MetaPiano: curator notes
+
+For data/listings/sampleson-metapiano.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 1.5: Oct 2022 is the upload date of Sampleson’s announcement video.
+- MusicRadar lists AAX; the developer’s page says Pro Tools is not supported, so AAX is left out.
+- Apple Silicon support isn’t stated on the page.
+- “Used by”: shared searches only, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Sampleson calls it a spectral modeled grand piano, “so realistic”.

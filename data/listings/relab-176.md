@@ -22,7 +22,7 @@ differentiators:
   - text: "Models a classic 176-style tube limiting amplifier, transformers and all, at the circuit level."
   - text: "Four ratios (2:1 to 12:1) and program-dependent timing that follows the signal, as on the tube original."
   - text: "Stereo version with linked controls, sidechain filter and link, and a mix control."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Tube compressor design from the 1960s."

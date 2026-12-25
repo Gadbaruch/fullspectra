@@ -22,7 +22,7 @@ differentiators:
   - text: "Emulates Roland's 1984 Juno-106: one DCO per voice, sub-oscillator, high-pass and low-pass filters and the two-mode chorus."
   - text: "Answers the original's SysEx messages, so hardware-style editors and patch dumps for the 106 work with it."
   - text: "Plays up to 16 voices and supports MPE, with an added arpeggiator, delay and reverb and the original 106 factory bank among 330+ presets."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models the 1984 Juno-106."

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A sampled 1970s-style 88-key electric piano from one vintage instrument."
   - text: "Effects, compressor and amp built in."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "A sampled 1970s-era electric piano."

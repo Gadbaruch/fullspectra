@@ -21,7 +21,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Version 0.4.17 dated 13 Oct 2026 in BLOK's catalogue; the web player showed 0.4.18 on 19 Dec 2026 (date not shown)."
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: minimal
     why: "Built for one job, plucks, with a small set of controls."

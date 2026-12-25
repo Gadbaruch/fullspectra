@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Models the Oberheim OB-Xa, the polysynth behind the riff of Jump."
   - text: "Arturia adds modulation and effects."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: aggressive
     why: "Arturia calls it a muscle car synthesizer."

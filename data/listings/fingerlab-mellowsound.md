@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 6.3.9 on 4 Dec 2026, iPhone Duo support (App Store)"
 added: 2026-12-20
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "The only Mellotron in this category for iPhone and iPad, as a standalone app or AUv3 plug-in."
   - text: "Free to start with three tape sounds and Blend mode; in-app purchases add 18 Mellotron instruments, envelope, effects and recording, and 18 Chamberlin sounds."

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2022-11"
 last_update_note: "Launch of version 3 (MusicRadar news, 1 Nov 2022); the first Oddity dates from the early 2000s. No dated later version found"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 differentiators:
   - text: "Models the 1972 ARP Odyssey with the filters of all three hardware versions (4023, 4035 and 4075) in one instrument."

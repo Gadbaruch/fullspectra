@@ -13,3 +13,4 @@ For data/listings/audio-damage-roughrider3.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Dynamics: the developer calls it a compressor.
 - 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).
+- 2026-12-26 comparative claims checked against the new PSP Xenon: still hold (agent loop).
