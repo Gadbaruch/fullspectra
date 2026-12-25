@@ -1,0 +1,15 @@
+# Grain Strain: curator notes
+
+For data/listings/full-bucket-grain-strain.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The developer says it took 3rd place in the KVR Developer Challenge 2021; a search excerpt of KVR’s own results is less clear about 3rd or 4th, so it’s left out of the listing.
+- “Used by”: none found with a source we could read. One shared search across the producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- Rekkerd, KVR and Bedroom Producers Blog were not opened.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: the developer describes flexible grain looping and calls it a grain effect plug-in.

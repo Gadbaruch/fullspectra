@@ -1,0 +1,14 @@
+# Mono/Fury: curator notes
+
+For data/listings/full-bucket-mono-fury.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by”: none found with a source we could read. One shared search across the producer columns and Equipboard, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- Rekkerd, KVR and Bedroom Producers Blog were not opened.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/analog-style: the developer says it simulates the classic KORG Mono/Poly analog synthesizer.

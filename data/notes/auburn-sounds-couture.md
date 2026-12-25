@@ -1,0 +1,15 @@
+# Couture: curator notes
+
+For data/listings/auburn-sounds-couture.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The two uses are testimonials on the developer’s own artist page; no independent source found. One shared search, not the full famous-use set.
+- Version 1.10 mentions a new color scheme: the picture on the product page shows no version number and may be older.
+- Saturation & distortion was the alternative category.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. MusicTech, KVR and Bedroom Producers Blog were not opened.
+
+## History
+- 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics: the developer calls it a transient shaper and saturation processor, and “Level-independent Dynamics Processor” in the guide.

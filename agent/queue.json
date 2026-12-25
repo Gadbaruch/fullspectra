@@ -13328,7 +13328,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "reason": "checked 25 Dec 2026: the Meta page HTML gives €10.99 and one Italian paragraph (mixed-reality falling notes over your own piano), but no developer or release date; a web search found no other page about it"
   },
   {
    "name": "Mercury-8",
@@ -18015,9 +18016,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-tricent-mk-iii"
   },
   {
    "name": "Mono/Fury",
@@ -18028,9 +18030,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-mono-fury"
   },
   {
    "name": "Oxid",
@@ -18041,9 +18044,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-oxid"
   },
   {
    "name": "FB3",
@@ -18054,9 +18058,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-fb3"
   },
   {
    "name": "Grain Strain",
@@ -18067,9 +18072,10 @@
     "https://www.fullbucket.de/music/vst.html"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "full-bucket-grain-strain"
   },
   {
    "name": "Audio BPM Calculator",
@@ -18933,8 +18939,9 @@
     "https://www.synthtopia.com/content/2018/08/19/auburn-sounds-intros-couture-transient-shaper-saturator/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "auburn-sounds-couture"
   },
   {
    "name": "Pitch Monster",
