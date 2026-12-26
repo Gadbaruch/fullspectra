@@ -6913,7 +6913,7 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-09",
-   "reason": "checked 16 Dec 2026: fskaudio.com timed out"
+   "reason": "rechecked 26 Dec 2026: fskaudio.com still gives no answer"
   },
   {
    "name": "Lovely Composer",
@@ -11933,7 +11933,7 @@
    "status": "queued",
    "added": "2026-12-15",
    "new_maker": true,
-   "reason": "checked 18 Dec 2026: 4pockets.com shows only a \"We'll be back soon\" maintenance page; App Store page readable ($12.99, v1.27). Retry when the developer site is back"
+   "reason": "rechecked 26 Dec 2026: 4pockets.com shows only a \"We'll be back soon\" maintenance page; App Store page readable ($12.99, v1.27). Retry when the developer site is back"
   },
   {
    "name": "Poly 2",
@@ -15686,7 +15686,7 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-20",
-   "reason": "checked 24 Dec 2026: guessed address on audified.com is 404; the product is in the site menu, find its page"
+   "reason": "checked 26 Dec 2026: audified.com sitemap refuses our requests (403)"
   },
   {
    "name": "Dragon Fire",
@@ -15825,7 +15825,7 @@
    "score": 1,
    "status": "queued",
    "added": "2026-12-20",
-   "reason": "checked 26 Dec 2026: slatedigital.com answers 429 (rate limit)"
+   "reason": "rechecked 26 Dec 2026: slatedigital.com still answers 429 (rate limit)"
   },
   {
    "name": "Finisher BOOST",
