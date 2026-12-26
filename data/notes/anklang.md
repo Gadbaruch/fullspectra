@@ -15,4 +15,4 @@ For data/listings/anklang.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: New & experimental: the developer calls it an experimental digital audio workstation (could also sit under Full DAWs)
-- 2026-12-26 peers checked against MAGDA: differentiators read, all still hold (agent loop).
+- 2026-12-26 peers checked against MAGDA: comparative claims searched, none broken (agent loop).
