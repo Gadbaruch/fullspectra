@@ -25,3 +25,4 @@ For data/listings/orchestral-tools-tom-holkenborgs-percussion.md. Never shown on
 - 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 critic: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
 - 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.
+- 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).

@@ -1,0 +1,17 @@
+# Verberate 2: curator notes
+
+For data/listings/acon-digital-verberate-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: March 2014 is the date of MusicRadar’s review of version 1, not a launch date; version 2 came out on 15 March 2019 (Acon Digital on KVR).
+- Both reviews cover version 1; Production Expert covered version 2, but its robots.txt blocks ClaudeBot, so it wasn’t read.
+- The picture is Acon Digital’s new interface; when it arrived wasn’t found.
+- Verberate Basic (free) isn’t listed separately; candidate for the queue.
+- Used by: Dean Landon’s line is a testimonial on the developer’s page. One search of Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard found no other. Reddit not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Acon Digital calls it an “algorithmic reverb plug-in”.

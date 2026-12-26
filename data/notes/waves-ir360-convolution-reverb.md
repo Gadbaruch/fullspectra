@@ -45,3 +45,4 @@ For data/listings/waves-ir360-convolution-reverb.md. Never shown on the site.
 - 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.
 - 2026-12-26 peers checked against ReverbShaper: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Spaces II: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Glow, Verberate 2: comparative claims searched, none broken (agent loop).

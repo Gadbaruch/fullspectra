@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2022-10"
 last_update_note: "Launch, 17 October 2022 (SSL); first sold outright later. No dated later version found"
 added: 2026-12-24
+peers_checked: 2026-12-26
 tags: [emulation]
 differentiators:
   - text: "Models SSL’s SL 4000 B of 1976, the desk before the E and G: only six were built, one of them for the Townhouse’s Stone Room."

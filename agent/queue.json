@@ -15408,8 +15408,9 @@
     "https://www.soundonsound.com/news/wave-alchemy-reveal-glow"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "wave-alchemy-glow"
   },
   {
    "name": "SOLO",
@@ -15493,8 +15494,9 @@
     "https://www.synthtopia.com/content/2023/12/07/uvi-intros-hx-20-software-synth-inspired-by-classic-korg-ms-20/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "skipped",
+   "added": "2026-12-19",
+   "reason": "single-host: a soundbank that runs only in UVI Player or Falcon (uvi.net, checked 26 Dec 2026)"
   },
   {
    "name": "Cozy",
@@ -15506,8 +15508,9 @@
     "https://www.soundonsound.com/reviews/ujam-beatmaker-cozy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "ujam-beatmaker-cozy"
   },
   {
    "name": "Trax",
@@ -15534,8 +15537,9 @@
     "https://www.soundonsound.com/news/klevgrand-unveil-ting"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "klevgrand-ting"
   },
   {
    "name": "Tera Pro",
@@ -15730,9 +15734,9 @@
     "https://www.musicradar.com/news/you-can-now-have-genuine-ssl-native-channel-strip-and-bus-compressor-plugins-for-dollar5-a-month"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-20",
-   "reason": "checked 24 Dec 2026: guessed product addresses are 404; SSL’s site menu lists “Native Channel Strip 2”, so take the link from there"
+   "slug": "ssl-native-channel-strip-2"
   },
   {
    "name": "VISION 4X",
@@ -15913,8 +15917,9 @@
     "https://www.synthtopia.com/content/2012/03/15/review-of-the-ensoniq-esq-1-synthesizer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "cherry-audio-ensoniq-esq-1"
   },
   {
    "name": "Minipol",
@@ -15957,8 +15962,9 @@
     "https://www.soundonsound.com/reviews/acon-digital-verberate"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "acon-digital-verberate-2"
   },
   {
    "name": "REV6000",
@@ -19244,6 +19250,18 @@
    "shelf": "utilities/midi-tools",
    "note": "turns a chord chart into a playable instrument, transposes rows, exports MIDI; ChatGPT Sites app, no maker named (17 Dec submission). File by what it is; Toys › Musical toys if it is play rather than production",
    "reason": "checked 26 Dec 2026: the site returns 401 and asks for a ChatGPT login, so visitors can't open it freely and we can't see it; recheck when it is public"
+  },
+  {
+   "name": "Verberate Basic",
+   "developer": "Acon Digital",
+   "url": "https://acondigital.com/products/verberate-basic",
+   "why": "free edition of Verberate 2, found while listing it",
+   "sources": [
+    "https://acondigital.com/products/verberate-basic"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-26"
   }
  ]
 }

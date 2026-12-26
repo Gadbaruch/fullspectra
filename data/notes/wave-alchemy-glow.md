@@ -1,0 +1,16 @@
+# Glow: curator notes
+
+For data/listings/wave-alchemy-glow.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No dollar price read on an official page; Sound On Sound gave £59 as about $71 in 2023.
+- “Only RMX16 model” checked by searching the listings for RMX; Universal Audio’s version isn’t listed.
+- Equipboard names Hans Zimmer, Harry Gregson-Williams and Boris Brejcha as users (seen in search results only, no primary source); not listed.
+- Used by: one search of Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard. Reddit not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Wave Alchemy calls it a reverb plug-in.

@@ -13,3 +13,4 @@ For data/listings/full-bucket-whispair.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/wavetable: the developer lists three wavetable oscillators as the main feature.
+- 2026-12-26 peers checked against Ensoniq ESQ-1: differentiators read, all still hold (agent loop).

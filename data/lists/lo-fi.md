@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "A laptop or a phone, soft keys, a wobble in the pitch and a bit of hiss."
 how_picked: "Where bedroom records actually get made, a few instruments with worn-in character, and the effects that add tape wobble, noise and cheap space. Five are free."
-updated: 2026-12-20
+updated: 2026-12-26
 sections:
   - heading: Make it at home
     picks:
@@ -26,14 +26,14 @@ sections:
     picks:
       - tool: iof-sounds-bedroom-drummer
         why: "Acoustic kits recorded on vintage drums for bedroom pop, indie and post-punk, with a kit generator and drum-machine sounds for hybrid kits."
+      - tool: ujam-beatmaker-cozy
+        why: "Lo-fi hip-hop beats that sit loosely behind the grid, with vinyl noise and softened hits on one Nostalgia knob."
   - heading: Wobble and hiss
     picks:
       - tool: baby-audio-super-vhs
         why: "Six one-knob effects, from VHS static and tape saturation to pitch drift and a cheap 'bad hall' reverb. Makes clean sounds feel like a worn tape."
       - tool: baby-audio-pitch-drift
         why: "Free: Super VHS's pitch-wobble on one slider, from the slight drift of a real instrument to warped tape."
-      - tool: arturia-tape-mello-fi
-        why: "Mellotron-style tape behaviour as an effect: wobble, saturation and filtering for lo-fi keys and vocals."
       - tool: chow-tape-model
         why: "Free and open source: a reel-to-reel tape model with wow, flutter and a section for worn, degraded tape, from subtle warmth to heavy lo-fi."
       - tool: izotope-vinyl

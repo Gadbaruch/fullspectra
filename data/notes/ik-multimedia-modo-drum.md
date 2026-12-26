@@ -26,3 +26,4 @@ For data/listings/ik-multimedia-modo-drum.md. Never shown on the site.
 - 2026-12-19 audit: added two interface images (Model page, Customize page) from Plugin Boutique (third-party; IK's site rate-limited, HTTP 429).
 - 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.
+- 2026-12-26 peers checked against Beatmaker COZY: comparative claims searched, none broken (agent loop).

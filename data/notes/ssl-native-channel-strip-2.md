@@ -1,0 +1,18 @@
+# Native Channel Strip 2: curator notes
+
+For data/listings/ssl-native-channel-strip-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sold on SSL’s store at $19 on 26 Dec 2026; $149 is the list price.
+- October 2022 for version 2 comes from a search summary of SSL’s support article; support.solidstatelogic.com refused our requests (403).
+- The system requirements on Plugin Boutique stop at macOS 13; newer systems not confirmed.
+- The screenshot shows v2.0.15.
+- SSL’s page says Sean Divine shows the plug-in in an SSL video; not listed as “used by” (a promotional walkthrough).
+- Used by: one search of Sound On Sound, MusicRadar, Mix, Tape Op and Attack, and one of YouTube and Equipboard; nothing sourced found. Reddit not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Channel strips: SSL lists it under “Channel Strip Plug-ins”.

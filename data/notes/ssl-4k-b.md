@@ -15,3 +15,4 @@ For data/listings/ssl-4k-b.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Channel strips: SSL calls it a "Channel Strip Plug-in". Plugin Boutique files it under Compressor.
+- 2026-12-26 peers checked against Native Channel Strip 2: differentiators read, all still hold (agent loop).

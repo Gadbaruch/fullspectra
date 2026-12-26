@@ -15,3 +15,4 @@ For data/listings/audiothing-sr-88.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
 - 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.
+- 2026-12-26 peers checked against Beatmaker COZY: comparative claims searched, none broken (agent loop).

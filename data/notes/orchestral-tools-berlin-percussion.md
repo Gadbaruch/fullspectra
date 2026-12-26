@@ -21,3 +21,4 @@ For data/listings/orchestral-tools-berlin-percussion.md. Never shown on the site
 - 2026-12-22 differentiators re-checked against new shelf peer `sampleson-haptic-perc`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
 - 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.
+- 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).

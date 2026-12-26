@@ -41,3 +41,4 @@ For data/listings/waves-kramer-hls-channel.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer Drum Flow (Harrison Audio); all hold (agent loop).
 - 2026-12-22 comparative claims checked against the new BritStrip: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer SSL 4K B; no change.
+- 2026-12-26 peers checked against Native Channel Strip 2: differentiators read, all still hold (agent loop).

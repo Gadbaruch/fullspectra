@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.1.2, 4 Nov 2026 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "Models a Kawai hybrid synth from 1986."

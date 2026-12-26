@@ -28,3 +28,4 @@ For data/listings/xln-audio-addictive-drums-2.md. Never shown on the site.
 - 2026-12-17 updated for version 2.10 (Core Upgrade) from XLN's product page and release notes: editions and prices, differentiators, summary, main image, official video, Gearnews mention (Claude, scout).
 - 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.
+- 2026-12-26 peers checked against Beatmaker COZY: comparative claims searched, none broken (agent loop).

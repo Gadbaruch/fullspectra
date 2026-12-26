@@ -1,0 +1,15 @@
+# Ensoniq ESQ-1: curator notes
+
+For data/listings/cherry-audio-ensoniq-esq-1.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Steve Levine and Jim Daneker praise it on Cherry Audio’s page after testing it; no use on a record or in a session is described, so not listed as “used by”.
+- Used by: one shared search for this, Ting and COZY; nothing found. Reddit not searched.
+- Its sibling shelf-mate SQ80 V (Arturia) models the later SQ-80.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Wavetable, next to Arturia’s SQ80 V: single-cycle digital waves through analogue-style filters.
