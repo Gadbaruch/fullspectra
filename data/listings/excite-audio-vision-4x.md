@@ -19,10 +19,11 @@ prices:
     eur: 90.49
     note: full version
   - label: VISION 4X Lite
+    usd: 59
     eur: 59.99
     note: smaller edition
 price_model: paid
-price_note: Euro list prices at Plugin Boutique, where Excite Audio sells it, 27 Dec 2026 (both on sale that day); $89 is the regular price given at launch (Rekkerd) · trial from Excite Audio
+price_note: Euro list prices at Plugin Boutique, where Excite Audio sells it, 27 Dec 2026 (both on sale that day); $89 is the regular price given at launch (Rekkerd) and Lite’s $59 is Plugin Boutique’s dollar list price, from search results · trial from Excite Audio
 difficulty: intermediate
 difficulty_reason: The displays are clear at a glance, but acting on them needs some mixing knowledge.
 first_release: 2022-12

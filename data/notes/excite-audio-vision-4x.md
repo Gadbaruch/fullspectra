@@ -8,7 +8,7 @@ For data/listings/excite-audio-vision-4x.md. Never shown on the site.
 ## Missing / to check
 - Last update and current version not found on the product page.
 - What the Lite edition leaves out was not read.
-- Lite’s regular dollar price ($59) was only seen in a search summary, so only its euro price is entered.
+- Lite’s regular dollar price ($59) was only seen in a search summary of Plugin Boutique; recheck it on the page.
 - Noisia co-developed it, so they are not listed under "used by".
 - Reddit not searched.
 - Famous use: a few shared searches, not the full set of outlets.
