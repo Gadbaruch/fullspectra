@@ -3,8 +3,8 @@ title: "House and disco: groove, filters and classic keys"
 status: approved
 group: genres
 premise: "Four on the floor, a bassline that moves, warm keys and a filter you can ride."
-how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, drum machines, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
-updated: 2026-12-16
+how_picked: "The sounds and moves house and disco are built from: pads to play grooves on, drum machines and a virtual drummer, the organs, pianos and strings of the classic records, filter sweeps and that pumping sidechain feel. One is free."
+updated: 2026-12-26
 sections:
   - heading: Groove
     picks:
@@ -14,6 +14,8 @@ sections:
         why: "Roland's own model of the bass synth behind acid house, with the original accent-and-slide sequencer and a randomiser for new lines."
       - tool: roland-tr-909
         why: "Roland's own model of the 1983 drum machine, with its analogue drums, sampled cymbals and an expanded step sequencer."
+      - tool: ujam-virtual-drummer-neon
+        why: "Nu disco drumming played for you: hold a key for a phrase in one of 30 styles, on tight acoustic kits with live hand claps."
       - tool: roland-tr-727
         why: "Bongos, congas, timbales, agogos and whistles from the 1985 original's sample ROM: the Latin percussion layer over a house beat."
   - heading: Keys and strings
@@ -36,8 +38,6 @@ sections:
         why: "Free, one knob, styled on club mixer filters: left for low-pass, right for high-pass. Made for sweeps, build-ups and transitions."
       - tool: arturia-filter-ms-20
         why: "The MS-20's filters as an effect, with distortion built in. Arturia points it at French house and techno."
-      - tool: polyverse-filterverse
-        why: "Three filter slots in series or parallel, with eight modulators to make the sweeps move on their own."
   - heading: The pump
     picks:
       - tool: xfer-lfo-tool

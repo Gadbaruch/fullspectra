@@ -1,0 +1,15 @@
+# SGX-2: curator notes
+
+For data/listings/korg-sgx-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- List price read in a search result for Plugin Boutique, not on KORG’s own shop, which didn’t show us prices.
+- Formats and standalone use come from the KORG Collection page, which covers the whole collection.
+- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: KORG calls it an “incredibly realistic playing experience” that “recreat[es] the natural resonances” of a piano.

@@ -14,3 +14,4 @@ For data/listings/klevgrand-slammer.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Drum kits: Klevgrand calls it a drum instrument with its own sampled sounds.
+- 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.

@@ -18,3 +18,4 @@ For data/listings/getgood-drums-modern-and-massive-2.md. Never shown on the site
 - 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
 - 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.

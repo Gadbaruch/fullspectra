@@ -1,0 +1,16 @@
+# VCME (Vulf Compressor Mastering Edition): curator notes
+
+For data/listings/goodhertz-vcme.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Release month comes from a search summary of a KVR forum thread (Nov 2025), not from a dated Goodhertz page.
+- No demo video from Goodhertz was found.
+- The Philip Weinrobe quote is undated and appears only on Goodhertz’s page.
+- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Goodhertz calls it “purpose-built for mastering & bus processing” and lists it under Compressors / Limiters.

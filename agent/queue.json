@@ -15233,8 +15233,9 @@
     "https://www.synthtopia.com/content/2025/10/28/korg-collection-6-adds-trinity-ps-3300-sgx-2-virtual-instruments/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "korg-sgx-2"
   },
   {
    "name": "DRUW",
@@ -15261,8 +15262,9 @@
     "https://www.soundonsound.com/news/ujam-introduce-virtual-drummer-neon"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "ujam-virtual-drummer-neon"
   },
   {
    "name": "PUSH",
@@ -15289,8 +15291,9 @@
     "https://www.soundonsound.com/reviews/goodhertz-vcme-3"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "goodhertz-vcme"
   },
   {
    "name": "AL-1",
@@ -15332,8 +15335,9 @@
     "https://bedroomproducersblog.com/2025/07/07/lunacy-audio-haze-filter/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "lunacy-haze"
   },
   {
    "name": "Pana",
@@ -15345,8 +15349,9 @@
     "https://www.gearnews.com/klevgrand-pana-natural-panning-plug-in-does-the-ol-l-r-justice/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "klevgrand-pana"
   },
   {
    "name": "DJFX",
@@ -15431,8 +15436,9 @@
     "https://www.synthtopia.com/content/2021/06/01/tracktion-intros-face-melting-11-operator-fm-synth-f-em/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-19"
+   "status": "listed",
+   "added": "2026-12-19",
+   "slug": "tracktion-f-em"
   },
   {
    "name": "BIT-2",
