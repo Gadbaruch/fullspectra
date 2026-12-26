@@ -930,6 +930,14 @@
               "dev": "Xfer Records"
             }
           ]
+        },
+        {
+          "slug": "practice-learning",
+          "name": "Practice & learning",
+          "description": "Ear training, practice apps and sheet-music readers.",
+          "sub_shelves": [],
+          "sample_count": 0,
+          "sample_top_products": []
         }
       ],
       "sample_top_products": [

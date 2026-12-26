@@ -17455,12 +17455,13 @@
    "name": "Vibero Studio",
    "developer": "Vibero Studio",
    "url": "https://www.viberostudio.com/dawV2/",
-   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
-   "score": 10,
-   "status": "skipped",
+   "score": 20,
+   "status": "queued",
    "added": "2026-12-24",
-   "reason": "viberostudio.com robots.txt disallows ClaudeBot and anthropic-ai (24 Dec 2026)"
+   "shelf": "workstations",
+   "note": "browser DAW (multitrack, MIDI, pitch correction) with a Windows companion app that bridges VST3. viberostudio.com robots.txt disallows ClaudeBot and anthropic-ai: do not fetch it. Gad wants it listed: build the listing from other sources (search results, store or video pages, third-party coverage, the maker's submission text in the 23 Dec email); if the facts can't be confirmed elsewhere, set reality_confidence low and say so in Missing"
   },
   {
    "name": "LUMA Air Strings",
@@ -17510,23 +17511,25 @@
    "name": "StageMate",
    "developer": "",
    "url": "https://stagemate.site/en",
-   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
-   "score": 10,
-   "status": "skipped",
+   "score": 20,
+   "status": "queued",
    "added": "2026-12-24",
-   "reason": "held for Gad: a sheet music reader, and no category fits (24 Dec 2026)"
+   "shelf": "utilities/practice-learning",
+   "note": "sheet-music reader with page turns by blink or head gesture (iOS/Android); file under the new Practice & learning shelf"
   },
   {
    "name": "Relative Train",
    "developer": "Relative",
    "url": "https://relative-app.com/train",
-   "why": "site suggest form submission (email sweep 24 Dec 2026)",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
-   "score": 10,
-   "status": "skipped",
+   "score": 20,
+   "status": "queued",
    "added": "2026-12-24",
-   "reason": "held for Gad: Spanish-language ear training course, and no category fits; the maker is not named on the pages read (24 Dec 2026)"
+   "shelf": "utilities/practice-learning",
+   "note": "ear training on scale-degree function using excerpts from real songs (web, Spanish-language); new Practice & learning shelf; note the language in platforms_note"
   },
   {
    "name": "Song Mashup Maker",
@@ -19186,6 +19189,48 @@
    "status": "listed",
    "added": "2026-12-25",
    "slug": "nugen-audio-stereoizer"
+  },
+  {
+   "name": "Shuffle",
+   "developer": "Gainway Audio",
+   "url": "https://gainwayaudio.com/shuffle",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails)",
+   "sources": [
+    "https://gainwayaudio.com/shuffle"
+   ],
+   "score": 20,
+   "status": "queued",
+   "added": "2026-12-26",
+   "shelf": "effects",
+   "note": "plugin that loads a random one of your installed effects, like drawing a card; Mac/Win, $15 (per the 25 Dec submission); we already list Gainway Goldmouth and Love Vox"
+  },
+  {
+   "name": "Featherbreath",
+   "developer": "Alaudra",
+   "url": "https://alaudra.com/featherbreath",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails)",
+   "sources": [
+    "https://alaudra.com/featherbreath"
+   ],
+   "score": 20,
+   "status": "queued",
+   "added": "2026-12-26",
+   "shelf": "effects",
+   "note": "breath-reduction plugin for vocals and speech; VST3 Mac/Win, AU, CLAP, standalone; $9–39 (per the 24 Dec submission). The maker says DSP and GUI were mostly generated with Claude Code: reality check as usual"
+  },
+  {
+   "name": "Chords by Row",
+   "developer": "",
+   "url": "https://chords-by-row.fitsorrel.chatgpt.site/",
+   "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails)",
+   "sources": [
+    "https://chords-by-row.fitsorrel.chatgpt.site/"
+   ],
+   "score": 20,
+   "status": "queued",
+   "added": "2026-12-26",
+   "shelf": "utilities/midi-tools",
+   "note": "turns a chord chart into a playable instrument, transposes rows, exports MIDI; ChatGPT Sites app, no maker named (17 Dec submission). File by what it is; Toys › Musical toys if it is play rather than production"
   }
  ]
 }

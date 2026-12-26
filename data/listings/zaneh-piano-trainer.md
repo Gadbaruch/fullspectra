@@ -4,7 +4,7 @@ name: "Piano Trainer"
 slug: zaneh-piano-trainer
 developer: ZaneH
 developer_note: "Independent open-source developer"
-category: utilities/midi-tools
+category: utilities/practice-learning
 platforms: [Windows, macOS, Linux]
 platforms_note: "Windows, macOS, Linux"
 formats: [Standalone]

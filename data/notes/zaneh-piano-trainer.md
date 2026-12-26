@@ -28,3 +28,4 @@ For data/listings/zaneh-piano-trainer.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
 - 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.
+- 2026-12-26 moved from Utilities › MIDI tools to the new Utilities › Practice & learning shelf (Gad, 26 Dec 2026): the developer calls it a practice app for scales and chords. Differentiators were written against MIDI tools peers; recheck against this shelf when it has peers.

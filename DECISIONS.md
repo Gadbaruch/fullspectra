@@ -5,6 +5,14 @@ Newest first. Each entry: what, why, how to undo.
 ## 13 Dec 2026: "shelf" becomes "category" everywhere visitors read it (Gad)
 Visitors didn't know what a shelf was, and the word clashes with EQ shelves. Every visible use now says category (or subcategory): page text, guides, listing differentiators ("the only … in this category"), aria labels. EQ terms (high shelf, low shelf) stay. Code, routes and data keys still say shelf; that's internal. The listing skill now tells new listings to write "in this category".
 
+## 2026-12-26 — Shortlist from the suggest emails: put all in; new Practice & learning shelf
+Gad, on the shortlist of open suggest-form submissions: "put all in".
+- **Queued first (score 20):** Shuffle (Gainway Audio), Featherbreath (Alaudra), Chords by Row, and the three the 24 Dec sweep had held: Vibero Studio, StageMate, Relative Train.
+- **Vibero Studio:** its robots.txt blocks ClaudeBot and anthropic-ai, so the listings task must not fetch viberostudio.com; it builds the listing from other sources and links to the site as usual.
+- **New shelf `utilities/practice-learning`** (ear training, practice apps, sheet-music readers) for StageMate and Relative Train; Zaneh Piano Trainer moved there from MIDI tools. Brief, taxonomy and schema (shelf addendum, no version bump).
+- **Kept** the four + box listings published before the generic-utility rule (Audio BPM Calculator, Online Vocoder, Youyu WAV Compare, Waltz Loom): Gad's call, so exceptions to that rule, not precedents.
+- *Undo:* revert this commit; set the six queue items back to `skipped`.
+
 ## 2026-12-26 — No generic utilities or SEO tool sites
 Gad: the suggest box was attracting "AI slop" web utilities; we want plugins, instruments, DAWs, games, web experiences and innovative things.
 - **Wording** (16 Dec 2026): `/suggest/` → "Send us something", the header + box and the footer ask for things that do something different and name generic online utilities as out of scope.

@@ -237,6 +237,12 @@ Listing status (v12):
 - Check existing listings: any Workstations listing whose developer calls it a tracker → move here and note it in History.
 - First application: Renoise, OpenMPT, MilkyTracker, Furnace, Radium, SunVox and BassoonTracker.
 
+### Shelf addendum — 2026-12-26 — Utilities › Practice & learning (no version bump)
+- Decided by Gad: a shelf for tools made to help someone practise or learn music: ear training, scale and chord trainers, practice players, sheet-music readers and page turners. `utilities/practice-learning`.
+- Not here: games built for play (Toys › Music games), VR lessons (Toys › VR & XR worlds), generators that export MIDI for production (MIDI tools), courses and video lessons (out of scope).
+- Check existing listings (judgement): Zaneh Piano Trainer moved from MIDI tools (26 Dec 2026). Polyrhythm 3 stays in MIDI tools (a generator with MIDI export).
+- First application: StageMate and Relative Train, queued 26 Dec 2026.
+
 ### Conflict-check addendum — 2026-12-07 — no conflict-of-interest check (no version bump)
 - Decided by Gad: **drop the conflict-of-interest check** (from v2). Don't research or flag whether the curator or anyone else is connected to a product, and don't add "Conflict of interest: …" notes. It's Gad's site; his own or friends' products are listed like any other.
 - `disclosure` stays an optional field and is shown when a listing has one. No listing has one now: Jambl's and PatchWorld's were removed (Gad, 7 Dec 2026). Add one only when Gad asks.
