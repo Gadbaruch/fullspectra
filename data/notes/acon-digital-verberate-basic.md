@@ -1,0 +1,15 @@
+# Verberate Basic: curator notes
+
+For data/listings/acon-digital-verberate-basic.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update is approximate; version and date not shown on the product page.
+- First release from the dates of launch posts seen in search (Bedroom Producers Blog and Production Expert, 20 Nov 2019). Bedroom Producers Blog refused our request, so it isn't listed under mentions.
+- Delamar's page shows a 2023 date but reads like the 2019 launch news; no date given.
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; found while listing Verberate 2; filed under Reverb: Acon Digital's description.

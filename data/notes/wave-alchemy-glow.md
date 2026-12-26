@@ -14,3 +14,4 @@ For data/listings/wave-alchemy-glow.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Wave Alchemy calls it a reverb plug-in.
+- 2026-12-26 peers checked against Poly Space MK2, Verberate Basic and REV6000: comparative claims searched, all still hold (agent loop).

@@ -14,3 +14,4 @@ For data/listings/cableguys-reverbshaper.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Cableguys calls it a rhythmic reverb.
 - 2026-12-26 peers checked against Spaces II: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Glow, Verberate 2: comparative claims searched, none broken (agent loop).
+- 2026-12-26 peers checked against Poly Space MK2, Verberate Basic and REV6000: comparative claims searched, all still hold (agent loop).

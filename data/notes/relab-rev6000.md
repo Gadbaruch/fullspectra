@@ -1,0 +1,15 @@
+# REV6000: curator notes
+
+For data/listings/relab-rev6000.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Sold at launch as VSR REV6000; Relab's page now says REV6000.
+- Last update: KVR's version 1.1.0 was seen in a search result, undated.
+- Relab's page shows client logos (Skywalker Sound, Sony and others) for the company, not this plug-in, so they are not listed as users.
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Reverb: Relab's description.

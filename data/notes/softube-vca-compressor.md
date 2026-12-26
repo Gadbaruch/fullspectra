@@ -40,3 +40,4 @@ For data/listings/softube-vca-compressor.md. Never shown on the site.
 - 2026-12-26 peers checked against VolumeShaper 7, Quantum: comparative claims searched, none broken.
 - 2026-12-26 peers checked against G3 MultiBusComp, Poltergate: comparative claims searched, none broken.
 - 2026-12-26 peers checked against VCME: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).

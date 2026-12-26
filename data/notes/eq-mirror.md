@@ -16,3 +16,4 @@ For data/listings/eq-mirror.md. Never shown on the site.
 - 2026-12-24 filed: Metering & analysis: the developer says it measures the curve an EQ applies; it is not an EQ itself
 - 2026-12-25 differentiators read against the new Audio BPM Calculator: still hold (agent loop).
 - 2026-12-26 peers checked against deCoda: comparative claims searched, none broken.
+- 2026-12-26 peers checked against EXPOSE 2: differentiators read, all still hold (agent loop).

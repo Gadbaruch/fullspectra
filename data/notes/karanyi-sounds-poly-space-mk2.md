@@ -1,0 +1,15 @@
+# Poly Space MK2: curator notes
+
+For data/listings/karanyi-sounds-poly-space-mk2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The demos and both press pieces cover the first version. Karanyi says MK2 keeps the sound and adds a new engine, AAX, native Apple Silicon and a new preset browser.
+- Minimum macOS and Windows versions for MK2 not stated on the product page.
+- The dollar list price is Sound On Sound's 2022 figure; Karanyi's page showed us euros (€49).
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Reverb: Karanyi calls it an ambient reverb plugin.

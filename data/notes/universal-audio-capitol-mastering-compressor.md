@@ -1,0 +1,15 @@
+# Capitol Mastering Compressor: curator notes
+
+For data/listings/universal-audio-capitol-mastering-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Launch price reported as £349 (MusicTech); UA's US store now shows $199 as the regular price.
+- The records and artists UA names used the hardware, not this plug-in, so they are not listed as users. MusicRadar names engineers who made its presets (Evren Göknar, Rik Simpson, Niko Bolas); also not listed as use.
+- Tape Op's review date not found (issue 156).
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Dynamics: UA's shop section is Compressor & Limiter Plug-Ins.

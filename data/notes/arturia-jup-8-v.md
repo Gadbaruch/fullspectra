@@ -76,3 +76,4 @@ For data/listings/arturia-jup-8-v.md. Never shown on the site.
 - 2026-12-26 comparative claims checked against the new SkyWaves: still hold (agent loop).
 - 2026-12-26 re-verified against its product page: price, formats and macOS 11+ match; Windows on ARM not supported (now in Arturia's shared note). Version not re-read (agent loop).
 - 2026-12-26 peers checked against Minimoog Model D and DRC: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 peers checked against Minipol MK2: comparative claims searched, all still hold (agent loop).

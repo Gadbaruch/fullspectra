@@ -1,0 +1,17 @@
+# Minipol MK2: curator notes
+
+For data/listings/karanyi-sounds-minipol-mk2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Voices: Karanyi's MK2 page and the panel say four; 2021 news about the first version said six.
+- The page gives both “400+ presets” and “300+ factory sounds”, so no count is stated.
+- The demos and press cover the first version. Karanyi says MK2 keeps the sound on a new engine.
+- Minimum macOS and Windows versions for MK2 not stated on the product page.
+- The first version was given away at times (Bedroom Producers Blog headlines, 2023 and 2025); MK2 is paid.
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Analog-style: Karanyi calls it a compact virtual analog synth.

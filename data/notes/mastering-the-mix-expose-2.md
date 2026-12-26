@@ -1,0 +1,13 @@
+# EXPOSE 2: curator notes
+
+For data/listings/mastering-the-mix-expose-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is taken from Bobby Owsinski's November 2017 post on the first EXPOSE, seen in search; that page was not opened.
+- "Used by": none found in a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Metering & analysis: the developer calls it an audio quality control application.

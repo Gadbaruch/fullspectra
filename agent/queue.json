@@ -15227,7 +15227,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "checked 26 Dec 2026: robpapen.com/raw-2.html gave us no product text, and robots.txt disallows its /images/"
   },
   {
    "name": "SGX-2",
@@ -15938,8 +15939,9 @@
     "https://bedroomproducersblog.com/2023/04/09/karanyi-minipol-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "karanyi-sounds-minipol-mk2"
   },
   {
    "name": "Haptic Perc",
@@ -15983,8 +15985,9 @@
     "https://www.soundonsound.com/news/relab-announce-vsr-rev6000-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-20"
+   "status": "listed",
+   "added": "2026-12-20",
+   "slug": "relab-rev6000"
   },
   {
    "name": "Filterstep 2",
@@ -15998,7 +16001,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 26 Dec 2026: audiomodern.com refuses our requests (Cloudflare, 403)"
   },
   {
    "name": "Loudness Penalty Studio",
@@ -18169,7 +18173,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: ikmultimedia.com blocks ClaudeBot; the iPad app has a US App Store page (id1484367101) that could be the source"
   },
   {
    "name": "String Machine",
@@ -18362,8 +18367,9 @@
     "https://www.musicradar.com/reviews/universal-audio-capitol-mastering-compressor-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "universal-audio-capitol-mastering-compressor"
   },
   {
    "name": "SSL G3 MultiBusComp",
@@ -18546,7 +18552,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: the guessed uaudio.com address is 404; find the product page"
   },
   {
    "name": "Oxford Dynamic EQ",
@@ -18614,8 +18621,9 @@
     "https://www.musicradar.com/reviews/karanyi-sounds-poly-space"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "karanyi-sounds-poly-space-mk2"
   },
   {
    "name": "KSHMR Reverb 1.2",
@@ -19183,8 +19191,9 @@
     "https://www.gearnews.com/mastering-the-mix-expose-2-this-software-finds-errors-in-your-mixes/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "mastering-the-mix-expose-2"
   },
   {
    "name": "BLEASS Voices",
@@ -19266,8 +19275,9 @@
     "https://acondigital.com/products/verberate-basic"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-26"
+   "status": "listed",
+   "added": "2026-12-26",
+   "slug": "acon-digital-verberate-basic"
   }
  ]
 }
