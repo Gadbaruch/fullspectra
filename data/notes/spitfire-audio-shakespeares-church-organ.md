@@ -37,3 +37,4 @@ For data/listings/spitfire-audio-shakespeares-church-organ.md. Never shown on th
 - 2026-12-25 comparative claims checked against the new 1894 Salon Grand Piano: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new Reed106 and MetaPiano: still hold (agent loop).
 - 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.
+- 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.

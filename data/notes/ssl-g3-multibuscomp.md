@@ -14,3 +14,4 @@ For data/listings/ssl-g3-multibuscomp.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: SSL calls it a multi-band compressor.
+- 2026-12-26 peers checked against VCME: comparative claims searched, none broken.

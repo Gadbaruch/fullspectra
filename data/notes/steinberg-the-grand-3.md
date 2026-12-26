@@ -15,3 +15,4 @@ For data/listings/steinberg-the-grand-3.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Steinberg describes a virtual piano suite of five sampled pianos “faithfully capturing” every note.
+- 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.

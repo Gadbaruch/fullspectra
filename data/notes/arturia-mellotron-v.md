@@ -41,3 +41,4 @@ For data/listings/arturia-mellotron-v.md. Never shown on the site.
 - 2026-12-26 comparative claims checked against the new Reed106 and MetaPiano: still hold (agent loop).
 - 2026-12-26 re-verified against its product page: price, formats and macOS 11+ match; Windows on ARM not supported (now in Arturia's shared note). Version not re-read (agent loop).
 - 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.
+- 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
