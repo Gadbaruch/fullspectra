@@ -1,0 +1,16 @@
+# LK: curator notes
+
+For data/listings/imaginando-lk.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is the App Store date of the current app (March 2015); it grew out of the earlier LIVKONTROL (CDM).
+- The manual says modules can be tried with time limits; the help centre says everything works between unlock prompts.
+- Works without Ableton Live, so it is not a single-host add-on.
+- Google Play prices not read; Ask.Audio review refused our request (403).
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under MIDI tools: Imaginando calls it an Ableton Live controller and MIDI sequencer.

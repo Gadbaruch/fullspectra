@@ -13,3 +13,5 @@ For data/listings/universal-audio-capitol-mastering-compressor.md. Never shown o
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Dynamics: UA's shop section is Compressor & Limiter Plug-Ins.
+- 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 platforms_note corrected to macOS 11 or later, from UA's native plug-in system requirements page (agent loop).

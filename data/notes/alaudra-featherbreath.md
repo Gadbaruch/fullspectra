@@ -15,3 +15,4 @@ For data/listings/alaudra-featherbreath.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); filed under Pitch & vocal, beside Waves DeBreath: the maker calls it a breath remover plugin for vocals.
 - 2026-12-26 peers checked against Brigade: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).

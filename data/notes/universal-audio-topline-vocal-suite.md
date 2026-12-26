@@ -1,0 +1,16 @@
+# Topline Vocal Suite: curator notes
+
+For data/listings/universal-audio-topline-vocal-suite.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The low-latency switch is labelled Live / Mixing in the interface pictures; exact latency not found.
+- MusicTech covered the launch but refused our request (403).
+- UA names engineers who made its presets; not listed as use.
+- UA also sells the tuner separately as Topline Vocal Tune, already listed.
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Pitch & vocal: UA's shop section is Vocal & Pitch Correction Plug-Ins.

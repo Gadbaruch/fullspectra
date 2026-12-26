@@ -28,7 +28,7 @@ keywords:
     why: "A console-style knob panel that also maps onto Console 1 hardware."
 differentiators:
   - text: "An SSL G-style bus compressor paired with a saturation stage you can place before or after it, each with its own wet/dry knob."
-  - text: "Unlike the other bus compressors in this category, it adds a stereo section: Air boost, Width and Mono Bass below up to 500 Hz."
+  - text: "Adds a stereo section after the compressor: Air boost, Width, and Mono Bass below a point you set, up to 500 Hz."
   - text: "Release can sync to the DAW tempo, and a sidechain Tone Shift tilt filter changes which frequencies drive the compression."
   - text: "Also loads in Softube's Console 1 mixing system, with the compressor on its compressor section and the saturator on its drive."
 peers_checked: 2026-12-26

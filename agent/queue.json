@@ -11776,8 +11776,9 @@
     "https://apps.apple.com/us/app/id944972221"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "imaginando-lk"
   },
   {
    "name": "Fugue Machine",
@@ -12415,9 +12416,9 @@
     "https://www.soundonsound.com/reviews/softube-bus-processor"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "reason": "checked 22 Dec 2026: no page found on softube.com (guessed address 404, not in its sitemap); find the official page"
+   "slug": "softube-bus-processor-670"
   },
   {
    "name": "BritStrip",
@@ -12903,9 +12904,9 @@
     "https://www.musicradar.com/music-tech/plugins/like-having-a-seasoned-engineer-in-a-classic-analogue-studio-universal-audio-unveils-new-vocal-production-plugin-topline-vocal-suite"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "reason": "checked 22 Dec 2026: uaudio.com answers 429 (rate limit)"
+   "slug": "universal-audio-topline-vocal-suite"
   },
   {
    "name": "RedSynth Pad",
@@ -13555,9 +13556,9 @@
     "https://bedroomproducersblog.com/2025/06/06/galaxy-tape-echo-85/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "reason": "uaudio.com answered 429 on 22 Dec 2026 (Topline Vocal Suite); not retried 23 Dec"
+   "slug": "universal-audio-galaxy-tape-echo"
   },
   {
    "name": "Echoes",
@@ -14805,9 +14806,9 @@
     "https://www.gearnews.com/softube-bus-processor-670-studio/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "duplicate",
    "added": "2026-12-19",
-   "reason": "checked 22 Dec 2026: no page found on softube.com (guessed address 404, not in its sitemap); find the official page"
+   "slug": "softube-bus-processor-670"
   },
   {
    "name": "Boris FX Hub",
@@ -17837,7 +17838,7 @@
   {
    "name": "Oceanic",
    "developer": "sonicLAB",
-   "url": "https://sonic-lab.com/",
+   "url": "https://www.sonic-lab.com/oceanic",
    "why": "in the catalogue of a maker not listed yet (found through ThermoSpatial)",
    "sources": [
     "https://sonic-lab.com/"
@@ -17846,7 +17847,7 @@
    "status": "queued",
    "added": "2026-12-25",
    "new_maker": true,
-   "reason": "checked 25 Dec 2026: no Oceanic link found in the HTML of sonic-lab.com; find its product page"
+   "reason": "26 Dec 2026: product page found and readable (synth + WaveCC + FlangerBot bundle, VST3/AU/standalone); price not read yet; ready to list"
   },
   {
    "name": "Chime",
@@ -18502,9 +18503,9 @@
     "https://www.gearnews.com/tube-delay-on-all-lines-running-into-softube-modular-due-to-engineering-works/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "reason": "checked 26 Dec 2026: guessed address on softube.com is 404; find the official page"
+   "slug": "softube-tube-delay"
   },
   {
    "name": "Echo Cat",
@@ -18558,9 +18559,9 @@
     "https://www.gearnews.com/manley-massive-passive-xxv-25th-anniversary-of-the-famous-tube-eq/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "reason": "checked 26 Dec 2026: the guessed uaudio.com address is 404; find the product page"
+   "slug": "universal-audio-manley-massive-passive"
   },
   {
    "name": "Oxford Dynamic EQ",

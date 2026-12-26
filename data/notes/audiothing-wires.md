@@ -14,3 +14,4 @@ For data/listings/audiothing-wires.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: AudioThing titles it “Soviet Wire Recorder Echo Plugin”.
+- 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).

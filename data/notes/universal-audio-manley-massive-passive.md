@@ -1,0 +1,15 @@
+# Manley Massive Passive EQ: curator notes
+
+For data/listings/universal-audio-manley-massive-passive.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release taken from the June and July 2010 reviews; exact date not found.
+- Taesub Lee (TWICE 'Scientist', Sound On Sound, Feb 2022) says the plug-in has mostly replaced the hardware, but the article doesn't name which maker's plug-in, so not listed.
+- Tape Op review date not found (issue 79).
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under EQ & filter: UA's shop section is Equalizer Plug-Ins.

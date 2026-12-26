@@ -1,0 +1,14 @@
+# Tube Delay: curator notes
+
+For data/listings/softube-tube-delay.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No Tube Delay-specific update date found.
+- "Used by": none listed. Two Sound On Sound session articles use it, but by the magazine's own engineers, so they are press mentions.
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Delay: Softube calls it an echo box.

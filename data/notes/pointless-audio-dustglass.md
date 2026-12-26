@@ -16,3 +16,4 @@ For data/listings/pointless-audio-dustglass.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Delay: the developer calls it a digital delay; Spectral & granular would be the alternative.
 - 2026-12-26 peers checked against Pluralis, H3000 Band Delays Mk II, Echo Cat: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Wires: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).

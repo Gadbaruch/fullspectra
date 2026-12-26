@@ -17,3 +17,4 @@ For data/listings/freakshow-industries-backmask.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/delay: the developer calls it a “chaotic reverser” and tags it reverser and delay; the other reverse delay, Skew v2, is filed there too.
 - 2026-12-26 peers checked against Pluralis, H3000 Band Delays Mk II, Echo Cat: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Wires: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).

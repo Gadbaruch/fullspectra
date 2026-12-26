@@ -14,3 +14,4 @@ For data/listings/karanyi-sounds-brigade.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Pitch & vocal: Karanyi calls it a vocal group and harmony plug-in.
+- 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).

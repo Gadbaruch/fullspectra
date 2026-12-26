@@ -15,3 +15,4 @@ For data/listings/devious-machines-pitch-monster.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Pitch & vocal: Devious Machines calls it “mind bending pitch effects”.
 - 2026-12-26 peers checked against Featherbreath: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Brigade: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).

@@ -15,3 +15,4 @@ For data/listings/denise-poltergate.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Denise files it as a gate.
 - 2026-12-26 peers checked against VCME: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).

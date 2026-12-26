@@ -1,0 +1,14 @@
+# Bus Processor 670: curator notes
+
+For data/listings/softube-bus-processor-670.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Euro price not read.
+- MusicTech and KVR also covered the launch but refused our requests (403).
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Dynamics: Softube calls it a variable-mu tube compressor.

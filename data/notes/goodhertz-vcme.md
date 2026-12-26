@@ -15,3 +15,4 @@ For data/listings/goodhertz-vcme.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Goodhertz calls it “purpose-built for mastering & bus processing” and lists it under Compressors / Limiters.
 - 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).
+- 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).

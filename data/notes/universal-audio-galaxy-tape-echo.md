@@ -1,0 +1,14 @@
+# Galaxy Tape Echo: curator notes
+
+For data/listings/universal-audio-galaxy-tape-echo.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: sold first as the Roland RE-201 Space Echo plug-in, reviewed in January 2008; UA's help centre says Galaxy replaced it with the same algorithm. Neither the exact launch nor the renaming date was found.
+- UA is not affiliated with Roland for this version.
+- Reddit not searched. A few shared famous-use searches, not the full set. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Delay: UA's shop section is Delay & Modulation.

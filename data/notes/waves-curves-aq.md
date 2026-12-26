@@ -46,3 +46,4 @@ For data/listings/waves-curves-aq.md. Never shown on the site.
 - 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change
 - 2026-12-26 peers checked against Infinity EQ 2: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Oxford Dynamic EQ: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Manley Massive Passive EQ: comparative claims searched, all still hold (agent loop).
