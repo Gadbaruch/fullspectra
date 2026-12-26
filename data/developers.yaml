@@ -2915,7 +2915,9 @@ imaginando:
   community:
     places:
       - type: Discord
-        status: none-found
+        status: official
+        url: https://discord.gg/Uja4vhfpQD
+        note: Imaginando server, linked from its site
       - type: Forum
         status: none-found
       - type: Subreddit

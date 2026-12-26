@@ -1,0 +1,17 @@
+# DRC: curator notes
+
+For data/listings/imaginando-drc.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar price of the desktop version not found; the site estimates it from €89.
+- What the free Android version leaves out, and the price of its unlock, were not found.
+- imaginando.pt says “VST and VST3” on desktop in one place and VST3 only in the requirements.
+- Bedroom Producers Blog refused our request (403), so its review is known from search results; the MusicRadar news and KVR threads too. The date of the MusicRadar piece follows the launch.
+- Reddit and Equipboard not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Synths › Analog-style: Imaginando calls it a virtual analog polyphonic synthesizer; Imaginando’s Discord added to developers.yaml, now linked from its site.

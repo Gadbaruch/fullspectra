@@ -69,3 +69,4 @@ For data/listings/ob-xf.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against the new Polyscape Analogue MK2: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new FB-3300 and Fury-800: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new SkyWaves: still hold (agent loop).
+- 2026-12-26 peers checked against Minimoog Model D and DRC: comparative claims searched, all still hold (agent loop).

@@ -11539,8 +11539,9 @@
     "https://apps.apple.com/us/app/id1339418001"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "moog-minimoog-model-d"
   },
   {
    "name": "Model 15 Modular Synthesizer",
@@ -11551,8 +11552,9 @@
     "https://apps.apple.com/us/app/id1041465860"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "moog-model-15"
   },
   {
    "name": "Flip Sampler",
@@ -11619,8 +11621,9 @@
     "https://apps.apple.com/us/app/id665703927"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "apesoft-ivcs3"
   },
   {
    "name": "Launchpad",
@@ -11757,8 +11760,9 @@
     "https://apps.apple.com/us/app/id973055710"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "imaginando-drc"
   },
   {
    "name": "LK",
@@ -11853,8 +11857,9 @@
     "https://apps.apple.com/us/app/id6754467726"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "bram-bos-battlestation"
   },
   {
    "name": "iMPC Pro 2",
@@ -11865,8 +11870,9 @@
     "https://apps.apple.com/us/app/id1294928298"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "akai-impc-pro-2"
   },
   {
    "name": "Pure Piano",

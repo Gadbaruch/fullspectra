@@ -14,3 +14,4 @@ For data/listings/full-bucket-modulair.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/modular-synths: the developer calls it “a modular polyphonic software synthesizer”.
+- 2026-12-26 peers checked against Model 15 and iVCS3: differentiators read, all still hold (agent loop).

@@ -14,3 +14,4 @@ For data/listings/sampleson-skywaves.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Analog-style: Sampleson calls it “Analog Cinematic Soundscapes”, built on recreated analog oscillators.
+- 2026-12-26 peers checked against Minimoog Model D and DRC: comparative claims searched, all still hold (agent loop).

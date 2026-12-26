@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.11.0, 21 Dec 2026 (GitHub releases)"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: hands-on
     why: "Every note, clip and sound is edited with a d-pad and buttons."

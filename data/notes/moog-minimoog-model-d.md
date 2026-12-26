@@ -1,0 +1,16 @@
+# Minimoog Model D: curator notes
+
+For data/listings/moog-minimoog-model-d.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- moogmusic.com has no page for this app any more (the address given in the App Store returns 404), so `url` is the App Store.
+- The Synthtopia article was seen in search results only; both reviews were read.
+- Works on Mac per the App Store compatibility list; not tested.
+- Equipboard refused our request (403). Reddit not searched. Used by: one shared search, nothing found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Synths › Analog-style: Moog calls it a transmutation of the Minimoog Model D.
