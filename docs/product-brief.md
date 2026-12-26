@@ -96,6 +96,8 @@ Placement rules:
 - **Code** holds things you write, run or build on. A finished app goes in its functional category even if AI-powered. A **playable AI instrument** goes in Instruments › Experimental; a **raw model** goes in Code › AI music models.
 - **Out of scope: single-host add-ons.** We never list anything that only works inside one specific product: its factory instruments and effects (e.g. Live's Operator or Roar, Logic's Alchemy), packs and expansions, patches and devices for Max, Max for Live, Pure Data, Reaktor or VCV Rack, Kontakt-only libraries and other content that needs one specific player, presets and sample packs. The host itself is listed (Live, Max, Reaktor, Kontakt, VCV Rack), and its listing links to these add-on platforms and stores (e.g. Ableton Live → Max for Live, Packs). Hardware firmware is also out of scope.
 - **Test:** could someone use it without one particular product (a standalone app, a web tool, or a plug-in in any standard host)? If not, it's an add-on: add a link on the host's listing, not a listing.
+- **Out of scope: generic single-job utilities and SEO tool sites** (Gad, 26 Dec 2026). We don't list tools that do one stock job many free sites already do (format converters, cutters and trimmers, pitch, tempo or BPM changers, loudness normalizers, left/right and speaker tests, tuners, metronomes, BPM and key finders, vocal-remover and stem-splitter front ends with an unnamed model, text-to-song wrappers), unless it does something genuinely new (a new way to play, write, shape or hear sound) or comes from a maker with a track record (a named person or company with a history or other products). Built with AI is not by itself a reason to skip: judge the thing.
+- **SEO tool site signals:** no named person or company (no about page or imprint); the domain is the search phrase; one of a network of same-template sites or a "more tools" link farm; engine or model unnamed; no changelog, repo, community or updates; new site with more SEO text and FAQ than tool; pitched with directory-launch traces (tracking tags such as `utm_campaign=…launch`, "submitted on behalf of", the same wording across sites). Three or more signals and nothing distinctive → skip.
 
 ### Filters ("Will it work for me?")
 Runs on, Format, Price (slider over actual price; price model stays in data, maybe a filter later), Level (slider). DAW / "my setup" filter deferred.
@@ -115,6 +117,7 @@ Curated, not open. Curators send links; the `music-tool-listing` skill researche
 - Never host downloads; link straight to developers and official stores. (Click counting via `/go/<slug>` was dropped on 6 Dec 2026; see DECISIONS.md.)
 - No cracked software.
 - No single-host add-ons (factory devices, packs, Max/Reaktor/VCV patches, Kontakt-only libraries): link them from the host's listing instead.
+- No generic single-job utilities or SEO tool sites (see Placement rules).
 - "Used by" only with a cited source.
 - Keywords never describe quality.
 - No conflict-of-interest check (Gad, 7 Dec 2026): it's Gad's site, and his own or friends' products are listed like any other. A `disclosure` line is optional and shown when a listing has one.

@@ -211,6 +211,11 @@ Listing status (v12):
 - Check existing listings (judgement): any listing that only runs inside one product (e.g. Reaktor ensembles such as Reaktor Spark / Prism, Kontakt-only libraries) → flag in Missing as out of scope and ask the reviewer whether to reject it and add a link on the host's listing instead.
 - First application: the Ableton batch dropped 12 drafts (Live's built-in devices, Granulator III, Inspired by Nature, Max for Live, Extensions SDK) and added links on `ableton-live`.
 
+### Scope addendum — 2026-12-26 — generic utilities and SEO tool sites (no version bump)
+- Decided by Gad after a wave of agent-made submissions (13–16 Dec 2026: search-phrase domains, same-template networks, directory-launch tracking tags): **don't list generic single-job utilities or SEO tool sites** unless the tool does something genuinely new or the maker has a track record. Full rule, the seven signals and the test: brief (Placement rules) and skill Step 4.
+- Scout step 0 (the + box) applies it before queueing; the listings task applies it at Step 4.
+- Check existing listings (judgement): on 26 Dec 2026 the 13 web listings under Utilities were checked; all are from named makers (Waves, BandLab, Moises, LALAL.AI, AudioShake, Gaudio Lab, Fadr, eMastered, Masterchannel, GoldWave, Tim Exile, Kacper Ozieblowski, acidatm), none affected.
+
 ### Image addendum — 2026-12-07 — show the product itself (no version bump)
 - Decided by Gad: **product images always show the product itself**: the plugin or app interface (or the hardware for a hardware product). Never cover or box artwork, logos, studio or room photos, artist portraits, lifestyle shots or banners.
 - Take the interface screenshot from the official product page (Spitfire pages name them `GUI`, `UI` or `interface`). If the only interface view sits inside a composite with other photos, crop to the interface and say so in `permission`. A suite or collection shows one of its instruments' interfaces and the `alt` says which one.

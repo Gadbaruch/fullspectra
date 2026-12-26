@@ -5,6 +5,13 @@ Newest first. Each entry: what, why, how to undo.
 ## 13 Dec 2026: "shelf" becomes "category" everywhere visitors read it (Gad)
 Visitors didn't know what a shelf was, and the word clashes with EQ shelves. Every visible use now says category (or subcategory): page text, guides, listing differentiators ("the only … in this category"), aria labels. EQ terms (high shelf, low shelf) stay. Code, routes and data keys still say shelf; that's internal. The listing skill now tells new listings to write "in this category".
 
+## 2026-12-26 — No generic utilities or SEO tool sites
+Gad: the suggest box was attracting "AI slop" web utilities; we want plugins, instruments, DAWs, games, web experiences and innovative things.
+- **Wording** (16 Dec 2026): `/suggest/` → "Send us something", the header + box and the footer ask for things that do something different and name generic online utilities as out of scope.
+- **Investigation** (16 Dec 2026): 31 form emails + 5 + box links, 13–16 Dec. About a third came from search-phrase sites (one operator sent four domains in two hours with identical "I help with…" wording; a same-template network around soundtools.app; one address also sent a freight calculator and a map tool). Several were submitted by AI agents that said so, five apps were hosted on `*.chatgpt.site`, and one link carried a directory-launch service's tracking tags (`utm_campaign=easyraid_launch`).
+- **Rule** in the brief (Placement rules + Hard rules), the skill (Step 4), scout step 0 and `docs/listing-schema.md` (scope addendum, no version bump): skip generic single-job utilities and SEO tool sites (three or more of seven signals and nothing distinctive) unless genuinely new or from a maker with a track record. AI-built alone is not a reason to skip.
+- *Undo:* revert this commit.
+
 ## 2026-12-09 — First exception to the add-on rule: OFFSCRIPT Plugin Viewer
 Gad: "its a utility, we should have it" about OFFSCRIPT Plugin Viewer, a Max for Live device that hosts VST plugins inside Live's device view.
 - **Listed** as `offscript-plugin-viewer`, first under Workstations › Plugin hosts, then moved the same day to Utilities › Routing at Gad's request ("move it to utilities").

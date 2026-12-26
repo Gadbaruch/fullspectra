@@ -15,7 +15,8 @@ current from the news. Follow `agent/LOOP.md` first.
      Facebook, X, Threads): use the typed name or maker with a web search to find the official page.
    - Queue it (format below) unless it's already listed or queued (then mark it `duplicate`), or not
      music software we list (presets, sample packs, hardware, courses, single-host add-ons, cracks,
-     spam, unrelated sites). `why`: "added with + by Gad" or "added with + by a visitor";
+     spam, unrelated sites, and generic single-job utilities or SEO tool sites: see the rule and its
+     signals in `skills/music-tool-listing.md` Step 4, Gad 26 Dec 2026). `why`: "added with + by Gad" or "added with + by a visitor";
      `sources`: the link. Score: **curator +10** (goes first), public +2, plus the usual points.
    - Comment one line on the issue (queued / already listed with its link / skipped and why) and
      close it. Never reply to or contact anyone.
