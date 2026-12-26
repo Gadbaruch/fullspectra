@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.7.29, 19 Dec 2026 (GitHub releases)"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: linear
     why: "Tracks on a timeline with a piano roll, mixer and automation."

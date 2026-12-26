@@ -34,3 +34,4 @@ For data/listings/dreamtonics-vocoflex.md. Never shown on the site.
 - 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.
 - 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.
 - 2026-12-26 peer check against Pitch Monster: comparative claims checked, nothing to change
+- 2026-12-26 peers checked against Featherbreath: comparative claims searched, none broken.

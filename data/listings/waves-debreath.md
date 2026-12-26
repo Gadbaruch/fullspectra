@@ -17,7 +17,7 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "Finds and reduces breath sounds automatically."
+  - text: "A breath remover that also runs in Pro Tools, as AAX."
   - text: "Can output only the breaths, and fill reduced spots with room tone."
 peers_checked: 2026-12-26
 keywords:

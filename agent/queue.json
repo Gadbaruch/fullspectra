@@ -17464,10 +17464,11 @@
    "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 20,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-24",
    "shelf": "workstations",
-   "note": "browser DAW (multitrack, MIDI, pitch correction) with a Windows companion app that bridges VST3. viberostudio.com robots.txt disallows ClaudeBot and anthropic-ai: do not fetch it. Gad wants it listed: build the listing from other sources (search results, store or video pages, third-party coverage, the maker's submission text in the 23 Dec email); if the facts can't be confirmed elsewhere, set reality_confidence low and say so in Missing"
+   "note": "browser DAW (multitrack, MIDI, pitch correction) with a Windows companion app that bridges VST3. viberostudio.com robots.txt disallows ClaudeBot and anthropic-ai: do not fetch it. Gad wants it listed: build the listing from other sources (search results, store or video pages, third-party coverage, the maker's submission text in the 23 Dec email); if the facts can't be confirmed elsewhere, set reality_confidence low and say so in Missing",
+   "slug": "vibero-studio"
   },
   {
    "name": "LUMA Air Strings",
@@ -17520,10 +17521,11 @@
    "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 20,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-24",
    "shelf": "utilities/practice-learning",
-   "note": "sheet-music reader with page turns by blink or head gesture (iOS/Android); file under the new Practice & learning shelf"
+   "note": "sheet-music reader with page turns by blink or head gesture (iOS/Android); file under the new Practice & learning shelf",
+   "slug": "stagemate"
   },
   {
    "name": "Relative Train",
@@ -17532,10 +17534,11 @@
    "why": "Gad, 26 Dec 2026: put all in (shortlist from the suggest-form emails); first came as site suggest form submission (email sweep 24 Dec 2026)",
    "sources": [],
    "score": 20,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-24",
    "shelf": "utilities/practice-learning",
-   "note": "ear training on scale-degree function using excerpts from real songs (web, Spanish-language); new Practice & learning shelf; note the language in platforms_note"
+   "note": "ear training on scale-degree function using excerpts from real songs (web, Spanish-language); new Practice & learning shelf; note the language in platforms_note",
+   "slug": "relative-train"
   },
   {
    "name": "Song Mashup Maker",
@@ -18543,8 +18546,9 @@
     "https://www.soundonsound.com/reviews/sonnox-oxford-dynamic-eq"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sonnox-oxford-dynamic-eq"
   },
   {
    "name": "GotoEQ",
@@ -19208,7 +19212,8 @@
    "status": "queued",
    "added": "2026-12-26",
    "shelf": "effects",
-   "note": "plugin that loads a random one of your installed effects, like drawing a card; Mac/Win, $15 (per the 25 Dec submission); we already list Gainway Goldmouth and Love Vox"
+   "note": "plugin that loads a random one of your installed effects, like drawing a card; Mac/Win, $15 (per the 25 Dec submission); we already list Gainway Goldmouth and Love Vox",
+   "reason": "checked 26 Dec 2026: gainwayaudio.com blocks ClaudeBot, search finds nothing on Shuffle, and the submission gives no plug-in formats, which a listing needs; list it once Gad pastes the page text"
   },
   {
    "name": "Featherbreath",
@@ -19219,10 +19224,11 @@
     "https://alaudra.com/featherbreath"
    ],
    "score": 20,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-26",
    "shelf": "effects",
-   "note": "breath-reduction plugin for vocals and speech; VST3 Mac/Win, AU, CLAP, standalone; $9–39 (per the 24 Dec submission). The maker says DSP and GUI were mostly generated with Claude Code: reality check as usual"
+   "note": "breath-reduction plugin for vocals and speech; VST3 Mac/Win, AU, CLAP, standalone; $9–39 (per the 24 Dec submission). The maker says DSP and GUI were mostly generated with Claude Code: reality check as usual",
+   "slug": "alaudra-featherbreath"
   },
   {
    "name": "Chords by Row",
@@ -19236,7 +19242,8 @@
    "status": "queued",
    "added": "2026-12-26",
    "shelf": "utilities/midi-tools",
-   "note": "turns a chord chart into a playable instrument, transposes rows, exports MIDI; ChatGPT Sites app, no maker named (17 Dec submission). File by what it is; Toys › Musical toys if it is play rather than production"
+   "note": "turns a chord chart into a playable instrument, transposes rows, exports MIDI; ChatGPT Sites app, no maker named (17 Dec submission). File by what it is; Toys › Musical toys if it is play rather than production",
+   "reason": "checked 26 Dec 2026: the site returns 401 and asks for a ChatGPT login, so visitors can't open it freely and we can't see it; recheck when it is public"
   }
  ]
 }

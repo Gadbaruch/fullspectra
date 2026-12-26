@@ -1,0 +1,16 @@
+# Featherbreath: curator notes
+
+For data/listings/alaudra-featherbreath.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Suggested through the site form (24 Dec 2026); Gad asked to list it. According to the submission, the DSP and interface were mostly generated with Claude Code. New maker, unsigned installers, version 0.5.1: risk label "use at your own risk".
+- The maker's detection figures (90.8% of breaths caught) are its own tests on speech, not sung vocals; not repeated in the listing.
+- KVR's product, news and forum pages were seen in search results only (KVR refused our fetch); the half-price offer comes from there.
+- Release month from the video guides' dates (15 Dec 2026) and KVR's launch news.
+- No independent review found. One general and one KVR/social search, not the full famous-use set. Demo checked by title and channel, not watched. Not installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); filed under Pitch & vocal, beside Waves DeBreath: the maker calls it a breath remover plugin for vocals.

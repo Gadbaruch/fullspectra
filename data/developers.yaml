@@ -8077,3 +8077,36 @@ ink-switch:
   about: "Research lab behind Universal Plug-In, an Audio Unit you program in JavaScript."
   checked: false
   source: https://github.com/inkandswitch/universal-plugin
+
+fitzmo:
+  name: FitzMo
+  site: https://stagemate.site/en
+  kind: indie
+  about: "Maker of StageMate, a sheet-music reader with hands-free page turns."
+  checked: false
+  source: https://play.google.com/store/apps/details?id=com.stagemate.android
+
+relative:
+  name: Relative
+  site: https://relative-app.com/
+  kind: indie
+  about: "Maker of four Spanish-language music apps for the browser: Train, Keys, Stems and ToneMatch."
+  checked: false
+  source: https://relative-app.com/
+
+alaudra:
+  name: Alaudra
+  site: https://alaudra.com/
+  kind: indie
+  based: Ontario, Canada
+  about: "Independent studio started by a singer-songwriter, maker of the breath remover Featherbreath."
+  checked: false
+  source: https://alaudra.com/
+
+vibero-studio:
+  name: Vibero Studio
+  site: https://www.viberostudio.com/
+  kind: indie
+  about: "Independent team behind the browser workstation of the same name."
+  checked: false
+  source: https://www.viberostudio.com/

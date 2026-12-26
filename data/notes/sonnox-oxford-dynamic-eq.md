@@ -1,0 +1,17 @@
+# Oxford Dynamic EQ: curator notes
+
+For data/listings/sonnox-oxford-dynamic-eq.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: Sonnox's store showed euros only to us; a search result names 279.99 USD for the same page, not confirmed.
+- Last update is approximate (page images dated Oct 2024). KVR's 2.03.0 seen in a search result.
+- The Sound On Sound page was opened but its text didn't load for us; the review is linked without a summary.
+- Release month from Pro Tools Expert's launch post (6 Jul 2017), seen in search.
+- "Used by": both are from their own reviews or columns. Two searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched.
+- The Universal Audio video shows the UAD version.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under EQ & filter: Sonnox calls it a dynamic EQ.
