@@ -3504,7 +3504,7 @@ roland:
         status: none-found
     channels:
       - label: YouTube
-        url: https://www.youtube.com/@RolandChannel
+        url: https://www.youtube.com/@rolandglobal
 
 audacity-team:
   name: Audacity Team
