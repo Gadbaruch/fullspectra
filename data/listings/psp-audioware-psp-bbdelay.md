@@ -31,7 +31,7 @@ differentiators:
   - text: "Models the chips’ noise-reduction circuit too, with a knob that sets it out of alignment for rougher repeats."
   - text: "A transient shaper changes the attack of every repeat, beside a ducker, a gate and a saturator."
   - text: "Mono, dual mono, ping-pong and reverb modes; the chips can be spread apart to widen the stereo image."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

@@ -16,7 +16,7 @@ first_release: "2025-05"
 first_release_confidence: "medium"
 last_update: "2025"
 last_update_note: "version 1 page; exact date of the latest update not stated"
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords: [{"k": "experimental", "why": "Plays one sound through the fragments of many others."}, {"k": "evolving", "why": "Textures shift as the input changes tone and level."}, {"k": "real-time", "why": "Follows a live microphone or instrument, with under 50 ms of delay by its maker's figure."}, {"k": "chaotic", "why": "Feed it unfamiliar samples and the result is hard to predict."}]
 differentiators: [{"text": "Chooses fragments by matching pitch, loudness and tone to your input, where most granular effects pick grains by position or at random."}, {"text": "Plays your own sample library rather than the track: load folders of any size, limited by memory."}, {"text": "You can weight the match towards tone or loudness, and solo or lasso the samples it may use."}, {"text": "A smaller edition, Concatenator Mini, is sold separately."}]
 tags: ["ai", "experimental"]

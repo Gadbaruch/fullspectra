@@ -14,3 +14,4 @@ For data/listings/air-music-technology-delay-pro.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop from the discovery queue; filed under Delay: AIR sells it as a delay plug-in.
 - 2026-12-25 comparative claims checked against the new DustGlass: still hold (agent loop).
+- 2026-12-26 peers checked against Pluralis, H3000 Band Delays Mk II, Echo Cat: comparative claims searched, none broken.

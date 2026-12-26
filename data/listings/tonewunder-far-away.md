@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Developer site updated 11 Dec 2026 (sitemap); no version number published"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: minimal
     why: "Two knobs and one slider on the panel."

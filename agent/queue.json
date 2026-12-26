@@ -18396,8 +18396,9 @@
     "https://www.musicradar.com/reviews/united-plugins-pluralis-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "united-plugins-pluralis"
   },
   {
    "name": "H3000 Band Delays Mk II",
@@ -18409,8 +18410,9 @@
     "https://www.soundonsound.com/news/eventides-new-h3000-band-delays-sale-now"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "eventide-h3000-band-delays-mk-ii"
   },
   {
    "name": "Tekturon",
@@ -18462,8 +18464,9 @@
     "https://www.soundonsound.com/reviews/wavesfactory-echo-cat"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "wavesfactory-echo-cat"
   },
   {
    "name": "Antresol",
@@ -18595,8 +18598,9 @@
     "https://www.soundonsound.com/reviews/soundevice-digital-verbum-entropic-hall"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "united-plugins-verbum-entropic-hall"
   },
   {
    "name": "UltraReverb",
@@ -18608,8 +18612,9 @@
     "https://www.soundonsound.com/news/eventide-ultrareverb-plug-now-available"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "eventide-ultrareverb"
   },
   {
    "name": "GrainSpace",
@@ -18621,8 +18626,9 @@
     "https://www.musicradar.com/reviews/audiority-grainspace"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "audiority-grainspace"
   },
   {
    "name": "BOREALIS",

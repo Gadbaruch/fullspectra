@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Arturia's Lexicon 224 model, with 8 algorithms and switchable 12/24-bit modes."
   - text: "100 presets for vocals, drums and synths."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: lush
     why: "Rich digital reverb."

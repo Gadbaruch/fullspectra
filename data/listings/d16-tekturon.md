@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2023-02"
 last_update_note: "Version 1.2.2 (undated in D16’s changelog; same changes as its Feb 2023 updates)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "hands-on"
     why: "Draw each setting across 16 columns, and mute taps with buttons you can map to MIDI."

@@ -32,7 +32,7 @@ differentiators:
   - text: "The MODELER rebuilds your input from slices of a file you load, so a voice can be re-created out of metal clangs."
   - text: "Nine morphing algorithms, two of them with zero latency; the PRO edition has eleven."
   - text: "Splits off the transients before morphing and adds them back afterwards, so drums keep their attack."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

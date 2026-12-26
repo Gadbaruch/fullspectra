@@ -15,3 +15,4 @@ For data/listings/black-rooster-audio-ro-spr.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/reverb from the developer’s own description (“vintage spring reverb”).
+- 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.

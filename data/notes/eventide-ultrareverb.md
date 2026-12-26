@@ -1,0 +1,15 @@
+# UltraReverb: curator notes
+
+For data/listings/eventide-ultrareverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update: KVR's version list was read only as a search excerpt; Eventide's own release notes for the plug-in weren't found.
+- “Used by” names come from the maker's “Artists Using UltraReverb” list, with no detail of how they use it.
+- “Used by”: a few shared searches, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: Eventide calls it a comprehensive reverb plug-in.

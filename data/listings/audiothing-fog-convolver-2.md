@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 2 (Jul 2022) rewritten from scratch; new 2x GUI image Feb 2026"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "A true-stereo convolution reverb that loads two impulse responses with six routings (serial, parallel, mid/side and more)."
   - text: "Two LFOs per IR with 18 destinations, a filter and 5-band EQ each, plus a space simulator and an IR generator."

@@ -1,0 +1,16 @@
+# H3000 Band Delays Mk II: curator notes
+
+For data/listings/eventide-h3000-band-delays-mk-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the first plug-in version is dated by Synthtopia's news of 7 Dec 2015; Mk II came out in May 2024.
+- The product page doesn't say whether an iLok account is needed.
+- The “used by” source is about the first version, not Mk II.
+- “Used by”: a few shared searches, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Eventide describes it as eight bands of filtered delays.

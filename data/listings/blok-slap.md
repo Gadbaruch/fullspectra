@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 0.9.3 shown in BLOK's web player on 19 Dec 2026; 0.9.2 dated 13 Oct 2026 in BLOK's catalogue."
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "A rockabilly-style slapback echo."

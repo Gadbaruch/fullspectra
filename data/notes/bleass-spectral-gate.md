@@ -14,3 +14,4 @@ For data/listings/bleass-spectral-gate.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Spectral & granular: the maker calls it a “spectral dynamics plugin”
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-26 peers checked against GrainSpace: comparative claims searched, none broken.

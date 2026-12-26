@@ -31,7 +31,7 @@ differentiators:
   - text: "Automatic mode sets the threshold from the loudest frequency at each moment, so the effect follows the level of the part."
   - text: "A side-chain input lets another track decide which frequencies get through."
   - text: "Separate thresholds for mid and side, a freeze button that holds the current gate, and a delta button to hear what is removed."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

@@ -1,0 +1,16 @@
+# Pluralis: curator notes
+
+For data/listings/united-plugins-pluralis.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Sound On Sound's launch news is dated 27 April 2023.
+- No changelog or current version date found; the maker's download page refuses our requests (403).
+- “Used by” is two testimonials on the maker's page, not independent.
+- “Used by”: a few shared searches, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: the maker calls it a delay plugin.

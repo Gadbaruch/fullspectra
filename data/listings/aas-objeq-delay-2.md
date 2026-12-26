@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "v2.0.0, 6 Apr 2026 (AAS version history); version 2 of the 2017 Objeq Delay"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "A delay that runs echoes through a modelled acoustic object (plates, membranes, strings, beams) so repeats take on its resonance."
   - text: "Four delay topologies, a filter module and psychoacoustic panning."

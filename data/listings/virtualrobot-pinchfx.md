@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-03"
 last_update_note: "Last code change 25 March 2026 (GitHub)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "aggressive"
     why: "Squealing overtones, up to self-oscillation."

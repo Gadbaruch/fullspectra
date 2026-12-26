@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Version 1.5.0 (mono output support, lower CPU use) is the newest changelog entry on Minimal Audio's product page in December 2026; its date wasn't found"
 added: 2026-12-14
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: spacey
     why: "Built for expansive ambience and endless spatial decays."

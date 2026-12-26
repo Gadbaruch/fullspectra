@@ -29,7 +29,7 @@ differentiators:
   - text: "Strain mixes in a pitch-shifted, fed-back copy of the reverb; the manual says some would call it shimmer, but that it doesn’t shimmer."
   - text: "Began as the small reverb unit inside Full Bucket’s own ModulAir synth, then was split out and extended."
   - text: "A separate “N” version with a fixed-size window covers older Macs and Windows machines."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

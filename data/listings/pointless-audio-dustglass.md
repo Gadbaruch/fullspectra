@@ -29,7 +29,7 @@ differentiators:
   - text: "The grains and reverb are a modified version of Émilie Gillet’s open code for Beads, the Mutable Instruments module."
   - text: "Resonate adds 36 tuned strings that ring with the notes you play, and can be kept to a key."
   - text: "The converter, from 16 down to 4 bit, sits inside the feedback loop, so each repeat gets rougher than the last."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

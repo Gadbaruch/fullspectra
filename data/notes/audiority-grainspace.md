@@ -1,0 +1,16 @@
+# GrainSpace: curator notes
+
+For data/listings/audiority-grainspace.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: the page title says “Granular Reverb Plugin”, the description “a granular processor”; most controls are for the grains, so it is filed under Spectral & granular. Reverb was the alternative.
+- Tape Op's review carries no date on the page.
+- No dollar list price read; the site estimates it.
+- “Used by”: a few shared searches, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: Audiority describes it as a granular processor.

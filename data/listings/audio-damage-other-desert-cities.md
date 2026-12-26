@@ -21,7 +21,7 @@ differentiators:
   - text: "Six delay algorithms in one: stereo, reverse, dual-delta, multi-tap, multi-head and granular pitch-shifting."
   - text: "Two LFOs and an envelope follower with sidechain input can modulate almost every control."
   - text: "A diffuser in the feedback path smears repeats toward reverb."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: evolving
     why: "Modulation on nearly every control."

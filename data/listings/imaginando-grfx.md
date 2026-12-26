@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Sold on Imaginando’s site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "A real-time granular effect with two grain engines placed on a pitch triangle."
   - text: "Built-in delay and reverb on two sends, plus distortion and phaser slots."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-11"
 last_update_note: "Version 1.1.2, 24 Nov 2024 (release notes)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "glitchy"
     why: "Repeats tiny slices of the input as stutters and buzzes."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Launched Oct 2025"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "A modal reverb tuned to the 12-note scale: pick notes to bloom or fade in the tail, by hand, from a scale, a sequence or MIDI."
   - text: "29 spaces, from rooms and halls to synthetic spaces, rebuilt in the modal domain with Eventide's machine-learning process."

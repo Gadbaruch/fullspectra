@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.2.0 (19 Nov 2026): Boris FX licensing and branding, macOS Tahoe and Logic window fixes (iZotope release notes)"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "A tape-style delay with adaptive unmasking: it ducks the echoes where they would clash with the dry sound."
   - text: "Beat-synced or free time, ping-pong and reverse modes, pitch drift and width."

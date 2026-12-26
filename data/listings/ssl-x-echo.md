@@ -31,7 +31,7 @@ differentiators:
   - text: "A de-esser works on the delayed sound, so “s” sounds don’t pile up as a vocal repeats."
   - text: "The display draws the waveform of the repeats from four switchable tape heads."
   - text: "Freeze holds the repeats and Kill cuts the feed into the delay, both for risers and drops."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

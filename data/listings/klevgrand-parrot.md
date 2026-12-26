@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Released Dec 2025; reviewed by Sound On Sound in Apr 2026"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "Samples the incoming audio in a loop and replays slices of it through a step sequencer of up to 16 steps."
   - text: "Per-step pitch, direction and effects, plus a humanizer for loose timing."

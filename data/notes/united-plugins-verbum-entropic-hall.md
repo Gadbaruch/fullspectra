@@ -1,0 +1,18 @@
+# Verbum Entropic Hall: curator notes
+
+For data/listings/united-plugins-verbum-entropic-hall.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current version: KVR search results mention 3.1 and 4.1, but KVR wasn't opened and the maker's download page refuses our requests (403).
+- Images: the version 3 picture (from the maker's news) shows only parts of the panels; the full front view predates version 3. Swap when a full current one turns up.
+- System requirements: only older ones found (macOS 10.10, Windows 8, in 2020), so no minimum is stated.
+- Sound On Sound gave $132 in 2020; no current dollar list price read, so it is estimated.
+- “Used by” is two testimonials on the maker's page, not independent.
+- “Used by”: a few shared searches, not the full famous-use set; no Reddit sentiment recorded.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: the maker calls it a universal reverb.

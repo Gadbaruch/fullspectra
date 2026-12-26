@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "A 1980s flagship digital hall recreated with Softube, with Hall and Random Hall algorithms."
   - text: "Editable early reflections and pre-echoes."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: none found
 risk_label: none

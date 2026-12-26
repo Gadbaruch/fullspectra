@@ -20,7 +20,7 @@ differentiators:
   - text: "Shapes reverb envelopes (gate, reverse, decay, bloom) instead of rooms, from 100 ms to 60 seconds."
   - text: "An X/Y cursor morphs the shape as you play."
   - text: "Built by the team behind the Eventide DSP4000 'Black Hole'."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [funky-design]
 keywords:
   - k: experimental

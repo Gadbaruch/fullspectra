@@ -43,3 +43,4 @@ For data/listings/fabfilter-pro-r.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against the new Full Bucket Subverb: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Borealis: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new RO-SPR: still hold (agent loop).
+- 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.

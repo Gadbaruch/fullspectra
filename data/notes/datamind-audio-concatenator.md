@@ -20,3 +20,4 @@ For data/listings/datamind-audio-concatenator.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new BLEASS Spectral Gate: still hold (agent loop).
+- 2026-12-26 peers checked against GrainSpace: differentiators read, none broken.

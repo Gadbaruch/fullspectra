@@ -21,3 +21,4 @@ For data/listings/pasta-music-organs-of-the-machine-world.md. Never shown on the
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-refractions: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-22 comparative claims checked against the new MORPH 3: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new BLEASS Spectral Gate: still hold (agent loop).
+- 2026-12-26 peers checked against GrainSpace: comparative claims searched, none broken.

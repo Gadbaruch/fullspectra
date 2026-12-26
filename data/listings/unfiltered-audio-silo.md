@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Granular throughout, not as one mode among several: you control grain size, shape, speed, pitch and spread."
   - text: "3D panning modes; also runs as AUv3 on iPad and iPhone."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

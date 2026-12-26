@@ -42,3 +42,4 @@ For data/listings/unfiltered-audio-silo.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against the new Full Bucket Subverb: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Borealis: “The only granular reverb” rewritten, since Borealis has a granular algorithm (agent loop).
 - 2026-12-25 comparative claims checked against the new RO-SPR: still hold (agent loop).
+- 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.

@@ -22,7 +22,7 @@ differentiators:
   - text: "A detune control thickens the tail, and input gain drives a saturation stage."
   - text: "Pre-delay and glide time in milliseconds or note values; parameters can be locked across presets."
   - text: "MIDI and CV control of every parameter."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: lush
     why: "Built for long, smooth, dense tails."

@@ -22,7 +22,7 @@ differentiators:
   - text: "A stereo tape-style delay with a Disrupt sphere that morphs many settings at once for sudden or gradual changes."
   - text: "Disrupt can be moved by hand, by MIDI or by an audio follower, so delays change with the playing."
   - text: "Spring-back and quantise options for performance throws."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: playful
     why: "One sphere morphs the delay."

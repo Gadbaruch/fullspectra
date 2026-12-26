@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Version 1.5; still sold and listed as compatible with current macOS in December 2026; year = when it was confirmed on sale"
 added: 2026-12-22
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: visual
     why: "Decay is a coloured curve you shape by frequency."

@@ -16,3 +16,4 @@ For data/listings/mntra-borealis.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/reverb from the developer’s own description.
 - 2026-12-25 comparative claims checked against the new RO-SPR: still hold (agent loop).
+- 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.

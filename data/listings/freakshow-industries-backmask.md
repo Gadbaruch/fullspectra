@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Version 1.03, 14 February 2023 (developer’s downloads page)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "chaotic"
     why: "Random modes decide which pieces get reversed and when."

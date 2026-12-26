@@ -21,7 +21,7 @@ differentiators:
   - text: "Edits a recorded space like an ordinary reverb: decay time, size, density, damping EQ, and separate levels for direct sound, early reflections and tail."
   - text: "Loads your own impulse responses as WAV files, and includes the sweep file for recording new ones."
   - text: "A Reverse mode and a drawable envelope turn natural rooms into swelling, gated or chopped tails."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: realistic
     why: "Built from recordings of real rooms, halls and hardware reverbs."

@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2024-07"
 last_update_note: "Launch month; the product page now shows version 1.1.0, whose date wasn’t found"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "evolving"
     why: "Three modulators can move almost any setting, and each other."

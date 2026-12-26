@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v1.1.0 (28 Nov 2026), per the Gumroad page"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: spacey
     why: "Turning DIVE sinks the sound into a longer, wider, darker space."
