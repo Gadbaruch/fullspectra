@@ -1,0 +1,17 @@
+# ANIMATE: curator notes
+
+For data/listings/mastering-the-mix-animate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update and version come from search results (Toolfarm, KVR), not a page we read; no changelog on the product page.
+- First release: product page created May 2018, published 25 Aug 2018; Production Expert covered it on 31 Aug 2018 (search result).
+- MusicTech, KVR and Bedroom Producers Blog also covered it, but refused our requests (403).
+- Free at times through partners (search results, 2023 and 2026); some of the demos refer to those offers.
+- A buyer review on the product page is signed James F Reynolds; not confirmed to be the mix engineer, so not used.
+- "Used by": none found in one shared search, not the full famous-use set. Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Multi-FX: expander, transient, distortion and width modes in one plug-in; Dynamics was the alternative.

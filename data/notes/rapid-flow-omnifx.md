@@ -14,3 +14,4 @@ For data/listings/rapid-flow-omnifx.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: the developer calls it a 12-in-1 multi-effects plug-in.
+- 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).

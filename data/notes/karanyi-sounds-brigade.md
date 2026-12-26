@@ -1,0 +1,16 @@
+# Brigade: curator notes
+
+For data/listings/karanyi-sounds-brigade.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Given away around Black Friday 2026 (Bedroom Producers Blog, search result; the page refused our request); some demos say “free”.
+- The page says “up to 24 singers”; a buyer there says the number can’t be lowered. Not checked.
+- Minimum macOS and Windows versions not stated.
+- No press article could be read, so mentions are empty.
+- "Used by": none found; the quotes on the page are about the maker’s plug-ins in general. One general search, not the full famous-use set. Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Pitch & vocal: Karanyi calls it a vocal group and harmony plug-in.

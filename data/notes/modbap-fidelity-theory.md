@@ -1,0 +1,16 @@
+# oneTHNG: Fidelity Theory: curator notes
+
+For data/listings/modbap-fidelity-theory.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Trial length not checked for this one (14 days on the Wax Theory page).
+- Perfect Circuit has an interview with the maker about it; the page refused our request (403).
+- Synthtopia’s MPC article is known from the queue and a search result.
+- Euro price not published. No AAX.
+- "Used by": none found; no dedicated famous-use search for this October release. Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Lo-fi & degrade: sample-rate and bit-depth reduction.

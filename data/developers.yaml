@@ -6142,7 +6142,7 @@ conceptual-machines:
   name: Conceptual Machines
   site: https://conceptualmachines.co.uk/
   kind: indie
-  about: "Maker of the Rhythmica drum machine and Retrospect, an effect that warps time along a drawn curve."
+  about: "Maker of the open-source DAW MAGDA, the Rhythmica drum machine and Retrospect, an effect that warps time along a drawn curve."
   checked: false
   source: https://conceptualmachines.co.uk/
 

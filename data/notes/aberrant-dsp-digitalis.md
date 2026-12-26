@@ -17,3 +17,4 @@ For data/listings/aberrant-dsp-digitalis.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/lo-fi-degrade: the developer calls it a “digital degradation and glitch tool”.
 - 2026-12-26 peer check against DAW LP: differentiators read, nothing to change
 - 2026-12-26 peers checked against Noize 2: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Wax Theory, Fidelity Theory: comparative claims searched, all still hold (agent loop).

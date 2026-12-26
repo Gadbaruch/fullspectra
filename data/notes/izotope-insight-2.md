@@ -1,0 +1,15 @@
+# Insight 2: curator notes
+
+For data/listings/izotope-insight-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Euro price not read; the page showed dollars only.
+- iZotope gave it away in December 2025; paid again now.
+- Shadow Child and Lost Desert are also quoted on the product page.
+- Community places inherited from the developer entry. Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Metering & analysis: iZotope calls it an audio metering plug-in.

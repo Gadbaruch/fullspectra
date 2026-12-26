@@ -14,3 +14,4 @@ For data/listings/eidolophone-melody.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under New & experimental: a complete songwriting app with its own pattern-and-section workflow, neither a DAW nor a tracker.
 - 2026-12-24 differentiators checked against Anklang; no change
+- 2026-12-26 peers checked against MAGDA: differentiators read, all still hold (agent loop).

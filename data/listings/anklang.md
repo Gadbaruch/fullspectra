@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2024-06"
 last_update_note: "Version 0.3.0, 30 Jun 2024, the latest stable release; test builds of the next version are newer (17 Oct 2026)"
 added: 2026-12-24
+peers_checked: 2026-12-26
 keywords:
   - k: "experimental"
     why: "Its makers call it an experimental workstation."

@@ -26,3 +26,4 @@ For data/listings/lynx-share.md. Never shown on the site.
 - 2026-12-24 critic: GarageBand, BandLab and LMMS import was missing. Version, platforms, licence and price re-read, unchanged.
 - 2026-12-24 comparative claims checked against the new Eidolophone MELODY: still hold (agent loop).
 - 2026-12-24 differentiators checked against Anklang; no change
+- 2026-12-26 peers checked against MAGDA: differentiators read, all still hold (agent loop).

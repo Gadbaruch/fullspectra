@@ -1,0 +1,16 @@
+# oneTHNG: Wax Theory: curator notes
+
+For data/listings/modbap-wax-theory.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No demo video found on YouTube; Modbap’s own page has audio examples.
+- DJ Mag and Magnetic Magazine also covered it, but refused our requests (403).
+- Synthtopia’s MPC article is known from the queue and a search result.
+- Euro price not published. No AAX.
+- "Used by": none found; no dedicated famous-use search for this November release. Reddit not searched; nothing installed.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Lo-fi & degrade, next to Tape Theory from the same series.

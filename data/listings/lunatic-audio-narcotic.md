@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2021-09"
 last_update_note: "Launch, September 2021 (Gearnews); no later version date found"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "evolving"
     why: "Every effect control can move to its own step pattern."

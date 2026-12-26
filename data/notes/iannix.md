@@ -24,3 +24,4 @@ For data/listings/iannix.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Eidolophone MELODY: still hold (agent loop).
 - 2026-12-24 differentiators checked against Anklang; no change
 - 2026-12-26 critic review against the maker’s page: no errors found (agent loop).
+- 2026-12-26 peers checked against MAGDA: differentiators read, all still hold (agent loop).

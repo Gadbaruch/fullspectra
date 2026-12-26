@@ -9147,8 +9147,10 @@
     "https://store.steampowered.com/app/5216600/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-10"
+   "status": "duplicate",
+   "added": "2026-12-10",
+   "slug": "mpe-keys",
+   "reason": "checked 26 Dec 2026: Steam app 5216600 is now sold as MPE Keys, already listed"
   },
   {
    "name": "MuseScore Studio",
@@ -11122,8 +11124,9 @@
     "https://github.com/Conceptual-Machines/magda-core"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-15"
+   "status": "listed",
+   "added": "2026-12-15",
+   "slug": "conceptual-machines-magda"
   },
   {
    "name": "OBSIDIAN Neural",
@@ -12442,9 +12445,9 @@
     "https://www.soundonsound.com/reviews/izotope-insight"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "reason": "checked 22 Dec 2026: izotope.com answered every request with 429 (rate limit)"
+   "slug": "izotope-insight-2"
   },
   {
    "name": "Energy Panner 2",
@@ -12472,9 +12475,9 @@
     "https://bedroomproducersblog.com/2023/02/21/mastering-the-mix-animate/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-15",
-   "reason": "checked 22 Dec 2026: masteringthemix.com answered every request with 429 (rate limit)"
+   "slug": "mastering-the-mix-animate"
   },
   {
    "name": "Halo Vision",
@@ -13489,9 +13492,9 @@
     "https://bedroomproducersblog.com/2026/11/04/karanyi-sounds-brigade-black-friday/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-18",
-   "reason": "checked 22 Dec 2026: karanyisounds.com answers 429 (rate limit)"
+   "slug": "karanyi-sounds-brigade"
   },
   {
    "name": "Tube-Tech CL 1B Mk II",
@@ -15432,7 +15435,7 @@
    "status": "queued",
    "added": "2026-12-19",
    "new_maker": true,
-   "reason": "checked 19 Dec 2026: taqs.im/shop/solo/ returns HTTP 500"
+   "reason": "checked 26 Dec 2026: taqs.im answers with a bot check (403); HTTP 500 on 19 Dec"
   },
   {
    "name": "F.’em",
@@ -15459,7 +15462,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "checked 26 Dec 2026: robpapen.com/bit-2.html gave us no product text, and robots.txt disallows its /images/ (same as RAW-2)"
   },
   {
    "name": "HALO-2",
@@ -15819,7 +15823,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "reason": "checked 26 Dec 2026: slatedigital.com answers 429 (rate limit)"
   },
   {
    "name": "Finisher BOOST",
@@ -17908,8 +17913,9 @@
     "https://www.synthtopia.com/content/2026/12/24/modbap-brings-onethng-effects-plugins-to-akai-mpc-hardware/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "modbap-fidelity-theory"
   },
   {
    "name": "oneTHNG: Wax Theory",
@@ -17920,8 +17926,9 @@
     "https://www.synthtopia.com/content/2026/12/24/modbap-brings-onethng-effects-plugins-to-akai-mpc-hardware/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "modbap-wax-theory"
   },
   {
    "name": "omniGRID",
@@ -18720,7 +18727,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: a guessed effects-page address on airmusictech.com is 404; find the official page"
   },
   {
    "name": "RO-SPR",
