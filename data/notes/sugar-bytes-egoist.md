@@ -13,3 +13,4 @@ For data/listings/sugar-bytes-egoist.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Grooveboxes: Sugar Bytes calls it "Groove in a Box" and a "groove instrument". Plugin Boutique also files it under Groovebox.
+- 2026-12-26 peers checked against Twill Studio: differentiators read, none broken.

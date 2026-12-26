@@ -1,0 +1,16 @@
+# Infinity EQ 2: curator notes
+
+For data/listings/slate-digital-infinity-eq-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- $149 is used as the list price; the $99 button on the same page is taken for an offer.
+- Used by: a 2021 MusicTech interview with Antigone came up in search as naming Infinity EQ for kicks. MusicTech’s robots.txt blocks ClaudeBot, so it isn’t used. Slate’s page also shows engineers in videos we haven’t watched.
+- Number of bands not found on Slate’s pages.
+- Used by: a few shared searches, not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Slate Digital calls it a parametric EQ with dynamic filters.

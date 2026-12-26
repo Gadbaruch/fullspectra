@@ -18129,8 +18129,10 @@
     "https://www.gearnews.com/today-only-steinberg-wavelab-elements-pro-50-off-at-thomann/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "duplicate",
+   "added": "2026-12-25",
+   "slug": "steinberg-wavelab-pro",
+   "reason": "edition named in the price note of the WaveLab Pro 13 listing"
   },
   {
    "name": "Hammond B-3X",
@@ -18238,8 +18240,9 @@
     "https://www.musicradar.com/news/roland-goes-back-to-the-noughties-as-it-adds-two-srx-piano-plugins-to-roland-cloud"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "roland-srx-piano-ii"
   },
   {
    "name": "The Grand 3",
@@ -18251,8 +18254,9 @@
     "https://www.synthtopia.com/content/2005/04/07/frankfurt-musikmesse-steinberg-announces-the-grand-2/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "steinberg-the-grand-3"
   },
   {
    "name": "Reed106",
@@ -18571,8 +18575,9 @@
     "https://www.gearnews.com/namm-2020-slate-intros-infinity-eq-throws-the-glove-at-fabfilter/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "slate-digital-infinity-eq-2"
   },
   {
    "name": "Poly Space",
@@ -18780,8 +18785,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "twill-studio"
   },
   {
    "name": "FM-1 emulator",
@@ -18793,8 +18799,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "fm-1-emulator"
   },
   {
    "name": "Universal Plug-In",
@@ -18806,8 +18813,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "universal-plug-in"
   },
   {
    "name": "Digitalis",
@@ -18875,8 +18883,10 @@
     "https://www.musicradar.com/news/waves-bb-tubes-saturation-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "duplicate",
+   "added": "2026-12-25",
+   "slug": "waves-magma-bb-tubes",
+   "reason": "already listed as Magma BB Tubes"
   },
   {
    "name": "Gatekeeper",

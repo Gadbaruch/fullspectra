@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.1.13, 3 Dec 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-26
 keywords:
   - k: "live"
     why: "Change a pattern and it updates while the music plays."

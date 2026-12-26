@@ -8052,3 +8052,28 @@ iltempe-and-contributors:
   about: "Open-source developer behind OpenBand, a browser and desktop music studio."
   checked: false
   source: https://github.com/iltempe
+
+joakim-eriksson:
+  name: Joakim Eriksson
+  site: https://joakimeriksson.github.io/fm1-emu/
+  kind: open-source
+  based: Kista, Sweden
+  about: "Researcher who makes the open-source FM-1 emulator and firmware for the M-VAVE FM-1 synth."
+  checked: false
+  source: https://github.com/joakimeriksson
+
+liminal-kid:
+  name: Liminal Kid
+  site: https://liminalkid.github.io/TwillStudio/
+  kind: open-source
+  about: "Maker of Twill Studio, a free groovebox for Linux game handhelds."
+  checked: false
+  source: https://github.com/LiminalKid
+
+ink-switch:
+  name: Ink & Switch
+  site: https://www.inkandswitch.com
+  kind: open-source
+  about: "Research lab behind Universal Plug-In, an Audio Unit you program in JavaScript."
+  checked: false
+  source: https://github.com/inkandswitch/universal-plugin

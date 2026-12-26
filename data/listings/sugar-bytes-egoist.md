@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "iPad app 1.7.15, 18 Dec 2026 (App Store); the desktop version is at 1.6.4, undated"
 added: 2026-12-24
+peers_checked: 2026-12-26
 differentiators:
   - text: "Starts from a sample: load a loop or a whole song and rearrange up to 16 slices with their own pitch, direction, envelope and level per step."
   - text: "Only three parts, a slicer, a one-oscillator bassline and a kick, snare and hi-hat machine, each with its own clock divider."

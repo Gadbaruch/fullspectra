@@ -1,0 +1,17 @@
+# The Grand 3: curator notes
+
+For data/listings/steinberg-the-grand-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: Steinberg’s product page loads its price by script and we couldn’t read it. $129.99 is Plugin Boutique’s price from a search result; a 2023 forum post gave about $200.
+- Last update: 3.2.0 (2019) comes from a KVR headline in search results; KVR itself answered 403. The product page lists macOS up to 27, so later maintenance versions are likely.
+- AAX is on Steinberg’s product page; Standalone comes from MusicRadar’s 2010 review.
+- “From Yamaha itself”: Steinberg’s page says it got the CP80 samples from Yamaha.
+- Used by: a few shared press searches, not the full famous-use set; nothing usable found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Steinberg describes a virtual piano suite of five sampled pianos “faithfully capturing” every note.

@@ -15,3 +15,4 @@ For data/listings/sampleson-reed106.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Sampleson calls it “pure and realistic” and a modeled electric piano.
+- 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.

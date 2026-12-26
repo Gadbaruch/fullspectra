@@ -28,3 +28,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new PSP E27 and GotoEQ: still hold (agent loop).
 - 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change
+- 2026-12-26 peers checked against Infinity EQ 2: comparative claims searched, none broken.

@@ -19,3 +19,4 @@ For data/listings/webassembly-music.md. Never shown on the site.
 - 2026-12-19 checked against new shelf peer(s) LiveCodeLab: differentiators still hold, no change (agent loop, listings)
 - 2026-12-23 critic: the DAW plug-in has to be built from source; the listing read as if it were a ready download (agent loop, audit).
 - 2026-12-24 differentiators checked against the new Wavenerd and Rustel: still true (agent loop).
+- 2026-12-26 peers checked against Universal Plug-In: differentiators read, none broken.

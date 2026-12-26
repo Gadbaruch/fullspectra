@@ -14,3 +14,4 @@ For data/listings/rustel.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Live coding: the developer calls it a native live-coding music engine
+- 2026-12-26 peers checked against Universal Plug-In: differentiators read, none broken.

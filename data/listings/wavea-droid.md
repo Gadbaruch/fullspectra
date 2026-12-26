@@ -44,6 +44,7 @@ community:
     - { label: "Instagram", url: "https://www.instagram.com/waveapro/" }
     - { label: "X", url: "https://x.com/waveapro" }
 added: 2026-12-24
+peers_checked: 2026-12-26
 industry_use: "none found"
 risk_label: "none"
 reality_confidence: "high"

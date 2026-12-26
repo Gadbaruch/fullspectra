@@ -19,3 +19,4 @@ For data/listings/james-milton-poly-2.md. Never shown on the site.
 - 2026-12-23 critic: facts hold; added the official manual (agent loop, audit).
 - 2026-12-24 differentiators checked against the new Droid: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer Egoist; no change.
+- 2026-12-26 peers checked against Twill Studio: differentiators read, none broken.

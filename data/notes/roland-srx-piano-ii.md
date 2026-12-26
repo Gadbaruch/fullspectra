@@ -1,0 +1,17 @@
+# SRX PIANO II: curator notes
+
+For data/listings/roland-srx-piano-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price seen in search results for several US retailers, not on Roland’s page.
+- The press pairs the names “Complete Piano and Concert Piano” with SRX PIANO I and II in an unclear order; Roland’s product page says II is based on Complete Piano, the eleventh board, and we follow that.
+- Four tones per patch: read from the interface screenshots (four tone switches and velocity rows).
+- No official demo video found.
+- Used by: a few shared press searches, not the full famous-use set; nothing usable found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Roland presents “a single, stunning 88-note acoustic grand”, sampled in high-resolution stereo.

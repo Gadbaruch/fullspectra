@@ -15,3 +15,4 @@ For data/listings/wavea-droid.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-24 filed under Grooveboxes: maker calls it a "groove creator" with drum generator, sequencer and FM synth
 - 2026-12-24 peers: all differentiators in the category read, none affected
+- 2026-12-26 peers checked against Twill Studio: differentiators read, none broken.

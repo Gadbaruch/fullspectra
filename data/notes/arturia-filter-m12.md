@@ -49,3 +49,4 @@ For data/listings/arturia-filter-m12.md. Never shown on the site.
 - 2026-12-26 comparative claims checked against the new PSP E27 and GotoEQ: still hold (agent loop).
 - 2026-12-26 re-verified against its product page: price, formats and macOS 11+ match; Windows on ARM not supported (now in Arturia's shared note). Version not re-read (agent loop).
 - 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change
+- 2026-12-26 peers checked against Infinity EQ 2: comparative claims searched, none broken.

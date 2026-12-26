@@ -15,3 +15,4 @@ For data/listings/fingerlab-phynth.md. Never shown on the site.
 - 2026-12-23 filed: FM & additive: the maker calls it a 4-operator FM synth
 - 2026-12-23 differentiators compared with the 25 live listings in the same category
 - 2026-12-25 comparative claims checked against the new Carrier Synth: still hold (agent loop).
+- 2026-12-26 peers checked against FM-1 emulator: differentiators read, none broken.

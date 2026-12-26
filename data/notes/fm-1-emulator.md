@@ -1,0 +1,18 @@
+# FM-1 emulator: curator notes
+
+For data/listings/fm-1-emulator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Independent project; no sign that M-VAVE is involved.
+- Risk label “use at your own risk”: young project with unsigned downloads.
+- The page hosts no firmware: each one is fetched from its author’s site, except M-VAVE’s current own, which you download from M-VAVE and open yourself. Firmware licences differ and aren’t covered here.
+- FM & additive is the shelf of the synth it emulates; Grooveboxes was the alternative, as many firmwares are one.
+- Its page says over 500 firmwares in all, 201 of them community FM-1 firmwares it has run.
+- Used by: a few shared press searches, not the full famous-use set; nothing usable found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under FM & additive: its page describes an emulation of the FM-1, “a pocket FM synthesizer”.

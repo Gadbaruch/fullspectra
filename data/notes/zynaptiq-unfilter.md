@@ -15,3 +15,4 @@ For data/listings/zynaptiq-unfilter.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Zynaptiq calls it a “smart equalizer plug-in”.
+- 2026-12-26 peers checked against Infinity EQ 2: comparative claims searched, none broken.
