@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the Studer A80 MkII, a Swiss two-inch 24-track machine made from 1970 to 1988, which IK restored before modelling."
   - text: "Runs at 15 or 30 ips, the A80's multitrack speeds, with record bias, level and HF EQ plus play level, HF and LF EQ."
   - text: "Sound On Sound's reviewer heard it as the subtlest of IK's four tape machines, a light harmonic lift for multitrack glue."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models a 1970s Swiss multitrack tape machine."

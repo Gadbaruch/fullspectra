@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.4.0 in the maker’s product image, December 2026"
 added: 2026-12-22
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: warm
     why: "Weight and glue from modelled magnetic material."

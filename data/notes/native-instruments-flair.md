@@ -37,3 +37,4 @@ For data/listings/native-instruments-flair.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 peers checked against Whirl: comparative claims searched, none broken.
+- 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change

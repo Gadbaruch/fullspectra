@@ -13,3 +13,4 @@ For data/listings/klevgrand-gotoeq.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Klevgrand calls it a “Premium Equalizer” and “Hardware-style Dynamic EQ”.
+- 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change

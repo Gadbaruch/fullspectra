@@ -16,3 +16,4 @@ For data/listings/d16-decimort-2.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/lo-fi-degrade: D16 calls it a “High Quality Bit Crusher” that recreates vintage samplers.
+- 2026-12-26 peer check against DAW LP: differentiators read, nothing to change

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2022-07"
 last_update_note: "Version 1.1, 15 July 2022 (developer’s update log); the Linux demo is a later 1.1.1"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "glitchy"
     why: "Tempo-synced repeats with random jumps in rhythm and pitch."

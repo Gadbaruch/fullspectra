@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "iOS version 1.3.1, 2 Oct 2026 (App Store); desktop version dates not found"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: real-time
     why: "A Real Time mode cuts latency for singing and playing live."

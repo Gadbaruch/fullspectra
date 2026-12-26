@@ -24,3 +24,4 @@ For data/listings/pulsar-audio-poseidon.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new PSP E27 and GotoEQ: still hold (agent loop).
 - 2026-12-26 critic: "used by" was "none found", but the product page carries three named engineers’ testimonials (as pictures); added. Mid/side per band added to the summary (agent loop).
+- 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change

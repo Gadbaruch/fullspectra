@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Saturates each frequency band and the mid and side separately."
   - text: "Brainworx says its crossover keeps mid and side in phase."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: "used by notable artists"
 risk_label: none

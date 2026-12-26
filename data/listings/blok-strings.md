@@ -36,7 +36,7 @@ differentiators:
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
 instrument: [bowed-strings]
 tags: []
-peers_checked: 2026-12-24
+peers_checked: 2026-12-26
 industry_use: none found
 risk_label: none
 reality_confidence: high

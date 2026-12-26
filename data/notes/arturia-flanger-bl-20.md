@@ -41,3 +41,4 @@ For data/listings/arturia-flanger-bl-20.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 re-verified against its product page: price, formats and macOS 11+ match; Windows on ARM not supported (now in Arturia's shared note). Version not re-read (agent loop).
 - 2026-12-26 peers checked against Whirl: comparative claims searched, none broken.
+- 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change

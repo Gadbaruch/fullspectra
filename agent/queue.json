@@ -18205,8 +18205,9 @@
     "https://www.soundonsound.com/reviews/sugar-bytes-guitarist"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sugar-bytes-guitarist"
   },
   {
    "name": "Slammer",
@@ -18942,8 +18943,9 @@
     "https://www.musicradar.com/reviews/klevgrand-spinn"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "klevgrand-spinn"
   },
   {
    "name": "Inner Pitch",
@@ -18980,8 +18982,9 @@
     "https://www.musicradar.com/news/devious-machines-pitch-monster-plugin-can-create-big-harmonies-or-completely-change-your-voice"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "devious-machines-pitch-monster"
   },
   {
    "name": "Quantum",
@@ -19005,8 +19008,9 @@
     "https://www.gearnews.com/god-mode-creative-multi-band-saturation-plug-in-by-denise-audio/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "denise-god-mode"
   },
   {
    "name": "DAW LP",
@@ -19017,8 +19021,9 @@
     "https://www.musicradar.com/news/klevgrand-bring-you-the-sound-of-vinyl-in-desktop-and-ios-plugin-with-daw-lp"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "klevgrand-daw-lp"
   },
   {
    "name": "Graindad",
@@ -19107,8 +19112,9 @@
     "https://www.synthtopia.com/content/2013/06/10/zynaptiq-unfilter-removes-filtering-effects/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "zynaptiq-unfilter"
   },
   {
    "name": "deCoda",

@@ -1,0 +1,15 @@
+# Pitch Monster: curator notes
+
+For data/listings/devious-machines-pitch-monster.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price read in euros from Italy; Sound On Sound gave $99.99 and £79.99 in Feb 2025. The site estimates dollars from the euro price.
+- The change log gives no dates; `last_update` is the installer file's Last-Modified header, read without downloading it.
+- Used by: shared press searches run (Sound On Sound, MusicRadar, Mix, Tape Op, Attack, Equipboard), not the full famous-use set; nothing found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Pitch & vocal: Devious Machines calls it “mind bending pitch effects”.

@@ -16,3 +16,4 @@ For data/listings/tritik-krush2.md. Never shown on the site.
 - 2026-12-22 filed under Lo-fi & degrade: Tritik calls it a "bitcrusher plugin", used "for aggressive lo-fi destruction"
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new CrushShaper 2: still hold (agent loop).
+- 2026-12-26 peer check against DAW LP: differentiators read, nothing to change

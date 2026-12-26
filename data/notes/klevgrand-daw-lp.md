@@ -1,0 +1,16 @@
+# DAW LP: curator notes
+
+For data/listings/klevgrand-daw-lp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Klevgrand's changelog mentions an “IOS standalone version” (1.1.0), but the product page lists only AUv3 for iPad; Standalone is left out.
+- How the scratch ducking works was not checked in the manual.
+- The screenshot shows version 1.1.2; current is 1.1.3 (authorisation and small fixes).
+- Used by: shared press searches run (Sound On Sound, MusicRadar, Mix, Tape Op, Attack, Equipboard), not the full famous-use set; nothing found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Lo-fi & degrade: Klevgrand calls it a “vinyl player simulation”, beside iZotope Vinyl and Needlepoint.

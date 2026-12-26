@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.2.1, 15 Dec 2026 (developer page)"
 added: 2026-12-18
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: lo-fi
     why: "Sound is reduced to 1-bit dots and sent down a simulated phone line."

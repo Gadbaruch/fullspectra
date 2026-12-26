@@ -13,3 +13,4 @@ For data/listings/ujam-royal-2.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Real instruments › Strings (bass): UJAM describes a hand-selected vintage bass played by a pro, with a virtual instrument "adding realism".
+- 2026-12-26 peer check against Guitarist: differentiators read, nothing to change

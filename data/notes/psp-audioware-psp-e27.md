@@ -14,3 +14,4 @@ For data/listings/psp-audioware-psp-e27.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: PSP calls it a “multi-stage equalizer plug-in”.
+- 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change

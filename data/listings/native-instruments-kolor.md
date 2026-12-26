@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Ten distortion algorithms modelled on hardware circuits with NI's machine-learning modelling."
   - text: "Pulled out of Guitar Rig 7 Pro as a standalone plugin."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: none found
 risk_label: none

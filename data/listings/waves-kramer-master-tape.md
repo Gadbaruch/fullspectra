@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models a rare 1/4-inch reel-to-reel machine, developed with Eddie Kramer."
   - text: "Speed, bias, flux, noise, wow and flutter, and tape slap delay."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

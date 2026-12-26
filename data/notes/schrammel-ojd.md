@@ -16,3 +16,4 @@ For data/listings/schrammel-ojd.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Saturation & distortion: the developer calls it a guitar overdrive pedal plug-in, used before an amp simulator, so not Amp sims
+- 2026-12-26 peer check against God Mode: comparative claims checked, nothing to change

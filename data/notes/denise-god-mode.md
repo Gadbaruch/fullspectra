@@ -1,0 +1,17 @@
+# God Mode: curator notes
+
+For data/listings/denise-god-mode.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The page shows $29 and $69 together without labels; $69 is taken as list, as its text says “Get God Mode for $69”.
+- The page advertises Buy buttons and also says to write to support to purchase; not tested.
+- Community links are copied from the other Denise listings (15 Dec 2026), not re-checked.
+- Equipboard says Fred again.. was seen with it in a Twitch stream (search excerpt only, no primary source read), so it is not listed.
+- Used by: shared press searches run (Sound On Sound, MusicRadar, Mix, Tape Op, Attack, Equipboard), not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion: Denise calls it a “multiband distortion plugin”.

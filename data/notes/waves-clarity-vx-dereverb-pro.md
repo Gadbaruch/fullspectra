@@ -40,3 +40,4 @@ For data/listings/waves-clarity-vx-dereverb-pro.md. Never shown on the site.
 - 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).
 - 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.
 - 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.
+- 2026-12-26 peer check against Pitch Monster: comparative claims checked, nothing to change

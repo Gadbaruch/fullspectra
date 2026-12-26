@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "Release year shown; later update dates not found. KVR lists version 6.3.2 (date not found)"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [emulation]
 differentiators:
   - text: "Models TASCAM's 388 Studio 8 from 1985, an eight-track reel-to-reel recorder with a built-in mixer, as an officially certified TASCAM plug-in."

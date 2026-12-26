@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "Version 1.1 added the neural germanium model (developer page, read 19 Dec 2026); no dates given"
 added: 2026-12-19
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: aggressive
     why: "Germanium fuzz aimed at hard warehouse-techno distortion."

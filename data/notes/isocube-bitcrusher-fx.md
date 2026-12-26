@@ -24,3 +24,4 @@ For data/listings/isocube-bitcrusher-fx.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new CSA-424 4-Track Cassette Recorder: still hold (agent loop).
 - 2026-12-22 comparative claims checked against the new Krush2: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new CrushShaper 2: still hold (agent loop).
+- 2026-12-26 peer check against DAW LP: differentiators read, nothing to change

@@ -12,3 +12,4 @@ For data/listings/sinevibes-whirl.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/modulation: Sinevibes calls it a barber-pole phaser.
+- 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change

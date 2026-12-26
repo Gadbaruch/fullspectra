@@ -16,3 +16,4 @@ For data/listings/process-audio-sugar.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: the developer calls it a “multiband harmonic enhancer” built on saturation.
+- 2026-12-26 peer check against God Mode: comparative claims checked, nothing to change

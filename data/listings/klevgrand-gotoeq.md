@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "iPad version 1.0.5 (App Store); the desktop version is 1.0.6, undated"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: "vintage"
     why: "The low and high bands model a classic passive tube EQ."

@@ -21,3 +21,4 @@ For data/listings/orchestral-tools-lyra.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
 - 2026-12-24 comparative claims checked against the new ujam-royal-2: still hold (agent loop).
+- 2026-12-26 peer check against Guitarist: differentiators read, nothing to change

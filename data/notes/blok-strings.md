@@ -15,3 +15,4 @@ For data/listings/blok-strings.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (blokaudio.com). Facts from blokaudio.com/plugins, /trial, /boink, the terms of use (v2026-11-18), BLOK's public catalogue JSON (/api/v1/catalog/platform: categories, versions, dates, keywords) and the web player at blokaudio.com/#player/strings. Prices from /api/v1/billing/offers (EUR, tax exclusive). Image: BLOK web player still. Filed under instruments/real-instruments/strings: developer: 'Expressive string ensemble', catalogue categories Strings, Sampler; recorded quintet and orchestra, so Real instruments › Strings. Shelf peers' differentiators not re-checked (left for the later pass, per the batch brief).
 - 2026-12-24 comparative claims checked against the new ujam-royal-2: still hold (agent loop).
+- 2026-12-26 peer check against Guitarist: differentiators read, nothing to change

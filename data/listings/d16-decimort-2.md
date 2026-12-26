@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Version 2.3.2 (undated in D16’s changelog; same changes as its Feb 2023 updates)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "gritty"
     why: "Lower sample rate and bit depth add crunch."

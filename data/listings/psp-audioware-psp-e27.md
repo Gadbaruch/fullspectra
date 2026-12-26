@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "Year on the current manual; no dated changelog found"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: "hardware-like"
     why: "A rack of modules with stepped, two-part knobs."

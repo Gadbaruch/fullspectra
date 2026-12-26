@@ -14,3 +14,4 @@ For data/listings/bleass-voices.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Pitch & vocal: BLEASS lists it under Vocal Effects.
+- 2026-12-26 peer check against Pitch Monster: comparative claims checked, nothing to change

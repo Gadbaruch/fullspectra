@@ -15,3 +15,4 @@ For data/listings/d16-antresol.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/modulation: D16 calls it an “Analog BBD Stereo Flanger”.
 - 2026-12-26 peers checked against Whirl: comparative claims searched, none broken.
+- 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change

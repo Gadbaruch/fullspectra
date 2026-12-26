@@ -14,3 +14,4 @@ For data/listings/auburn-sounds-inner-pitch.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/pitch-vocal: Auburn Sounds calls it a pitch changer / pitch-shifting plug-in.
 - 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.
+- 2026-12-26 peer check against Pitch Monster: comparative claims checked, nothing to change

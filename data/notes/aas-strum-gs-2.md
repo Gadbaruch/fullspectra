@@ -23,3 +23,4 @@ For data/listings/aas-strum-gs-2.md. Never shown on the site.
 - 2026-12-13 audit re-check: last_update_note changelog wording corrected to the installers page (v2.4.6, 19 Jan 2026: VST3 MIDI program changes, reverb at high sample rates); price ($199 list, $99 holiday sale), platforms, formats unchanged (Claude)
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-fallow, blok-strings: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-24 comparative claims checked against the new ujam-royal-2: still hold (agent loop).
+- 2026-12-26 peer check against Guitarist: differentiators read, nothing to change

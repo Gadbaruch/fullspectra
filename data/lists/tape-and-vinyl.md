@@ -22,8 +22,6 @@ sections:
     picks:
       - tool: baby-audio-pitch-drift
         why: "Free: one slider of pitch wobble, from the slight drift of a real instrument to warped tape."
-      - tool: native-instruments-tape-wobble
-        why: "A small, single-purpose effect pulled out of Guitar Rig 7 Pro: wow, flutter, saturation, noise and a rolled-off top."
       - tool: neold-warble
         why: "Wow and flutter, a tape-aging stage with bandwidth loss and crinkle, and a resonant filter."
       - tool: arturia-tape-mello-fi
@@ -34,6 +32,8 @@ sections:
         why: "Physically models the record, stylus and turntable instead of looping noise samples, from convincing record colour to warped, broken playback."
       - tool: waves-abbey-road-vinyl
         why: "Models Abbey Road's vinyl cutting and playback chain, from lathe to needle, with the wear, crackle and noise of records."
+      - tool: klevgrand-daw-lp
+        why: "The whole playback chain at adjustable quality: needle, cable and amplifier, plus separate levels for crackle, noise and mains hum, and a wobble for a loose belt. Also on iPad."
   - heading: Broken machines
     picks:
       - tool: audiothing-wires

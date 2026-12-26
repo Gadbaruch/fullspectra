@@ -37,3 +37,4 @@ For data/listings/xfer-lfo-tool.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 critic: VST3 added (pre-release 1.805, Xfer support page); last update was a 2011 placeholder, now 2023 from Xfer staff posts; second image description corrected (agent loop).
 - 2026-12-26 peers checked against Whirl: comparative claims searched, none broken.
+- 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change

@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2020"
 last_update_note: "Version 2 arrived in 2020; 2.1 update later, date not found"
 added: 2026-12-24
+peers_checked: 2026-12-26
 instrument: [bass]
 differentiators:
   - text: "A virtual player: it follows the chords you hold with 60 styles and 1,380 phrases of fingerstyle electric bass."

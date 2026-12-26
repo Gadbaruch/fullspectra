@@ -1,0 +1,17 @@
+# UNFILTER: curator notes
+
+For data/listings/zynaptiq-unfilter.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Zynaptiq's own screenshot on the overview page has “beta2” in its file name; its layout may differ from 1.5.0. Look for a newer official one.
+- First release: a Production Expert launch story dated 29 June 2013, seen in search results only (the site blocks ClaudeBot, so it was not opened or linked).
+- Zynaptiq sells it in bundles too; which ones was not checked.
+- Bill Gould and Michael Graves are both primary interviews, read 26 Dec 2026.
+- Used by: shared press searches run (Sound On Sound, MusicRadar, Mix, Tape Op, Attack, Equipboard), not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Zynaptiq calls it a “smart equalizer plug-in”.

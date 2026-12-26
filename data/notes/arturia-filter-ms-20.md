@@ -47,3 +47,4 @@ For data/listings/arturia-filter-ms-20.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new PSP E27 and GotoEQ: still hold (agent loop).
 - 2026-12-26 re-verified: price and formats match; its page asks for macOS 10.13+, not the 11+ in Arturia's shared note, so it now has its own platforms note. Version not re-read (agent loop).
+- 2026-12-26 peer check against UNFILTER: comparative claims checked, nothing to change

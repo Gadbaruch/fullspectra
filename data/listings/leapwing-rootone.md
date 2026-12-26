@@ -22,7 +22,7 @@ differentiators:
   - text: "Three subharmonic bands, Sub, Thump and Punch, with crossovers you can move and a fader each."
   - text: "Each band has Dynamics, to follow the source more or less closely, and Decay, to lengthen the added tail of a kick."
   - text: "A fourth band saturates the generated lows, so they can add warmth higher up even with the sub itself turned off."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: warm
     why: "Adds low end and low-mid harmonics."

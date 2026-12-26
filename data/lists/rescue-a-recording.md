@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "For takes you can't record again: hiss, hum, crackle, clicks, an echoey room or bleed between mics."
 how_picked: "One tool per problem, so you treat only what's wrong instead of processing the whole take. Audacity, Noise Repellent and KeySpike are free."
-updated: 2026-12-19
+updated: 2026-12-26
 sections:
   - heading: Hiss, hum and rumble
     picks:
@@ -32,14 +32,14 @@ sections:
     picks:
       - tool: zynaptiq-unveil
         why: "Turns the room reverb down inside any recording, mono, stereo or surround, from location dialogue to whole mixes. Ed Seay used it to isolate Elvis Presley's vocals (Mix)."
-  - heading: Bleed and phase
+      - tool: zynaptiq-unfilter
+        why: "Works out how a room, a mic or a bad filter coloured a take and applies the opposite. Bill Gould used it on Faith No More's drum overheads to tame room resonance (Sound On Sound)."
+  - heading: Bleed
     picks:
       - tool: fabfilter-pro-g
         why: "A gate and expander for cleaning bleed off drum close mics and noise off live tracks, with side-chain filtering you can audition."
       - tool: keyspike
         why: "A multiband gate for close drum mics: it detects each hit itself and opens only the bands you choose, so a snare's body rings on while the cymbal bleed closes. Free."
-      - tool: waves-inphase
-        why: "Lines up multi-miked recordings (kick in and out, snare top and bottom, DI and amp) with delay, polarity and phase-shift filters and a waveform display."
       - tool: steinberg-spectralayers-pro
         why: "Select and remove a cough, a phone ring or bleed by hand on the spectrogram, or let its AI unmix the take into layers first."
   - heading: The free option

@@ -1,0 +1,16 @@
+# Spinn: curator notes
+
+For data/listings/klevgrand-spinn.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Klevgrand's page says “VST” without a version; VST3 assumed, as its DAW LP changelog lists VST3.
+- The screenshot is of version 1.0.0; the current desktop version is 1.1.2, which added window zoom.
+- Used by: shared press searches run (Sound On Sound, MusicRadar, Mix, Tape Op, Attack, Equipboard), not the full famous-use set; nothing found.
+- The order of the amp and room sections in the signal path was not checked in the manual.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Modulation: Klevgrand calls it a “four-band rotating modulation effect”.

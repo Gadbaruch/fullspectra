@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 2.0.6, 25 November 2026 (developer’s changelog)"
 added: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "warm"
     why: "Low and mid bands thicken, and three saturation types add harmonics."

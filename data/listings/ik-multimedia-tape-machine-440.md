@@ -22,7 +22,7 @@ differentiators:
   - text: "Models the Ampex 440B, a late-1960s American stereo tape machine that became a standard for mix-down."
   - text: "Runs at 7.5 or 15 ips; MusicRadar's reviewer heard it as quite dark at 7.5 ips, with more colour than IK's 99."
   - text: "Tape formula and speed are set with sliders rather than knobs or buttons, beside record and play calibration."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Models a late-1960s Ampex stereo machine."

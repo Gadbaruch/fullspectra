@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob from light overdrive to full distortion."
   - text: "For instant drive on any source."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: gritty
     why: "Overdrive to full distortion."

@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Mellotron-style tape behaviour as an effect."
   - text: "Wobble, saturation and filtering for lo-fi keys and vocals."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: lo-fi
     why: "Arturia calls it a lo-fi toolkit."
