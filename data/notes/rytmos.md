@@ -6,7 +6,7 @@ For data/listings/rytmos.md. Never shown on the site.
 - puzzle → suggest: new (or leave to the Music games shelf)
 
 ## Missing / to check
-- Developer site rytmos.club is unreachable from this session (its TLS certificate doesn't match the name; not a bot check). Used as `url` because both the App Store and Steam list it as the developer website. The studio also uses floppy.club (App Store privacy link).
+- 26 Dec 2026: rytmos.club no longer works (its DNS points at 8.8.8.8, which is not a web host for it) and floppy.club fails its TLS handshake, so `url` is the Steam page; put the site back if it returns. Earlier note: rytmos.club is unreachable from this session (its TLS certificate doesn't match the name; not a bot check). Used as `url` because both the App Store and Steam list it as the developer website. The studio also uses floppy.club (App Store privacy link).
 - Apple Design Award: the App Store and Apple's Behind the Design article say winner (2024, Interaction); the Steam page says "Finalist". Listing follows Apple.
 - Android: Pocket Gamer reports an Android release after the May 2023 iOS launch (search result); Google Play page not opened, so no store link.
 - Switch price from a gameplay video description (search result); Nintendo eShop not opened.
@@ -19,3 +19,4 @@ For data/listings/rytmos.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 16 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).
 - 2026-12-24 differentiators checked against the new Dewdrop: still true (agent loop).
+- 2026-12-26 audit: dead developer site replaced by the official Steam page (agent loop).

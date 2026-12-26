@@ -3,14 +3,14 @@ schema_version: 14
 name: "moodscaper"
 slug: moodscaper
 developer: Rob Jackson
-developer_note: "Musician and app developer who sells moodscaper, moodscaper LE and moodscaper SE on the App Store under his own name"
+developer_note: "Musician and app developer who sells moodscaper and moodscaper SE on the App Store under his own name"
 category: toys/generative-pieces
 platforms: [iOS]
 platforms_note: "iPhone, iPad and iPod touch · iOS 15.6 or later (App Store) · the iPad layout adds a second set of pads"
 formats: [Standalone]
 price_usd: 1.99
 price_model: paid
-price_note: "$1.99 one-off on the US App Store · a lighter moodscaper LE (one mood) and a moodscaper SE with alternative sound sets are sold separately"
+price_note: "$1.99 one-off on the US App Store · moodscaper SE, with alternative sound sets, is sold separately"
 difficulty: beginner
 difficulty_reason: "One tap on automatic play starts the music; playing the pads and loopers is optional."
 first_release: "2016"
@@ -46,8 +46,6 @@ url: https://apps.apple.com/us/app/moodscaper/id1088768073
 stores:
   - label: "App Store"
     url: https://apps.apple.com/us/app/moodscaper/id1088768073
-  - label: "App Store (moodscaper LE)"
-    url: https://apps.apple.com/us/app/moodscaper-le/id1435065372
 links: []
 images:
   - src: /images/tools/moodscaper/ui-1.webp

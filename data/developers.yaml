@@ -2371,7 +2371,7 @@ orchestral-tools:
 
 floppy-club:
   name: Floppy Club
-  site: http://rytmos.club
+  site: https://apps.apple.com/us/developer/floppy-club/id1673697956
   kind: indie
   based: Denmark
   size: small

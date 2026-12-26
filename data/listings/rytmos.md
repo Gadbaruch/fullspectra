@@ -40,15 +40,13 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: http://rytmos.club
+url: https://store.steampowered.com/app/1634220/Rytmos/
 stores:
   - label: "App Store"
     url: https://apps.apple.com/us/app/rytmos/id1673697954
   - label: "Steam"
     url: https://store.steampowered.com/app/1634220/Rytmos/
 links:
-  - label: "Developer"
-    url: http://rytmos.club
   - label: "Behind the Design (Apple)"
     url: https://developer.apple.com/news/?id=34m9vbvv
 images:

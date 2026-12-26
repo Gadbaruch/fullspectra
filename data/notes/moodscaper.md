@@ -23,3 +23,4 @@ For data/listings/moodscaper.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `zudio` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.
+- 2026-12-26 audit: moodscaper LE is no longer on the US App Store (404 and no lookup result); link and mentions removed (agent loop).
