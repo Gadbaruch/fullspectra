@@ -17,3 +17,4 @@ For data/listings/fragmenta.md. Never shown on the site.
 - 2026-12-24 filed: Experimental: a playable AI instrument by the brief’s rule (the developer describes generation, training and a four-channel live sampler; could also sit under Workstations › New & experimental)
 - 2026-12-25 comparative claims checked against the new ThermoSpatial and Thermo3: still hold (agent loop).
 - 2026-12-25 differentiators read against the new SSNN: still hold (agent loop).
+- 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).

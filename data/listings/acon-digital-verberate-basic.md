@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "Approximate: now native on Apple Silicon, which Acon Digital added to Verberate 2 in June 2021; no date found for this edition"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: minimal
     why: "Four buttons and one mix knob."

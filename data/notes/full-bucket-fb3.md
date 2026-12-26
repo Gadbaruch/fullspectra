@@ -15,3 +15,4 @@ For data/listings/full-bucket-fb3.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/wavetable: the developer calls it a “Digital Wave Memory Synthesizer”; it plays stored single-cycle waves, like FB-7999 in the same category.
 - 2026-12-26 peers checked against Ensoniq ESQ-1: differentiators read, all still hold (agent loop).
+- 2026-12-27 comparative claims checked against the new Hybrid 3: still hold (agent loop).

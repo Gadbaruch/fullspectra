@@ -17,3 +17,4 @@ For data/listings/zplane-decoda.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under utilities/metering-analysis: zplane calls it song analysis and chord detection software.
 - 2026-12-26 peers checked against EXPOSE 2: differentiators read, all still hold (agent loop).
 - 2026-12-26 peers checked against Insight 2: comparative claims searched, none broken (agent loop).
+- 2026-12-27 comparative claims checked against the new VISION 4X: still hold (agent loop).

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "Launch, 30 January 2023 (Sound On Sound); no dated later version found"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: vintage
     why: "Follows an early-1980s digital reverb heard on that decade’s records."

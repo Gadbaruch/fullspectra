@@ -13,3 +13,4 @@ For data/listings/ujam-virtual-drummer-neon.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Drum kits: UJAM calls it a “nu disco drum plugin” with five acoustic kits, like Virtual Drummer DEEP.
 - 2026-12-26 peers checked against Beatmaker COZY: comparative claims searched, none broken (agent loop).
+- 2026-12-27 comparative claims checked against the new Boom: still hold (agent loop).

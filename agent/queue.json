@@ -3972,7 +3972,7 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-09",
-   "reason": "rechecked 9 Dec 2026: site rate-limited (429)"
+   "reason": "checked 27 Dec 2026: liquidsky.com is an unrelated cloud-gaming site; coverage says an iPad AUv3 app is on the App Store and a desktop version exists; find the App Store link and the maker’s page"
   },
   {
    "name": "DB-30 Drum Butter",
@@ -15126,9 +15126,9 @@
     "https://www.musicradar.com/news/boom-air-music-technologys-drum-machine-breaks-out-of-pro-tools-as-a-vstau-plugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-19",
-   "reason": "checked 24 Dec 2026: guessed address on airmusictech.com is 404 and its virtual instruments page has no Boom link"
+   "slug": "air-music-technology-boom"
   },
   {
    "name": "DRUM",
@@ -15761,9 +15761,9 @@
     "https://www.musicradar.com/reviews/excite-audio-vision-4x"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-20",
-   "reason": "checked 24 Dec 2026: excite-audio.com robots.txt names ClaudeBot; read its rules before fetching"
+   "slug": "excite-audio-vision-4x"
   },
   {
    "name": "BLEASS Phase Mutant",
@@ -17054,8 +17054,9 @@
     "https://github.com/renoise/pattrns"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-23"
+   "status": "listed",
+   "added": "2026-12-23",
+   "slug": "renoise-pattrns"
   },
   {
    "name": "Mango",
@@ -17277,9 +17278,9 @@
     "https://www.gearnews.com/deal-get-the-air-music-technology-hybrid-2020-software-synth-for-3-55/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-23",
-   "reason": "checked 24 Dec 2026: the guessed product address on airmusictech.com is 404 and no Hybrid link was found on its instruments page; find the official page"
+   "slug": "air-music-technology-hybrid-3"
   },
   {
    "name": "Hybrid 6000",
@@ -17844,10 +17845,10 @@
     "https://sonic-lab.com/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
    "new_maker": true,
-   "reason": "26 Dec 2026: product page found and readable (synth + WaveCC + FlangerBot bundle, VST3/AU/standalone); price not read yet; ready to list"
+   "slug": "soniclab-oceanic"
   },
   {
    "name": "Chime",
@@ -18727,9 +18728,9 @@
     "https://www.musicradar.com/news/air-music-tech-ether-plugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-25",
-   "reason": "checked 26 Dec 2026: a guessed effects-page address on airmusictech.com is 404; find the official page"
+   "slug": "air-music-technology-ether"
   },
   {
    "name": "RO-SPR",

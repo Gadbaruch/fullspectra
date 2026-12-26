@@ -15,3 +15,4 @@ For data/listings/ujam-beatmaker-cozy.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Drum kits: UJAM describes “10 LoFi drum kits” and patterns.
+- 2026-12-27 comparative claims checked against the new Boom: still hold (agent loop).

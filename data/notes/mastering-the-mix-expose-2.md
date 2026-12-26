@@ -12,3 +12,4 @@ For data/listings/mastering-the-mix-expose-2.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Metering & analysis: the developer calls it an audio quality control application.
 - 2026-12-26 peers checked against Insight 2: comparative claims searched, none broken (agent loop).
+- 2026-12-27 comparative claims checked against the new VISION 4X: still hold (agent loop).

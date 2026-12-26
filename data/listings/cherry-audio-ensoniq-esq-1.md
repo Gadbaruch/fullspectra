@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Launch, 16 June 2026 (Cherry Audio); no dated later version found"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: vintage
     why: "Recreates a 1986 synth, with its 40 original factory sounds."

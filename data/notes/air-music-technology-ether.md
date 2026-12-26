@@ -1,0 +1,17 @@
+# Ether: curator notes
+
+For data/listings/air-music-technology-ether.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update: the trial installer on AIR’s page is 1.0.0 from 2023; the current version was not found.
+- The image shows Ether on an MPC; AIR’s page share image is that view. A desktop screenshot was not found on it.
+- AIR’s page carries artist quotes (Laura Escudé, Nabeyin and others); they are endorsements with no project named, so none is listed as "used by".
+- Reddit not searched.
+- Famous use: a few shared searches, not the full set of outlets.
+- Demos checked by title and channel, not watched.
+
+## History
+- 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Effects › Reverb: AIR calls it "a reverb like no other"; it also says "multi-effects processor", so Multi-FX is the alternative. AIR’s sitemap gave the page address.

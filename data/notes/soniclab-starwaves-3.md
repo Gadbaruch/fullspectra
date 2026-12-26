@@ -16,3 +16,4 @@ For data/listings/soniclab-starwaves-3.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/experimental: the developer describes an “audio-visual synthesizer” built on a 3D scene; its sibling instruments are filed there too.
+- 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).

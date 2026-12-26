@@ -1,0 +1,18 @@
+# VISION 4X: curator notes
+
+For data/listings/excite-audio-vision-4x.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update and current version not found on the product page.
+- What the Lite edition leaves out was not read.
+- Lite’s regular dollar price ($59) was only seen in a search summary, so only its euro price is entered.
+- Noisia co-developed it, so they are not listed under "used by".
+- Reddit not searched.
+- Famous use: a few shared searches, not the full set of outlets.
+- Demos checked by title and channel, not watched.
+
+## History
+- 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Utilities › Metering & analysis: the developer calls it a "visual analysis plugin". robots.txt gives ClaudeBot the same rules as everyone; product pages are open.

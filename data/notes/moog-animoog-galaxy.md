@@ -30,3 +30,4 @@ For data/listings/moog-animoog-galaxy.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against the new Shrub: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new WhispAir and FB-7999: still hold (agent loop).
 - 2026-12-26 peers checked against Ensoniq ESQ-1: differentiators read, all still hold (agent loop).
+- 2026-12-27 comparative claims checked against the new Hybrid 3: still hold (agent loop).

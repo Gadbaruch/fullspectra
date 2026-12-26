@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-05"
 last_update_note: "2.5.3, 7 May 2024 (EastWest software updates page)"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: realistic
     why: "Impulse responses recorded in actual halls, churches and studios."

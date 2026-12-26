@@ -13,3 +13,4 @@ For data/listings/cherry-audio-ensoniq-esq-1.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Wavetable, next to Arturia’s SQ80 V: single-cycle digital waves through analogue-style filters.
+- 2026-12-27 comparative claims checked against the new Hybrid 3: still hold (agent loop).
