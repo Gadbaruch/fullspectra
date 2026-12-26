@@ -14,3 +14,4 @@ For data/listings/cableguys-crushshaper.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/lo-fi-degrade: Cableguys calls it a creative bitcrusher with vintage lo-fi; sold on its own, so not an add-on (DriveShaper precedent).
 - 2026-12-26 peer check against DAW LP: differentiators read, nothing to change
+- 2026-12-26 peers checked against Noize 2: comparative claims searched, none broken.

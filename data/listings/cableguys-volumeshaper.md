@@ -31,6 +31,7 @@ differentiators:
   - text: "Show External Sidechain lays the kick over the bass on screen, so you can draw the ducking curve to fit it."
   - text: "Curves restart from the beat, MIDI notes or audio transients, or loop at audio rate for sound design."
   - text: "Runs inside ShaperBox 3, where it can be stacked with Cableguys' other Shapers."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

@@ -1,0 +1,17 @@
+# Spaces II: curator notes
+
+For data/listings/eastwest-spaces-ii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- EastWest’s page shows no price; $199 is the regular price in search results for Plugin Boutique and Vintage King. Full Compass gives a $299 list price, and the 2018 launch price was $399.
+- VST2 may also be offered; only VST3 was confirmed on EastWest’s page, AU and AAX in Sound On Sound (2019).
+- iLok is from Sound On Sound (2019).
+- The Spike Stent quote is EastWest’s own page, not an independent source.
+- Used by: two or three shared press searches (Sound On Sound, MusicRadar, Mix, Tape Op, Equipboard), not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: EastWest calls it a convolution reverb.

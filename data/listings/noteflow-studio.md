@@ -30,6 +30,7 @@ differentiators:
   - text: "Songs are typed as text: each line is a track of note tokens such as C4/1 or rest/0.5, compiled and played as you type, with up to 16 tracks."
   - text: "Playing the computer keys or a MIDI keyboard records quantized note tokens straight into the text, ready to edit."
   - text: "An AI assistant, run with your own Gemini API key, rewrites the text: it adds a backing track, drums or a bridge, or completes the song."
+peers_checked: 2026-12-26
 tags: []
 industry_use: "none found"
 risk_label: none

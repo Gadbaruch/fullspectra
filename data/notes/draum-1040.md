@@ -14,3 +14,4 @@ For data/listings/draum-1040.md. Never shown on the site.
 - 2026-12-15 differentiators checked against the new My Synthesizers Online (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)
+- 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.

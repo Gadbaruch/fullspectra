@@ -1,0 +1,16 @@
+# G3 MultiBusComp: curator notes
+
+For data/listings/ssl-g3-multibuscomp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- SSL’s store shows $99 with no regular price beside it; $199.99 was the 2023 launch price, so $99 may be a long-running offer.
+- First release: the press release reached Mix on 4 Aug 2023; SSL’s own page is undated.
+- Last update and current system requirements: SSL’s support site refused our request (403).
+- Used by: two or three shared press searches (Sound On Sound, MusicRadar, Mix, Tape Op, Equipboard), not the full famous-use set; Marc Daniel Nelson presents SSL’s own tutorial, which isn’t counted as use.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: SSL calls it a multi-band compressor.

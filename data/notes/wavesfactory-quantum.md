@@ -13,3 +13,4 @@ For data/listings/wavesfactory-quantum.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Wavesfactory titles the page a transient shaper and dynamics plugin.
+- 2026-12-26 peers checked against G3 MultiBusComp, Poltergate: comparative claims searched, none broken.

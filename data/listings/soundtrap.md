@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Beat-making and podcasting in one browser studio."
   - text: "Widely used in schools for its online collaboration."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-26
 keywords:
   - k: collaborative
     why: "Make music online with others, on any device, in the same project."

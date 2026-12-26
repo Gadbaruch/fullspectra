@@ -30,6 +30,7 @@ differentiators:
   - text: "Opens with eight genre templates (Lo-Fi, Trap, Ambient, EDM, Bollywood, Reggaeton, Synthwave, Afrobeats) that play straight away, ready to change and export."
   - text: "Local-first: projects autosave in the browser, the installable version works offline, and songs export as WAV, MP3, MIDI or a JSON project file."
   - text: "Custom instruments start from any of its 64 built-in sounds with four controls, and can be saved and shared as a file."
+peers_checked: 2026-12-26
 tags: [open-source]
 industry_use: "none found"
 risk_label: none

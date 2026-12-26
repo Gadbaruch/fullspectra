@@ -29,6 +29,7 @@ differentiators:
   - text: "16 built-in effects to put on either part, including reverb, pitch shifter, delay, EQ and saturation."
   - text: "A convolution effect loads your own impulse responses onto just the attack or just the sustain."
   - text: "Finds transients on its own, with no threshold to set; Sensitivity and Hold fine-tune what it catches."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

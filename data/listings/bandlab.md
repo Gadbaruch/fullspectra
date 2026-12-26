@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Runs in the browser and as iPhone and Android apps, with projects in the cloud."
   - text: "Up to 50 collaborators, inside a social platform for sharing and remixing."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-26
 keywords:
   - k: collaborative
     why: "Up to 50 collaborators per project, with projects shared through the cloud."

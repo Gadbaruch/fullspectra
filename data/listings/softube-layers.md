@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Released Oct 2024; no dated later version found"
 added: 2026-12-24
+peers_checked: 2026-12-26
 differentiators:
   - text: "Up to ten doubles sit as dots on a fan-shaped stage: move one to set its pan and depth, open it for level and pitch."
   - text: "Six widening modes: five from Softube’s Widener, plus Slow Mod, based on rack chorus units."

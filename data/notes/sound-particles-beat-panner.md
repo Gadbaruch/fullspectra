@@ -19,3 +19,4 @@ For data/listings/sound-particles-beat-panner.md. Never shown on the site.
 - 2026-12-23 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new cableguys-pancake-2: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Layers: still hold (agent loop).
+- 2026-12-26 peers checked against Stereoizer: all differentiators read, none broken.

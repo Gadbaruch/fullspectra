@@ -19,3 +19,4 @@ For data/listings/sound-particles-brightness-panner-2.md. Never shown on the sit
 - 2026-12-23 comparative claims checked against Beat Panner: no change (agent loop)
 - 2026-12-24 comparative claims checked against the new cableguys-pancake-2: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Layers: still hold (agent loop).
+- 2026-12-26 peers checked against Stereoizer: all differentiators read, none broken.

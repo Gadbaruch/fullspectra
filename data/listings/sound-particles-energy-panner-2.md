@@ -31,7 +31,7 @@ differentiators:
   - text: "Two behaviours: Pan springs back when the sound gets quiet, Sliding stays where it landed and moves on with the next hit."
   - text: "Works from mono and stereo up to 22.2, 360 Reality Audio and 6th-order Ambisonics, and you can define your own speaker layout."
   - text: "A side-chain input lets one track move another, such as a lead vocal pushing a guitar aside."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

@@ -15,3 +15,4 @@ For data/listings/noteflow-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent (agent loop, listings), from the scout queue (GitHub topics search). Filed under Browser DAWs: the developer calls it "a web-based music IDE and synthesizer" for composing multi-track songs. Differentiators checked against all live listings on the shelf (plus ComposeYogi, added the same day).
+- 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.

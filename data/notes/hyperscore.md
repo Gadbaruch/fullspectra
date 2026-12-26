@@ -19,3 +19,4 @@ For data/listings/hyperscore.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by agent from social find sent by Gad (newharmonyline.org/hyperscore, Google ad); filed under Browser DAWs: New Harmony Line calls it "a game-like music composition app" released as an in-browser version. Differentiators checked against the 18 Browser DAWs listings (none composes by drawing lines).
 - 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)
+- 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.

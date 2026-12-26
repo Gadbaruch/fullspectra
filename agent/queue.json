@@ -18102,7 +18102,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: a sound library that runs in EastWest’s Opus player. DrumX, also Opus-based, is listed, while UVI Player libraries are skipped as single-host; Gad to decide which applies"
   },
   {
    "name": "Spaces II",
@@ -18114,8 +18115,9 @@
     "https://www.soundonsound.com/news/eastwest-update-spaces-reverb-plug"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "eastwest-spaces-ii"
   },
   {
    "name": "WaveLab Elements 13",
@@ -18154,7 +18156,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: a sound library that runs in EastWest’s Opus player. DrumX, also Opus-based, is listed, while UVI Player libraries are skipped as single-host; Gad to decide which applies"
   },
   {
    "name": "Hollywood Backup Singers",
@@ -18167,7 +18170,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: a sound library that runs in EastWest’s Opus player. DrumX, also Opus-based, is listed, while UVI Player libraries are skipped as single-host; Gad to decide which applies"
   },
   {
    "name": "Babylon 2.2",
@@ -18192,8 +18196,9 @@
     "https://bedroomproducersblog.com/2023/12/18/uvi-noctua/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "skipped",
+   "added": "2026-12-25",
+   "reason": "runs only inside UVI Player or Falcon (uvi.net specs, 26 Dec 2026): content tied to one maker’s player"
   },
   {
    "name": "Guitarist",
@@ -18315,8 +18320,9 @@
     "https://bedroomproducersblog.com/2019/09/18/denise-noize-retro/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "denise-noize-2"
   },
   {
    "name": "Capitol Mastering Compressor",
@@ -18341,8 +18347,9 @@
     "https://www.soundonsound.com/reviews/ssl-g3-multibuscomp"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "ssl-g3-multibuscomp"
   },
   {
    "name": "VLA-FET",
@@ -18455,7 +18462,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: guessed address on softube.com is 404; find the official page"
   },
   {
    "name": "Echo Cat",
@@ -18744,8 +18752,9 @@
    ],
    "score": 2,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "openband"
   },
   {
    "name": "Re-Rebirth",
@@ -18891,8 +18900,9 @@
     "https://www.gearnews.com/denise-audio-poltergate-gating-transient-design-and-de-bleeding-in-one/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "denise-poltergate"
   },
   {
    "name": "Freezr",
@@ -19163,8 +19173,9 @@
     "https://www.synthtopia.com/content/2007/09/03/nugen-audio-updates-stereoizer-to-version-26/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "nugen-audio-stereoizer"
   }
  ]
 }

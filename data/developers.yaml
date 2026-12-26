@@ -8043,3 +8043,12 @@ lunatic-audio:
   about: "Makes the effects Narcotic and Rocket Fuel, and Retro Pong, a playable Pong inside a plug-in."
   checked: false
   source: https://lunaticaudio.com/plug-ins/narcotic/
+
+iltempe-and-contributors:
+  name: iltempe and contributors
+  site: https://www.openband.it/
+  kind: open-source
+  based: Prato, Italy
+  about: "Open-source developer behind OpenBand, a browser and desktop music studio."
+  checked: false
+  source: https://github.com/iltempe

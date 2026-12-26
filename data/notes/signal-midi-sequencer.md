@@ -24,3 +24,4 @@ For data/listings/signal-midi-sequencer.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) hyperscore: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)
 - 2026-12-21 audit: developer link moved to signalmidi.app (the old vercel.app address redirects there; the GitHub page names it as the site).
+- 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.

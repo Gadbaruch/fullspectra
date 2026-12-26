@@ -33,6 +33,7 @@ differentiators:
   - text: "Vinyl noise, amplifier noise and mains hum each have their own level, and the hum switches between 50 and 60 Hz."
   - text: "Scratches have their own rate, level and ducking controls."
   - text: "A Wobble control imitates a loose drive belt; the iPad version works as an AUv3."
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

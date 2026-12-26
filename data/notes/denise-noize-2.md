@@ -1,0 +1,16 @@
+# Noize 2: curator notes
+
+For data/listings/denise-noize-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Plugin Boutique files it as a generator; filed here because it processes a track, next to NoiseShaper.
+- The page shows $29 and $69 without labels; $69 is used as list, as for God Mode.
+- The update date of v1.2 isn’t given.
+- Used by: two or three shared press searches (Sound On Sound, MusicRadar, Mix, Tape Op, Equipboard), not the full famous-use set; nothing found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Lo-fi & degrade: Denise calls it an adaptive noise generator plug-in that adds texture to tracks.

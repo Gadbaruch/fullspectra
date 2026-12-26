@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "One of the few free plugins here."
   - text: "A chorus-style 'dimension' effect rather than mid/side tricks."
-peers_checked: 2026-12-24
+peers_checked: 2026-12-26
 keywords:
   - k: lush
     why: "Chorus-style doubling makes parts wide and thick."

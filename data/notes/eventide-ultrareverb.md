@@ -14,3 +14,4 @@ For data/listings/eventide-ultrareverb.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: Eventide calls it a comprehensive reverb plug-in.
 - 2026-12-26 peers checked against ReverbShaper: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Spaces II: comparative claims searched, none broken.

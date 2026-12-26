@@ -1,0 +1,15 @@
+# Poltergate: curator notes
+
+For data/listings/denise-poltergate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The page shows $29 and $69 without labels; $69 is used as list, as for God Mode.
+- A KVR forum excerpt mentions a 2.0.0; Denise’s downloads page says v1.2.
+- Used by: two or three shared press searches (Sound On Sound, MusicRadar, Mix, Tape Op, Equipboard), not the full famous-use set; nothing found.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Denise files it as a gate.

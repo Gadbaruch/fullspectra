@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Windows version added after the August 2026 Mac launch; exact date not found"
 added: 2026-12-22
-peers_checked: 2026-12-24
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Widens without delay or phase tricks, so it still folds to mono."

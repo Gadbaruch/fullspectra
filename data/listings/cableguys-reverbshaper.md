@@ -32,6 +32,7 @@ differentiators:
   - text: "Up to three frequency bands, each with its own reverb and settings."
   - text: "Clear Tails resets the reverb whenever the curve reaches its lowest point, so old tails don't come back."
   - text: "An envelope follower ducks the reverb under the dry sound, or turned around, lets only loud hits into it."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none
