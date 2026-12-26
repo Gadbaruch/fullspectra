@@ -7,9 +7,10 @@ category: effects/eq-filter
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.14+ · Windows 10+, 64-bit · AAX-DSP version for Pro Tools HDX and Avid VENUE · needs a free iLok account, two activations per licence"
 formats: [VST3, AU, AAX]
+price_usd: 279.99
 price_eur: 279.99
 price_model: paid
-price_note: "€279.99 for the native version on Sonnox's store, 2026-12-26 · free trial"
+price_note: "€279.99 for the native version on Sonnox's store, 26 Dec 2026; the dollar price is the one search results show for the same page · free trial"
 difficulty: intermediate
 difficulty_reason: "Looks like an ordinary EQ, but each band also has threshold, target and trigger settings to understand."
 first_release: "2017-07"

@@ -6,7 +6,7 @@ For data/listings/sonnox-oxford-dynamic-eq.md. Never shown on the site.
 (none)
 
 ## Missing / to check
-- Price: Sonnox's store showed euros only to us; a search result names 279.99 USD for the same page, not confirmed.
+- Price: Sonnox's store showed euros only to us; $279.99 comes from a search result for the same page, not read on the page itself.
 - Last update is approximate (page images dated Oct 2024). KVR's 2.03.0 seen in a search result.
 - The Sound On Sound page was opened but its text didn't load for us; the review is linked without a summary.
 - Release month from Pro Tools Expert's launch post (6 Jul 2017), seen in search.
