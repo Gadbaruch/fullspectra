@@ -18,3 +18,4 @@ For data/listings/neutrino.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
+- 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.

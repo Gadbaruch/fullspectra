@@ -227,7 +227,7 @@ arturia:
   checked: true
   source: https://en.wikipedia.org/wiki/Arturia
   note: Grenoble, France; founded 1999. Hardware and software instruments and effects
-  platforms_note: macOS 11+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center
+  platforms_note: macOS 11+ · Windows 10+ (most don’t support ARM) · Also VST2 and NKS · installed and activated through Arturia Software Center
   community:
     places:
       - type: Support

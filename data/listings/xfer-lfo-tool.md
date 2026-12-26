@@ -5,8 +5,8 @@ slug: xfer-lfo-tool
 developer: Xfer Records
 category: effects/modulation
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.11+ · Windows 7 SP1+ · Also VST2 · Can send MIDI CC to other plug-ins and hardware"
-formats: [AU, AAX]
+platforms_note: "macOS 10.11+ · Windows 7 SP1+ · Also VST2 · VST3 comes in a pre-release (1.805) that customers download from Xfer’s forum · Can send MIDI CC to other plug-ins and hardware"
+formats: [VST3, AU, AAX]
 price_usd: 49.95
 price_model: paid
 price_note: "$49.95 · 15-minute demo"
@@ -14,8 +14,8 @@ difficulty: beginner
 difficulty_reason: "Pick a preset or draw a curve; it's mostly used for sidechain-style ducking that you can see."
 first_release: "2011-03"
 first_release_confidence: medium
-last_update: "2011"
-last_update_note: "Unknown: Xfer publishes no changelog. Screenshot file names suggest v1.5. Placeholder year = first release."
+last_update: "2023"
+last_update_note: "Xfer publishes no changelog. Its forum offered customers an AAX pre-release for Apple Silicon by Aug 2023, and pre-release 1.805 with VST3 by Apr 2024; the demos are still v1.5."
 added: 2026-12-07
 differentiators:
   - text: "Draw an LFO curve for volume, filter or pan, mostly used for sidechain pumping without a kick."
@@ -47,7 +47,7 @@ images:
     source: "Image: Xfer Records"
     permission: "official product page, https://xferrecords.com/products/lfo-tool, downloaded 2026-12-07"
   - src: /images/tools/xfer-lfo-tool/ui-lower.webp
-    alt: "LFO Tool lower panel with rate, filter and MIDI settings"
+    alt: "LFO Tool with a drawn curve of sharp dips and peaks, the filter and MIDI settings on the left and LFO routing on the right"
     source: "Image: Xfer Records"
     permission: "official product page, https://xferrecords.com/products/lfo-tool, downloaded 2026-12-07"
 demos:

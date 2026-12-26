@@ -9,7 +9,7 @@ For data/listings/air-music-technology-sprite.md. Never shown on the site.
 - The $99 US list price comes from search results for AIR’s own page, B&H and KVR; AIR’s page did not show prices to our tools. It was $79.99 at launch.
 - The euro price probably includes VAT.
 - “Used by” comes only from testimonials on AIR’s page.
-- System requirements read on Plugin Boutique.
+- AIR’s requirements text says the desktop plug-ins need Akai’s MPC desktop software 3.5+, while the same page offers ordinary VST, AU and AAX installers; not repeated on the listing.
 - No Reddit or Equipboard search, and no full famous-use set. Demo videos checked by title and channel, not watched.
 
 ## History
@@ -17,3 +17,4 @@ For data/listings/air-music-technology-sprite.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Texture, Looperator, Turnado: still hold (agent loop).
 - 2026-12-24 comparative claims checked against Mango; no change
 - 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).
+- 2026-12-26 critic: MPC and Force hardware support and the length of the trial added from AIR’s page (agent loop).

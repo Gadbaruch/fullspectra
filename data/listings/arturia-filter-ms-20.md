@@ -5,6 +5,7 @@ slug: arturia-filter-ms-20
 developer: Arturia
 category: effects/eq-filter
 platforms: [macOS, Windows]
+platforms_note: "macOS 10.13+ · Windows 10+ · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 49
 price_eur: 49

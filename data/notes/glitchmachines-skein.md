@@ -17,3 +17,4 @@ For data/listings/glitchmachines-skein.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in FM & additive
 - 2026-12-23 comparative claims checked against the new Phynth: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new Carrier Synth: still hold (agent loop).
+- 2026-12-26 critic review against the maker’s page: no errors found (agent loop).

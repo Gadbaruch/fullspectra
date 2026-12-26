@@ -7,8 +7,8 @@ For data/listings/xfer-lfo-tool.md. Never shown on the site.
 
 ## Missing / to check
 - Shelf: Xfer calls it "LFO shaping" (volume / cutoff / pan); filed under Modulation. Dynamics is the alternative (most use it for sidechain ducking).
-- Formats: Xfer says VST, AU and AAX (2+64-bit); VST3 not stated. VST2 is not a filter value.
-- Release date: earliest official video 17 Mar 2011; MusicRadar review May 2011. Last update unknown.
+- Formats: Xfer's product page says VST, AU and AAX (2+64-bit); VST3 is only in pre-release 1.805 (support.xferrecords.com article 44), behind a customer login, not opened.
+- Release date: earliest official video 17 Mar 2011; MusicRadar review May 2011. Last update: 2023 is the latest dated evidence on Xfer's forum; the release day of 1.805 isn't public.
 - Only one mention found; no recent review.
 
 ## History
@@ -35,3 +35,4 @@ For data/listings/xfer-lfo-tool.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Thorus XT: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Inertia v3: still hold (agent loop).
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
+- 2026-12-26 critic: VST3 added (pre-release 1.805, Xfer support page); last update was a 2011 placeholder, now 2023 from Xfer staff posts; second image description corrected (agent loop).

@@ -23,3 +23,4 @@ For data/listings/masterchannel.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against new shelf peer(s) `tim-exile-finalist`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-17 differentiators re-checked against new shelf peer `trummerschlunk-master-me`: still hold (agent loop).
 - 2026-12-22 audit: master.channel read for the first time (site moved from masterchannel.ai). Prices were from Jan 2024; now the monthly and yearly prices of the three plans. Settings updated: engineer, genre and mood, loudness, EQ. Images: the site shows only portraits and studio photos, so still none.
+- 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.

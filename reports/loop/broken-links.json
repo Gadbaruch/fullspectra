@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "checked": 150,
- "total": 2490,
- "items": []
+ "total": 2541,
+ "items": [
+  {
+   "url": "https://www.microsoft.com/store/apps/9PDJPP8SCS9K",
+   "checked": "2026-12-26",
+   "status": 200,
+   "final": "https://apps.microsoft.com/detail/9pdjpp8scs9k?hl=en-US&gl=IT",
+   "slugs": [
+    "so-far-so-good-incredibox"
+   ],
+   "fails": 0
+  }
+ ]
 }

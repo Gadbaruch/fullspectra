@@ -5,12 +5,12 @@ slug: air-music-technology-sprite
 developer: AIR Music Technology
 category: effects/multi-fx
 platforms: [macOS, Windows]
-platforms_note: "macOS 12–15 · Windows 10 or 11 · 4 GB RAM (8 GB recommended) · also VST2 · internet needed to authorise"
+platforms_note: "macOS 12–15 · Windows 10 or 11 · 4 GB RAM (8 GB recommended) · also VST2 · internet needed to authorise · also runs on standalone Akai MPC and Force hardware (MPC 3.5 or later)"
 formats: [VST3, AU, AAX]
 price_usd: 99
 price_eur: 100.65
 price_model: paid
-price_note: "$99 list on AIR’s page, €100.65 on Plugin Boutique; on sale for about $29 (24 Dec 2026) · free trial"
+price_note: "$99 list on AIR’s page, €100.65 on Plugin Boutique; on sale for about $29 (24 Dec 2026) · 10-day free trial"
 difficulty: beginner
 difficulty_reason: "Presets and two controls per effect on the main page; the Edit page is there when you want more."
 first_release: "2023-08"

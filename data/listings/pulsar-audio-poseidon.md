@@ -33,7 +33,7 @@ keywords:
     why: "Desk-style faders and knobs in the original's layout."
   - k: visual
     why: "Curve display shows how the interacting bands combine."
-industry_use: none found
+industry_use: used by notable artists
 risk_label: none
 reality_confidence: high
 status: approved
@@ -112,10 +112,19 @@ mentions:
     note: "Launch news."
 community:
   channels: []
-used_by: []
+used_by:
+  - who: "Craig Bauer, mixer (Kanye West, Rihanna, Lupe Fiasco)"
+    what: "Testimonial on Pulsar Audio’s product page; singles out the Scale control."
+    source_url: https://pulsar.audio/poseidon/
+  - who: "Ryan Sanchez, score mixer (The Rings of Power, The Walking Dead)"
+    what: "Testimonial on Pulsar Audio’s product page; uses it on the subgroups in mixes."
+    source_url: https://pulsar.audio/poseidon/
+  - who: "William Robertson, mixing engineer (Mick Jagger, Travis Scott)"
+    what: "Testimonial on Pulsar Audio’s product page; likes the saturation and transformer options."
+    source_url: https://pulsar.audio/poseidon/
 used_by_note: "Artists recorded on the original Trident A-Range consoles aren't counted for the plugin."
 peers_checked: 2026-12-26
 ---
 
 ## Summary
-Pulsar Audio's model of the EQ section of the Trident A-Range, a 1970s console of which only 13 were built. It has the desk's four bands, inductor mid bells and shelves that affect each other, set with gain faders and frequency knobs, plus high- and low-pass filters. A curve display above shows the combined result and lets you drag the bands directly; Drive adds preamp saturation and transformer colour. For broad tone shaping on tracks, buses and mixes.
+Pulsar Audio's model of the EQ section of the Trident A-Range, a 1970s console of which only 13 were built. It has the desk's four bands, inductor mid bells and shelves that affect each other, set with gain faders and frequency knobs, plus high- and low-pass filters. A curve display above shows the combined result and lets you drag the bands directly, and each band can work on the whole stereo signal or only its middle or sides; Drive adds preamp saturation and transformer colour. For broad tone shaping on tracks, buses and mixes.

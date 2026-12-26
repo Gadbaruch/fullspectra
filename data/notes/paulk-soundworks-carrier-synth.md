@@ -14,3 +14,4 @@ For data/listings/paulk-soundworks-carrier-synth.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under FM & additive: the developer calls it a “4-operator FM synthesizer”.
+- 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.

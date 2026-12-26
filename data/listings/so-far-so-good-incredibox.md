@@ -54,7 +54,7 @@ stores:
   - label: "Mac App Store"
     url: https://apps.apple.com/app/incredibox/id1437906083
   - label: "Microsoft Store"
-    url: https://www.microsoft.com/store/apps/9PDJPP8SCS9K
+    url: https://apps.microsoft.com/detail/9pdjpp8scs9k
   - label: "Steam"
     url: https://store.steampowered.com/app/1545450
 links:
