@@ -7,7 +7,7 @@ For data/listings/ujam-virtual-drummer-neon.md. Never shown on the site.
 
 ## Missing / to check
 - Launch news lists $99 as the regular price for owners of other UJAM products; not checked on ujam.com.
-- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Used by: no dedicated famous-use search was run; nothing found in the pages read. Reddit not searched.
 - Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
 
 ## History

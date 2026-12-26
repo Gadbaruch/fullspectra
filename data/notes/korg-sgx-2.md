@@ -8,7 +8,7 @@ For data/listings/korg-sgx-2.md. Never shown on the site.
 ## Missing / to check
 - List price read in a search result for Plugin Boutique, not on KORG’s own shop, which didn’t show us prices.
 - Formats and standalone use come from the KORG Collection page, which covers the whole collection.
-- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Used by: no dedicated famous-use search was run; nothing found in the pages read. Reddit not searched.
 - Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
 
 ## History

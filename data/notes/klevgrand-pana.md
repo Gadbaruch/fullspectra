@@ -10,7 +10,7 @@ For data/listings/klevgrand-pana.md. Never shown on the site.
 - The screenshot shows v1.0.0; the desktop version is now 1.0.2.
 - No written press review found.
 - Klevgrand’s page data gives $9.99 for iPad; the App Store’s $10.99 is used.
-- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Used by: no dedicated famous-use search was run; nothing found in the pages read. Reddit not searched.
 - Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
 
 ## History

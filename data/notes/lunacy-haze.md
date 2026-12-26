@@ -8,7 +8,7 @@ For data/listings/lunacy-haze.md. Never shown on the site.
 ## Missing / to check
 - What the Smear controls do was read from the screenshot and not checked in a manual.
 - The interface image on Lunacy’s page is small (623 × 320).
-- Used by: a few shared searches and the pages read, not the full famous-use set; Reddit not searched.
+- Used by: no dedicated famous-use search was run; nothing found in the pages read. Reddit not searched.
 - Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
 
 ## History
