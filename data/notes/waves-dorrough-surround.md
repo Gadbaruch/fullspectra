@@ -34,3 +34,4 @@ For data/listings/waves-dorrough-surround.md. Never shown on the site.
 - 2026-12-23 comparative claims checked against the new Level Mirror: still hold (agent loop).
 - 2026-12-24 differentiators checked against the new EQ Mirror and Comp Mirror: still true (agent loop).
 - 2026-12-25 differentiators read against the new Audio BPM Calculator: still hold (agent loop).
+- 2026-12-26 peers checked against deCoda: comparative claims searched, none broken.

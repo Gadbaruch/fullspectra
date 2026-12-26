@@ -33,3 +33,4 @@ For data/listings/sinevibes-skew-v2.md. Never shown on the site.
 - 2026-12-25 differentiators checked against the new AIR Delay Pro: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new DustGlass: still hold (agent loop).
 - 2026-12-26 peers checked against Pluralis, H3000 Band Delays Mk II, Echo Cat: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Wires: comparative claims searched, none broken.

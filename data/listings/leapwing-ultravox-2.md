@@ -24,7 +24,7 @@ differentiators:
   - text: "A circular radar display in the middle of the window shows what the compressor, gate and de-esser are doing to the vocal."
   - text: "Built-in impulse-response reverb that blends hall, plate and chamber character, controlled by one amount value."
   - text: "No pitch, tuning or noise-removal tools: a fixed channel-strip-style chain for shaping a recorded vocal."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: minimal
     why: "One value per processor, all on one screen."

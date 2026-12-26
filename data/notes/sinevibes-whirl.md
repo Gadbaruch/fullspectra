@@ -1,0 +1,14 @@
+# Whirl: curator notes
+
+For data/listings/sinevibes-whirl.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page names macOS 10.9 as the minimum while Sinevibes' shared entry says 10.13+; the listing follows the product page.
+- “Used by”: Sinevibes' artists page showed no names in its HTML.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched (its site blocks our search tool); KVR and Bedroom Producers Blog refused our requests, so neither is cited.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/modulation: Sinevibes calls it a barber-pole phaser.

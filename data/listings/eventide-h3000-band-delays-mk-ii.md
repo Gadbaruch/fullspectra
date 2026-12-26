@@ -31,6 +31,7 @@ differentiators:
   - text: "Ported from the H3000 Harmonizer rack by the company that built it, with the unit's converters and self-oscillating filters modelled."
   - text: "A function generator with 19 waveforms can move the settings, with side-chain and noise as further sources."
   - text: "Settings can be played live from a MIDI keyboard or controller."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

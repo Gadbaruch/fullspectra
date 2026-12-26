@@ -14,3 +14,4 @@ For data/listings/united-plugins-pluralis.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: the maker calls it a delay plugin.
+- 2026-12-26 peers checked against Wires: comparative claims searched, none broken.

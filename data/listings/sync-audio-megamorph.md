@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Released 30 Sept 2026 (Sound On Sound); no later version date found"
 added: 2026-12-22
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: evolving
     why: "Envelopes keep the parameters of whole plug-in chains moving."

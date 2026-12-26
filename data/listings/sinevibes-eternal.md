@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "2.2.0, 27 Jan 2026 (Sinevibes updates page)"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "Dedicated to one effect: a barber-pole flanger that seems to rise or fall forever, made by crossfading three flangers."
   - text: "One frequency knob runs from -20 to +20 Hz, so you can turn an endless rise into an endless fall without a click or jump."

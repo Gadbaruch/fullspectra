@@ -1,0 +1,17 @@
+# deCoda: curator notes
+
+For data/listings/zplane-decoda.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: filed beside zplane's Tonic as an analysis tool; Plugin Boutique has it under Music Theory Tools. MIDI tools (chord helpers) was the alternative.
+- zplane's current list price: its shop loads prices by script. The retailers' €49 was seen in search results, not on their pages.
+- zplane's product image shows version 1.1.2; the current version is 1.4.0.
+- zplane now writes the name DECODA on its site; the app itself says deCoda.
+- Sound On Sound found that songs with large tempo changes were treated as one tempo in version 1.1; not checked for 1.4.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched (its site blocks our search tool); KVR and Bedroom Producers Blog refused our requests, so neither is cited.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under utilities/metering-analysis: zplane calls it song analysis and chord detection software.

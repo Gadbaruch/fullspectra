@@ -18,3 +18,4 @@ For data/listings/fiedler-audio-mastering-console-2.md. Never shown on the site.
 ## History
 - 2026-12-19 created and published by Claude from the agent-loop queue (scout: Plugin Boutique catalogue + press mentions). Filed under Utilities › Audio editors: Fiedler calls it a mastering app for Dolby Atmos files (standalone; KVR "Stand-Alone Utility / Application"); it isn't guided/automatic, so not Mastering assistants; closest peer WaveLab Pro (album and Atmos mastering). Facts from Fiedler's product, products, bundles, OBAM and gravitas pages, Plugin Boutique, KVR, Sound On Sound (v1 and v2 reviews, v1 news), Mix and Sonic State. Differentiators written against the 13 audio-editor peers; no "only" claims (Acoustica 8 and WaveLab also handle immersive formats).
 - 2026-12-22 comparative claims checked against the new Restoration Suite 3: still hold (agent loop).
+- 2026-12-26 peers checked against Brusfri: comparative claims searched, none broken.

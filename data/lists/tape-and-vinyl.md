@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "Hiss, wobble, crackle and crunch: effects that make a clean sound feel like it came off old tape, a record or a failing machine."
 how_picked: "Plugins that model tape, vinyl or old digital gear, or deliberately break a sound. Three are free, and several also run on iPhone and iPad."
-updated: 2026-12-09
+updated: 2026-12-26
 sections:
   - heading: Tape machines
     picks:
@@ -18,8 +18,6 @@ sections:
         why: "Free and open source: a physical model of a reel-to-reel machine with drive, bias, tape speed, wow, flutter and worn-tape degradation."
       - tool: ik-multimedia-tape-machine-80
         why: "Models the Studer A80 MkII two-inch multitrack, with four tape formulas, 15 or 30 ips and record bias to set how the tape responds."
-      - tool: antelope-audio-reel-to-reel
-        why: "Four tape types, two speeds, bias, hiss and wow and flutter."
   - heading: Wobble and warble
     picks:
       - tool: baby-audio-pitch-drift
@@ -38,6 +36,8 @@ sections:
         why: "Models Abbey Road's vinyl cutting and playback chain, from lathe to needle, with the wear, crackle and noise of records."
   - heading: Broken machines
     picks:
+      - tool: audiothing-wires
+        why: "A Soviet-era recorder that recorded on hair-thin wire, not tape: flutter, dropouts, clicks and motor noise, with an echo you can switch off. Also on iPhone and iPad."
       - tool: unfiltered-audio-lo-fi-af
         why: "Four reorderable modules of damage: broken mics and old speakers, MP3 artefacts, CD skips, radio interference and warbling motors."
       - tool: baby-audio-super-vhs

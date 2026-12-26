@@ -23,7 +23,7 @@ differentiators:
   - text: "Free and open source since 2000, with ready-made installers at no cost."
   - text: "Runs on Linux as well as Windows and macOS."
   - text: "Runs Nyquist plugins, effects written in a small scripting language that you can also write yourself."
-peers_checked: 2026-12-22
+peers_checked: 2026-12-26
 keywords:
   - k: linear
     why: "A classic timeline of audio tracks and clips."

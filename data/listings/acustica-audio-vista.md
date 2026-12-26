@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 0.2.9; Windows and macOS builds updated again 15 Dec 2026, bringing full Core Audio measurement to macOS (after native Core Audio on 10 Dec) (Acustica's KVR announcement thread, checked 19 Dec 2026)"
 added: 2026-12-14
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: detailed
     why: "68 analysis results across 11 measurement families."

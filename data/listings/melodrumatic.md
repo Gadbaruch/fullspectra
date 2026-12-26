@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2019-05"
 last_update_note: "Available on itch.io in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [open-source]
 differentiators:
   - text: "Uses delay-based pitch shifting (the Doppler effect) to turn unpitched audio into melodies."

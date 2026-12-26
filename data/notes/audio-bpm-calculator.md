@@ -14,3 +14,4 @@ For data/listings/audio-bpm-calculator.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; added with + by a visitor; filed under metering & analysis from the site’s own name and description (a BPM calculator).
+- 2026-12-26 peers checked against deCoda: comparative claims searched, none broken.

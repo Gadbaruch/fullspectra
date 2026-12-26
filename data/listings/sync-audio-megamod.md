@@ -22,7 +22,7 @@ differentiators:
   - text: "Hosts any other plugin and gives it LFOs, envelopes, an envelope follower and macros."
   - text: "Macros can morph whole EQ curves or blend between presets of the hosted plugin."
   - text: "The window resizes to fit the plugin it wraps."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: modular
     why: "Route modulators to any parameter."

@@ -13,3 +13,4 @@ For data/listings/softube-vocoder.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under effects/pitch-vocal next to the other vocoders: Softube calls it a MIDI-controlled effect.
 - 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).
+- 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.

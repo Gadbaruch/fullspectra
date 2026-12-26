@@ -88,7 +88,7 @@ used_by:
     what: "Has used Voxcraft in recent projects, according to UJAM’s launch announcement."
     source_url: https://www.mixonline.com/the-wire/ujam-launches-voxcraft-a-creative-vocal-multi-effect-plugin
 used_by_note: "From the developer’s announcement, published by Mix."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 ---
 
 ## Summary

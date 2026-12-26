@@ -17,3 +17,4 @@ For data/listings/virtualrobot-pinchfx.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: the developer describes pitch-tracked harmonic resonators, and the resonator effect Resonate is filed there.
 - 2026-12-26 peers checked against GrainSpace: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Graindad: differentiators read, none broken.

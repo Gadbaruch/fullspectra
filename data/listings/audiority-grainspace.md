@@ -31,6 +31,7 @@ differentiators:
   - text: "A pitch quantizer keeps shifted grains on a scale."
   - text: "Can work on the sides of a stereo signal only, leaving the centre alone."
   - text: "Two LFOs with 11 waveforms and two random sources move the grains, and CLAP hosts can add their own modulation on top."
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

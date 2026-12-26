@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.0.2 on CRQL's downloads page (checked 9 Dec 2026); its release date isn't shown."
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: detailed
     why: "Several ways to set the cepstral cutoff (resolution, the formant/harmonic split) for fine control over what is shifted."
@@ -29,7 +29,7 @@ keywords:
 differentiators:
   - text: "Shifts formants in the cepstral domain, separating formant and harmonic content before shifting, with several ways to set the cutoff between them."
   - text: "Separate formant shift for mid and side, plus a cepstral gate."
-  - text: "One of two tools in this category that run on Linux, as VST3 and CLAP, at £13."
+  - text: "Runs on Linux, as VST3 and CLAP, as well as on Mac and Windows, at £13."
 industry_use: none found
 risk_label: none
 reality_confidence: high

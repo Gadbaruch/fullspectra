@@ -29,6 +29,7 @@ differentiators:
   - text: "In quiet/loud mode a level threshold decides which delay a sound goes to, so accents can echo differently from soft notes."
   - text: "Freeze holds the current echoes in a loop, separately for each of the two delays."
   - text: "Dispersion, in each delay's modulation row, breaks up the repeats into a reverb-like shimmer."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

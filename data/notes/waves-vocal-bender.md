@@ -37,3 +37,4 @@ For data/listings/waves-vocal-bender.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new HalfTime: still hold (agent loop).
 - 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).
 - 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).
+- 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.2.1, 12 Dec 2026 (GitHub releases)"
 added: 2026-12-24
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: "visual"
     why: "Draws the EQ curve over the sound going through it."

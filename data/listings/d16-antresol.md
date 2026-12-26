@@ -28,6 +28,7 @@ differentiators:
   - text: "Lets you change the delay chip itself: six lengths from 32 to 1024 stages, its clock range and the curve the LFO follows."
   - text: "Left and right, or mid and side, can each have their own rate, depth and feedback."
   - text: "A preamp with up to 24 dB of gain sits in front of the flanger."
+peers_checked: 2026-12-26
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

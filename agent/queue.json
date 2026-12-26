@@ -18753,7 +18753,8 @@
    "score": 2,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: varyform.info robots.txt blocks ClaudeBot"
   },
   {
    "name": "Twill Studio",
@@ -18897,7 +18898,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: audiomodern.com refuses our requests (403)"
   },
   {
    "name": "Whirl",
@@ -18908,8 +18910,9 @@
     "https://www.synthtopia.com/content/2018/05/29/sinevibes-whirl-creates-barber-pole-infinite-phaser-effects/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sinevibes-whirl"
   },
   {
    "name": "Decimort 2",
@@ -18946,8 +18949,9 @@
     "https://www.synthtopia.com/content/2023/10/07/auburn-sounds-intros-inner-pitch-a-free-fun-to-use-pitch-shifting-effect/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "auburn-sounds-inner-pitch"
   },
   {
    "name": "Couture",
@@ -19019,8 +19023,9 @@
     "https://www.musicradar.com/news/sugar-bytes-graindad-granular-fx-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "sugar-bytes-graindad"
   },
   {
    "name": "Wires",
@@ -19031,8 +19036,9 @@
     "https://www.gearnews.com/audiothing-wires-plug-in-a-russian-wire-tone-recorder-from-hainbach/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "audiothing-wires"
   },
   {
    "name": "I Wish",
@@ -19079,8 +19085,9 @@
     "https://www.synthtopia.com/content/2017/10/16/klevgrand-intros-brusfri-noise-reducer-for-ios-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "klevgrand-brusfri"
   },
   {
    "name": "UNFILTER",
@@ -19103,8 +19110,9 @@
     "https://www.gearnews.com/zplane-decoda-helps-you-transcribe-and-learn-songs/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "zplane-decoda"
   },
   {
    "name": "EXPOSE 2",

@@ -14,3 +14,4 @@ For data/listings/audiority-grainspace.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: Audiority describes it as a granular processor.
+- 2026-12-26 peers checked against Graindad: differentiators read, none broken.

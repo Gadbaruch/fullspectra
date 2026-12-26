@@ -29,6 +29,7 @@ differentiators:
   - text: "Machine-learning modes remove noise and hum without a captured noise profile."
   - text: "DeHum's Precision mode follows hum that drifts in pitch, and its Notch mode runs with zero latency."
   - text: "One $99 purchase covers all five plug-ins, including multichannel audio up to 7.1.6."
+peers_checked: 2026-12-26
 tags: [ai]
 industry_use: none found
 risk_label: none

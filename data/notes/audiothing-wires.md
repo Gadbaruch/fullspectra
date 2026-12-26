@@ -1,0 +1,16 @@
+# Wires: curator notes
+
+For data/listings/audiothing-wires.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: the page title calls it a wire recorder echo, so it is filed under Delay; Lo-fi & degrade was the alternative (the echo can be bypassed).
+- The current regular price on AudioThing's own shop: its page hides prices from us.
+- The recorder's date differs by source: AudioThing says 1970s, CDM says a 1961 product; the listing says Soviet-era.
+- “Used by” comes from AudioThing's own page; no independent page about it was read.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched (its site blocks our search tool); KVR and Bedroom Producers Blog refused our requests, so neither is cited.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: AudioThing titles it “Soviet Wire Recorder Echo Plugin”.

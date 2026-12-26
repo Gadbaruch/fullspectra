@@ -23,7 +23,7 @@ differentiators:
   - text: "Three speeds: 2x for the classic half-time sound, 1.5x for fifths and triplet grooves, 4x for very slow playback."
   - text: "Can slow only a chosen frequency range, such as the lows or the top end, and leave the rest at normal speed."
   - text: "Loops from 1/16 to 8 bars, with fades in and out of up to 16 bars, for quick switches or slow drops."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: dark
     why: "Everything drops in pitch and slows down."

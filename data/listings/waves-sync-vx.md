@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Aligns the timing and pitch of vocal stacks to a lead automatically."
   - text: "Made for doubles, harmonies and stacks."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Aligns timing and pitch while keeping the layered voices natural."

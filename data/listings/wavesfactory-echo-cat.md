@@ -31,6 +31,7 @@ differentiators:
   - text: "Each head has its own time, volume, pan and high- and low-pass filters, and can be synced or free."
   - text: "Tape wear in detail: age, dropouts and a Loop Gap control for the splice where the tape is joined."
   - text: "The ducker can act on the whole echo or only on its centre, leaving the sides ringing."
+peers_checked: 2026-12-26
 tags: []
 industry_use: used by notable artists
 risk_label: none

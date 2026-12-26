@@ -1,0 +1,15 @@
+# Graindad: curator notes
+
+For data/listings/sugar-bytes-graindad.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Whether $7.99 is the iPad unlock's regular price; Sugar Bytes is running a Christmas sale.
+- No dollar list price read; the site estimates it. Gearnews gave $99 at Plugin Boutique at launch.
+- The desktop version number and date.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit not searched (its site blocks our search tool); KVR and Bedroom Producers Blog refused our requests, so neither is cited.
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: Sugar Bytes calls it a real-time granular effect.

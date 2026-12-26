@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Waves Tune's correction engine with fewer controls."
   - text: "Pitch edit graph and piano roll."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "The same correction engine as Waves Tune for natural results."

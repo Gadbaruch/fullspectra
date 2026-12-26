@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free: Super VHS's pitch-wobble algorithm on its own."
   - text: "From natural instrument drift to warped tape; also runs as AUv3 on iOS."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: lo-fi
     why: "Heavy settings make tracks audibly out of tune, VHS-style."

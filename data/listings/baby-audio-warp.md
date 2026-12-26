@@ -23,7 +23,7 @@ differentiators:
   - text: "Free to download, where most tools in this category are paid."
   - text: "Varispeed with a Stretch knob that moves pitch independently of time."
   - text: "Also runs on iPhone and iPad as an AUv3."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: experimental
     why: "Slow down while pitching up: pitch and time pulled apart."

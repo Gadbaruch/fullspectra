@@ -18,3 +18,4 @@ For data/listings/zynaptiq-morph-3.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-22 comparative claims checked against the new BLEASS Spectral Gate: still hold (agent loop).
 - 2026-12-26 peers checked against GrainSpace: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Graindad: differentiators read, none broken.

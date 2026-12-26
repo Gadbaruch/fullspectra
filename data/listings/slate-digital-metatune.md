@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Product page refreshed in 2026 with the current price and Complete Access plans; no dated MetaTune changelog found"
 added: 2026-12-14
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: automatic
     why: "Real-time automatic tuner: set a key and it corrects everything coming in."

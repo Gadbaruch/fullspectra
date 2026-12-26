@@ -17,3 +17,4 @@ For data/listings/level-mirror.md. Never shown on the site.
 - 2026-12-23 differentiators compared with the 27 live listings in the same category
 - 2026-12-24 differentiators checked against the new EQ Mirror and Comp Mirror: still true (agent loop).
 - 2026-12-25 differentiators read against the new Audio BPM Calculator: still hold (agent loop).
+- 2026-12-26 peers checked against deCoda: comparative claims searched, none broken.

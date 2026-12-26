@@ -14,3 +14,4 @@ For data/listings/full-bucket-grain-strain.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: the developer describes flexible grain looping and calls it a grain effect plug-in.
 - 2026-12-26 peers checked against GrainSpace: comparative claims searched, none broken.
+- 2026-12-26 peers checked against Graindad: differentiators read, none broken.
