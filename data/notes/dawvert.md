@@ -27,3 +27,4 @@ For data/listings/dawvert.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
+- 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.

@@ -21,3 +21,4 @@ For data/listings/manda-audio-mt-power-drumkit-2.md. Never shown on the site.
 - 2026-12-14 checked against new shelf peers (bogren-digital-eloy-drums): differentiators still hold, no change.
 - 2026-12-14 peers checked against Oberheim DMX, SR-88: "only … Linux" claim rewritten (SR-88 also run on Linux).
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
+- 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.

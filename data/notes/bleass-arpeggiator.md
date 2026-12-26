@@ -1,0 +1,16 @@
+# Arpeggiator: curator notes
+
+For data/listings/bleass-arpeggiator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Screenshot shows version 1.0.17; the current iOS version is 1.6.
+- Whether $14.99 is the App Store's regular price (launch price was $9.99).
+- The product is sold as “BLEASS Arpeggiator”; named to match the other BLEASS listings.
+- BLEASS lists it in its Synthesizers menu; filed by its core function, arpeggiating MIDI.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit, KVR and MusicTech were not read (they refuse our tools).
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under MIDI tools: BLEASS describes it as an arpeggiator whose instances act as a MIDI source for other instruments.

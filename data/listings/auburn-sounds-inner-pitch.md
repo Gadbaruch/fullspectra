@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 2.1 with mouse wheel support (changelog); dated from Auburn Sounds' “Mouse Wheel Update” post of 11 Feb 2026"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: transparent
     why: "Made to keep shifted material close to the source."

@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2025-04"
 last_update_note: "Release month from a GearGods news story (28 Apr 2025, search result); GGD has published a '1.0.6 Update' video, but its date wasn't found"
 added: 2026-12-09
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 differentiators:
   - text: "Recorded and engineered by Adam 'Nolly' Getgood with drummer Mike Malyan at Middle Farm Studios, aimed at modern rock and metal."
   - text: "A built-in one-shot sampler blends up to four kick or snare samples on an XY pad to reinforce those channels."

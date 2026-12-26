@@ -24,7 +24,7 @@ differentiators:
   - text: "Comes with one Core kit (3 kicks, 8 snares, toms, cymbals and percussion); you grow it with ADpak kits, MIDIpak grooves and single kit pieces, and mix pieces from everything you own."
   - text: "Version 2.10 adds a bus compressor and saturation, Heat and Air controls on the master channel, and two reverb engines, Modern and Convolution."
   - text: "Trig Gate (added in 2.5) gates kick, snare and toms from the plug-in's own MIDI notes, so there's no threshold to set."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 keywords:
   - k: realistic
     why: "Multi-sampled acoustic kits recorded in studios."

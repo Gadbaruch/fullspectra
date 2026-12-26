@@ -48,3 +48,4 @@ For data/listings/soundtoys-devil-loc-deluxe.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Lens: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new VLA-FET and KH-COMP1: still hold (agent loop).
 - 2026-12-26 comparative claims checked against the new PSP Xenon: still hold (agent loop).
+- 2026-12-26 peers checked against VolumeShaper 7, Quantum: comparative claims searched, none broken.

@@ -26,3 +26,4 @@ For data/listings/gainway-audio-love-vox.md. Never shown on the site.
 - 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).
 - 2026-12-26 flag (wrong-info, via the report page: the developer name is Gainway, without "Audio"): the request gives an address at the developer's domain, and the launch post cited in the Love Vox listing uses "GAINWAY". Developer renamed here and in developers.yaml; the listing address stays the same.
 - 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.
+- 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.

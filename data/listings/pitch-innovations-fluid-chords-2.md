@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Sold on Pitch Innovations’ site in Dec 2026"
 added: 2026-12-09
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 differentiators:
   - text: "Bends between chords with its own built-in synth and sampler: each note glides to its place in the next chord, no separate MPE instrument needed."
   - text: "Strum and Flow modes shape how the chords move; real-time mode works from a MIDI keyboard."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "Version 3.11.4, 16 Dec 2025 (KVR's version list, read in a search result only)"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: detailed
     why: "Early reflections, tail, diffusion, delay, dynamics and four EQs are all adjustable."

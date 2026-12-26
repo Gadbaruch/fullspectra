@@ -30,7 +30,7 @@ differentiators:
   - text: "Imports any MIDI file, or an MPC chord progression file, and turns the chords it finds into a playable preset."
   - text: "Presets are key-to-chord maps you can edit, tag and share, with free community presets and third-party expansion packs to load."
   - text: "Free and open source (GPL v3); a built-in recorder captures what you play as MIDI to drag into your DAW."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [open-source]
 industry_use: none found
 risk_label: none

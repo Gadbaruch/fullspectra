@@ -29,3 +29,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-25 comparative claims checked against the new Borealis: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new RO-SPR: still hold (agent loop).
 - 2026-12-26 peers checked against Verbum Entropic Hall, UltraReverb: comparative claims searched, none broken.
+- 2026-12-26 peers checked against ReverbShaper: comparative claims searched, none broken.

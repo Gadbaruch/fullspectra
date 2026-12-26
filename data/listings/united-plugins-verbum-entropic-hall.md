@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "Version 3.0 (12 Sep 2023, maker's news); newer versions seem to exist, but no date was found"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: vintage
     why: "Modelled on the feel of old hardware reverbs, down to a 12-bit converter button."

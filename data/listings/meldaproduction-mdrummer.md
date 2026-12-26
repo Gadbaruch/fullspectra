@@ -30,7 +30,7 @@ differentiators:
   - text: "A rhythm generator builds a full rhythm with fills from one loop, and its rhythms span styles from salsa and rumba to metal in 11/4."
   - text: "Included in MeldaProduction's subscription with the company's other 120-odd plug-ins, as well as sold outright."
   - text: "Comes as a CLAP plug-in (beta) and in native Windows on ARM builds, next to VST3, AU and AAX."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 industry_use: none found
 risk_label: none
 reality_confidence: high

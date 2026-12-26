@@ -15,3 +15,4 @@ For data/listings/markus-teufel-octachron.md. Never shown on the site.
 - 2026-12-20 created and published by agent loop (listings run, queue item from App Store search). Filed under Utilities › MIDI tools: the developer calls it an "iOS MIDI Drum Sequencer" that "does not create any sounds of its own". Facts from octachron.de, the App Store page and iTunes lookup, Synthtopia, YouTube oEmbed.
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
+- 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.

@@ -31,7 +31,7 @@ differentiators:
   - text: "Every step has its own velocity, length, timing shift, probability, repeats and repeat interval, drawn as graphs."
   - text: "Eight shuffle modes modelled on the timing of old drum machines and samplers, for the whole pattern or a single track."
   - text: "Up to eight scenes switch on the next bar, beat or step, and patterns drag into the DAW as MIDI with their swing kept."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

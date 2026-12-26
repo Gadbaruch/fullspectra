@@ -33,7 +33,7 @@ differentiators:
   - text: "One plug-in for melodies, chords and drum patterns, plus a Live Mode that plays like an arpeggiator."
   - text: "VST2 and AU only, with no Apple Silicon build and no update since 2021; a free cut-down Harvest Mini sits alongside it."
 tags: [generative]
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 industry_use: none found
 risk_label: none
 reality_confidence: medium

@@ -16,3 +16,4 @@ For data/listings/iof-sounds-iof-drummer.md. Never shown on the site.
 
 ## History
 - 2026-12-15 created and published by Claude from a link Gad sent (iofsounds.com, seen on Instagram). Filed under Drum kits: IOF sells it as a sampled acoustic drum VST with presets, not an engine for your own sounds. IOF's other products (sample packs, Serum presets, guitar loops, courses) are out of scope.
+- 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.

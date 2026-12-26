@@ -33,7 +33,7 @@ keywords:
   why: Rules such as every third pass or 25% chance keep patterns changing.
 - k: live
   why: Four action buttons bend the melody while the rhythm carries on.
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: []
 industry_use: none found
 risk_label: none

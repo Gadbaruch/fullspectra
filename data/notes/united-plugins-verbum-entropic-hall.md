@@ -16,3 +16,4 @@ For data/listings/united-plugins-verbum-entropic-hall.md. Never shown on the sit
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: the maker calls it a universal reverb.
+- 2026-12-26 peers checked against ReverbShaper: comparative claims searched, none broken.

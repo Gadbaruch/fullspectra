@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2025"
 last_update_note: "No version history published; the store page was created 16 Feb 2025 (IOF's Shopify product data). A YouTube test titled 'IOF Drummer 2' suggests a second version, unconfirmed"
 added: 2026-12-15
+peers_checked: 2026-12-26
 differentiators:
   - text: "A single acoustic kit (one kick, one snare, four toms, hats, ride, two crashes, china, splash) recorded and processed for pop punk, emo and metalcore."
   - text: "Kick Boost and Snare Boost sliders add a reinforcing layer to those two drums, each with its own mute, solo, phase and pitch, plus a separate release for the snare boost."

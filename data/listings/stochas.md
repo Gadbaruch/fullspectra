@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Every note has a probability for whether, when and how it plays."
   - text: "Free and open source, with four layers for polyrhythms."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 keywords:
   - k: generative
     why: "Per-step probability for trigger, timing, velocity and length; patterns never repeat exactly."

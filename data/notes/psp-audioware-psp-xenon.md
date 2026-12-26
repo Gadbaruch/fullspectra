@@ -17,3 +17,4 @@ For data/listings/psp-audioware-psp-xenon.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: PSP calls it a “full band, dual-stage limiter plug-in”.
+- 2026-12-26 peers checked against VolumeShaper 7, Quantum: comparative claims searched, none broken.

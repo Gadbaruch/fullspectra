@@ -22,7 +22,7 @@ differentiators:
   - text: "A free player for BFD's multi-mic acoustic kits, with a mixer for each kit piece."
   - text: "340 grooves you can audition and drag to your DAW."
   - text: "Paid BFD expansions load in the same player, so you can grow it one kit at a time."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 keywords:
   - k: realistic
     why: "Multi-mic recordings of real drum kits."

@@ -1,0 +1,16 @@
+# VolumeShaper 7: curator notes
+
+For data/listings/cableguys-volumeshaper.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US dollar list price not shown to us; the site estimates it from €29.
+- First release (Jan 2008, version 1.0) comes from a search excerpt of KVR news, not the page.
+- Cableguys also names Richard Devine, Steve Aoki, Vicetone and Firebeatz on its page, without readable quotes; not listed.
+- Category: Modulation (where LFO Tool is) was the alternative.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit, KVR and MusicTech were not read (they refuse our tools).
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Cableguys describes it as multiband sidechain ducking.

@@ -1,0 +1,14 @@
+# ReverbShaper: curator notes
+
+For data/listings/cableguys-reverbshaper.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Cableguys also names Armin van Buuren, Josh Cumbee and John Nathaniel on its page, without readable quotes; not listed.
+- MusicRadar gave 120 reverbs at launch; the developer page now says 127.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit, KVR and MusicTech were not read (they refuse our tools).
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Cableguys calls it a rhythmic reverb.

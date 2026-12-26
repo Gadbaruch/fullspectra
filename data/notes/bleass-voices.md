@@ -1,0 +1,16 @@
+# Voices: curator notes
+
+For data/listings/bleass-voices.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Screenshots show version 1.0.6; the current iOS version is 1.3.1.
+- Whether $19.99 is the App Store's regular price (launch price was $14.99).
+- The product is sold as “BLEASS Voices”; named “Voices” to match the other BLEASS listings.
+- Used by: only shared press searches run, not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit, KVR and MusicTech were not read (they refuse our tools).
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Pitch & vocal: BLEASS lists it under Vocal Effects.

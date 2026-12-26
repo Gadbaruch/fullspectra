@@ -29,3 +29,4 @@ For data/listings/crql-crumpets.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Vocoder (Softube): still hold (agent loop).
 - 2026-12-25 differentiators checked against the new Voloco Producer: still hold (agent loop).
 - 2026-12-26 differentiator rewritten: “one of two tools here that run on Linux” no longer held (Klattsch, RePitch, Melodrumatic, TAL-Vocoder and the new Inner Pitch do too).
+- 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.

@@ -24,3 +24,4 @@ For data/listings/ik-multimedia-modo-drum.md. Never shown on the site.
 - 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
 - 2026-12-19 audit: added two interface images (Model page, Customize page) from Plugin Boutique (third-party; IK's site rate-limited, HTTP 429).
+- 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.

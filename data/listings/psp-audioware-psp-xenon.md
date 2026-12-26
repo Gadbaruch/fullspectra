@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2022-02"
 last_update_note: "Version 1.6.0, from the date of PSPaudioware’s video; 1.6.2 is newer but undated"
 added: 2026-12-26
+peers_checked: 2026-12-26
 keywords:
   - k: "transparent"
     why: "Designed to raise level without colouring the sound."

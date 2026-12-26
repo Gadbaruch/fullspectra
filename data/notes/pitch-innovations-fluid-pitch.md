@@ -25,3 +25,4 @@ For data/listings/pitch-innovations-fluid-pitch.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer OCTACHRON (Markus Teufel): all hold (agent loop).
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
+- 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.

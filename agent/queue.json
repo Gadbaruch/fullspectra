@@ -18218,8 +18218,9 @@
     "https://www.synthtopia.com/content/2021/04/19/klevgrand-releases-slammer-drum-plugin-for-ios-mac/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "klevgrand-slammer"
   },
   {
    "name": "SRX PIANO II",
@@ -18439,7 +18440,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: page readable (€49/$49), but robots.txt closes /images/, where its screenshot is; needs another image source"
   },
   {
    "name": "Tube Delay",
@@ -18492,8 +18494,9 @@
     "https://www.musicradar.com/reviews/bleass-arpeggiator-review"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "bleass-arpeggiator"
   },
   {
    "name": "Manley Massive Passive",
@@ -18655,8 +18658,9 @@
     "https://www.soundonsound.com/news/cableguys-release-reverbshaper"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "cableguys-reverbshaper"
   },
   {
    "name": "Ether",
@@ -18874,7 +18878,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: polyversemusic.com refuses our requests (403)"
   },
   {
    "name": "poltergate",
@@ -18987,8 +18992,9 @@
     "https://www.gearnews.com/wavesfactory-quantum-transient-shaping-on-a-whole-new-level/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "wavesfactory-quantum"
   },
   {
    "name": "God Mode",
@@ -19050,7 +19056,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: polyversemusic.com refuses our requests (403)"
   },
   {
    "name": "VolumeShaper 7",
@@ -19061,8 +19068,9 @@
     "https://www.synthtopia.com/content/2012/02/23/cableguys-volumeshaper-3-adds-midi-triggering-oscilloscope/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "cableguys-volumeshaper"
   },
   {
    "name": "Octavox",
@@ -19074,7 +19082,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 26 Dec 2026: Eventide's own search still links /plug-ins/octavox/, but it returns 404; find the current page"
   },
   {
    "name": "Brusfri",
@@ -19135,8 +19144,9 @@
     "https://www.synthtopia.com/content/2023/06/14/bleass-intros-voices-the-ultimate-vocal-harmonizer/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-25"
+   "status": "listed",
+   "added": "2026-12-25",
+   "slug": "bleass-voices"
   },
   {
    "name": "Stereoizer",

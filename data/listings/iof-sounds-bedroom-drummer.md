@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "No version history published; the store page was created 25 Sep 2026 (IOF's Shopify product data)"
 added: 2026-12-15
+peers_checked: 2026-12-26
 differentiators:
   - text: "Acoustic kits recorded for vintage and alternative styles (bedroom pop, indie, post-punk, grunge, surf rock) on 1960s and 70s drums such as Ludwig Vistalite and Acrolite."
   - text: "A Magic Drumkit Generator builds a kit from one of 24 genre buttons (70s Vintage to Shoegaze), a smooth or punchy character, dry or roomy reverb, and real or hybrid drums."

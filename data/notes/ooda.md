@@ -12,3 +12,4 @@ For data/listings/ooda.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Filed under MIDI tools, next to ZOA by the same developer: described as "a MIDI step sequencer" that sends MIDI to other instruments. Facts from the developer page, manual and App Store.
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
+- 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.

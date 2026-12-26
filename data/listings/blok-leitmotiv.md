@@ -33,7 +33,7 @@ differentiators:
   - text: "A Sustain latch keeps a held chord playing as a phrase."
   - text: "Not sold on its own: it comes with every other BLOK Audio plug-in in one Solo or Duo subscription."
 tags: []
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 industry_use: none found
 risk_label: none
 reality_confidence: high

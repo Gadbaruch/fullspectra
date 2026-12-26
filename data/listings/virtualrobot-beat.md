@@ -28,7 +28,7 @@ differentiators:
   - text: "Eight Euclidean lanes: you say how many hits fit in a loop, and it spreads them as evenly as possible."
   - text: "Each lane has its own bars, loop length, number of beats, rotation, note, octave and loudness."
   - text: "Mute and solo buttons on every lane, plus a mute-all, let you build and strip a pattern while it plays."
-peers_checked: 2026-12-25
+peers_checked: 2026-12-26
 tags: [open-source]
 industry_use: none found
 risk_label: use at your own risk

@@ -26,3 +26,4 @@ For data/listings/almamplayer.md. Never shown on the site.
 - 2026-12-22 audit: dates now from the itch.io development log (posts of 22 Jul 2022 and 26 Feb 2023) and GitHub; licence added.
 - 2026-12-24 comparative claims checked against the new OODA: still hold (agent loop).
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
+- 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.

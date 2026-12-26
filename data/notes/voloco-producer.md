@@ -15,3 +15,4 @@ For data/listings/voloco-producer.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop from the discovery queue; filed under Pitch & vocal, next to the Voloco app: its page describes pitch correction, harmony and vocal effects.
 - 2026-12-26 peers checked against Inner Pitch: comparative claims searched, none broken.
+- 2026-12-26 peers checked against BLEASS Voices: comparative claims searched, none broken.

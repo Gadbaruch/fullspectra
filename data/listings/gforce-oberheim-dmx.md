@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-07"
 last_update_note: "v1.1 added multi-outputs (Gearnews, Jul 2024); GForce's page lists it as new in v1.1"
 added: 2026-12-14
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 tags: [emulation]
 differentiators:
   - text: "The official Oberheim DMX instrument, made with Oberheim: the 1981 and 1983 DMX sound sets and the 1982 DX, 288 sounds in all."

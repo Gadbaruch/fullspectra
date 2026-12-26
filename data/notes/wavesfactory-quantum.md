@@ -1,0 +1,15 @@
+# Quantum: curator notes
+
+For data/listings/wavesfactory-quantum.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- US dollar list price not shown to us; the site estimates it from €149.
+- Windows 11 is not named in the system requirements.
+- Category: Multi-FX (where Physion Mk II is) was the alternative.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested. Reddit, KVR and MusicTech were not read (they refuse our tools).
+
+## History
+- 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Dynamics: Wavesfactory titles the page a transient shaper and dynamics plugin.

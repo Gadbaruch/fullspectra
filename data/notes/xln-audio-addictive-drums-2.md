@@ -26,3 +26,4 @@ For data/listings/xln-audio-addictive-drums-2.md. Never shown on the site.
 - 2026-12-14 peers checked against new tools in this category (Oberheim DMX, SR-88): no claim broken.
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
 - 2026-12-17 updated for version 2.10 (Core Upgrade) from XLN's product page and release notes: editions and prices, differentiators, summary, main image, official video, Gearnews mention (Claude, scout).
+- 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.

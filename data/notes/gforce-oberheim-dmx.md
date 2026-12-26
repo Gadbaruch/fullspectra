@@ -13,3 +13,4 @@ For data/listings/gforce-oberheim-dmx.md. Never shown on the site.
 ## History
 - 2026-12-14 created and published by the agent loop (listings task) from the discovery queue (Plugin Boutique catalogue); filed under Drum kits: GForce calls it the official Oberheim DMX software instrument, a drum machine with fixed kits.
 - 2026-12-15 checked against new shelf peers (iof-sounds-bedroom-drummer, iof-sounds-iof-drummer): differentiators still hold, no change.
+- 2026-12-26 peers checked against Slammer: comparative claims searched, none broken.

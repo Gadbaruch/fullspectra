@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Over 1,000 cinematic drum sounds made with Charlie Clouser."
   - text: "Recorded in a Brutalist concrete space for sharp attack and controlled reverb."
-peers_checked: 2026-12-15
+peers_checked: 2026-12-26
 keywords:
   - k: aggressive
     why: "Explosive drums for action and horror."
