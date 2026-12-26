@@ -10,9 +10,10 @@ platforms:
 platforms_note: iPad with iPadOS 15 or later, and Mac with macOS 11 or later (Apple silicon and Intel); no iPhone version · works offline · built-in mic or a compatible USB audio interface
 formats:
 - Standalone
-price_usd: 44
+price_usd: 14
+price_eur: 15
 price_model: paid
-price_note: One-time purchase on the US App Store (read 23 Dec 2026); it covers both iPad and Mac
+price_note: One-time purchase on the App Store (US and Italian stores, read 26 Dec 2026); it covers both iPad and Mac
 difficulty: intermediate
 difficulty_reason: Recording is one press, but you need to describe the piece in bars, time signatures and tempos first.
 first_release: "2026-11"
@@ -23,7 +24,7 @@ differentiators:
 - text: You set the sections, bars, time signatures and tempos first, and the loop length follows the song form.
 - text: One press of Record fills every armed track in turn, switching on the downbeat with no pedal tap between layers.
 - text: Sections can have different time signatures and tempos inside one loop, with an optional pickup bar.
-- text: Costs $44 once, with no account or subscription.
+- text: Costs $14 once, with no account or subscription.
 keywords:
 - k: live
   why: Made for the stage, with MIDI foot control and large touch controls.

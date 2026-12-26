@@ -2,7 +2,7 @@
 schema_version: 14
 name: "Goldmouth"
 slug: gainway-audio-goldmouth
-developer: Gainway Audio
+developer: Gainway
 category: instruments/real-instruments/voices
 instrument: [voice, choir]
 platforms: [macOS, Windows]
@@ -41,7 +41,7 @@ approved_by: [claude]
 approved_on: 2026-12-15
 url: https://gainwayaudio.com/goldmouth
 stores:
-  - label: "Gainway Audio"
+  - label: "Gainway"
     url: https://gainwayaudio.com/goldmouth
 links:
   - label: "Developer"

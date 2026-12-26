@@ -270,15 +270,15 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6835469004",
         "platform": "iOS",
-        "checked": "2026-12-25",
+        "checked": "2026-12-26",
         "prices": {
           "USD": {
-            "regular": 44,
-            "current": 44
+            "regular": 14,
+            "current": 14
           },
           "EUR": {
-            "regular": 49,
-            "current": 49
+            "regular": 15,
+            "current": 15
           }
         }
       }

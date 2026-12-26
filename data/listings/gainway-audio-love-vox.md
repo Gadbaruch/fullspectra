@@ -2,7 +2,7 @@
 schema_version: 14
 name: "Love Vox"
 slug: gainway-audio-love-vox
-developer: Gainway Audio
+developer: Gainway
 category: effects/pitch-vocal
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Apple silicon or Intel): VST3, AU, AAX · Windows 64-bit (x64): VST3, AAX"
@@ -41,7 +41,7 @@ approved_by: [claude]
 approved_on: 2026-12-15
 url: https://gainwayaudio.com/#library
 stores:
-  - label: "Gainway Audio"
+  - label: "Gainway"
     url: https://gainwayaudio.com/#library
 links:
   - label: "Developer"

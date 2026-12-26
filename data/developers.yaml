@@ -3373,8 +3373,8 @@ ubisoft:
   checked: false
   source: https://store.steampowered.com/app/2834910
 
-gainway-audio:
-  name: Gainway Audio
+gainway:
+  name: Gainway
   site: https://gainwayaudio.com/
   kind: indie
   about: "New maker of instruments and effects, including PODS, Goldmouth and Love Vox."
