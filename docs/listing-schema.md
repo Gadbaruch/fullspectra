@@ -214,7 +214,7 @@ Listing status (v12):
 ### Scope addendum — 2026-12-26 — generic utilities and SEO tool sites (no version bump)
 - Decided by Gad after a wave of agent-made submissions (13–16 Dec 2026: search-phrase domains, same-template networks, directory-launch tracking tags): **don't list generic single-job utilities or SEO tool sites** unless the tool does something genuinely new or the maker has a track record. Full rule, the seven signals and the test: brief (Placement rules) and skill Step 4.
 - Scout step 0 (the + box) applies it before queueing; the listings task applies it at Step 4.
-- Check existing listings (judgement): on 26 Dec 2026 the 13 web listings under Utilities were checked; all are from named makers (Waves, BandLab, Moises, LALAL.AI, AudioShake, Gaudio Lab, Fadr, eMastered, Masterchannel, GoldWave, Tim Exile, Kacper Ozieblowski, acidatm), none affected.
+- Check existing listings (judgement): web listings published from visitor adds before the rule are put to Gad (26 Dec 2026): `audio-bpm-calculator` (BPM finder, search-phrase domain, tool-farm site), `youyu-wav-compare` and `night-bell-waltz-loom` (anonymous `*.chatgpt.site` apps), `online-vocoder` (search-phrase domain, anonymous operator). The older web Utilities listings are from named makers (Waves, BandLab, Moises, LALAL.AI, AudioShake, Gaudio Lab, Fadr, eMastered, Masterchannel, GoldWave, Tim Exile and others) and are not affected.
 
 ### Image addendum — 2026-12-07 — show the product itself (no version bump)
 - Decided by Gad: **product images always show the product itself**: the plugin or app interface (or the hardware for a hardware product). Never cover or box artwork, logos, studio or room photos, artist portraits, lifestyle shots or banners.
