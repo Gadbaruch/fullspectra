@@ -15,3 +15,4 @@ For data/listings/epica-audio-resonant-reverb.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker’s page calls it a studio reverb.
 - 2026-12-27 peer check against purpl: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 comparative claims checked against new peers in this category (cloudreverb): still hold (agent loop).

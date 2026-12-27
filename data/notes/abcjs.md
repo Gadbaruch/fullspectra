@@ -20,3 +20,4 @@ For data/listings/abcjs.md. Never shown on the site.
 - 2026-12-22 audit: image added (screenshot of the official editor example).
 - 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change
 - 2026-12-27 differentiators checked against new peer scribbletune
+- 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).

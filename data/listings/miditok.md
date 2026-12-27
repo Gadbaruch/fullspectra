@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 3.1.1, 25 Nov 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-27
 keywords:
   - k: "low-level"
     why: "Turns notes into the number sequences a model reads."

@@ -15,3 +15,4 @@ For data/listings/miditok.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Audio & analysis libraries: a Python package for processing symbolic music, next to pretty_midi and Mido; it is not an AI model, so not AI music models
+- 2026-12-27 comparative claims checked against new peers in this category (labsound, slippery-chicken): still hold (agent loop).

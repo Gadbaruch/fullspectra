@@ -38,3 +38,4 @@ For data/listings/eventide-temperance-pro.md. Never shown on the site.
 - 2026-12-27 peer check against Dragonfly Reverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Resonant Reverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against purpl: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 comparative claims checked against new peers in this category (cloudreverb): still hold (agent loop).

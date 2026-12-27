@@ -8566,3 +8566,51 @@ woodstock-audio:
   about: "Plug-in company founded by Rob Mayzes and the team behind the online school Mastering.com."
   checked: false
   source: https://www.recordingmag.com/news/woodstock-audio-debuts-with-multipurpose-compressor-plugin/
+
+xunil-cloud:
+  name: xunil-cloud
+  site: https://github.com/xunil-cloud
+  kind: open-source
+  about: "GitHub name behind CloudReverb, an open-source reverb based on CloudSeed."
+  checked: false
+  source: https://github.com/xunil-cloud
+
+jurgen-hock:
+  name: Jürgen Hock
+  site: https://github.com/jurihock
+  kind: open-source
+  about: "Developer of the open-source stftPitchShift library and plug-in."
+  checked: false
+  source: https://github.com/jurihock
+
+vitalii-bobrov:
+  name: Vitalii Bobrov
+  site: https://bobrov.dev
+  kind: open-source
+  about: "JavaScript engineer and guitarist who made JS Rocks and writes about Web Audio."
+  checked: false
+  source: https://bobrov.dev
+
+korilakkuma:
+  name: Korilakkuma
+  site: https://xsound.jp/
+  kind: open-source
+  about: "Tomohiro Ikeda, who makes the XSound library and the XSound.app web synth."
+  checked: false
+  source: https://xsound.jp/
+
+labsound:
+  name: LabSound
+  site: https://github.com/LabSound
+  kind: open-source
+  about: "Open-source project behind the LabSound C++ audio engine and its companion tools."
+  checked: false
+  source: https://github.com/LabSound
+
+michael-edwards:
+  name: Michael Edwards
+  site: https://michael-edwards.org/
+  kind: open-source
+  about: "Composer who has developed the slippery chicken composition software since 2000."
+  checked: false
+  source: https://michael-edwards.org/

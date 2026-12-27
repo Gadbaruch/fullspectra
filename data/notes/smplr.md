@@ -21,3 +21,4 @@ For data/listings/smplr.md. Never shown on the site.
 - 2026-12-23 first image added: a screenshot of the official demo site (agent loop, audit).
 - 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change
 - 2026-12-27 differentiators checked against new peer scribbletune
+- 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).

@@ -26,3 +26,4 @@ For data/listings/tonal.md. Never shown on the site.
 - 2026-12-17 differentiators checked against the new Supriya (agent loop).
 - 2026-12-24 differentiators checked against TinySoundFont; no change
 - 2026-12-24 differentiators checked against MidiTok; no change
+- 2026-12-27 comparative claims checked against new peers in this category (labsound, slippery-chicken): still hold (agent loop).

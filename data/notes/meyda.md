@@ -20,3 +20,4 @@ For data/listings/meyda.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `vexflow` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change
 - 2026-12-27 differentiators checked against new peer scribbletune
+- 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).

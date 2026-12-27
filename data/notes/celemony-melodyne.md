@@ -14,3 +14,4 @@ For data/listings/celemony-melodyne.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Pitch & vocal: Celemony describes note-based editing, mainly of vocals; Audio editors is the alternative.
+- 2026-12-27 comparative claims checked against new peers in this category (stftpitchshift): still hold (agent loop).

@@ -12,3 +12,4 @@ For data/listings/tinyant-purpl.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker calls it "a reverb that blooms"; Modulation is the alternative (chorus).
+- 2026-12-27 comparative claims checked against new peers in this category (cloudreverb): still hold (agent loop).

@@ -1,0 +1,17 @@
+# JS Rocks: curator notes
+
+For data/listings/js-rocks.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Loaded in a browser on 27 Dec 2026 (amp and empty pedalboard); no guitar was connected and the sound was not tested.
+- Pedal and amp counts come from the README list (13 effects including the tuner, 9 amps).
+- First release: the repository dates from April 2019 and the developer’s article linking the app from 11 June 2019.
+- Demo is a conference talk by the developer whose slides link to JS Rocks; checked by title and channel, not watched.
+- No independent press found.
+- “Used by”: general searches only, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/amp-sims: “electric guitar effects and cabinets” (README).

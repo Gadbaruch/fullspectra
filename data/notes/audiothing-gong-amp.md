@@ -15,3 +15,4 @@ For data/listings/audiothing-gong-amp.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/amp-sims: AudioThing calls it an “Experimental Amplifier Plugin”.
+- 2026-12-27 comparative claims checked against new peers in this category (js-rocks): still hold (agent loop).

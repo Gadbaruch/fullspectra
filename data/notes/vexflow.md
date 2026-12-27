@@ -17,3 +17,4 @@ For data/listings/vexflow.md. Never shown on the site.
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Web audio libraries: the site calls it "an open-source music notation rendering API" that runs in the browser. Facts from www.vexflow.com (home, features, What's New), the GitHub README and LICENSE, search results and YouTube oEmbed.
 - 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change
 - 2026-12-27 differentiators checked against new peer scribbletune
+- 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).

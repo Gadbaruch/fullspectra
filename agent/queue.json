@@ -19951,9 +19951,10 @@
     "https://github.com/xunil-cloud/CloudReverb"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "cloudreverb"
   },
   {
    "name": "Drum Machine",
@@ -19992,9 +19993,10 @@
     "https://github.com/jurihock/stftPitchShiftPlugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "stftpitchshift"
   },
   {
    "name": "JS Rocks",
@@ -20005,9 +20007,10 @@
     "https://github.com/vitaliy-bobrov/js-rocks"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "js-rocks"
   },
   {
    "name": "Binary synth",
@@ -20032,9 +20035,10 @@
     "https://github.com/Korilakkuma/XSound"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "xsound"
   },
   {
    "name": "LabSound",
@@ -20045,9 +20049,10 @@
     "https://github.com/LabSound/LabSound"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "labsound"
   },
   {
    "name": "Brickworks",
@@ -20070,9 +20075,10 @@
     "https://github.com/mdedwards/slippery-chicken"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "slippery-chicken"
   },
   {
    "name": "maelzel",

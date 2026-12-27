@@ -1,0 +1,17 @@
+# CloudReverb: curator notes
+
+For data/listings/cloudreverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label set because the developer is known only by a GitHub name and the README says nothing about signing; not downloaded or tested. ALT Linux packages it, per search results.
+- The README still says macOS is untested; the v0.4.1 release notes say it was tested on macOS 10.15. The listing follows the release notes.
+- First release: v0.2 (28 Jul 2022) is the oldest release on GitHub; the repository dates from September 2020.
+- Bedroom Producers Blog covered it (25 Aug 2025) but answered with a bot check, so it is not linked.
+- Demos checked by title and channel (YouTube oEmbed), not watched.
+- “Used by”: general searches only, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: the README calls it a plug-in for algorithmic reverb. Control behaviour from the CloudSeed manual the README points to.
