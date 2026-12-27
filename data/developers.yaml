@@ -3127,7 +3127,9 @@ ujam:
   community:
     places:
       - type: Discord
-        status: none-found
+        status: official
+        url: https://discord.com/invite/HzFhYhJZjF
+        note: Invite linked from ujam.com
       - type: Forum
         status: none-found
       - type: Subreddit

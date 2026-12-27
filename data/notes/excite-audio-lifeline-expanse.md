@@ -1,0 +1,17 @@
+# Lifeline Expanse: curator notes
+
+For data/listings/excite-audio-lifeline-expanse.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Rekkerd (search result) gives an introductory price until 17 Oct 2021 and MusicRadar says late 2021, but Attack’s tutorial carries an April 2021 date, so that date is left out.
+- A cheaper Lite edition and separate single-module plug-ins exist or existed; their current prices were not checked.
+- $79 comes from Plugin Boutique’s text in search results; its page showed us euros (€80.31, on sale at €39.65).
+- No official demo video found.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched (it refuses our search tool).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: the maker calls it a multi-effect.

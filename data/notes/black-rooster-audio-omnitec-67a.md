@@ -1,0 +1,15 @@
+# OmniTec-67A: curator notes
+
+For data/listings/black-rooster-audio-omnitec-67a.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No date found for the latest version.
+- The Motown history is the maker’s account.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched (it refuses our search tool).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion beside Radiator, which models the same mixer: the maker says it is built for saturation and harmonic colour.

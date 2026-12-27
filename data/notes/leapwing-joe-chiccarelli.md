@@ -1,0 +1,15 @@
+# Joe Chiccarelli: curator notes
+
+For data/listings/leapwing-joe-chiccarelli.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current list price: Leapwing’s page gave no figure; Plugin Boutique shows €151.49 to us.
+- “Used by”: Chiccarelli co-designed it, so is not listed as a user.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched (it refuses our search tool).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Multi-FX beside Leapwing’s Al Schmitt plug-in.

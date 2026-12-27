@@ -1,0 +1,15 @@
+# Highstead: curator notes
+
+For data/listings/idle-foundry-highstead.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: a company registered in August 2026, and the maker says the Windows installer is not signed (the macOS one is signed and notarized).
+- Licence: a search summary says the 0.1.3 release page gives GPL-3.0-or-later; the maker’s site and the repo’s licence field say Apache-2.0.
+- No demo video and no press found; the maker’s page has audio clips.
+- “Used by”: general searches only, not the full famous-use set. Reddit was not searched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Analog-style beside CA-72 and the other SEM models: the maker calls it a synthesizer module modelled from the circuit.

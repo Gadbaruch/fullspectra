@@ -14,3 +14,4 @@ For data/listings/klevgrand-reamp.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: Klevgrand calls it a spectral saturation processor.
+- 2026-12-27 peer check against Front DAW, OmniTec-67A: comparative claims searched, nothing to change (agent loop).

@@ -15,3 +15,4 @@ For data/listings/stagecraft-cenere.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: the maker calls it a "versatile subtractive synthesizer"; Wavetable is the alternative (it also has modern wavetables).
 - 2026-12-27 peer check against Galdr, CA-72, VA-1000, OMEGA-50 and Screech Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against DW-303: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).

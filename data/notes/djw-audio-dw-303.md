@@ -16,3 +16,4 @@ For data/listings/djw-audio-dw-303.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style with the other TB-303 models.
+- 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Finisher NEO: curator notes
+
+For data/listings/ujam-finisher-neo.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No date found for the latest version; UJAM’s page talks about 1.1.0, its image file is named 2.0, and KVR lists 1.3.1 (search result).
+- “Used by” rests on a quote on the maker’s page.
+- Bedroom Producers Blog reviewed it (not opened: it answers our bot with a check). Production Expert’s robots.txt refuses our bot.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched (it refuses our search tool).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Multi-FX with the other Finisher plug-ins.

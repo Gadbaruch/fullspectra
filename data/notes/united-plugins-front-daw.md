@@ -1,0 +1,17 @@
+# Front DAW: curator notes
+
+For data/listings/united-plugins-front-daw.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by” rests on quotes on the maker’s page, not independent press.
+- What stays after the trial (one saturation type, no high-pass filter, Mojo at 50%) is from the 2019 launch news; the current page only says “limited access to several features”.
+- Dollar price: the maker’s page kept showing euros.
+- MusicRadar, Rekkerd and Bedroom Producers Blog not checked.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched (it refuses our search tool).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion: the maker calls it a saturating plug-in; Channel strips was the option.

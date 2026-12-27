@@ -12,3 +12,4 @@ For data/listings/rave-generation-screech-machine.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: saw, pulse and supersaw oscillators into filters; the maker calls it a screech and lead synth.
 - 2026-12-27 peer check against DW-303: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).

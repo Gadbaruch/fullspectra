@@ -20431,8 +20431,9 @@
     "https://www.musicradar.com/reviews/excite-audio-lifeline-expanse"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "excite-audio-lifeline-expanse"
   },
   {
    "name": "Underwater 2",
@@ -20459,8 +20460,9 @@
     "https://www.gearnews.com/ujam-finisher-neo-three-knobs-for-instant-gratification/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "ujam-finisher-neo"
   },
   {
    "name": "Vinyl Strip",
@@ -20486,8 +20488,9 @@
     "https://www.soundonsound.com/news/leapwing-debut-joe-chiccarelli-signature-plug"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "leapwing-joe-chiccarelli"
   },
   {
    "name": "Murda Melodies",
@@ -20553,8 +20556,9 @@
     "https://www.gearnews.com/deal-united-plugins-front-daw-turns-digital-into-analogue-for-free/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "united-plugins-front-daw"
   },
   {
    "name": "OmniTec-67A",
@@ -20566,8 +20570,9 @@
     "https://www.gearnews.com/black-rooster-audio-omnitec-67a-vintage-tube-saturation-for-your-daw/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "black-rooster-audio-omnitec-67a"
   },
   {
    "name": "Reels",
@@ -21115,8 +21120,9 @@
     "https://www.idlefoundry.com/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "idle-foundry-highstead"
   },
   {
    "name": "Orchid V",
