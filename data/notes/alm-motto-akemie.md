@@ -13,3 +13,4 @@ For data/listings/alm-motto-akemie.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under drum synths from the developer’s own description (“FM drum synth and step sequencer”).
+- 2026-12-27 peer check against MOD-9: comparative claims searched, nothing to change

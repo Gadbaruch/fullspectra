@@ -16,3 +16,4 @@ For data/listings/sampleson-metapiano.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Sampleson calls it a spectral modeled grand piano, “so realistic”.
 - 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
+- 2026-12-27 peer check against iKeys: comparative claims searched, nothing to change

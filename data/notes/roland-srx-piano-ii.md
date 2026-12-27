@@ -16,3 +16,4 @@ For data/listings/roland-srx-piano-ii.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Keys: Roland presents “a single, stunning 88-note acoustic grand”, sampled in high-resolution stereo.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
+- 2026-12-27 peer check against iKeys: comparative claims searched, nothing to change

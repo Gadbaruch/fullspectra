@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "iPad version 1.3.3, 30 May 2025 (App Store); the desktop download is 1.3.1, undated"
 added: 2026-12-25
+peers_checked: 2026-12-27
 keywords:
   - k: "playful"
     why: "A small, plain panel with dice buttons that fill each track."

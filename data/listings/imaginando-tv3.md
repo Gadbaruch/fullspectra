@@ -28,7 +28,7 @@ keywords:
     why: "Generates acid patterns."
   - k: vintage
     why: "TB-303-style sound."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 industry_use: none found
 risk_label: none
 reality_confidence: high

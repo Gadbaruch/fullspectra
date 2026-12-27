@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
 how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
-updated: 2026-12-25
+updated: 2026-12-27
 sections:
   - heading: Echoes
     picks:
@@ -20,8 +20,8 @@ sections:
         why: "Delay lines that change sample rate for tape-like pitch and tone, with cross-feedback for echoes that bounce between channels."
       - tool: u-he-colour-copy
         why: "A warm BBD delay with a Colour control and a panic button for when the feedback runs away."
-      - tool: brainworx-bx-delay-2500
-        why: "Delay-time changes can be automated without clicks, for pitch-warping throws, with a Mono Maker for the low end of the repeats."
+      - tool: liquid-sky-xen-fx-lab
+        why: "Hold the Dub button to throw a sound into the echoes, let go and they ring on; a Strike button knocks its modelled spring tank."
       - tool: roland-re-201-space-echo
         why: "Roland's own model of the original tape echo and spring reverb, with tape wear, wow and flutter to push into runaway feedback. Roland Cloud Ultimate only."
   - heading: Springs

@@ -40,3 +40,4 @@ For data/listings/native-instruments-replika.md. Never shown on the site.
 - 2026-12-26 peers checked against Pluralis, H3000 Band Delays Mk II, Echo Cat: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Wires: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against XEN FX LAB: comparative claims searched, nothing to change

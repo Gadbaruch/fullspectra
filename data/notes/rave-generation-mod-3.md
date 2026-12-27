@@ -1,0 +1,14 @@
+# MOD-3: curator notes
+
+For data/listings/rave-generation-mod-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar list price: Plugin Boutique’s page shows converted prices, so only the maker’s euro price is used.
+- No independent review found yet; reviews on the maker’s site aren’t used.
+- Used by: searches were partial (not the full famous-use set); Reddit refuses our search tool. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style next to the other TB-303 models; the maker calls it a "modded acid bass synth".

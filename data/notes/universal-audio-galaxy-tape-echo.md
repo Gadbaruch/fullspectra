@@ -12,3 +12,4 @@ For data/listings/universal-audio-galaxy-tape-echo.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Delay: UA's shop section is Delay & Modulation.
+- 2026-12-27 peer check against XEN FX LAB: comparative claims searched, nothing to change

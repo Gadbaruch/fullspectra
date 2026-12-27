@@ -3970,9 +3970,9 @@
     "https://cdm.link/xen-fx-lab/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "reason": "27 Dec 2026: maker's page is liquidskyeurope.com/products/xen_fx_lab (liquidsky.com is unrelated); iPad app: https://apps.apple.com/de/app/xen-fx-lab/id6815805463"
+   "slug": "liquid-sky-xen-fx-lab"
   },
   {
    "name": "DB-30 Drum Butter",
@@ -19298,9 +19298,10 @@
     "https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-mod-3"
   },
   {
    "name": "MOD-9",
@@ -19311,9 +19312,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-mod-9"
   },
   {
    "name": "VA-1000",
@@ -19416,9 +19418,10 @@
     "https://sonicstate.com/news/2026/12/24/liquid-sky-introduces-sonic-weather-machine/"
    ],
    "score": 7,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "liquid-sky-sonic-weather-machine"
   },
   {
    "name": "iKeys",
@@ -19429,9 +19432,10 @@
     "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lumbeat-ikeys"
   },
   {
    "name": "iBassist",
@@ -19442,9 +19446,10 @@
     "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lumbeat-ibassist"
   },
   {
    "name": "SoundEdit",
@@ -19470,7 +19475,8 @@
    "score": 6,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: the maker’s prices changed within days ($29.99 a year regular in the 26 Dec article, $39.99 on its page) and it no longer mentions the free 8-pad tier the article describes; installer unsigned. Recheck when the pricing settles; if listed: risk_label use at your own risk"
   },
   {
    "name": "Stochos",
@@ -19483,7 +19489,8 @@
    "score": 6,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: runs only on the TrimUI Brick handheld (KNULLI), which is not one of our platforms; the browser page is a teaser and an iPhone version is announced. Recheck when that is out"
   },
   {
    "name": "TugPhonon",

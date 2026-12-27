@@ -40,3 +40,4 @@ For data/listings/waves-electric-200-piano.md. Never shown on the site.
 - 2026-12-26 comparative claims checked against the new Reed106 and MetaPiano: still hold (agent loop).
 - 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
+- 2026-12-27 peer check against iKeys: comparative claims searched, nothing to change

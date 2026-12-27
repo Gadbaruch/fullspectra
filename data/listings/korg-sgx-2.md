@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "KORG announced updates to the whole KORG Collection on 12 Dec 2025; no version history for SGX-2 was read"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: realistic
     why: "All 88 keys are sampled without loops, with string and damper resonance and pedal and key noise."

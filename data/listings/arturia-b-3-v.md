@@ -19,9 +19,9 @@ last_update: "2025-10"
 last_update_note: "v2.9.5 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only tonewheel organ in this category, with drawbars, percussion and rotary speed."
+  - text: "A tonewheel organ and nothing else, played from drawbars with percussion and rotary speed."
   - text: "Arturia's extra modulation and effects on top of the model."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: vintage
     why: "Models the classic tonewheel organ."

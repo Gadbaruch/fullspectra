@@ -1,0 +1,15 @@
+# Sonic Weather Machine: curator notes
+
+For data/listings/liquid-sky-sonic-weather-machine.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Regular dollar prices not found; the App Store showed $8.99 during the launch offer.
+- The App Store says the iPad app works as an effect plug-in but doesn’t name AUv3, so AUv3 isn’t listed.
+- Reported as both effect and instrument; Instruments › Hybrid was the other option.
+- Used by: searches were partial (not the full famous-use set); Reddit refuses our search tool. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Spectral & granular: the maker calls it an "ambient effect, sound transformation tool" and names granular processing first.

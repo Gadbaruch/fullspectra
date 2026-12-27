@@ -8112,3 +8112,64 @@ vibero-studio:
   about: "Independent team behind the browser workstation of the same name."
   checked: false
   source: https://www.viberostudio.com/
+
+liquid-sky-d-vices:
+  name: Liquid Sky D-Vices
+  site: https://liquidskyeurope.com/
+  kind: indie
+  about: "Instrument and effect maker of the Liquid Sky artist collective around Dr Walker of the band Air Liquide."
+  checked: false
+  source: https://liquidskyeurope.com/products/liquid-sky-d-vices-sonic-weather-machine
+  community:
+    places:
+      - type: Community
+        status: official
+        url: https://www.liquidskynetwork.com
+        note: Liquid Sky Network, the maker's own artist network
+    channels:
+      - label: Facebook
+        url: https://facebook.com/liquidskyberlin27
+      - label: Instagram
+        url: https://instagram.com/liquidskyeurope
+      - label: YouTube
+        url: https://youtube.com/lsbTV
+
+lumbeat:
+  name: Lumbeat
+  site: https://lumbeat.com/
+  kind: indie
+  about: "Luis Martinez's label for iPad and Mac apps that play along: drummers, percussion, bass and keys."
+  checked: false
+  source: https://www.soundonsound.com/reviews/lumbeat-ibassist
+  community:
+    places:
+      - type: Discord
+        status: official
+        url: https://discord.com/invite/C94aRfbePb
+        note: Lumbeat server; invite from lumbeat.com, 27 Dec 2026
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCYr3b0FfZSWeEM-A85zf9HQ
+      - label: Instagram
+        url: https://www.instagram.com/Lumbeat
+      - label: TikTok
+        url: https://www.tiktok.com/@lumbeat
+      - label: Facebook
+        url: https://www.facebook.com/Lumbeat
+
+rave-generation:
+  name: Rave Generation
+  site: https://ravegeneration.io/
+  kind: indie
+  based: Netherlands
+  about: "Plug-in brand and record label of the Dutch hardcore producer Re-Style."
+  checked: false
+  source: https://ravegeneration.io/pages/about
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@RaveGeneration
+      - label: Instagram
+        url: https://www.instagram.com/ravegenerationaudio
+      - label: Facebook
+        url: https://www.facebook.com/ravegenerationaudio
