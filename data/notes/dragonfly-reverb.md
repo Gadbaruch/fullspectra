@@ -13,3 +13,4 @@ For data/listings/dragonfly-reverb.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker calls it "a bundle of free audio effects", all reverbs.
+- 2026-12-27 peer check against Resonant Reverb: comparative claims searched, nothing to change (agent loop).

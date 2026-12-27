@@ -1,0 +1,14 @@
+# Orra Pump: curator notes
+
+For data/listings/orra-pump.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 1.1.0 has no release date on the maker’s page, so last_update gives only the year.
+- First release from search results for launch news (23 June 2026) and Gearnews (28 June 2026).
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Modulation: the maker calls it a "drawable, tempo-synced modulation engine", and LFO Tool is there too.

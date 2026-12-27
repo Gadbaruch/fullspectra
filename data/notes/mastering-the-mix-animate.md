@@ -15,3 +15,4 @@ For data/listings/mastering-the-mix-animate.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Multi-FX: expander, transient, distortion and width modes in one plug-in; Dynamics was the alternative.
+- 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).

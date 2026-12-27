@@ -105,7 +105,7 @@ used_by: []
 industry_use: none found
 reality_confidence: high
 risk_label: none
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 status: approved
 backfill_review: none
 curator: Gad

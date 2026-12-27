@@ -15,3 +15,4 @@ For data/listings/karanyi-sounds-poly-space-mk2.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Reverb: Karanyi calls it an ambient reverb plugin.
 - 2026-12-27 comparative claims checked against the new Ether: still hold (agent loop).
 - 2026-12-27 peer check against Dragonfly Reverb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Resonant Reverb: comparative claims searched, nothing to change (agent loop).

@@ -19556,7 +19556,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "note": "27 Dec 2026: the official page needs a browser to read; macOS/Windows/Linux, VST3, CLAP, AU per Gearnews (26 Dec). Ready to list next run"
   },
   {
    "name": "Orra Pump",
@@ -19567,9 +19568,10 @@
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "orra-pump"
   },
   {
    "name": "Chance",
@@ -19582,7 +19584,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "note": "27 Dec 2026: official page opens and shows the free download; macOS/Windows, VST3, AU, AAX per Gearnews (26 Dec). Ready to list next run"
   },
   {
    "name": "KONTRA",
@@ -20388,7 +20391,8 @@
    "score": 4,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "not researched 27 Dec 2026: thenatan.com was a parked page on 22 Dec (same as DIAL and Trax); find the maker’s current site"
   },
   {
    "name": "Finisher NEO",
@@ -20666,15 +20670,16 @@
   {
    "name": "Cenere",
    "developer": "Stagecraft Software",
-   "url": "",
+   "url": "https://www.stagecraftsoftware.com/products/cenere/",
    "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Synthtopia",
    "sources": [
     "https://www.synthtopia.com/content/2026/09/11/stagecraft-software-intros-cenere-software-synthesizer/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "stagecraft-cenere"
   },
   {
    "name": "Envosound",
@@ -20687,7 +20692,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: free, macOS/Windows VST3 and AU per search results; the maker’s own page still to find"
   },
   {
    "name": "Atmosia",
@@ -20952,41 +20958,44 @@
   {
    "name": "Resonant Reverb",
    "developer": "Épica Audio",
-   "url": "",
+   "url": "https://www.epicaaudio.com/products/resonant-reverb",
    "why": "Plugin Boutique catalogue (Effects / Reverb); named by 1 outlet(s): Bedroom Producers Blog",
    "sources": [
     "https://bedroomproducersblog.com/2026/06/04/epica-audio-resonant-reverb/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "epica-audio-resonant-reverb"
   },
   {
    "name": "UNMASK",
    "developer": "Three-Body Technology",
-   "url": "",
+   "url": "https://www.threebodytech.com/en/products/unmask",
    "why": "Plugin Boutique catalogue (Effects / Dynamics Processor); named by 1 outlet(s): Gearnews",
    "sources": [
     "https://www.gearnews.com/three-body-technology-unmask-studio/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "three-body-technology-unmask"
   },
   {
    "name": "VATRA",
    "developer": "Flame Sound",
-   "url": "",
+   "url": "https://flamesound.com/vatra/",
    "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 1 outlet(s): Bedroom Producers Blog",
    "sources": [
     "https://bedroomproducersblog.com/2026/07/29/vatra-flame-sound/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "flame-sound-vatra"
   },
   {
    "name": "Magic Carpet",
@@ -21005,15 +21014,16 @@
   {
    "name": "Tape Fiasco",
    "developer": "Jonas Eriksson",
-   "url": "",
+   "url": "https://www.erikssonjonas.com/tapefiasco",
    "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 1 outlet(s): Bedroom Producers Blog",
    "sources": [
     "https://bedroomproducersblog.com/2026/01/20/jonas-eriksson-tape-fiasco/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tape-fiasco"
   },
   {
    "name": "SoundID Reference for Multichannel",

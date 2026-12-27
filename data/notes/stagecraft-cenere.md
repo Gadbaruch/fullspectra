@@ -1,0 +1,15 @@
+# Cenere: curator notes
+
+For data/listings/stagecraft-cenere.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release (Aug 2026) comes from search results: a Matrixsynth post of 27 Aug 2026 and the age of the maker’s demo video.
+- A search summary also names a standalone version; the store lists only AAX, AU and VST3, so standalone is left out.
+- The maker’s FAQ mentions a Discord server; its invite was not collected.
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: the maker calls it a "versatile subtractive synthesizer"; Wavetable is the alternative (it also has modern wavetables).

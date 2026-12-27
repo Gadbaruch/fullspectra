@@ -14,3 +14,4 @@ For data/listings/sinevibes-whirl.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/modulation: Sinevibes calls it a barber-pole phaser.
 - 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change
 - 2026-12-26 peers checked against Haze: comparative claims searched, none broken.
+- 2026-12-27 peer check against Orra Pump: comparative claims searched, nothing to change (agent loop).

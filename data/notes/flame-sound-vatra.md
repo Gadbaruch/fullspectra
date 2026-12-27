@@ -1,0 +1,15 @@
+# VATRA: curator notes
+
+For data/listings/flame-sound-vatra.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The maker, Tomislav Zlatić, also founded Bedroom Producers Blog, so its coverage is not independent and is not listed under mentions. The blog also refuses our requests; the 1.1 date is from a search result.
+- No independent press article read; Sonicstate and Rekkerd covered the launch, but their robots.txt refuses our bot.
+- The press picture is from launch (July 2026); 1.1 added Ignite modes, so the window may have changed.
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX: the maker calls it a "mix finisher and sound enhancer" with five kinds of processing, close to the UJAM Finishers there. Mastering assistants was the alternative.

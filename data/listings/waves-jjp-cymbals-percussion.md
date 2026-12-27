@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Layers of parallel processing made for cymbals and percussion."
   - text: "From Jack Joseph Puig."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: bright
     why: "Crisp cymbals."

@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2023-12"
 last_update_note: "Version 1.1.8 (19 Dec 2023, per Toolfarm in search results) is the latest dated update found; KVR lists 1.1.9 without a date"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: "aggressive"
     why: "Punch and Ignite sharpen attacks and add distortion."

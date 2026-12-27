@@ -16,3 +16,4 @@ For data/listings/slate-digital-infinity-eq-2.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under EQ & filter: Slate Digital calls it a parametric EQ with dynamic filters.
 - 2026-12-26 peers checked against Oxford Dynamic EQ: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Manley Massive Passive EQ: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against UNMASK: comparative claims searched, nothing to change (agent loop).

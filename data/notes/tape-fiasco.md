@@ -1,0 +1,15 @@
+# Tape Fiasco: curator notes
+
+For data/listings/tape-fiasco.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 2’s page mentions both 25 and 30 effects; 30 is the newer text.
+- Linux format is VST3 only.
+- Pictures are screens cropped from the maker’s product renders.
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX, where Plugin Boutique has it too; the maker signs as both Phase Fiasco and Jonas Eriksson.

@@ -52,3 +52,4 @@ For data/listings/izotope-stutter-edit-2.md. Never shown on the site.
 - 2026-12-25 critic: re-read the product page and release notes. Fixed last update (v2.1.0, Nov 2022; was the 2020 launch), system requirements, price date, moved product link; added the Claptone testimonial as "used by" (was "none found"). The page also quotes Bedrock and Butch Vig on "Stutter Edit" without a version, left out. (agent loop)
 - 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).
 - 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).

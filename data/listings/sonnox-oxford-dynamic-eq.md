@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "Approximate: the current product page dates from Oct 2024; KVR lists version 2.03.0 without a date"
 added: 2026-12-26
+peers_checked: 2026-12-27
 differentiators:
   - text: "Onset detection reacts to the start of a sound rather than its level, for snare hits, transients or esses."
   - text: "Each of the five bands moves between two gains you set, a resting Offset and a Target, triggered above or below the threshold."

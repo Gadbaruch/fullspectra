@@ -8223,3 +8223,55 @@ michael-willis:
   about: "Developer of the open-source Dragonfly reverbs."
   checked: false
   source: https://github.com/michaelwillis/dragonfly-reverb
+
+orra-audio:
+  name: Orra Audio
+  site: https://www.orraaudio.com/
+  kind: indie
+  size: small
+  about: "Two producers who make EQ, compression, modulation and visualiser software."
+  checked: false
+  source: https://www.orraaudio.com/about
+
+stagecraft-software:
+  name: Stagecraft Software
+  site: https://www.stagecraftsoftware.com/
+  kind: indie
+  based: Chicago, USA
+  about: "Aaron Leese’s company: synths, effects and DJ apps that draw what the sound is doing."
+  checked: false
+  source: https://www.stagecraftsoftware.com/about/
+
+flame-sound:
+  name: Flame Sound
+  site: https://flamesound.com/
+  kind: indie
+  founded: 2021
+  about: "Sound effect libraries and plug-ins by Tomislav Zlatić, who also founded Bedroom Producers Blog."
+  checked: false
+  source: https://flamesound.com/press/
+
+three-body-technology:
+  name: Three-Body Technology
+  site: https://www.threebodytech.com/
+  kind: company
+  about: "Mixing effects such as Kirchhoff-EQ, and sampled guitars and Chinese instruments."
+  checked: false
+  source: https://www.threebodytech.com/en/products/unmask
+
+epica-audio:
+  name: Épica Audio
+  site: https://www.epicaaudio.com/
+  kind: indie
+  based: Villarrica, Chile
+  about: "Founded by Nico Rosenberg, Arturo Zegers and Ignacio Palma; makes effects plug-ins."
+  checked: false
+  source: https://www.epicaaudio.com/about
+
+phase-fiasco:
+  name: Phase Fiasco
+  site: https://www.erikssonjonas.com/
+  kind: indie
+  about: "Jonas Eriksson’s name for his experimental effects plug-ins."
+  checked: false
+  source: https://www.erikssonjonas.com/tapefiasco-2

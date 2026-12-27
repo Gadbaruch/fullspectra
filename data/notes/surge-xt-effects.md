@@ -56,3 +56,4 @@ For data/listings/surge-xt-effects.md. Never shown on the site.
 - 2026-12-25 updated to Surge XT 1.4.0 (21 Dec 2026): last_update (agent loop, scout). The two new effects come from a web search of the release coverage, not from trying the plugin.
 - 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).
 - 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).

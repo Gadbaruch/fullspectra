@@ -1,0 +1,16 @@
+# Resonant Reverb: curator notes
+
+For data/listings/epica-audio-resonant-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page lists Linux and LV2 in its format line and offers a Linux demo; its requirements table leaves both out.
+- First release from search results (KVR and Bedroom Producers Blog, early June 2026); neither page was read.
+- No press article read: Produce Like A Pro and Bedroom Producers Blog refuse our requests, and Rekkerd’s robots.txt refuses our bot.
+- Greg Wells praises it on the maker’s page but doesn’t say he used it, so he is not under "used by". Joe Chiccarelli is its co-designer.
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker’s page calls it a studio reverb.

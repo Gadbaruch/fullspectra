@@ -1,0 +1,16 @@
+# UNMASK: curator notes
+
+For data/listings/three-body-technology-unmask.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The interface picture shows the TILT control from before version 1.1, which adds a TILT/REF switch; swap it when the maker’s page has a new one.
+- The manual link opens an app page, not read.
+- First release from Gearnews (14 May 2026).
+- Plugin Boutique still says macOS 10.15; the maker’s page says 11.
+- Used by: one shared search across the music press, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a "psychoacoustically informed dynamic EQ".
