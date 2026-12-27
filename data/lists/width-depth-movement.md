@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When every part sits in the middle, at the same distance, standing still."
 how_picked: "Three jobs, a few tools each: spreading parts across the stereo field, placing them nearer or further away, and making them move without drawing automation. Two are free, and one has a free edition."
-updated: 2026-12-24
+updated: 2026-12-27
 sections:
   - heading: Width
     picks:
@@ -14,8 +14,8 @@ sections:
         why: "Free and one button: a darker, more detuned take on the Juno chorus for instant width and vintage movement. Blend it in with the mix slider."
       - tool: soundtoys-microshift
         why: "Detunes and delays each side slightly, in three styles modelled on the Eventide H3000 and AMS DMX. A Focus knob keeps the lows and mids in the centre."
-      - tool: brainworx-bx-stereomaker
-        why: "Builds a synthetic side signal from a mono track, so it gets wider without reverb or chorus and still folds back to mono cleanly."
+      - tool: leapwing-stageone-2
+        why: "Width, depth and mono spread in one window, set separately for lows, mids and highs, with a switch that realigns out-of-phase parts for mono."
   - heading: Depth
     picks:
       - tool: waves-trueverb

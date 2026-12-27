@@ -14,3 +14,4 @@ For data/listings/modbap-wax-theory.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Lo-fi & degrade, next to Tape Theory from the same series.
+- 2026-12-27 peer check against Reels: comparative claims searched, nothing to change (agent loop).

@@ -21,3 +21,4 @@ For data/listings/current-state-audio-csa-424.md. Never shown on the site.
 - 2026-12-26 peer check against DAW LP: differentiators read, nothing to change
 - 2026-12-26 peers checked against Noize 2: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Wax Theory, Fidelity Theory: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against Reels: comparative claims searched, nothing to change (agent loop).

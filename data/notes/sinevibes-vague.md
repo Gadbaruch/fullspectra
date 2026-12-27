@@ -1,0 +1,15 @@
+# Vague: curator notes
+
+For data/listings/sinevibes-vague.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: Sinevibes calls it a “binaural time diffusion processor”; it builds on delay stages, so Delay. Reverb and Modulation were the other options; CDM says it is not a reverb.
+- Screenshot shows version 1.0.0; the current one is 1.0.2.
+- “Used by”: only the press search was run for this one, not the full famous-use set.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Sinevibes describes a chain of all-pass comb filters with increasing delay times.

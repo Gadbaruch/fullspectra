@@ -20299,8 +20299,9 @@
     "https://www.soundonsound.com/reviews/leapwing-audio-stageone"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "leapwing-stageone-2"
   },
   {
    "name": "Transgressor 3",
@@ -20325,8 +20326,9 @@
     "https://www.musicradar.com/news/audiothing-turns-up-the-heat-with-the-valves-vintage-tube-overdrive-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-valves"
   },
   {
    "name": "REAMP",
@@ -20457,8 +20459,9 @@
     "https://www.synthtopia.com/content/2015/09/27/audiothing-intros-vinyl-strip-multi-effects-plugin-for-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-vinyl-strip"
   },
   {
    "name": "Joe Chiccarelli",
@@ -20496,8 +20499,9 @@
     "https://www.gearnews.com/audiothing-hainbach-lines/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-lines"
   },
   {
    "name": "Vague",
@@ -20509,8 +20513,9 @@
     "https://www.synthtopia.com/content/2022/12/22/sinevibes-intros-vague-binaural-time-diffusion-processor/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sinevibes-vague"
   },
   {
    "name": "Oxford SuprEsser",
@@ -20561,8 +20566,9 @@
     "https://www.musicradar.com/reviews/audiothing-reels"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-reels"
   },
   {
    "name": "Transmutator",

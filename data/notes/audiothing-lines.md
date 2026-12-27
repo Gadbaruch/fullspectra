@@ -1,0 +1,15 @@
+# Lines: curator notes
+
+For data/listings/audiothing-lines.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- App Store: Synth Anatomy gave $19.99 as the regular iOS price and $12.99 as the launch offer; it's $12.99 now, during a sale. Recheck in January.
+- Plays without input, so it could also sit in Instruments › Experimental; AudioThing sells it as an effect.
+- “Used by”: one shared search across SOS, MusicRadar, Mix, Tape Op, Attack and Equipboard, not the full famous-use set; Equipboard refuses our requests and Reddit can't be searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/multi-fx: AudioThing calls it an “Experimental Multieffect and Feedback Synthesizer” and lists it under Effects.

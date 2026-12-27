@@ -1,0 +1,15 @@
+# Valves: curator notes
+
+For data/listings/audiothing-valves.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Desktop price: AudioThing's page hides it from us; $59 seen only in search results (its shop list, KVR), not on a page we opened.
+- Bedroom Producers Blog also covered it (giveaways and sales); not opened.
+- “Used by”: one shared search across SOS, MusicRadar, Mix, Tape Op, Attack and Equipboard, not the full famous-use set; Equipboard refuses our requests and Reddit can't be searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: AudioThing calls it a “vintage valve emulation plugin” and “Tube Overdrive”.

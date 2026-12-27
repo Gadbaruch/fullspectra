@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "Hiss, wobble, crackle and crunch: effects that make a clean sound feel like it came off old tape, a record or a failing machine."
 how_picked: "Plugins that model tape, vinyl or old digital gear, or deliberately break a sound. Three are free, and several also run on iPhone and iPad."
-updated: 2026-12-26
+updated: 2026-12-27
 sections:
   - heading: Tape machines
     picks:
@@ -24,8 +24,6 @@ sections:
         why: "Free: one slider of pitch wobble, from the slight drift of a real instrument to warped tape."
       - tool: neold-warble
         why: "Wow and flutter, a tape-aging stage with bandwidth loss and crinkle, and a resonant filter."
-      - tool: arturia-tape-mello-fi
-        why: "Mellotron-style tape behaviour as an effect: wobble, saturation and filtering for lo-fi keys and vocals."
   - heading: Vinyl
     picks:
       - tool: unfiltered-audio-needlepoint
@@ -38,6 +36,8 @@ sections:
     picks:
       - tool: audiothing-wires
         why: "A Soviet-era recorder that recorded on hair-thin wire, not tape: flutter, dropouts, clicks and motor noise, with an echo you can switch off. Also on iPhone and iPad."
+      - tool: audiothing-reels
+        why: "A tired Japanese portable reel-to-reel from a flea market: hiss, motor noise, dropouts and wobble, plus a tape echo and tape stop. Also on iPhone and iPad."
       - tool: unfiltered-audio-lo-fi-af
         why: "Four reorderable modules of damage: broken mics and old speakers, MP3 artefacts, CD skips, radio interference and warbling motors."
       - tool: baby-audio-super-vhs

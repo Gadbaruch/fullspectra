@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when the usual EQ, compressor and reverb chain makes everything sound like everything else."
 how_picked: "Each one changes what a sound is, not just how polished it is. No two do the same job, three are free, and they run from one button to a deep rabbit hole."
-updated: 2026-12-09
+updated: 2026-12-27
 sections:
   - heading: Start free
     picks:
@@ -26,8 +26,6 @@ sections:
         why: "Reversed, pitch-shifted slices fed back into themselves, based on the Eventide H3000 'Crystal Echoes' sound. Icy, shimmering, a bit glitchy by design."
       - tool: sonic-charge-permut8
         why: "A 12-bit delay run by swappable 'firmware': stutters, sample-rate drops, bit games and even a speech synth."
-      - tool: klevgrand-parrot
-        why: "Keeps sampling what you play and replays slices through a 16-step sequencer."
   - heading: Pitch and spectrum
     picks:
       - tool: unfiltered-audio-specops
@@ -36,6 +34,8 @@ sections:
         why: "Stereo pitch shifters with FM and LFOs. Subtle doubling at one end, unrecognisable at the other."
       - tool: zynaptiq-wormhole
         why: "Chains spectral warping, pitch and frequency shifting and two reverbs, then can morph the result with the dry sound: alien voices and sci-fi drones."
+      - tool: audiothing-lines
+        why: "A 1970s phone-line tester turned effect: shifts, jitters and filters a sound, and plays by itself when its output is fed back in."
       - tool: crash-united-funkloch
         why: "Runs audio through real phone codecs, then breaks the call."
   - heading: Distortion

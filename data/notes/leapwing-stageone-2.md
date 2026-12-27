@@ -1,0 +1,16 @@
+# StageOne 2: curator notes
+
+For data/listings/leapwing-stageone-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by”: Inglis names StageOne without a version; the quotes on Leapwing's page don't say which version either. Two of the three come from the maker, so not marked staple.
+- MusicTech and Production Expert covered it too; their robots.txt refuses our bot.
+- Leapwing's store page did not show us the sale price.
+- “Used by”: one shared search across SOS, MusicRadar, Mix, Tape Op, Attack and Equipboard, not the full famous-use set; Equipboard refuses our requests and Reddit can't be searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/stereo-imaging: Leapwing calls it a “Width & Depth Plugin”.

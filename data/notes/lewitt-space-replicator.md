@@ -22,3 +22,4 @@ For data/listings/lewitt-space-replicator.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Layers: still hold (agent loop).
 - 2026-12-26 peers checked against Stereoizer: all differentiators read, none broken.
 - 2026-12-26 peers checked against Pana: all differentiators read, none broken.
+- 2026-12-27 peer check against StageOne 2: comparative claims searched, nothing to change (agent loop).

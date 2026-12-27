@@ -47,3 +47,4 @@ For data/listings/arturia-delay-eternity.md. Never shown on the site.
 - 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against XEN FX LAB: comparative claims searched, nothing to change
 - 2026-12-27 peer check against TugPhonon: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Vague: comparative claims searched, nothing to change (agent loop).

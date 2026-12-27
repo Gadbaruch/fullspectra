@@ -29,3 +29,4 @@ For data/listings/audiothing-wave-box.md. Never shown on the site.
 - 2026-12-26 peer check against God Mode: comparative claims checked, nothing to change
 - 2026-12-27 peer check against Alien Drive: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Henchman: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Valves: comparative claims searched, nothing to change (agent loop).
