@@ -21097,6 +21097,434 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27"
+  },
+  {
+   "name": "Orchid V",
+   "developer": "Telepathic Instruments",
+   "url": "",
+   "why": "software version of the Orchid chord synth, named among Gearnews' 2026 highlights (2026-12-27); sold with Pistil 2; official product page to confirm",
+   "sources": [
+    "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
+    "https://www.matrixsynth.com/2026/11/orchid-v-virtual-orchid.html",
+    "https://rekkerd.org/orchid-v-and-pistil-virtual-instruments-by-telepathic-instruments/"
+   ],
+   "score": 7,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Amorph",
+   "developer": "Artists in DSP",
+   "url": "https://artistsindsp.com/",
+   "why": "builds instruments and effects from a text description inside a DAW; named by Gearnews (2026-12-27), Synthtopia and Bedroom Producers Blog; check price and beta status",
+   "sources": [
+    "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
+    "https://www.synthtopia.com/content/2026/09/22/free-tool-amorph-builds-custom-plugin-instruments-effects-based-on-your-description/",
+    "https://bedroomproducersblog.com/2026/02/11/artists-in-dsp-amorph/"
+   ],
+   "score": 5,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Cyclop",
+   "developer": "Sugar Bytes",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Instruments / Synth; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/527-Cyclop",
+    "https://www.synthtopia.com/content/2012/06/18/sugar-bytes-cyclop-live-dubstep-bass-guitar-ii/",
+    "https://www.synthtopia.com/content/2012/06/10/project-presets-sugar-bytes-cyclop/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "SH-2",
+   "developer": "Roland",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Instruments / Synth; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15279-SH-2",
+    "https://www.synthtopia.com/content/2019/07/28/synth-jam-with-roland-sh-2-novation-bass-station-ii-live-drums/",
+    "https://www.synthtopia.com/content/2017/04/18/roland-sh-2-vintage-analog-synthesizer/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Dubstation 2",
+   "developer": "Audio Damage",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Delay; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/4631-Dubstation-2",
+    "https://www.synthtopia.com/content/2017/07/06/audio-damage-brings-dubstation-2-to-ios/",
+    "https://www.synthtopia.com/content/2017/06/14/audio-damage-intros-dubstation-2/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Nepheton 2",
+   "developer": "D16 Group",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Instruments / Drum Machine; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/11709-Nepheton-2",
+    "https://www.gearnews.com/d16-group-nepheton-2-is-more-versatile-than-ever/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "PPG Wave 3.V Version 2",
+   "developer": "Waldorf",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Instruments / Synth; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15601-PPG-Wave-3-V-Version-2",
+    "https://www.synthtopia.com/content/2025/09/07/ppg-wave-3-v-version-2-adds-new-wavetables-features/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "VocAlign 7 Pro",
+   "developer": "Synchro Arts",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Vocal Processing; named by 1 outlet(s): Attack Magazine; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/17930-VocAlign-7-Pro",
+    "https://www.attackmagazine.com/reviews/gear-software/synchro-arts-vocalign-7-pro-review-come-together/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Oxford Inflator",
+   "developer": "Sonnox",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Limiter; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/9-Limiter/492-Oxford-Inflator",
+    "https://bedroomproducersblog.com/2025/10/15/sonnox-oxford-inflator-80/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Psypan 2",
+   "developer": "Auburn Sounds",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Stereo Width; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/17699-Psypan-2",
+    "https://bedroomproducersblog.com/2026/08/01/auburn-sounds-psypan-2-free/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Tritik Tymee",
+   "developer": "Tritik",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Delay; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/17612-Tritik-Tymee",
+    "https://bedroomproducersblog.com/2025/03/26/tritik-tymee/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Environments",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Reverb; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17349-Environments",
+    "https://www.synthtopia.com/content/2026/05/15/audiothing-environments-turns-reverb-into-something-explorable/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Seconds",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Spectral Analysis; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/18363-Seconds",
+    "https://www.synthtopia.com/content/2026/11/14/audiothing-hainbach-release-seconds-a-48-band-spectral-sound-design-effect/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Descent",
+   "developer": "Audio Damage",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Multi-Effect; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17442-Descent",
+    "https://www.synthtopia.com/content/2026/03/01/audio-damage-intros-descent-real-time-granulator/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Transfigure",
+   "developer": "Sugar Bytes",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Multi-Effect; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/16368-Transfigure",
+    "https://www.gearnews.com/sugar-bytes-transfigure-studio/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "TIMBRE",
+   "developer": "zplane",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Studio Tools / Sound Editor; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/22-Sound-Editor/17845-TIMBRE",
+    "https://www.gearnews.com/zplane-timbre-studio-plugin/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "DeVerberate 3",
+   "developer": "Acon Digital",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Studio Tools / Audio Restoration; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/8119-DeVerberate-3",
+    "https://www.gearnews.com/acon-digital-releases-deverberate-3-reverb-reduction-with-deep-learning/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Dawesome HATE",
+   "developer": "Tracktion",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Distortion; named by 1 outlet(s): Sound on Sound; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/14539-Dawesome-HATE",
+    "https://www.soundonsound.com/news/tracktion-present-dawesome-hate"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Cataclysm",
+   "developer": "Aberrant DSP",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Distortion; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/16143-Cataclysm",
+    "https://www.gearnews.com/aberrant-dsp-cataclysm-studio/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Henchman",
+   "developer": "Rankin Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Saturation; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/44-Saturation/16922-Henchman",
+    "https://www.gearnews.com/rankin-audio-henchman-studio/"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Pulsatec",
+   "developer": "D16 Group",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / EQ; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/15148-Pulsatec",
+    "https://www.gearnews.com/d16-group-pulsatec-studio/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "PolyRex",
+   "developer": "Safari Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Instruments / Synth; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/17595-PolyRex",
+    "https://www.gearnews.com/safari-audio-polyrex-synth/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "XILS V+",
+   "developer": "XILS Lab",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Vocoder; named by 1 outlet(s): Synthtopia; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/43-Vocoder/1698-XILS-V-",
+    "https://www.synthtopia.com/content/2013/05/28/xils-v-now-available-recreates-roland-vp-330-vocoder-plus/",
+    "https://www.synthtopia.com/content/2013/05/22/xils-v-vs-roland-vp-330-vocoder-comparison/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Strata",
+   "developer": "Crickets Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Studio Tools / Metering; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/17125-Strata",
+    "https://bedroomproducersblog.com/2026/05/14/crickets-audio-strata/"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Articulate",
+   "developer": "Newfangled Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Transient Shaper; named by 1 outlet(s): Sound on Sound; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/36-Transient-Shaper/14711-Articulate",
+    "https://www.soundonsound.com/reviews/newfangled-audio-articulate"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "OCELOT Upmixer",
+   "developer": "Fuse Audio Labs",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Stereo Width; named by 1 outlet(s): Sound on Sound; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/14651-OCELOT-Upmixer",
+    "https://www.soundonsound.com/news/ocelot-upmixer-fuse-audio-labs"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Future MB",
+   "developer": "Three-Body Technology",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Dynamics Processor; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/16795-Future-MB",
+    "https://www.gearnews.com/three-body-technology-future-mb-studio/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "VLA-2A Mark II",
+   "developer": "Black Rooster Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Compressor; named by 1 outlet(s): Gearnews; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11340-VLA-2A-Mark-II",
+    "https://www.gearnews.com/black-rooster-audio-vla-2a-mark-ii-opto-compressor-plug-in-gets-big-update/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Open Compressor",
+   "developer": "Woodstock Audio",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Compressor; named by 1 outlet(s): Sound on Sound; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/16138-Open-Compressor",
+    "https://www.soundonsound.com/news/open-compressor-debut-plug-woodstock-audio"
+   ],
+   "score": 3,
+   "new_maker": true,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "SSL Native Bus Compressor 2",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Compressor; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/8651-SSL-Native-Bus-Compressor-2",
+    "https://bedroomproducersblog.com/2026/05/14/ssl-native-bus-compressor-2/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "FlowFilter",
+   "developer": "Stagecraft Software",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Filter; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/17591-FlowFilter",
+    "https://bedroomproducersblog.com/2026/06/18/stagecraft-flowfilter/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "PitchShaper",
+   "developer": "Cableguys",
+   "url": "",
+   "why": "discovery candidate: Plugin Boutique Effects / Pitch Shifter; named by 1 outlet(s): Sound on Sound; official page to find",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/15914-PitchShaper",
+    "https://www.soundonsound.com/news/cableguys-introduce-pitchshaper"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
   }
  ]
 }
