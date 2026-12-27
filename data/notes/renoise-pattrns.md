@@ -18,3 +18,4 @@ For data/listings/renoise-pattrns.md. Never shown on the site.
 - 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Code › Live coding: the scripting guide says it is for "algorithmic or live music coding".
 - 2026-12-27 peer check against rondocode: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 differentiators checked against new peer audiomasher
+- 2026-12-28 peer check against Tulip Creative Computer: differentiators read, nothing to change (agent loop).

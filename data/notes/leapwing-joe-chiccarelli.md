@@ -13,3 +13,4 @@ For data/listings/leapwing-joe-chiccarelli.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Multi-FX beside Leapwing’s Al Schmitt plug-in.
+- 2026-12-28 peer check against Transmutator: comparative claims searched, nothing to change (agent loop).

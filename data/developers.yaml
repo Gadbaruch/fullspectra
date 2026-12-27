@@ -8616,3 +8616,35 @@ michael-edwards:
   about: "Composer who has developed the slippery chicken composition software since 2000."
   checked: false
   source: https://michael-edwards.org/
+
+zestworx:
+  name: "ZestWorx"
+  site: https://zestworx.com/
+  kind: open-source
+  about: "Makes apps for Linux and Android, among them the ZestBay patchbay."
+  checked: false
+  source: https://zestworx.com/zestbay
+
+yulania:
+  name: "Yulania"
+  site: https://zhiyualexzhang.com
+  kind: open-source
+  about: "Alex Zhang’s name for the open-source metering plug-in Grisey."
+  checked: false
+  source: https://github.com/ZhiyuAlexZhang/Grisey
+
+shore-pine-sound-systems:
+  name: "shore pine sound systems"
+  site: https://tulip.computer/
+  kind: open-source
+  about: "Makes the open-source AMY synth engine, the Tulip music computer and Alles speakers."
+  checked: false
+  source: https://tulip.computer/
+
+eduardo-moguillansky:
+  name: "Eduardo Moguillansky"
+  site: https://github.com/gesellkammer
+  kind: open-source
+  about: "Developer in Germany who makes the Python music library maelzel."
+  checked: false
+  source: https://github.com/gesellkammer

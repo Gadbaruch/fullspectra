@@ -18,6 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-11"
 last_update_note: "Latest feature change in the code, 11 Nov 2026 (GitHub); no numbered releases"
 added: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - {"k": "real-time", "why": "Code changes take effect while the music plays."}
   - {"k": "visual", "why": "Knobs, envelopes and step grids are drawn inside the code."}

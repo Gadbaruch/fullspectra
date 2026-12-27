@@ -1,0 +1,17 @@
+# Urban Puncher: curator notes
+
+For data/listings/united-plugins-urban-puncher.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The €59 licence price comes from 2021 press (Sound On Sound, Rekkerd); the maker’s page showed only sale prices.
+- Filed under Gates, de-essers & shapers for its transient and dynamics work; Saturation was the option.
+- “Used by” rests on quotes on the maker’s page.
+- The CLAP news is on the maker’s news page without a date; KVR’s article (about 10 days old in search results) refused our request.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed by the maker’s description (a dynamic process with transient treatment and spectral shaping).

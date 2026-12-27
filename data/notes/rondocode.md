@@ -14,3 +14,4 @@ For data/listings/rondocode.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Live coding: the maker calls it a live-coding environment.
 - 2026-12-27 differentiators checked against new peer audiomasher
+- 2026-12-28 peer check against Tulip Creative Computer: differentiators read, nothing to change (agent loop).

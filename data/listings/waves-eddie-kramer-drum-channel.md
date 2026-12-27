@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Eddie Kramer's drum chain from records by Jimi Hendrix and Led Zeppelin."
   - text: "Aimed at classic rock drums."
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: warm
     why: "Classic rock drum warmth."

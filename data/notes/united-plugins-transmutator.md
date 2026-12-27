@@ -1,0 +1,16 @@
+# Transmutator: curator notes
+
+For data/listings/united-plugins-transmutator.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Filed under Multi-FX because its modes use many kinds of processing; the maker has no category beyond “crossfading tool”.
+- “Used by” rests on a quote on the maker’s page.
+- The CLAP news is on the maker’s news page without a date; KVR’s article (about 10 days old in search results) refused our request.
+- “Used by”: one shared search across Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack, not the full famous-use set. Reddit was not searched.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX from the maker’s description and manual.

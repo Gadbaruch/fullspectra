@@ -12,3 +12,4 @@ For data/listings/crickets-audio-strata.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Metering & analysis: the maker calls it a "multi-track spectrum monitor".
+- 2026-12-28 peer check against Grisey: comparative claims searched, nothing to change (agent loop).

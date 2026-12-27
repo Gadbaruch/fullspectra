@@ -18,3 +18,4 @@ For data/listings/universal-plug-in.md. Never shown on the site.
 - 2026-12-27 comparative claims checked against the new pattrns: still hold (agent loop).
 - 2026-12-27 peer check against rondocode: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 differentiators checked against new peer audiomasher
+- 2026-12-28 peer check against Tulip Creative Computer: differentiators read, nothing to change (agent loop).

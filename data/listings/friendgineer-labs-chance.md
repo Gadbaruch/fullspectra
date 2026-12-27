@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Current download read 27 Dec 2026; no version history found"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: chaotic
     why: "Every roll builds a different chain, and there is no undo."
