@@ -5,19 +5,21 @@ name: "[Saturation & distortion 3]"
 slug: fixture-effects-saturation-distortion-3
 developer: "[Developer B]"
 category: effects/saturation-distortion
-platforms: ["Linux"]
+platforms: ["macOS","Windows"]
 formats: ["CLAP"]
-price_usd: 599
-price_model: subscription
-difficulty: advanced
+price_usd: 9
+price_model: paid
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2006-01"
-last_update: "2008"
-added: 2026-09-13
+first_release: "2015-04"
+last_update: "2019"
+added: 2026-01-27
 keywords:
-  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: transparent, why: "[Why this keyword fits.]" }
+  - { k: glitchy, why: "[Why this keyword fits.]" }
   - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: spacey, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

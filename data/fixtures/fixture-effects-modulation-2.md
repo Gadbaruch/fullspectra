@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Modulation 2]"
 slug: fixture-effects-modulation-2
-developer: "[Developer L]"
+developer: "[Developer B]"
 category: effects/modulation
-platforms: ["macOS","Windows"]
-formats: ["VST3","CLAP","AAX"]
-price_usd: 29
+platforms: ["Linux","Windows"]
+formats: ["CLAP","VST3","AU","LV2"]
+price_usd: 599
 price_model: paid
-difficulty: beginner
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2011-11"
-last_update: "2016"
-added: 2026-08-18
+first_release: "2011-10"
+last_update: "2018"
+added: 2026-12-25
 keywords:
   - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: transparent, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

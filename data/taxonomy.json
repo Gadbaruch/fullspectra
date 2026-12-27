@@ -79,6 +79,12 @@
           ]
         },
         {
+          "slug": "notation",
+          "name": "Notation",
+          "description": "Editors for writing, playing back and printing sheet music.",
+          "sub_shelves": []
+        },
+        {
           "slug": "new-experimental",
           "name": "New & experimental",
           "description": "Young or unusual takes on what a DAW can be.",
@@ -565,8 +571,29 @@
         {
           "slug": "dynamics",
           "name": "Dynamics",
-          "description": "Compressors, limiters, gates and transient shapers.",
-          "sub_shelves": [],
+          "description": "Compressors, limiters, multiband tools, gates, de-essers and transient shapers.",
+          "sub_shelves": [
+            {
+              "slug": "compressors",
+              "name": "Compressors",
+              "description": "Even out the level of a sound, or add weight and glue to it."
+            },
+            {
+              "slug": "limiters-clippers",
+              "name": "Limiters & clippers",
+              "description": "Hold peaks under a ceiling and raise overall loudness."
+            },
+            {
+              "slug": "multiband",
+              "name": "Multiband dynamics",
+              "description": "Compress or expand each part of the frequency range separately."
+            },
+            {
+              "slug": "gates-de-essers-shapers",
+              "name": "Gates, de-essers & shapers",
+              "description": "Cut quiet parts, soften “s” sounds, duck, ride levels or reshape attacks."
+            }
+          ],
           "sample_count": 49,
           "sample_top_products": [
             {

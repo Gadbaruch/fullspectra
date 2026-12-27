@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Live & looping 3]"
 slug: fixture-workstations-live-looping-3
-developer: "[Developer P]"
+developer: "[Developer F]"
 category: workstations/live-looping
-platforms: ["macOS","Windows","Linux"]
+platforms: ["Android","iOS","Linux"]
 formats: ["Standalone"]
-price_usd: 39
+price_usd: 499
 price_model: paid
-difficulty: intermediate
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-04"
+first_release: "2021-07"
 last_update: "2026"
-added: 2026-05-03
+added: 2026-02-14
 keywords:
   - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: immersive, why: "[Why this keyword fits.]" }
-  - { k: hardware-like, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: linear, why: "[Why this keyword fits.]" }
+  - { k: modular, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

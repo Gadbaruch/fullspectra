@@ -3,7 +3,7 @@ schema_version: 14
 name: IHNY-2
 slug: baby-audio-ihny-2
 developer: Baby Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.11+ (Apple Silicon native) · Windows 10+ · Also VST2, 64-bit only · iPhone/iPad app (AUv3 + standalone) on the App Store since 2022-10"
 formats: [VST3, AU, AAX, AUv3]

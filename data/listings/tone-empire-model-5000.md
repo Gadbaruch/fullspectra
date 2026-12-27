@@ -4,7 +4,7 @@ name: "Model 5000"
 slug: tone-empire-model-5000
 developer: Tone Empire
 developer_note: "Plugin maker of analog-modelled compressors, preamps and saturation"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon and Intel) · Windows 10 or later · 64-bit · online activation"
 formats: [VST3, AU, AAX]

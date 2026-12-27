@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Hybrid 3]"
 slug: fixture-instruments-hybrid-3
-developer: "[Developer L]"
+developer: "[Developer C]"
 category: instruments/hybrid
-platforms: ["iOS"]
-formats: ["CLAP"]
-price_usd: 149
+platforms: ["Linux","Windows","macOS"]
+formats: ["AUv3","Standalone"]
+price_usd: 19
 price_model: paid
-difficulty: intermediate
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-08"
-last_update: "2023"
-added: 2026-07-16
+first_release: "2012-04"
+last_update: "2017"
+added: 2026-07-18
 keywords:
+  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: aggressive, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

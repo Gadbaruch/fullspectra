@@ -3,7 +3,7 @@ schema_version: 14
 name: "Fosfat"
 slug: klevgrand-fosfat
 developer: Klevgrand
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon native) · Windows 7 SP1+, 64-bit · iPad (AUv3 and standalone)"
 formats: [VST3, AU, AAX, AUv3, Standalone]

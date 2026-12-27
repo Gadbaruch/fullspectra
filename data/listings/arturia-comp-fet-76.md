@@ -3,7 +3,7 @@ schema_version: 14
 name: "Comp FET-76"
 slug: arturia-comp-fet-76
 developer: Arturia
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 79

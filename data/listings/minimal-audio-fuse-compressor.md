@@ -3,7 +3,7 @@ schema_version: 14
 name: "Fuse Compressor"
 slug: minimal-audio-fuse-compressor
 developer: Minimal Audio
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 49

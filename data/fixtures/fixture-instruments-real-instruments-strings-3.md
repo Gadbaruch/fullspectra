@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Strings 3]"
 slug: fixture-instruments-real-instruments-strings-3
-developer: "[Developer H]"
+developer: "[Developer R]"
 category: instruments/real-instruments/strings
 instrument: ["bass"]
-platforms: ["macOS"]
-formats: ["VST3","AU"]
-price_usd: 9
-price_model: subscription
-difficulty: beginner
+platforms: ["macOS","Windows"]
+formats: ["CLAP","VST3"]
+price_usd: 0
+price_model: free
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2024-10"
-last_update: "2026"
-added: 2026-07-27
+first_release: "2018-10"
+last_update: "2021"
+added: 2026-07-15
 keywords:
+  - { k: aggressive, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

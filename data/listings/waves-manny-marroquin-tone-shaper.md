@@ -3,7 +3,7 @@ schema_version: 14
 name: "Manny Marroquin Tone Shaper"
 slug: waves-manny-marroquin-tone-shaper
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 99

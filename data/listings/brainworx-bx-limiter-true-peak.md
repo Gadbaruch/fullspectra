@@ -3,7 +3,7 @@ schema_version: 14
 name: "bx_limiter True Peak"
 slug: brainworx-bx-limiter-true-peak
 developer: "Brainworx"
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]

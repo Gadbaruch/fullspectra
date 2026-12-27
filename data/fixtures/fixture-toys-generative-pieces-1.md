@@ -5,20 +5,21 @@ name: "[Generative pieces 1]"
 slug: fixture-toys-generative-pieces-1
 developer: "[Developer B]"
 category: toys/generative-pieces
-platforms: ["Web","iOS"]
+platforms: ["Web","macOS"]
 formats: ["Standalone"]
-price_usd: 39
+price_usd: 69
 price_model: paid
-difficulty: expert
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2024-06"
+first_release: "2024-09"
 last_update: "2026"
-added: 2026-09-14
+added: 2026-06-01
 keywords:
   - { k: generative, why: "[Why this keyword fits.]" }
-  - { k: meditative, why: "[Why this keyword fits.]" }
-  - { k: social, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: educational, why: "[Why this keyword fits.]" }
+  - { k: social, why: "[Why this keyword fits.]" }
+  - { k: chaotic, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

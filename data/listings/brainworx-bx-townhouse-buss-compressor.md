@@ -3,7 +3,7 @@ schema_version: 14
 name: "bx_townhouse Buss Compressor"
 slug: brainworx-bx-townhouse-buss-compressor
 developer: "Brainworx"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]

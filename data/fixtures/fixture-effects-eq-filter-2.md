@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[EQ & filter 2]"
 slug: fixture-effects-eq-filter-2
-developer: "[Developer H]"
+developer: "[Developer V]"
 category: effects/eq-filter
-platforms: ["iOS"]
-formats: ["VST3"]
-price_usd: 9
-price_model: paid
-difficulty: advanced
+platforms: ["Linux","Windows","macOS"]
+formats: ["AAX"]
+price_usd: 49
+price_model: subscription
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2011-06"
-last_update: "2015"
-added: 2026-03-11
+first_release: "2006-12"
+last_update: "2013"
+added: 2026-04-04
 keywords:
   - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: spacey, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: glitchy, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

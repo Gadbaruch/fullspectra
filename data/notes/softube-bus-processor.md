@@ -33,3 +33,4 @@ For data/listings/softube-bus-processor.md. Never shown on the site.
 - 2026-12-26 peers checked against VCME: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Bus Processor 670: "unlike the other bus compressors" no longer held (the 670 has the same stereo section), so that line was rewritten (agent loop).
+- 2026-12-27 filed under effects/dynamics/compressors when Dynamics was split into subcategories (agent loop).

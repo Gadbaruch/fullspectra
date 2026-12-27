@@ -3,7 +3,7 @@ schema_version: 14
 name: "API 2500"
 slug: waves-api-2500
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

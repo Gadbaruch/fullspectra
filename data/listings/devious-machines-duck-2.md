@@ -3,7 +3,7 @@ schema_version: 14
 name: "Duck 2"
 slug: devious-machines-duck-2
 developer: Devious Machines
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon native) · Windows 10+ · 64-bit · also VST2"
 formats: [VST3, AU, AAX]

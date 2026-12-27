@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pro-C 3"
 slug: fabfilter-pro-c
 developer: FabFilter
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, iOS]
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Loudener"
 slug: techivation-loudener
 developer: Techivation
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 12 Monterey or later (Intel and Apple Silicon); Windows 7 or later. Also VST2 (64/32-bit on Windows); AAX needs Pro Tools 11 or later"
 formats: [VST3, AU, AAX]

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Dorico"
 slug: steinberg-dorico
 developer: Steinberg
-category: workstations/new-experimental
+category: workstations/notation
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.15 to 15, Windows 10 and 11 (Dorico SE 6 page) · iPad app, iPadOS 17 or later · Steinberg account needed to activate"
 formats: [Standalone]

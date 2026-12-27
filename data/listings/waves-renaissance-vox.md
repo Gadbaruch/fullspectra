@@ -3,7 +3,7 @@ schema_version: 14
 name: "Renaissance Vox"
 slug: waves-renaissance-vox
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 129

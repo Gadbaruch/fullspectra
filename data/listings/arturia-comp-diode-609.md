@@ -3,7 +3,7 @@ schema_version: 14
 name: "Comp DIODE-609"
 slug: arturia-comp-diode-609
 developer: Arturia
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 79

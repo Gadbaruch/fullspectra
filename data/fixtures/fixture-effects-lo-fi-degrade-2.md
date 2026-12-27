@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Lo-fi & degrade 2]"
 slug: fixture-effects-lo-fi-degrade-2
-developer: "[Developer B]"
+developer: "[Developer W]"
 category: effects/lo-fi-degrade
-platforms: ["Linux"]
+platforms: ["macOS","Windows"]
 formats: ["VST3"]
-price_usd: 0
-price_model: free
-difficulty: intermediate
+price_usd: 499
+price_model: paid
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2007-03"
-last_update: "2012"
-added: 2026-09-16
+first_release: "2007-11"
+last_update: "2014"
+added: 2026-06-03
 keywords:
-  - { k: dark, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: glitchy, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

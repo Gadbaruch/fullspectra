@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Winds 3]"
 slug: fixture-instruments-real-instruments-winds-3
-developer: "[Developer R]"
+developer: "[Developer Y]"
 category: instruments/real-instruments/winds
 instrument: ["woodwind"]
-platforms: ["macOS","Windows"]
-formats: ["CLAP","VST3"]
-price_usd: 0
-price_model: free
+platforms: ["macOS","Linux"]
+formats: ["AUv3","Standalone"]
+price_usd: 19
+price_model: paid
 difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2018-10"
-last_update: "2021"
-added: 2026-07-15
+first_release: "2011-05"
+last_update: "2011"
+added: 2026-03-02
 keywords:
-  - { k: aggressive, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

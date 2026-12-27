@@ -3,23 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Drum synths 2]"
 slug: fixture-instruments-drums-percussion-drum-synths-2
-developer: "[Developer A]"
+developer: "[Developer P]"
 category: instruments/drums-percussion/drum-synths
 platforms: ["macOS","Linux","Windows"]
-formats: ["VST3","AU"]
-price_usd: 49
+formats: ["VST3","AU","LV2","AAX"]
+price_usd: 29
 price_model: paid
-difficulty: intermediate
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2006-04"
-last_update: "2008"
-added: 2026-01-21
+first_release: "2022-02"
+last_update: "2022"
+added: 2026-12-07
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

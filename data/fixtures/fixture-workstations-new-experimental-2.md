@@ -5,20 +5,21 @@ name: "[New & experimental 2]"
 slug: fixture-workstations-new-experimental-2
 developer: "[Developer Z]"
 category: workstations/new-experimental
-platforms: ["macOS"]
+platforms: ["macOS","Linux"]
 formats: ["Standalone"]
-price_usd: 599
-price_model: subscription
-difficulty: advanced
+price_usd: 69
+price_model: paid
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2016-12"
-last_update: "2022"
-added: 2026-01-16
+first_release: "2018-08"
+last_update: "2019"
+added: 2026-10-16
 keywords:
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: modular, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: linear, why: "[Why this keyword fits.]" }
+  - { k: immersive, why: "[Why this keyword fits.]" }
+  - { k: loop-based, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

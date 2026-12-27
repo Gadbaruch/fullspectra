@@ -3,7 +3,7 @@ schema_version: 14
 name: "PSP Xenon"
 slug: psp-audioware-psp-xenon
 developer: "PSPaudioware"
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.14+ (Apple silicon and Intel) and Windows 7+ · also VST2 · free iLok account, no dongle needed"
 formats: [VST3, AU, AAX]

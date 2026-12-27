@@ -3,7 +3,7 @@ schema_version: 14
 name: "VC 2A"
 slug: native-instruments-vc-2a
 developer: Native Instruments
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 99

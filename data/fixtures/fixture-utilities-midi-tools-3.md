@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[MIDI tools 3]"
 slug: fixture-utilities-midi-tools-3
-developer: "[Developer W]"
+developer: "[Developer D]"
 category: utilities/midi-tools
 platforms: ["macOS","Windows"]
-formats: ["AU","CLAP"]
+formats: ["CLAP","VST3","LV2"]
 price_usd: 499
 price_model: paid
-difficulty: advanced
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2016-10"
-last_update: "2022"
-added: 2026-05-27
+first_release: "2025-03"
+last_update: "2026"
+added: 2026-01-18
 keywords:
-  - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: hands-on, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: lightweight, why: "[Why this keyword fits.]" }
   - { k: visual, why: "[Why this keyword fits.]" }
+  - { k: detailed, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

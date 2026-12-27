@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[VR & XR worlds 1]"
 slug: fixture-toys-vr-xr-worlds-1
-developer: "[Developer D]"
+developer: "[Developer A]"
 category: toys/vr-xr-worlds
 platforms: ["VR"]
 formats: ["Standalone"]
-price_usd: 49
+price_usd: 149
 price_model: paid
 difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2014-10"
-last_update: "2018"
-added: 2026-09-12
+first_release: "2024-02"
+last_update: "2026"
+added: 2026-03-16
 keywords:
-  - { k: immersive, why: "[Why this keyword fits.]" }
   - { k: chaotic, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: meditative, why: "[Why this keyword fits.]" }
-  - { k: educational, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: social, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

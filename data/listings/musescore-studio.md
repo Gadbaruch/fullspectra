@@ -3,7 +3,7 @@ schema_version: 14
 name: "MuseScore Studio"
 slug: musescore-studio
 developer: MuseScore
-category: workstations/new-experimental
+category: workstations/notation
 platforms: [macOS, Windows, Linux]
 platforms_note: "Installers for macOS and Windows (including a portable version) and AppImages for Linux on Intel and ARM"
 formats: [Standalone]

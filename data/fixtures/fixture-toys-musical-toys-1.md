@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Musical toys 1]"
 slug: fixture-toys-musical-toys-1
-developer: "[Developer W]"
+developer: "[Developer F]"
 category: toys/musical-toys
-platforms: ["Web","macOS"]
+platforms: ["iOS"]
 formats: ["Standalone"]
-price_usd: 299
-price_model: paid
-difficulty: intermediate
+price_usd: 0
+price_model: free
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-03"
-last_update: "2022"
-added: 2026-02-22
+first_release: "2008-08"
+last_update: "2012"
+added: 2026-07-02
 keywords:
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
   - { k: social, why: "[Why this keyword fits.]" }
+  - { k: educational, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: meditative, why: "[Why this keyword fits.]" }
+  - { k: chaotic, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

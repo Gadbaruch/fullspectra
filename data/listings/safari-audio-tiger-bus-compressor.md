@@ -3,7 +3,7 @@ schema_version: 14
 slug: "safari-audio-tiger-bus-compressor"
 name: "Tiger Bus Compressor"
 developer: "Safari Audio"
-category: "effects/dynamics"
+category: effects/dynamics/compressors
 platforms: ["macOS", "Windows"]
 platforms_note: "macOS 10.13+ · Windows 8+ 64-bit (no AU) · Max for Live device included · activation on up to 4 machines, works offline"
 formats: ["VST3", "AU", "AAX", "Standalone"]

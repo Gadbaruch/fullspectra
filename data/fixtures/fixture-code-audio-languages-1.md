@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Audio languages 1]"
 slug: fixture-code-audio-languages-1
-developer: "[Developer L]"
+developer: "[Developer R]"
 category: code/audio-languages
-platforms: ["Linux","Web","Windows"]
+platforms: ["macOS","Windows","Linux"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: beginner
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-09"
-last_update: "2025"
-added: 2026-07-19
+first_release: "2023-11"
+last_update: "2026"
+added: 2026-08-03
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
-  - { k: low-level, why: "[Why this keyword fits.]" }
+  - { k: high-level, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: live, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

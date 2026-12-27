@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pro-L 2"
 slug: fabfilter-pro-l
 developer: FabFilter
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows, iOS]
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid

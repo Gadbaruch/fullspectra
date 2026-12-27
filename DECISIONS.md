@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-27 — Dynamics split into four subcategories; new Notation category (by the agent loop, Sunday categorisation)
+- **Dynamics** held 146 tools, and limiters, multiband tools and de-essers were hard to pick out among 76 compressors. New subcategories: `compressors` (76), `limiters-clippers` (23), `multiband` (17), `gates-de-essers-shapers` (30; also duckers and level riders). Filed from each listing's own summary; tools that do several jobs (SKYE Dynamics, Zip, eMo D5, C1, Solid Dynamics) stay with the compressors.
+- **Notation** (`workstations/notation`): Sibelius, Dorico, MuseScore Studio, Crescendo, Flat and ABC Music Maker sat in New & experimental ("young or unusual takes on what a DAW can be"), which doesn't describe them.
+- No public URL was renamed or removed, so no redirects: `/effects/dynamics/` still lists everything. Kind labels, icons, drawings, brief and fixtures updated. The five new pages have no beginner's guide yet; the Dynamics guide covers all four kinds.
+- *Undo:* revert this commit.
+
 ## 13 Dec 2026: "shelf" becomes "category" everywhere visitors read it (Gad)
 Visitors didn't know what a shelf was, and the word clashes with EQ shelves. Every visible use now says category (or subcategory): page text, guides, listing differentiators ("the only … in this category"), aria labels. EQ terms (high shelf, low shelf) stay. Code, routes and data keys still say shelf; that's internal. The listing skill now tells new listings to write "in this category".
 

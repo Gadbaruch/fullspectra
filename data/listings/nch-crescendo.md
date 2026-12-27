@@ -4,7 +4,7 @@ name: "Crescendo"
 slug: nch-crescendo
 developer: NCH Software
 developer_note: "Australian maker of a large range of Windows and Mac utilities, including the WavePad audio editor and MixPad"
-category: workstations/new-experimental
+category: workstations/notation
 platforms: [Windows, macOS, iOS, Android]
 platforms_note: "Windows 7–11 and macOS 10.5+ from NCH; iOS and Android apps; the Steam edition is Windows only"
 formats: [Standalone]

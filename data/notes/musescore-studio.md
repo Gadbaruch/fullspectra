@@ -26,3 +26,4 @@ For data/listings/musescore-studio.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Eidolophone MELODY: still hold (agent loop).
 - 2026-12-24 differentiators checked against Anklang; no change
 - 2026-12-26 peers checked against MAGDA: comparative claims searched, none broken (agent loop).
+- 2026-12-27 moved from New & experimental to the new Notation category (agent loop).

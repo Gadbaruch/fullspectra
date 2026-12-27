@@ -3,7 +3,7 @@ schema_version: 14
 name: "bx_clipper"
 slug: brainworx-bx-clipper
 developer: "Brainworx"
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 125

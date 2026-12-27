@@ -3,23 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Routing 3]"
 slug: fixture-utilities-routing-3
-developer: "[Developer M]"
+developer: "[Developer N]"
 category: utilities/routing
-platforms: ["macOS","Windows"]
-formats: ["CLAP","AAX","VST3"]
-price_usd: 199
+platforms: ["Linux","Windows"]
+formats: ["VST3"]
+price_usd: 49
 price_model: paid
-difficulty: expert
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-02"
-last_update: "2022"
-added: 2026-05-16
+first_release: "2007-12"
+last_update: "2009"
+added: 2026-06-15
 keywords:
-  - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: automatic, why: "[Why this keyword fits.]" }
   - { k: hands-on, why: "[Why this keyword fits.]" }
-  - { k: visual, why: "[Why this keyword fits.]" }
-  - { k: lightweight, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: detailed, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Linear Phase Multiband Compressor"
 slug: waves-linear-phase-multiband-compressor
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

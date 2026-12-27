@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Modular & patching 3]"
 slug: fixture-workstations-modular-patching-3
-developer: "[Developer C]"
+developer: "[Developer F]"
 category: workstations/modular-patching
-platforms: ["iOS","Linux"]
+platforms: ["macOS","Windows"]
 formats: ["Standalone"]
-price_usd: 19
+price_usd: 9
 price_model: paid
-difficulty: expert
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2016-03"
-last_update: "2021"
-added: 2026-01-12
+first_release: "2014-12"
+last_update: "2017"
+added: 2026-10-28
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: modular, why: "[Why this keyword fits.]" }
   - { k: collaborative, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: modular, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: immersive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

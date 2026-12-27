@@ -3,7 +3,7 @@ schema_version: 14
 name: "G8"
 slug: unfiltered-audio-g8
 developer: "Unfiltered Audio"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 35

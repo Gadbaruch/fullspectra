@@ -3,7 +3,7 @@ schema_version: 14
 name: "VLA-FET"
 slug: black-rooster-audio-vla-fet
 developer: "Black Rooster Audio"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Intel and Apple silicon) · Windows 7+ · also VST2 · 14-day trial needs a free account · online or offline activation, no dongle"
 formats: [VST3, AU, AAX]

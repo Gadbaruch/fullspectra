@@ -3,7 +3,7 @@ schema_version: 14
 name: "SSL Native X-Comp"
 slug: ssl-x-comp
 developer: "Solid State Logic"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "Universal binary with native Apple silicon support (SSL) · also VST2"
 formats: [VST3, AU, AAX]

@@ -3,7 +3,7 @@ schema_version: 14
 name: "G3 MultiBusComp"
 slug: ssl-g3-multibuscomp
 developer: "Solid State Logic"
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 platforms_note: "macOS 11 or later and Windows 10 or later at launch (MusicRadar) · 64-bit · iLok account · VST2 also offered"
 formats: [VST3, AU, AAX]

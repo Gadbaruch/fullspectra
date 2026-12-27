@@ -3,7 +3,7 @@ schema_version: 14
 name: "Bark24 | Dyn"
 slug: fsk-audio-bark24-dyn
 developer: FSK Audio
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 platforms_note: "iLok licence (free iLok account and License Manager; no physical iLok needed) · OS minimums not published"
 formats: [VST3, AU, AAX]

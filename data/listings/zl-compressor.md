@@ -3,7 +3,7 @@ schema_version: 14
 name: "ZL Compressor"
 slug: zl-compressor
 developer: "ZL Audio"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, Linux]
 formats: [VST3, AU, LV2]
 price_usd: 0

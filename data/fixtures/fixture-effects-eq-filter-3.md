@@ -5,19 +5,21 @@ name: "[EQ & filter 3]"
 slug: fixture-effects-eq-filter-3
 developer: "[Developer B]"
 category: effects/eq-filter
-platforms: ["Windows","macOS","Linux"]
-formats: ["AU","VST3","AAX"]
-price_usd: 29
+platforms: ["Linux"]
+formats: ["VST3","CLAP","AU","LV2"]
+price_usd: 19
 price_model: paid
-difficulty: expert
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2015-04"
-last_update: "2022"
-added: 2026-09-27
+first_release: "2009-10"
+last_update: "2016"
+added: 2026-06-24
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
-  - { k: transparent, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: glitchy, why: "[Why this keyword fits.]" }
+  - { k: dark, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
+  - { k: bright, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

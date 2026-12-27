@@ -3,7 +3,7 @@ schema_version: 14
 name: "CLA-2A"
 slug: waves-cla-2a
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

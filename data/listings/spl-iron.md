@@ -4,7 +4,7 @@ name: "IRON"
 slug: spl-iron
 developer: "SPL"
 developer_note: "German studio hardware maker (Sound Performance Lab); its plug-ins are sold through Plugin Alliance; IRON uses Brainworx's Tolerance Modeling Technology"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 150

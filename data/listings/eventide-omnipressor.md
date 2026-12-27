@@ -3,7 +3,7 @@ schema_version: 14
 name: "Omnipressor"
 slug: eventide-omnipressor
 developer: Eventide
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.14+ (Intel and Apple Silicon) · Windows 10+, x64 · also VST2 · iLok account required (no dongle needed) · no iOS version"
 formats: [VST3, AU, AAX]

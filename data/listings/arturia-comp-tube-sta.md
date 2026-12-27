@@ -3,7 +3,7 @@ schema_version: 14
 name: "Comp TUBE-STA"
 slug: arturia-comp-tube-sta
 developer: Arturia
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 79

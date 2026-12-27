@@ -3,7 +3,7 @@ schema_version: 14
 name: "Smack Attack"
 slug: waves-smack-attack
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 79

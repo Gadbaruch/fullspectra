@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Spectral & granular 2]"
 slug: fixture-effects-spectral-granular-2
-developer: "[Developer M]"
+developer: "[Developer H]"
 category: effects/spectral-granular
 platforms: ["Linux","Windows"]
-formats: ["AAX"]
-price_usd: 9
-price_model: paid
-difficulty: expert
+formats: ["LV2","CLAP"]
+price_usd: 0
+price_model: free
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2005-05"
-last_update: "2007"
-added: 2026-06-25
+first_release: "2015-12"
+last_update: "2016"
+added: 2026-10-07
 keywords:
-  - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
   - { k: bright, why: "[Why this keyword fits.]" }
+  - { k: dark, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

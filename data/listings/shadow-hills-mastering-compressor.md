@@ -4,7 +4,7 @@ name: "Shadow Hills Mastering Compressor"
 slug: shadow-hills-mastering-compressor
 developer: "Shadow Hills Industries"
 developer_note: "US maker of boutique studio hardware; this plug-in was modelled by Brainworx and is sold through Plugin Alliance"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]

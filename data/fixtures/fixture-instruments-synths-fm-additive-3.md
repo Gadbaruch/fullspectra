@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[FM & additive 3]"
 slug: fixture-instruments-synths-fm-additive-3
-developer: "[Developer Y]"
+developer: "[Developer W]"
 category: instruments/synths/fm-additive
-platforms: ["Linux"]
-formats: ["CLAP"]
-price_usd: 599
-price_model: subscription
-difficulty: advanced
+platforms: ["macOS","Linux","Windows"]
+formats: ["AAX","VST3","AU"]
+price_usd: 149
+price_model: paid
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-09"
-last_update: "2022"
-added: 2026-08-04
+first_release: "2018-11"
+last_update: "2020"
+added: 2026-02-28
 keywords:
+  - { k: aggressive, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Richter"
 slug: klevgrand-richter
 developer: Klevgrand
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS 10.13+ (Apple Silicon native) and Windows 7 SP1+ · 64-bit AU, VST or AAX host · iPad version on the App Store"
 formats: [VST3, AU, AAX, AUv3]

@@ -4,7 +4,7 @@ name: "MIGAMO CLIPPER"
 slug: migamo-clipper
 developer: "Migamo"
 developer_note: "Migamo is the plug-in label of producer and developer Mike Gao, who also makes the Polymachine beat-making app for iPhone and iPad."
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 13 or later (VST3, AU, AAX) · Windows 64-bit (VST3) · AAX for Pro Tools on Mac only · comes only in The FL Pack, one licence key for 2 computers"
 formats: [VST3, AU, AAX]

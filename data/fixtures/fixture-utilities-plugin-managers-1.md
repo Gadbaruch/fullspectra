@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Plugin managers 1]"
 slug: fixture-utilities-plugin-managers-1
-developer: "[Developer W]"
+developer: "[Developer C]"
 category: utilities/plugin-managers
-platforms: ["Windows"]
+platforms: ["macOS"]
 formats: ["Standalone"]
 price_usd: 0
 price_model: free
-difficulty: expert
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-10"
-last_update: "2026"
-added: 2026-07-24
+first_release: "2016-08"
+last_update: "2023"
+added: 2026-03-20
 keywords:
-  - { k: visual, why: "[Why this keyword fits.]" }
-  - { k: hands-on, why: "[Why this keyword fits.]" }
+  - { k: detailed, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
   - { k: lightweight, why: "[Why this keyword fits.]" }
+  - { k: hands-on, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

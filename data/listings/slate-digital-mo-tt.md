@@ -4,7 +4,7 @@ name: "MO-TT"
 slug: slate-digital-mo-tt
 developer: Slate Digital
 developer_note: "Plugin company behind the Complete Access subscription; joined Solid State Logic’s group in 2025"
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 platforms_note: "macOS 14 or later (Intel or Apple Silicon) · Windows 64-bit"
 formats: [VST3, AU, AAX]

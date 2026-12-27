@@ -3,7 +3,7 @@ schema_version: 14
 name: "RoughRider3"
 slug: audio-damage-roughrider3
 developer: Audio Damage
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, Linux, iOS]
 platforms_note: "macOS 10.13+ (Universal Binary 2): CLAP, VST3, VST2, AU, AAX · Windows 10+: CLAP, VST3, VST2, AAX · Linux (Ubuntu 20+): CLAP, VST3, VST2, LV2 · 64-bit host required · iPhone and iPad (iOS 13+) as AUv3 · no DRM"
 formats: [VST3, AU, AAX, CLAP, LV2, AUv3]

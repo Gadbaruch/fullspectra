@@ -3,7 +3,7 @@ schema_version: 14
 name: "alpha compressor V2"
 slug: elysia-alpha-compressor
 developer: "elysia"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 150

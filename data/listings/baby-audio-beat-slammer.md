@@ -3,7 +3,7 @@ schema_version: 14
 name: Beat Slammer
 slug: baby-audio-beat-slammer
 developer: Baby Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 0

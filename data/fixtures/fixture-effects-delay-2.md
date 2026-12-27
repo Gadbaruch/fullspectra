@@ -3,21 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Delay 2]"
 slug: fixture-effects-delay-2
-developer: "[Developer H]"
+developer: "[Developer Y]"
 category: effects/delay
-platforms: ["macOS","Windows"]
-formats: ["AAX","CLAP"]
-price_usd: 499
+platforms: ["macOS"]
+formats: ["LV2"]
+price_usd: 99
 price_model: paid
-difficulty: beginner
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2008-05"
-last_update: "2010"
-added: 2026-03-11
+first_release: "2010-05"
+last_update: "2013"
+added: 2026-11-20
 keywords:
-  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
   - { k: transparent, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: dark, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

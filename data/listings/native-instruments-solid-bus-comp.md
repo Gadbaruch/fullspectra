@@ -3,7 +3,7 @@ schema_version: 14
 name: "Solid Bus Comp"
 slug: native-instruments-solid-bus-comp
 developer: Native Instruments
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 99

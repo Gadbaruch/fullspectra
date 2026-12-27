@@ -3,7 +3,7 @@ schema_version: 14
 name: Lens
 slug: auburn-sounds-lens
 developer: Auburn Sounds
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms:
 - macOS
 - Windows

@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Voices 3]"
 slug: fixture-instruments-real-instruments-voices-3
-developer: "[Developer L]"
+developer: "[Developer K]"
 category: instruments/real-instruments/voices
 instrument: ["choir"]
-platforms: ["macOS","Windows","Linux"]
-formats: ["LV2","VST3","AU","AAX"]
-price_usd: 499
+platforms: ["Windows","macOS","Linux"]
+formats: ["AAX"]
+price_usd: 69
 price_model: paid
-difficulty: expert
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2009-09"
-last_update: "2016"
-added: 2026-12-18
+first_release: "2006-04"
+last_update: "2012"
+added: 2026-05-19
 keywords:
+  - { k: aggressive, why: "[Why this keyword fits.]" }
   - { k: evolving, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: vintage, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

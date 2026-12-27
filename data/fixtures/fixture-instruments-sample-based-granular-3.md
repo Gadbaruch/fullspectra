@@ -3,23 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Granular 3]"
 slug: fixture-instruments-sample-based-granular-3
-developer: "[Developer C]"
+developer: "[Developer Y]"
 category: instruments/sample-based/granular
-platforms: ["iOS"]
-formats: ["LV2"]
-price_usd: 49
-price_model: subscription
+platforms: ["Linux","macOS","Windows"]
+formats: ["CLAP","LV2","AAX"]
+price_usd: 19
+price_model: paid
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2021-04"
-last_update: "2022"
-added: 2026-08-24
+first_release: "2017-01"
+last_update: "2021"
+added: 2026-11-01
 keywords:
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
   - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

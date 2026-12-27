@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[New & experimental 1]"
 slug: fixture-workstations-new-experimental-1
-developer: "[Developer Q]"
+developer: "[Developer W]"
 category: workstations/new-experimental
-platforms: ["Linux"]
+platforms: ["macOS"]
 formats: ["Standalone"]
-price_usd: 299
+price_usd: 599
 price_model: paid
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-07"
-last_update: "2022"
-added: 2026-06-27
+first_release: "2021-01"
+last_update: "2023"
+added: 2026-04-26
 keywords:
-  - { k: generative, why: "[Why this keyword fits.]" }
   - { k: immersive, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: modular, why: "[Why this keyword fits.]" }
-  - { k: collaborative, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

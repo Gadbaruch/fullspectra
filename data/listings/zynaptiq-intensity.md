@@ -3,7 +3,7 @@ schema_version: 14
 name: "INTENSITY 2"
 slug: zynaptiq-intensity
 developer: Zynaptiq
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

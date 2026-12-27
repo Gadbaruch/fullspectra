@@ -3,7 +3,7 @@ schema_version: 14
 name: "Spherix Immersive Compressor & Limiter"
 slug: waves-spherix-immersive-compressor-limiter
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 199

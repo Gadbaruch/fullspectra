@@ -3,7 +3,7 @@ schema_version: 14
 name: "DUCK 2"
 slug: blok-duck-2
 developer: "BLOK Audio"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "Mac: Apple Silicon only, AU and VST3 · Windows 11 x64: VST3 · installed with the BLOK Manager app (macOS 13.5 or later) and a BLOK account; an authorised computer works offline for up to 7 days"
 formats: [AU, VST3]

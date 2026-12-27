@@ -3,7 +3,7 @@ schema_version: 14
 name: "IPA 25"
 slug: pulsar-audio-ipa-25
 developer: Pulsar Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11 or later (Intel and Apple Silicon) · Windows 10 or 11 · 64-bit · also VST2 · iLok account needed"
 formats: [VST3, AU, AAX]

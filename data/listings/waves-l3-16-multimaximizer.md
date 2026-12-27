@@ -3,7 +3,7 @@ schema_version: 14
 name: "L3-16 Multimaximizer"
 slug: waves-l3-16-multimaximizer
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

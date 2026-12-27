@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pro-DS"
 slug: fabfilter-pro-ds
 developer: FabFilter
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows, iOS]
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid

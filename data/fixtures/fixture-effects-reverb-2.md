@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Reverb 2]"
 slug: fixture-effects-reverb-2
-developer: "[Developer K]"
+developer: "[Developer H]"
 category: effects/reverb
-platforms: ["macOS"]
-formats: ["LV2","CLAP","AU","VST3"]
-price_usd: 149
+platforms: ["macOS","Windows"]
+formats: ["AAX","CLAP"]
+price_usd: 499
 price_model: paid
-difficulty: expert
+difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2014-02"
-last_update: "2020"
-added: 2026-04-05
+first_release: "2008-05"
+last_update: "2010"
+added: 2026-03-11
 keywords:
-  - { k: cheap-but-special, why: "[Why this keyword fits.]" }
-  - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
   - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: transparent, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

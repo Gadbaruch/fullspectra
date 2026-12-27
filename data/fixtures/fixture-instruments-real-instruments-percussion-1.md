@@ -3,22 +3,24 @@ schema_version: 8
 fixture: true
 name: "[Percussion 1]"
 slug: fixture-instruments-real-instruments-percussion-1
-developer: "[Developer E]"
+developer: "[Developer R]"
 category: instruments/real-instruments/percussion
 instrument: ["mallets"]
-platforms: ["iOS"]
-formats: ["VST3","CLAP"]
-price_usd: 49
-price_model: subscription
-difficulty: beginner
+platforms: ["macOS","Windows"]
+formats: ["CLAP","AAX","LV2"]
+price_usd: 39
+price_model: paid
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2025-12"
-last_update: "2026"
-added: 2026-08-03
+first_release: "2019-07"
+last_update: "2021"
+added: 2026-12-20
 keywords:
+  - { k: warm, why: "[Why this keyword fits.]" }
   - { k: vintage, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: evolving, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

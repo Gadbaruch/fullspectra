@@ -4,7 +4,7 @@ name: "VSC-2"
 slug: vertigo-vsc-2
 developer: "Vertigo Sound"
 developer_note: "Studio hardware maker of the VSC-2 compressor; the plug-in is sold through Plugin Alliance"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP/AudioSuite · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]

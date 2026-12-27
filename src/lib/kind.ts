@@ -4,7 +4,7 @@
 import { resolvePath } from './taxonomy';
 
 const KIND: Record<string, string> = {
-  'workstations/full-daws': 'DAW', 'workstations/new-experimental': 'Experimental workstation', 'workstations/trackers': 'Tracker',
+  'workstations/full-daws': 'DAW', 'workstations/new-experimental': 'Experimental workstation', 'workstations/trackers': 'Tracker', 'workstations/notation': 'Notation editor',
   'workstations/browser-daws': 'Browser DAW', 'workstations/plugin-hosts': 'Plugin host', 'workstations/grooveboxes': 'Groovebox',
   'workstations/live-looping': 'Live & looping tool', 'workstations/modular-patching': 'Modular patching environment',
   'instruments/synths': 'Synth', 'instruments/synths/wavetable': 'Wavetable synth', 'instruments/synths/analog-style': 'Analog-style synth',
@@ -15,6 +15,7 @@ const KIND: Record<string, string> = {
   'instruments/drums-percussion': 'Drum instrument', 'instruments/drums-percussion/drum-kits': 'Drum kit', 'instruments/drums-percussion/drum-samplers': 'Drum sampler',
   'instruments/drums-percussion/drum-synths': 'Drum synth', 'instruments/hybrid': 'Hybrid instrument', 'instruments/experimental': 'Experimental instrument',
   'effects/reverb': 'Reverb', 'effects/delay': 'Delay', 'effects/saturation-distortion': 'Saturation & distortion', 'effects/amp-sims': 'Amp sim', 'effects/dynamics': 'Compressor / dynamics',
+  'effects/dynamics/compressors': 'Compressor', 'effects/dynamics/limiters-clippers': 'Limiter / clipper', 'effects/dynamics/multiband': 'Multiband dynamics', 'effects/dynamics/gates-de-essers-shapers': 'Gate / de-esser / shaper',
   'effects/eq-filter': 'EQ & filter', 'effects/channel-strips': 'Channel strip', 'effects/modulation': 'Modulation effect', 'effects/stereo-imaging': 'Stereo & imaging tool', 'effects/pitch-vocal': 'Pitch & vocal effect',
   'effects/spectral-granular': 'Spectral & granular effect', 'effects/multi-fx': 'Multi-effect', 'effects/lo-fi-degrade': 'Lo-fi effect',
   'utilities/metering-analysis': 'Meter & analyser', 'utilities/routing': 'Audio routing utility', 'utilities/sample-management': 'Sample manager',

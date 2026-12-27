@@ -4,7 +4,7 @@ name: "FL RECLAIMER"
 slug: migamo-fl-reclaimer
 developer: "Migamo"
 developer_note: "Migamo is the plug-in label of producer and developer Mike Gao, who also makes the Polymachine beat-making app for iPhone and iPad."
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 11 or later, Apple Silicon and Intel (VST3, AU) · Windows 10 or 11, 64-bit (VST3) · licence key for 2 computers"
 formats: [VST3, AU]

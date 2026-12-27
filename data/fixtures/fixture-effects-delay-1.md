@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Delay 1]"
 slug: fixture-effects-delay-1
-developer: "[Developer B]"
+developer: "[Developer M]"
 category: effects/delay
-platforms: ["Linux","Windows"]
-formats: ["AU"]
+platforms: ["macOS","Windows"]
+formats: ["AU","LV2","VST3","AAX"]
 price_usd: 0
 price_model: free
-difficulty: beginner
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2025-03"
+first_release: "2024-09"
 last_update: "2026"
-added: 2026-02-18
+added: 2026-12-11
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: dark, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: glitchy, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -3,7 +3,7 @@ schema_version: 14
 name: SSL X-Limit
 slug: ssl-x-limit
 developer: Solid State Logic
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms:
   - macOS
   - Windows

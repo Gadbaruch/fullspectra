@@ -3,7 +3,7 @@ schema_version: 14
 name: OTT
 slug: xfer-ott
 developer: Xfer Records
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon native since 1.31) · Windows 64-bit · Also VST2"
 formats: [VST3, AU, AAX]

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Re-Esser"
 slug: wavesfactory-re-esser
 developer: Wavesfactory
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.9 or later (Intel and Apple Silicon native), Windows 7, 8 or 10, 64-bit only; also VST2; serial number and licence file, no iLok, up to three of your own computers"
 formats: [VST3, AU, AAX]

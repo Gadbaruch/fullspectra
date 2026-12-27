@@ -3,7 +3,7 @@ schema_version: 14
 name: "Quantum"
 slug: wavesfactory-quantum
 developer: Wavesfactory
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.9+ (Intel and Apple Silicon) and Windows 7, 8 or 10, 64-bit · also VST2 · serial number, no iLok"
 formats: [VST3, AU, AAX]

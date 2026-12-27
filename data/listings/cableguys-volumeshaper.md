@@ -3,7 +3,7 @@ schema_version: 14
 name: "VolumeShaper 7"
 slug: cableguys-volumeshaper
 developer: Cableguys
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "Windows 7+ (VST2, VST3, AAX) · macOS 10.15+ (VST2, VST3, AU, AAX) · runs inside ShaperBox 3"
 formats: [VST3, AU, AAX]

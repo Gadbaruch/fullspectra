@@ -3,7 +3,7 @@ schema_version: 14
 name: "VCME (Vulf Compressor Mastering Edition)"
 slug: goodhertz-vcme
 developer: "Goodhertz"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13 or later (AAX, AU, VST, VST3) · Windows 10 or later (AAX, VST, VST3) · 64-bit only · needs a free Goodhertz.com account"
 formats: [VST3, AU, AAX]

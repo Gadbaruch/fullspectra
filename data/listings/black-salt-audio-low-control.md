@@ -3,7 +3,7 @@ schema_version: 14
 name: Low Control
 slug: black-salt-audio-low-control
 developer: Black Salt Audio
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms:
 - macOS
 - Windows

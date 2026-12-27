@@ -3,7 +3,7 @@ schema_version: 14
 name: "Relab 176"
 slug: relab-176
 developer: Relab Development
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15+ (Apple Silicon M1 or newer) · Windows 10+ 64-bit (CPU with AVX2) · iLok account (dongle optional)"
 formats: [VST3, AU, AAX]

@@ -3,7 +3,7 @@ schema_version: 14
 name: Presswerk
 slug: u-he-presswerk
 developer: u-he
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows, Linux]
 formats: [VST3, AU, AAX, CLAP]
 price_usd: 129

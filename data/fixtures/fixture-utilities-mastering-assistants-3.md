@@ -3,21 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Mastering assistants 3]"
 slug: fixture-utilities-mastering-assistants-3
-developer: "[Developer M]"
+developer: "[Developer Y]"
 category: utilities/mastering-assistants
-platforms: ["Linux"]
-formats: ["Standalone"]
-price_usd: 0
-price_model: free
+platforms: ["macOS"]
+formats: ["VST3","LV2","CLAP"]
+price_usd: 29
+price_model: subscription
 difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2006-01"
-last_update: "2008"
-added: 2026-03-07
+first_release: "2019-05"
+last_update: "2026"
+added: 2026-02-01
 keywords:
-  - { k: lightweight, why: "[Why this keyword fits.]" }
-  - { k: hands-on, why: "[Why this keyword fits.]" }
   - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: detailed, why: "[Why this keyword fits.]" }
+  - { k: visual, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

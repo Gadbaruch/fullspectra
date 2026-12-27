@@ -3,7 +3,7 @@ schema_version: 14
 name: Velvet
 slug: izotope-velvet
 developer: iZotope
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms:
 - macOS
 - Windows

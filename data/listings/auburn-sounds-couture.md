@@ -3,7 +3,7 @@ schema_version: 14
 name: "Couture"
 slug: auburn-sounds-couture
 developer: "Auburn Sounds"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15+, Windows 7+, Ubuntu 22.04+ · also VST2 and an FL Studio version"
 formats: [VST3, AU, AAX, CLAP, LV2]

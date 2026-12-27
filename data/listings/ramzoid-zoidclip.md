@@ -4,7 +4,7 @@ name: "zoidclip"
 slug: ramzoid-zoidclip
 developer: "Ramzoid"
 developer_note: "Ramzoid is a producer and YouTuber who sells his own plugins and drum kits from ramzoid.com."
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS (Apple Silicon and Intel): AU and VST3 · Windows: VST3 · 44.1 to 192 kHz · download link by email"
 formats: [VST3, AU]

@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pulsar 1178"
 slug: pulsar-audio-1178
 developer: Pulsar Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows plugin; also VST2. iLok account needed for activation"
 formats: [VST3, AU, AAX]

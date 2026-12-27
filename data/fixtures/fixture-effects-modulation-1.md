@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Modulation 1]"
 slug: fixture-effects-modulation-1
-developer: "[Developer R]"
+developer: "[Developer B]"
 category: effects/modulation
-platforms: ["iOS"]
+platforms: ["Linux"]
 formats: ["AUv3","Standalone"]
-price_usd: 0
-price_model: free
-difficulty: advanced
+price_usd: 99
+price_model: paid
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2023-12"
-last_update: "2026"
-added: 2026-06-01
+first_release: "2024-06"
+last_update: "2025"
+added: 2026-06-16
 keywords:
-  - { k: transparent, why: "[Why this keyword fits.]" }
-  - { k: spacey, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: glitchy, why: "[Why this keyword fits.]" }
   - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

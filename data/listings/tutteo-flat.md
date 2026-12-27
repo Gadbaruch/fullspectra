@@ -3,7 +3,7 @@ schema_version: 14
 name: Flat
 slug: tutteo-flat
 developer: Tutteo
-category: workstations/new-experimental
+category: workstations/notation
 platforms:
 - Web
 - macOS

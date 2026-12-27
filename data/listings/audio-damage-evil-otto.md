@@ -3,7 +3,7 @@ schema_version: 14
 name: "Evil Otto"
 slug: audio-damage-evil-otto
 developer: Audio Damage
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows, Linux, iOS]
 platforms_note: "macOS 10.13+ (Universal Binary 2): CLAP, VST3, AAX, AU · Windows 10+: CLAP, VST3, AAX · Linux (Ubuntu 20+): CLAP, VST3, LV2 · 64-bit DAW required · iPhone and iPad (iOS 13+ per Audio Damage, 12+ per the App Store) as AUv3 · no DRM"
 formats: [VST3, AU, AAX, CLAP, LV2, AUv3]

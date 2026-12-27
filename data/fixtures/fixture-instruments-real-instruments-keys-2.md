@@ -3,24 +3,24 @@ schema_version: 8
 fixture: true
 name: "[Keys 2]"
 slug: fixture-instruments-real-instruments-keys-2
-developer: "[Developer E]"
+developer: "[Developer Z]"
 category: instruments/real-instruments/keys
 instrument: ["electric-piano"]
-platforms: ["Windows"]
-formats: ["CLAP","AU"]
-price_usd: 69
-price_model: paid
-difficulty: expert
+platforms: ["Windows","macOS"]
+formats: ["VST3","LV2","CLAP","AU"]
+price_usd: 599
+price_model: subscription
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2012-06"
-last_update: "2018"
-added: 2026-11-14
+first_release: "2019-01"
+last_update: "2026"
+added: 2026-07-25
 keywords:
-  - { k: gritty, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: ensemble, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: glassy, why: "[Why this keyword fits.]" }
+  - { k: aggressive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

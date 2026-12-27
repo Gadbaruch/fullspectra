@@ -4,7 +4,7 @@ name: "Transient Designer Plus"
 slug: spl-transient-designer-plus
 developer: "SPL"
 developer_note: "German studio hardware maker (Sound Performance Lab); its plug-ins are sold through Plugin Alliance"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "macOS 13–26 (Intel or Apple Silicon) · Windows 10–11 · also VST2 · AAX Native/DSP · activated with a Plugin Alliance account"
 formats: [VST3, AU, AAX]

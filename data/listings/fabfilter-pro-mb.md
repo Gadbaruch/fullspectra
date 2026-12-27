@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pro-MB"
 slug: fabfilter-pro-mb
 developer: FabFilter
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows, iOS]
 formats: [VST3, AU, AAX, CLAP, AUv3]
 price_model: paid

@@ -3,7 +3,7 @@ schema_version: 14
 name: AL-1
 slug: naturl-audio-al-1
 developer: Naturl Audio
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms:
   - macOS
   - Windows

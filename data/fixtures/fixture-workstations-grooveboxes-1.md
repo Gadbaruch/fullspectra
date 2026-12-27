@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Grooveboxes 1]"
 slug: fixture-workstations-grooveboxes-1
-developer: "[Developer D]"
+developer: "[Developer Z]"
 category: workstations/grooveboxes
-platforms: ["macOS"]
+platforms: ["Windows"]
 formats: ["Standalone"]
-price_usd: 0
-price_model: free
+price_usd: 39
+price_model: paid
 difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2010-07"
-last_update: "2015"
-added: 2026-09-13
+first_release: "2024-09"
+last_update: "2026"
+added: 2026-07-05
 keywords:
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
-  - { k: linear, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
+  - { k: hardware-like, why: "[Why this keyword fits.]" }
+  - { k: linear, why: "[Why this keyword fits.]" }
   - { k: modular, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

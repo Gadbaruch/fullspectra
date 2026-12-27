@@ -3,7 +3,7 @@ schema_version: 14
 name: "Capitol Mastering Compressor"
 slug: universal-audio-capitol-mastering-compressor
 developer: Universal Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 11 or later · Windows 10 or 11 · UADx native plug-in, no UA hardware needed · iLok account, three activations (USB key optional)"
 formats: [VST3, AU, AAX]

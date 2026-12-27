@@ -3,7 +3,7 @@ schema_version: 14
 name: "LOUD"
 slug: zynaptiq-loud
 developer: Zynaptiq
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15 or later · Windows 10 or later · 64-bit · AAX includes AudioSuite · PACE/iLok activation (machine or iLok 2)"
 formats: [VST3, AU, AAX]

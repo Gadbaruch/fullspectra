@@ -3,7 +3,7 @@ schema_version: 14
 name: "Bus Processor 670"
 slug: "softube-bus-processor-670"
 developer: "Softube"
-category: "effects/dynamics"
+category: effects/dynamics/compressors
 platforms:
   - "macOS"
   - "Windows"

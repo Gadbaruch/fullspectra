@@ -3,20 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Music games 1]"
 slug: fixture-toys-music-games-1
-developer: "[Developer F]"
+developer: "[Developer X]"
 category: toys/music-games
-platforms: ["Web","Android"]
+platforms: ["macOS"]
 formats: ["Standalone"]
-price_usd: 99
+price_usd: 149
 price_model: paid
-difficulty: advanced
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-02"
-last_update: "2021"
-added: 2026-08-06
+first_release: "2005-02"
+last_update: "2008"
+added: 2026-10-20
 keywords:
-  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: meditative, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: chaotic, why: "[Why this keyword fits.]" }
+  - { k: generative, why: "[Why this keyword fits.]" }
   - { k: immersive, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

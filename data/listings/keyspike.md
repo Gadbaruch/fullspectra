@@ -4,7 +4,7 @@ name: "Keyspike"
 slug: keyspike
 developer: "Kohina Audio"
 developer_note: "Kohina Audio is a Helsinki brand of Lindfors Productions; Keyspike, its first plugin, is designed by producer and mixing engineer Joel Lindfors"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "Windows 10 or 11 (64-bit); macOS 12 or newer, Apple silicon or Intel. Mono and stereo tracks. The MIDI trigger needs a host that can send a MIDI track to an effect's MIDI input"
 formats: [VST3, AU, AAX]

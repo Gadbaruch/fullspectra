@@ -3,7 +3,7 @@ schema_version: 14
 name: "OptoRED"
 slug: tone-empire-optored
 developer: "Tone Empire"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ (Apple silicon and Intel) and Windows 10+ · 64-bit · online activation"
 formats: [VST3, AU, AAX]

@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Modular & patching 4]"
 slug: fixture-workstations-modular-patching-4
-developer: "[Developer S]"
+developer: "[Developer N]"
 category: workstations/modular-patching
-platforms: ["Linux","Windows"]
+platforms: ["Android","macOS"]
 formats: ["Standalone"]
-price_usd: 49
+price_usd: 499
 price_model: paid
-difficulty: intermediate
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2014-06"
-last_update: "2014"
-added: 2026-10-21
+first_release: "2009-01"
+last_update: "2016"
+added: 2026-06-07
 keywords:
-  - { k: loop-based, why: "[Why this keyword fits.]" }
-  - { k: generative, why: "[Why this keyword fits.]" }
+  - { k: hardware-like, why: "[Why this keyword fits.]" }
   - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: modular, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

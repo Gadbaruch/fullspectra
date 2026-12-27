@@ -313,6 +313,11 @@ What changed (Gad: "fix the wrong subscription price labels"):
 - A **subscription** listing gets `price_usd: 0` only when it has a free tier you can keep using (Jambl, Rocksmith+, AudioMaster). A free **trial** doesn't count: give the cheapest plan's monthly list price (or `prices` rows per plan). The site shows $0 subscriptions as "Free + subscription" and puts them on /free/, so a trial at $0 tells visitors it's free when it isn't.
 - Backfill: done on 13 Dec 2026 for all 20 subscription listings (judgement, from each `price_note`). Fixed: Output Arcade ($12.99), Output Co-Producer ($9.99), Output Creator ($9.99), Loopcloud ($10.95), Radium (€3/month, €20/year rows). No listing needs re-backfilling.
 
+### Shelf addendum — 2026-12-27 — Dynamics subcategories; Notation (no version bump)
+- `effects/dynamics` now needs a third level: `compressors` · `limiters-clippers` (also loudness maximisers) · `multiband` (anything that treats frequency ranges separately, spectral compressors included) · `gates-de-essers-shapers` (gates, expanders, de-essers, duckers, level riders, transient shapers). A tool that does several of these jobs goes with the compressors.
+- New shelf `workstations/notation`: editors for sheet music and tablature. Code libraries that draw or parse notation stay in Code.
+- Backfill: done on 27 Dec 2026 for all 146 + 6 listings.
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

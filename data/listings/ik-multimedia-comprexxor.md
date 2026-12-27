@@ -3,7 +3,7 @@ schema_version: 14
 name: "Comprexxor"
 slug: ik-multimedia-comprexxor
 developer: IK Multimedia
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "64-bit plug-in on Mac (Apple Silicon and Intel, macOS 10.15+) and Windows 10+ · also runs in the T-RackS 6 app · internet needed for authorisation"
 formats: [VST3, AU, AAX]

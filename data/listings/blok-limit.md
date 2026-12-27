@@ -3,7 +3,7 @@ schema_version: 14
 name: "LIMIT"
 slug: blok-limit
 developer: "BLOK Audio"
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 13.5 or later on Apple Silicon (AU, VST3) · Windows 11 x64 (VST3; BLOK's catalogue lists Windows 10 22H2 as an experimental beta) · installed with the BLOK Manager app and a BLOK account · needs internet to authorise one computer per account, then works offline for up to 7 days"
 formats: [AU, VST3]

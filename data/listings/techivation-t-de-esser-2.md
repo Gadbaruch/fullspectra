@@ -3,7 +3,7 @@ schema_version: 14
 name: "T-De-Esser 2"
 slug: techivation-t-de-esser-2
 developer: Techivation
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows, iOS]
 platforms_note: "macOS (Intel and Apple Silicon), Windows and iPadOS (AUv3)"
 formats: [VST3, AU, AAX, AUv3]

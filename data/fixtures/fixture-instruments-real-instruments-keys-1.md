@@ -3,24 +3,24 @@ schema_version: 8
 fixture: true
 name: "[Keys 1]"
 slug: fixture-instruments-real-instruments-keys-1
-developer: "[Developer Y]"
+developer: "[Developer K]"
 category: instruments/real-instruments/keys
 instrument: ["piano"]
-platforms: ["macOS","Windows"]
-formats: ["CLAP","AAX","VST3","AU"]
-price_usd: 149
+platforms: ["macOS"]
+formats: ["VST3"]
+price_usd: 299
 price_model: paid
-difficulty: beginner
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2016-07"
-last_update: "2018"
-added: 2026-07-09
+first_release: "2022-11"
+last_update: "2026"
+added: 2026-11-01
 keywords:
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
   - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
   - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: glassy, why: "[Why this keyword fits.]" }
-  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

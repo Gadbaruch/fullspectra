@@ -3,7 +3,7 @@ schema_version: 14
 name: "Pulsar Smasher"
 slug: pulsar-audio-smasher
 developer: Pulsar Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11+ (Apple Silicon supported) and 64-bit Windows 10/11; also VST2. iLok account needed for activation"
 formats: [VST3, AU, AAX]

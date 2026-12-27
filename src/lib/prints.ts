@@ -80,6 +80,7 @@ const P: Record<string, () => string> = {
     for (const [t, x, w, c] of clips) s += mv('flash', 0.2 + (((x - 138 + 228) % 228) / 228) * 1.6, rect(x, 8 + t * 17, w, 13, c));
     return s + mv('lap', 0, path('M138 4V76', 'h'), { x: 96, y: -132, s: 1.9 });
   },
+  'notation': () => path([0, 1, 2, 3, 4].map((i) => `M6 ${16 + i * 12}H234`).join(''), 'd') + [[30, 58], [62, 46], [94, 52], [126, 34], [158, 40], [190, 28], [218, 46]].map(([x, y], i) => mv('drop', i * 0.13, `<ellipse class="f" cx="${x}" cy="${y}" rx="7" ry="5"/>` + path(`M${x + 7} ${y}V${y - 24}`, 'p b'))).join(''),
   'new-experimental': () => {
     // Clips that refuse the timeline: joined by paths instead of lined up on tracks.
     const n: [number, number, number][] = [[10, 12, 38], [72, 48, 30], [96, 10, 46], [146, 34, 34], [186, 8, 44], [196, 58, 38]];
@@ -301,6 +302,10 @@ const P: Record<string, () => string> = {
   },
   'samplers': () => { const w = wave(21, 15); return path(bars(range(8, 232, 4), w, 20), 'd') + rect(64, 3, 58, 34, 'g') + path('M64 3V37M122 3V37', 'h') + ghost('sweep', 0.1, path('M64 4V36', 'h'), { x: 58, s: 0.7 }) + ghost('sweep', 0.85, path('M64 4V36', 'h'), { x: 58, s: 0.7 }) + [0, 1, 2, 3, 4, 5, 6, 7].map((i) => i === 2 || i === 5 ? mv('pop', i === 2 ? 0 : 0.75, mv('flash', i === 2 ? 0 : 0.75, rect(8 + i * 28.4, 46, 25, 28)), { k: 0.82 }) : rect(8 + i * 28.4, 46, 25, 28, 'd')).join(''); },
   'granular': () => { const q = rand(37); let s = ''; for (let i = 0; i < 26; i++) { const x = 8 + i * 8.8, k = Math.min(1, i / 16), y = M + (q() - 0.5) * 46 * k, h = (8 + 22 * Math.abs(Math.sin(i / 3.1))) * (1 - k * 0.6); s += mv('settle', i * 0.02, rect(x, y - h / 2, 4.4, h, i % 4 === 3 ? 'g' : 'f'), { x: (q() - 0.5) * 18 * (0.2 + k), y: (q() - 0.5) * 34 * (0.2 + k), s: 1.2 }); } return s; },
+  'compressors': () => { const xs = range(8, 232, 6), h = xs.map((x) => 6 + 30 * Math.pow(Math.abs(Math.sin(x / 26)), 2)); return path(bars(xs, (_, i) => h[i]), 'd') + mv('dip', 0, path(bars(xs, (_, i) => h[i] > 16 ? 16 + (h[i] - 16) / 4 : h[i]), 'p b'), { k: 0.75, s: 1.5 }) + path('M4 24H236M4 56H236', 'h', 'stroke-dasharray="3 5"'); },
+  'limiters-clippers': () => { const q = rand(29), xs = range(8, 232, 5), h = xs.map(() => 14 + 24 * q()); return path(bars(xs, (_, i) => h[i]), 'd') + path(bars(xs, (_, i) => Math.min(24, h[i])), 'p') + mv('shift', 0, path('M4 16H236', 'h'), { y: 4, s: 1.4 }) + mv('shift', 0, path('M4 64H236', 'h'), { y: -4, s: 1.4 }); },
+  'multiband': () => [0, 1, 2, 3].map((i) => rect(8 + i * 57, 8, 52, 64, 'd') + mv('shift', i * 0.15, rect(8 + i * 57, [40, 24, 34, 48][i], 52, 72 - [40, 24, 34, 48][i], 'g') + path(`M${8 + i * 57} ${[40, 24, 34, 48][i]}h52`, 'p b'), { y: 0, s: 1 })).join(''),
+  'gates-de-essers-shapers': () => { const xs = range(8, 232, 5), h = xs.map((x) => 4 + 32 * Math.exp(-((x - 8) % 56) / 14)); return path(bars(xs, (_, i) => h[i]), 'd') + mv('dip', 0, path(bars(xs, (_, i) => h[i] > 11 ? h[i] : 0), 'p b'), { k: 0.8, s: 1.4 }); },
   'drum-kits': () => kit,
   'drum-samplers': () => { const q = rand(43); return [0, 1, 2, 3].map((i) => rect(8 + i * 57, 8, 52, 64, i === 1 ? 'g' : 'd') + mv('beat', [0, 0.35, 0.7, 1.05][i], path(bars(range(15 + i * 57, 55 + i * 57, 4), (_, j) => 25 * Math.exp(-j / [5, 2.4, 1.2, 8][i]) * (0.7 + 0.3 * q())), i === 1 ? 'p b' : 'p'), { k: 1.25, s: 0.6 })).join(''); },
   'drum-synths': () => { const d = line((x) => { const t = (x - 6) / 228; return M - 34 * Math.exp(-t * 2.6) * Math.sin(44 * (1 - Math.exp(-t * 2.4))); }, 6, 234, 0.8); return path('M6 40H234', 'd') + mv('beat', 0, path(d, 'p b') + run(d, 0, 1.3), { k: 1.15, s: 0.8, o: '120px 40px' }); },

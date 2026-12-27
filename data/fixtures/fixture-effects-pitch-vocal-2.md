@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Pitch & vocal 2]"
 slug: fixture-effects-pitch-vocal-2
-developer: "[Developer Q]"
+developer: "[Developer W]"
 category: effects/pitch-vocal
-platforms: ["Linux","Windows"]
-formats: ["LV2","CLAP","AAX"]
-price_usd: 39
+platforms: ["Linux"]
+formats: ["LV2","CLAP","AAX","AU"]
+price_usd: 29
 price_model: subscription
-difficulty: expert
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2021-12"
-last_update: "2023"
-added: 2026-06-12
+first_release: "2015-12"
+last_update: "2017"
+added: 2026-08-19
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: lo-fi, why: "[Why this keyword fits.]" }
-  - { k: bright, why: "[Why this keyword fits.]" }
   - { k: experimental, why: "[Why this keyword fits.]" }
-  - { k: dark, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: glitchy, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

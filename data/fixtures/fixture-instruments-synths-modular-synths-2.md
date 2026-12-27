@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Modular synths 2]"
 slug: fixture-instruments-synths-modular-synths-2
-developer: "[Developer P]"
+developer: "[Developer E]"
 category: instruments/synths/modular-synths
-platforms: ["macOS"]
-formats: ["VST3","AU"]
-price_usd: 599
+platforms: ["Windows"]
+formats: ["CLAP","AU"]
+price_usd: 69
 price_model: paid
-difficulty: advanced
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2005-12"
-last_update: "2006"
-added: 2026-12-05
+first_release: "2012-06"
+last_update: "2018"
+added: 2026-11-14
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
-  - { k: aggressive, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: vintage, why: "[Why this keyword fits.]" }
+  - { k: lo-fi, why: "[Why this keyword fits.]" }
+  - { k: realistic, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -3,7 +3,7 @@ schema_version: 14
 name: Mesa
 slug: venomode-mesa
 developer: Venomode
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms:
   - macOS
   - Windows

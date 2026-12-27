@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Plugin hosts 2]"
 slug: fixture-workstations-plugin-hosts-2
-developer: "[Developer J]"
+developer: "[Developer T]"
 category: workstations/plugin-hosts
-platforms: ["Windows","macOS"]
+platforms: ["macOS","Windows"]
 formats: ["Standalone","VST3"]
-price_usd: 299
-price_model: paid
-difficulty: expert
+price_usd: 29
+price_model: subscription
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-05"
-last_update: "2026"
-added: 2026-09-09
+first_release: "2005-03"
+last_update: "2007"
+added: 2026-03-09
 keywords:
   - { k: loop-based, why: "[Why this keyword fits.]" }
-  - { k: playful, why: "[Why this keyword fits.]" }
-  - { k: experimental, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
+  - { k: linear, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

@@ -3,21 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Analog-style 1]"
 slug: fixture-instruments-synths-analog-style-1
-developer: "[Developer J]"
+developer: "[Developer Z]"
 category: instruments/synths/analog-style
-platforms: ["Windows"]
-formats: ["AU","VST3","LV2"]
-price_usd: 19
-price_model: paid
-difficulty: expert
+platforms: ["Linux","Windows"]
+formats: ["AUv3","Standalone"]
+price_usd: 0
+price_model: free
+difficulty: advanced
 difficulty_reason: "[One-line reason.]"
-first_release: "2019-12"
-last_update: "2019"
-added: 2026-12-18
+first_release: "2020-03"
+last_update: "2024"
+added: 2026-09-03
 keywords:
+  - { k: warm, why: "[Why this keyword fits.]" }
+  - { k: evolving, why: "[Why this keyword fits.]" }
+  - { k: ensemble, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: glassy, why: "[Why this keyword fits.]" }
-  - { k: aggressive, why: "[Why this keyword fits.]" }
+  - { k: cold, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

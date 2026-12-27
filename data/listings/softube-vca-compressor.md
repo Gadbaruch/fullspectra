@@ -3,7 +3,7 @@ schema_version: 14
 name: "VCA Compressor"
 slug: softube-vca-compressor
 developer: Softube
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows · Softube account and activation"
 formats: [VST3, AU, AAX]

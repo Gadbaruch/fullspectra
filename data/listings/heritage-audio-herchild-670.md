@@ -3,7 +3,7 @@ schema_version: 14
 name: HERCHILD 670
 slug: heritage-audio-herchild-670
 developer: Heritage Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms:
   - macOS
   - Windows

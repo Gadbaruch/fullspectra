@@ -3,7 +3,7 @@ schema_version: 14
 name: Parallel Aggressor
 slug: baby-audio-parallel-aggressor
 developer: Baby Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 69

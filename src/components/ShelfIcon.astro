@@ -11,6 +11,7 @@ const D: Record<string, string> = {
   // Workstations
   'full-daws': '<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 7 H18"/><path d="M4.5 10 H10 M8 12.5 H15 M5 15 H9" stroke-width="2"/>',
   'new-experimental': '<path d="M10 2 L11.6 8.4 L18 10 L11.6 11.6 L10 18 L8.4 11.6 L2 10 L8.4 8.4 Z"/><path d="M16 2.5 V5.5 M14.5 4 H17.5"/>',
+  'notation': '<path d="M2 5 H18 M2 8.3 H18 M2 11.6 H18 M2 15 H18" opacity=".45"/><ellipse cx="6.5" cy="13.3" rx="2" ry="1.5" fill="currentColor"/><ellipse cx="13.5" cy="10" rx="2" ry="1.5" fill="currentColor"/><path d="M8.5 13.3 V4.5 L15.5 2.5 V10"/>',
   'trackers': '<rect x="2.5" y="2.5" width="15" height="15" rx="2"/><path d="M7.5 2.5 V17.5 M12.5 2.5 V17.5"/><path d="M4 6 H6 M9 8.5 H11 M14 6 H16 M4 11 H6 M14 13.5 H16 M9 13.5 H11" stroke-width="1.6"/><path d="M2.5 10 H17.5" stroke-width=".7"/>',
   'browser-daws': '<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 6.8 H18"/><circle cx="4.4" cy="4.9" r=".5" fill="currentColor"/><circle cx="6.3" cy="4.9" r=".5" fill="currentColor"/><path d="M4 12 H5.5 L7 9 L9 15 L11 10 L12.5 13 L14 11.5 H16"/>',
   'plugin-hosts': '<rect x="3" y="2.5" width="14" height="15" rx="1.5"/><path d="M3 7.5 H17 M3 12.5 H17"/><circle cx="6" cy="5" r=".8" fill="currentColor"/><circle cx="6" cy="10" r=".8" fill="currentColor"/><circle cx="6" cy="15" r=".8" fill="currentColor"/><path d="M9 5 H14 M9 10 H14 M9 15 H14"/>',
@@ -71,6 +72,10 @@ const D: Record<string, string> = {
   'voices': '<path d="M3 4.5 H17 A1.5 1.5 0 0 1 18.5 6 V12 A1.5 1.5 0 0 1 17 13.5 H9 L5.5 16.5 V13.5 H3 A1.5 1.5 0 0 1 1.5 12 V6 A1.5 1.5 0 0 1 3 4.5 Z"/><path d="M5 9 H6 M7.5 7.5 V10.5 M10 6.5 V11.5 M12.5 7.5 V10.5 M14.5 9 H15"/>',
   'samplers': '<rect x="2.5" y="2.5" width="15" height="15" rx="2"/><path d="M5 6.5 H6 M7 5 V8 M8.5 4 V9 M10 5.5 V7.5 M11.5 6.5 H15" /><rect x="5" y="11" width="3" height="3.5" rx=".6"/><rect x="8.5" y="11" width="3" height="3.5" rx=".6" fill="currentColor"/><rect x="12" y="11" width="3" height="3.5" rx=".6"/>',
   'granular': '<circle cx="4" cy="10" r="1.4" fill="currentColor"/><circle cx="7.5" cy="6.5" r="1"/><circle cx="7.5" cy="13" r="1.2" fill="currentColor"/><circle cx="11" cy="9.5" r=".8"/><circle cx="11.5" cy="15" r=".9"/><circle cx="11" cy="4" r="1.1" fill="currentColor"/><circle cx="14.5" cy="7" r=".7"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="17.5" cy="9" r=".6"/>',
+  'compressors': '<path d="M3 17 L10 9 L17 6"/><path d="M10 9 L16 2.5" opacity=".45" stroke-dasharray="1.5 2"/><circle cx="10" cy="9" r="1.1" fill="currentColor"/>',
+  'limiters-clippers': '<path d="M2 5 H18"/><path d="M4 17 V9 M7 17 V5 M10 17 V7 M13 17 V5 M16 17 V10"/><path d="M7 3 V2 M13 3 V2" opacity=".45"/>',
+  'multiband': '<path d="M7.3 3 V17 M12.7 3 V17" opacity=".45" stroke-dasharray="1.5 2"/><path d="M2.5 12 H5.5 M8.5 7 H11.5 M14.5 10 H17.5" stroke-width="2"/>',
+  'gates-de-essers-shapers': '<path d="M2 16 H6 V5 H8 C9 9, 10 10, 13 10 V16 H18"/><path d="M2 12 H4 M15 12 H18" opacity=".45" stroke-dasharray="1.5 2"/>',
   'drum-kits': '<ellipse cx="7" cy="12" rx="4.5" ry="1.6"/><path d="M2.5 12 V15.5 C2.5 16.6, 11.5 16.6, 11.5 15.5 V12"/><path d="M12.5 6 H18.5 M15.5 6 V17"/><ellipse cx="15.5" cy="6" rx="3" ry=".9"/><path d="M4 3 L7 9.5"/>',
   'drum-samplers': '<path d="M2.5 5 H3.5 M5 3 V7 M6.5 2 V8 M8 3.5 V6.5 M9.5 5 H17.5"/><rect x="2.5" y="10" width="4" height="7" rx=".8" fill="currentColor"/><rect x="8" y="10" width="4" height="7" rx=".8"/><rect x="13.5" y="10" width="4" height="7" rx=".8"/>',
   'drum-synths': '<path d="M2 10 C3 3, 4 3, 5 10 C5.6 14, 6.4 14, 7 10 C7.4 7.5, 7.8 7.5, 8.2 10 C8.5 11.5, 8.8 11.5, 9.1 10 H18"/><path d="M11 6 H17 M11 14 H17" opacity=".45"/>',

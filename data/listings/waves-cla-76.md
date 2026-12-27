@@ -3,7 +3,7 @@ schema_version: 14
 name: "CLA-76"
 slug: waves-cla-76
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

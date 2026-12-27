@@ -3,7 +3,7 @@ schema_version: 14
 name: "SKYE Dynamics"
 slug: signum-audio-skye-dynamics
 developer: Signum Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 platforms_note: "macOS and Windows 7+ · also VST"
 formats: [VST3, AU, AAX]

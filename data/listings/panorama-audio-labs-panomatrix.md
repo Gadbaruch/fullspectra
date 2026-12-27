@@ -3,7 +3,7 @@ schema_version: 14
 name: "Panomatrix"
 slug: panorama-audio-labs-panomatrix
 developer: "Panorama Audio Labs"
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15 or later (Apple silicon or Intel) · Windows 10 or 11, 64-bit · 8 GB RAM"
 formats: [VST3, AU, AAX]

@@ -3,7 +3,7 @@ schema_version: 14
 name: "MULTICOMP"
 slug: blok-multicomp
 developer: "BLOK Audio"
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms: [macOS]
 platforms_note: "Mac with Apple Silicon, AU and VST3 (BLOK's compatibility line for MULTICOMP names only macOS) · installed with the BLOK Manager app (macOS 13.5 or later) and a BLOK account; an authorised computer works offline for up to 7 days"
 formats: [AU, VST3]

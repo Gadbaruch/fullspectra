@@ -3,20 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Audio & analysis libraries 1]"
 slug: fixture-code-audio-analysis-libraries-1
-developer: "[Developer C]"
+developer: "[Developer A]"
 category: code/audio-analysis-libraries
-platforms: ["Linux","Windows"]
+platforms: ["macOS","Windows","Linux"]
 formats: ["Library"]
 price_usd: 0
 price_model: open-source
-difficulty: intermediate
+difficulty: expert
 difficulty_reason: "[One-line reason.]"
-first_release: "2009-10"
-last_update: "2016"
-added: 2026-06-04
+first_release: "2007-05"
+last_update: "2011"
+added: 2026-04-16
 keywords:
+  - { k: low-level, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
   - { k: minimal, why: "[Why this keyword fits.]" }
-  - { k: real-time, why: "[Why this keyword fits.]" }
+  - { k: high-level, why: "[Why this keyword fits.]" }
   - { k: live, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none

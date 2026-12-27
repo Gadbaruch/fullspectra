@@ -3,7 +3,7 @@ schema_version: 14
 name: "Sibelius"
 slug: avid-sibelius
 developer: Avid
-category: workstations/new-experimental
+category: workstations/notation
 platforms: [macOS, Windows, iOS, Android]
 platforms_note: "Desktop: macOS 14 or later, Windows 11 (Sibelius 2026.9–2026.11) · mobile: iPad and iPhone on iPadOS/iOS 13.4 or later, Android 10 or later on phones, tablets and Chromebooks · internet connection needed to download and activate"
 formats: [Standalone]

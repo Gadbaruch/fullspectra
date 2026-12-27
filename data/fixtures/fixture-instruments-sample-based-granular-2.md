@@ -3,22 +3,21 @@ schema_version: 8
 fixture: true
 name: "[Granular 2]"
 slug: fixture-instruments-sample-based-granular-2
-developer: "[Developer K]"
+developer: "[Developer F]"
 category: instruments/sample-based/granular
-platforms: ["Linux"]
-formats: ["CLAP","AAX","AU"]
-price_usd: 69
-price_model: paid
+platforms: ["macOS","Windows","Linux"]
+formats: ["AAX","LV2"]
+price_usd: 149
+price_model: subscription
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2024-02"
-last_update: "2026"
-added: 2026-12-19
+first_release: "2010-09"
+last_update: "2017"
+added: 2026-11-02
 keywords:
   - { k: evolving, why: "[Why this keyword fits.]" }
-  - { k: aggressive, why: "[Why this keyword fits.]" }
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: gritty, why: "[Why this keyword fits.]" }
+  - { k: experimental, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

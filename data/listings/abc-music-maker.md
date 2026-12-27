@@ -4,7 +4,7 @@ name: "ABC Music Maker"
 slug: abc-music-maker
 developer: BTA Electronics
 developer_note: "Credited as developer and publisher on Steam; no website or other products found"
-category: workstations/new-experimental
+category: workstations/notation
 platforms: [Windows]
 platforms_note: "Steam (Windows 10)"
 formats: [Standalone]

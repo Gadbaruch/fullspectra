@@ -3,22 +3,23 @@ schema_version: 8
 fixture: true
 name: "[Plugin managers 3]"
 slug: fixture-utilities-plugin-managers-3
-developer: "[Developer U]"
+developer: "[Developer T]"
 category: utilities/plugin-managers
-platforms: ["macOS","Windows"]
-formats: ["VST3","CLAP","AU"]
+platforms: ["Linux"]
+formats: ["VST3","AU"]
 price_usd: 199
 price_model: paid
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2022-10"
-last_update: "2022"
-added: 2026-04-18
+first_release: "2008-06"
+last_update: "2013"
+added: 2026-06-04
 keywords:
-  - { k: lightweight, why: "[Why this keyword fits.]" }
+  - { k: automatic, why: "[Why this keyword fits.]" }
   - { k: hands-on, why: "[Why this keyword fits.]" }
   - { k: detailed, why: "[Why this keyword fits.]" }
-  - { k: automatic, why: "[Why this keyword fits.]" }
+  - { k: visual, why: "[Why this keyword fits.]" }
+  - { k: minimal, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

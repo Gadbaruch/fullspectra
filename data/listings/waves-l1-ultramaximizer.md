@@ -3,7 +3,7 @@ schema_version: 14
 name: "L1 Ultramaximizer"
 slug: waves-l1-ultramaximizer
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 99

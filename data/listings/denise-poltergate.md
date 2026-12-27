@@ -3,7 +3,7 @@ schema_version: 14
 name: "Poltergate"
 slug: denise-poltergate
 developer: "Denise Audio"
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.11 or later, Apple Silicon native · Windows 10 or later · 64-bit only · VST2 also offered · legacy product, no longer actively maintained"
 formats: [VST3, AU, AAX]

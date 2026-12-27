@@ -3,23 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Percussion 2]"
 slug: fixture-instruments-real-instruments-percussion-2
-developer: "[Developer G]"
+developer: "[Developer Z]"
 category: instruments/real-instruments/percussion
 instrument: ["percussion"]
-platforms: ["Linux"]
-formats: ["AU","CLAP","LV2","AAX"]
-price_usd: 199
-price_model: paid
+platforms: ["Linux","macOS","Windows"]
+formats: ["CLAP","VST3","AU","LV2"]
+price_usd: 69
+price_model: subscription
 difficulty: beginner
 difficulty_reason: "[One-line reason.]"
-first_release: "2025-01"
-last_update: "2026"
-added: 2026-03-27
+first_release: "2008-10"
+last_update: "2015"
+added: 2026-12-14
 keywords:
+  - { k: vintage, why: "[Why this keyword fits.]" }
   - { k: gritty, why: "[Why this keyword fits.]" }
   - { k: realistic, why: "[Why this keyword fits.]" }
-  - { k: ensemble, why: "[Why this keyword fits.]" }
-  - { k: vintage, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high

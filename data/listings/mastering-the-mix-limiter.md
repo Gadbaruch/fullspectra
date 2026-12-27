@@ -3,7 +3,7 @@ schema_version: 14
 name: "LIMITER"
 slug: mastering-the-mix-limiter
 developer: "Mastering The Mix"
-category: effects/dynamics
+category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.15 or higher · Windows 10 or higher · 64-bit hosts"
 formats: [VST3, AU, AAX]

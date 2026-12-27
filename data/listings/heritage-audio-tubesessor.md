@@ -3,7 +3,7 @@ schema_version: 14
 name: TUBESESSOR
 slug: heritage-audio-tubesessor
 developer: Heritage Audio
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms:
   - macOS
   - Windows

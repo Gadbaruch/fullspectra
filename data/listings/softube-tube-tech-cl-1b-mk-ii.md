@@ -3,7 +3,7 @@ schema_version: 14
 name: "Tube-Tech CL 1B Mk II"
 slug: softube-tube-tech-cl-1b-mk-ii
 developer: "Softube"
-category: effects/dynamics
+category: effects/dynamics/compressors
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 199

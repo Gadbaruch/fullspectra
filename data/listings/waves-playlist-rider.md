@@ -3,7 +3,7 @@ schema_version: 14
 name: "Playlist Rider"
 slug: waves-playlist-rider
 developer: Waves
-category: effects/dynamics
+category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows]
 formats: [VST3, AU, AAX]
 price_usd: 149

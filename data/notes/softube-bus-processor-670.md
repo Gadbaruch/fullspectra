@@ -12,3 +12,4 @@ For data/listings/softube-bus-processor-670.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Dynamics: Softube calls it a variable-mu tube compressor.
+- 2026-12-27 filed under effects/dynamics/compressors when Dynamics was split into subcategories (agent loop).

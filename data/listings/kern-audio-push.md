@@ -3,7 +3,7 @@ schema_version: 14
 name: PUSH
 slug: kern-audio-push
 developer: KERN Audio
-category: effects/dynamics
+category: effects/dynamics/multiband
 platforms:
   - macOS
   - Windows

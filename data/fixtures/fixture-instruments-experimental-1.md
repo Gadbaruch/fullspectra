@@ -3,22 +3,22 @@ schema_version: 8
 fixture: true
 name: "[Experimental 1]"
 slug: fixture-instruments-experimental-1
-developer: "[Developer A]"
+developer: "[Developer Y]"
 category: instruments/experimental
-platforms: ["macOS","Windows"]
-formats: ["AAX"]
+platforms: ["Linux","Windows","macOS"]
+formats: ["VST3","AU","AAX"]
 price_usd: 9
-price_model: subscription
-difficulty: expert
+price_model: paid
+difficulty: intermediate
 difficulty_reason: "[One-line reason.]"
-first_release: "2021-03"
-last_update: "2026"
-added: 2026-12-24
+first_release: "2005-11"
+last_update: "2010"
+added: 2026-01-25
 keywords:
-  - { k: warm, why: "[Why this keyword fits.]" }
-  - { k: realistic, why: "[Why this keyword fits.]" }
+  - { k: lush, why: "[Why this keyword fits.]" }
   - { k: evolving, why: "[Why this keyword fits.]" }
-  - { k: cold, why: "[Why this keyword fits.]" }
+  - { k: playful, why: "[Why this keyword fits.]" }
+  - { k: warm, why: "[Why this keyword fits.]" }
 industry_use: "[status]"
 risk_label: none
 reality_confidence: high
