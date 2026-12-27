@@ -1,0 +1,16 @@
+# MasterMind: curator notes
+
+For data/listings/united-plugins-mastermind.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: Limiters & clippers was the other option; it was filed by what it does as a whole, like bx_masterdesk PRO.
+- Both “used by” sources are quotes on the maker's page, not independent press.
+- Current version and its date: United Plugins' downloads page refused our request (403). Euro price only: the page kept showing euros.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- “Used by”: one search across Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/multi-fx beside bx_masterdesk PRO: it is a complete mastering chain.

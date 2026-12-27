@@ -1,0 +1,17 @@
+# UltraChannel: curator notes
+
+For data/listings/eventide-ultrachannel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Sound On Sound's comparison describes a Pro Tools TDM version in the Anthology II bundle, which the magazine reviewed in July 2006; the native version came out in June 2014 (Synthtopia).
+- The date of Sound On Sound's comparison is approximate: the page shows none; it mentions the July 2006 review.
+- “Used by” rests only on the artist list on Eventide's product page, so it is not marked a staple.
+- KVR refused our requests (403).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- “Used by”: one search across Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/channel-strips: Eventide calls it a channel strip.

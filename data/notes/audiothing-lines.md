@@ -13,3 +13,4 @@ For data/listings/audiothing-lines.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/multi-fx: AudioThing calls it an “Experimental Multieffect and Feedback Synthesizer” and lists it under Effects.
+- 2026-12-27 peer check against MasterMind: comparative claims searched, nothing to change (agent loop).

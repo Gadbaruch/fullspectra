@@ -13,3 +13,4 @@ For data/listings/tugphonon.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Delay: the maker calls it a "rotating tape delay plugin"; Spectral & granular is the alternative.
 - 2026-12-27 peer check against Vague: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Echoes T7E mkII: comparative claims searched, nothing to change (agent loop).

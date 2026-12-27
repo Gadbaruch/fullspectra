@@ -20,3 +20,4 @@ For data/listings/schrammel-ojd.md. Never shown on the site.
 - 2026-12-27 peer check against Alien Drive: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Henchman: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Valves: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against REAMP: comparative claims searched, nothing to change (agent loop).

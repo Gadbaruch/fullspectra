@@ -13,3 +13,4 @@ For data/listings/softube-tube-delay.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Delay: Softube calls it an echo box.
 - 2026-12-27 peer check against XEN FX LAB: comparative claims searched, nothing to change
+- 2026-12-27 peer check against Echoes T7E mkII: comparative claims searched, nothing to change (agent loop).

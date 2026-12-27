@@ -1,0 +1,16 @@
+# Echoes T7E mkII: curator notes
+
+For data/listings/audiority-echoes-t7e-mkii.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Euro price only: Audiority's page showed no dollar price.
+- Tape Op's review date is approximate: issue 123, which its page doesn't date.
+- The launch coverage and review are of version 1; mkII arrived as version 2.0 in November 2019 (changelog).
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- “Used by”: one search across Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Audiority calls it a magnetic echo plug-in.

@@ -51,3 +51,4 @@ For data/listings/waves-renaissance-deesser.md. Never shown on the site.
 - 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/gates-de-essers-shapers when Dynamics was split into subcategories (agent loop).
+- 2026-12-27 peer check against Transgressor 3: differentiators read, nothing to change (agent loop).

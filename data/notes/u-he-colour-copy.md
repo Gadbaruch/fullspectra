@@ -43,3 +43,4 @@ For data/listings/u-he-colour-copy.md. Never shown on the site.
 - 2026-12-27 peer check against XEN FX LAB: comparative claims searched, nothing to change
 - 2026-12-27 peer check against TugPhonon: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Vague: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Echoes T7E mkII: comparative claims searched, nothing to change (agent loop).

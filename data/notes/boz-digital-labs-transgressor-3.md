@@ -1,0 +1,16 @@
+# Transgressor 3: curator notes
+
+For data/listings/boz-digital-labs-transgressor-3.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Version 3's release date was not found; the screenshot on the maker's site was uploaded in September 2024. KVR lists 3.0.8 without a date (search results; its pages refused us, 403).
+- The newest independent coverage found is on the first version (2017).
+- Plugin Boutique's page comes from search results and was not opened for its price.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- “Used by”: one search across Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics/gates-de-essers-shapers: the maker calls it a hybrid EQ and transient shaper.

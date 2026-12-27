@@ -20212,7 +20212,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: github.com/WeirdConstructor/HexoSynth returns 404; find its current home"
   },
   {
    "name": "Six Sines",
@@ -20252,8 +20253,9 @@
     "https://www.synthtopia.com/content/2014/06/14/eventide-ultrachannel-native-channel-strip-available-as-a-free-download/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "eventide-ultrachannel"
   },
   {
    "name": "SSL 4K E",
@@ -20265,8 +20267,9 @@
     "https://www.gearnews.com/ssl-4k-e-plugin-get-that-classic-console-sound/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "ssl-4k-e"
   },
   {
    "name": "SSL X-Gate",
@@ -20319,8 +20322,9 @@
     "https://www.musicradar.com/news/tech/is-boz-digital-labs-transgressor-the-ultimate-drum-manipulation-plugin-647615"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "boz-digital-labs-transgressor-3"
   },
   {
    "name": "Valves",
@@ -20346,8 +20350,9 @@
     "https://www.synthtopia.com/content/2018/12/04/klevgrand-intros-reamp-analog-gear-modeler-for-ios-mac-windows/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "klevgrand-reamp"
   },
   {
    "name": "Saturator X",
@@ -20372,8 +20377,9 @@
     "https://www.musicradar.com/news/audiority-goes-for-a-vintage-vibe-with-the-echoes-t7e-plugin"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiority-echoes-t7e-mkii"
   },
   {
    "name": "MasterMind",
@@ -20385,8 +20391,9 @@
     "https://www.gearnews.com/united-plugins-mastermind-master-your-tracks-in-seconds-for-e29/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "united-plugins-mastermind"
   },
   {
    "name": "MasterMagic",

@@ -13,3 +13,4 @@ For data/listings/softube-american-class-a.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Channel strips: Softube’s description.
+- 2026-12-27 peer check against UltraChannel and SSL 4K E: differentiators read, nothing to change (agent loop).

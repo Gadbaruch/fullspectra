@@ -1,0 +1,16 @@
+# REAMP: curator notes
+
+For data/listings/klevgrand-reamp.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The iPad list price is from MusicRadar's launch news ($19.99) and matches the App Store's $9.99 at 50% off; read it again after the holiday sale.
+- Klevgrand's page gives Windows 7 SP1 in its specifications and Windows 10 for its installer app, Klevgrand Helper.
+- The MusicRadar headline about a plug-in used “on almost every channel” is about Infected Mushroom Pusher, not REAMP.
+- Demos checked by title and channel (YouTube oEmbed), not watched. Not installed or tested.
+- “Used by”: one search across Sound On Sound, MusicRadar, Mix, Tape Op and Equipboard, not the full famous-use set. Reddit was not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: Klevgrand calls it a spectral saturation processor.

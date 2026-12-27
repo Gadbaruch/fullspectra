@@ -16,3 +16,4 @@ For data/listings/liquid-sky-xen-fx-lab.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Delay: the maker’s title says "experimental cult delay / multi effect"; Multi-FX was the other option.
 - 2026-12-27 peer check against TugPhonon: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Vague: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Echoes T7E mkII: comparative claims searched, nothing to change (agent loop).
