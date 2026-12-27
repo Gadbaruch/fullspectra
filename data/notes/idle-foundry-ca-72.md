@@ -1,0 +1,16 @@
+# CA-72: curator notes
+
+For data/listings/idle-foundry-ca-72.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: a company registered in August 2026, and the README says the Windows installer is not signed (the macOS one is signed and notarized).
+- Licence: launch articles say GPL-3.0; the repo and the maker’s site now say Apache-2.0.
+- Press not opened: MusicTech (robots.txt refuses our bot) and Bedroom Producers Blog (403).
+- The maker’s site also has Highstead, a second free synth; added to the queue.
+- Used by: a few searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: the maker models a 1970s analogue synthesizer.

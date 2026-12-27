@@ -19326,9 +19326,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-va-1000"
   },
   {
    "name": "OMEGA-50",
@@ -19339,9 +19340,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-omega-50"
   },
   {
    "name": "Screech Machine",
@@ -19352,9 +19354,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-screech-machine"
   },
   {
    "name": "Sonic Sweep 2",
@@ -20128,10 +20131,10 @@
     "https://bedroomproducersblog.com/2026/10/06/ca-72-minimoog/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
    "new_maker": true,
-   "reason": "checked 27 Dec 2026: Bedroom Producers Blog refused our request (403); official page still to find"
+   "slug": "idle-foundry-ca-72"
   },
   {
    "name": "Galdr",
@@ -20142,10 +20145,10 @@
     "https://synthanatomy.com/2026/08/sognevo-galdr-free-open-source-synth-plugin-with-a-black-metal-soul.html"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
    "new_maker": true,
-   "reason": "checked 27 Dec 2026: page read on Synth Anatomy; official GitHub page still to find"
+   "slug": "sognevo-galdr"
   },
   {
    "name": "Infernal Synth",
@@ -20696,7 +20699,7 @@
    "status": "queued",
    "added": "2026-12-27",
    "new_maker": true,
-   "reason": "checked 27 Dec 2026: free, macOS/Windows VST3 and AU per search results; the maker’s own page still to find"
+   "reason": "checked 27 Dec 2026: a second search again found only Plugin Boutique, KVR and reviews, not the maker’s own page"
   },
   {
    "name": "Atmosia",
@@ -20834,10 +20837,10 @@
     "https://www.musicradar.com/news/tech/vengeance-sound-releases-vps-avenger-an-epic-new-supersynth-644965"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
    "new_maker": true,
-   "reason": "checked 27 Dec 2026: guessed product address on vengeance-sound.com is 404; find the right page"
+   "slug": "vengeance-sound-vps-avenger-2"
   },
   {
    "name": "TAL-BassLine-101",
@@ -20948,7 +20951,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: free on dskmusic.com (page from 2012), which gives no plug-in formats or system versions; likely an old Windows VST2, which is not one of our formats"
   },
   {
    "name": "Tuned Reverb V2",
@@ -21047,6 +21051,18 @@
    "added": "2026-12-27",
    "new_maker": true,
    "slug": "sonarworks-soundid-reference"
+  },
+  {
+   "name": "Highstead",
+   "developer": "Idle Foundry",
+   "url": "https://www.idlefoundry.com/highstead",
+   "why": "second free circuit-modelled synth by the maker of CA-72, seen on its home page 2026-12-27; also plays in the browser",
+   "sources": [
+    "https://www.idlefoundry.com/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
   }
  ]
 }

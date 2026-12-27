@@ -8328,3 +8328,30 @@ sonarworks:
   about: "Makes calibration software for headphones and speakers, and the SoundID VoiceAI voice changer."
   checked: false
   source: https://www.sonarworks.com/soundid-reference
+
+sognevo:
+  name: Sognevo
+  site: https://sognevo.com/
+  kind: indie
+  size: solo
+  about: "Andrea de Murtas’s free, open-source audio plug-ins."
+  checked: false
+  source: https://sognevo.com/galdr/
+
+idle-foundry:
+  name: Idle Foundry
+  site: https://www.idlefoundry.com/
+  kind: company
+  founded: 2026
+  based: Toronto, Canada
+  about: "Makes free synths modelled from the circuits of 1970s instruments."
+  checked: false
+  source: https://www.idlefoundry.com/company
+
+vengeance-sound:
+  name: Vengeance Sound
+  site: https://www.vengeance-sound.com/
+  kind: company
+  about: "Manuel Schleis’s sample packs, with plug-ins made together with Rene Keilwerth (Keilwerth Audio)."
+  checked: false
+  source: https://www.vengeance-sound.com/about

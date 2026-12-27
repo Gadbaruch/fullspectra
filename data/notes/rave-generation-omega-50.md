@@ -1,0 +1,14 @@
+# OMEGA-50: curator notes
+
+For data/listings/rave-generation-omega-50.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press mention: Rekkerd covered it but its robots.txt refuses our bot.
+- Preset count differs: 175 on the maker’s page, 153 at Plugin Boutique; left out.
+- Used by: a few searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: modelled on a Roland polysynth, next to TAL-Pha.

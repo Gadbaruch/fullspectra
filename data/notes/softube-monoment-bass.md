@@ -16,3 +16,4 @@ For data/listings/softube-monoment-bass.md. Never shown on the site.
 - 2026-12-22 filed under Hybrid: the manual says the oscillators are replaced by stereo samples inside a synth workflow
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).
+- 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).

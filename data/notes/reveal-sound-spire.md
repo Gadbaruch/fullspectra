@@ -15,3 +15,4 @@ For data/listings/reveal-sound-spire.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: subtractive synth, and MusicRadar describes it as a virtual analogue; Wavetable is the alternative since the 1.5.50 oscillator.
 - 2026-12-27 peer check against Cenere: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Galdr, CA-72, VA-1000, OMEGA-50 and Screech Machine: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,13 @@
+# Screech Machine: curator notes
+
+For data/listings/rave-generation-screech-machine.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press mention or independent demo found in two searches.
+- Used by: a few searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: saw, pulse and supersaw oscillators into filters; the maker calls it a screech and lead synth.

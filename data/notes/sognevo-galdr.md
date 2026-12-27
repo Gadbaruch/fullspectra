@@ -1,0 +1,15 @@
+# Galdr: curator notes
+
+For data/listings/sognevo-galdr.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: a new one-person maker whose first public builds appeared in August 2026; the page says nothing about signed installers.
+- Synth Anatomy guesses it was made with AI coding tools; the maker does not say. Not stated on the listing.
+- Filed by the two band-limited oscillators and filter; Wavetable is the alternative (each oscillator has a wavetable mode).
+- Used by: a few searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: the feature list opens with band-limited analog-style oscillators and per-voice analog drift.

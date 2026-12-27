@@ -1,0 +1,14 @@
+# VA-1000: curator notes
+
+For data/listings/rave-generation-va-1000.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is the date the maker’s shop page went up (12 Nov 2025).
+- The site gives eleven filter types, the maker’s manual describes the modes one by one; no count is given on the listing.
+- Used by: a few searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: the maker calls it a virtual analog synthesizer.
