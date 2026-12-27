@@ -11,7 +11,8 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 - Sentiment: the "stopped being free" reaction is from The REAPER Blog video title and BPB coverage; check the comments.
 - Demos: no official Decomposer videos passed oEmbed; four of the five demo videos show the free version 1. MusicGearz videos skipped.
 - Developer: "Directed Edge, Inc." from the site's copyright line; location and team not checked.
-- Platforms: Linux dropped in version 2 (only v1 had Linux builds, per KVR's 2019 news).
+- Platforms: Linux dropped in version 2, back in version 3 (Ubuntu 22.04+).
+- iOS app: not known whether it has the version 3 features; App Store page not re-read on 27 Dec 2026.
 - Reddit and Instagram not checked.
 
 ## History
@@ -24,3 +25,4 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 - 2026-12-19 peers checked against Loopcloud DRUM (loopmasters-loopcloud-drum): no change
 - 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.
+- 2026-12-27 updated for version 3.0 (scout): price $20 to $25, Linux added, macOS 11+, velocity layers and round robins, Synthtopia mention added in place of rekkerd's 2020 v1.0 news (five is the limit); both images replaced with the current interface. Facts read on decomposer.de/sitala/. The older demos show versions 1 and 2.

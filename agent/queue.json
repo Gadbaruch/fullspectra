@@ -3962,7 +3962,7 @@
   {
    "name": "XEN FX LAB",
    "developer": "Liquid Sky",
-   "url": "",
+   "url": "https://liquidskyeurope.com/products/xen_fx_lab",
    "why": "Plugin Boutique catalogue (Effects / Delay); named by 3 outlet(s): CDM, Synthtopia, Gearnews",
    "sources": [
     "https://www.synthtopia.com/content/2026/11/25/liquid-sky-releases-xen-fx-lab-audio-effects-for-ipad/",
@@ -3972,7 +3972,7 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-09",
-   "reason": "checked 27 Dec 2026: liquidsky.com is an unrelated cloud-gaming site; coverage says an iPad AUv3 app is on the App Store and a desktop version exists; find the App Store link and the maker’s page"
+   "reason": "27 Dec 2026: maker's page is liquidskyeurope.com/products/xen_fx_lab (liquidsky.com is unrelated); iPad app: https://apps.apple.com/de/app/xen-fx-lab/id6815805463"
   },
   {
    "name": "DB-30 Drum Butter",
@@ -19288,6 +19288,1727 @@
    "status": "listed",
    "added": "2026-12-26",
    "slug": "acon-digital-verberate-basic"
+  },
+  {
+   "name": "MOD-3",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-mod-3",
+   "why": "TB-303 style bass synth, first release covered by Synthtopia 2026-12-25",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "MOD-9",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-mod-9",
+   "why": "modded drum synth; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "VA-1000",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-va-1000",
+   "why": "virtual analogue synth with effects; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "OMEGA-50",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-omega-50",
+   "why": "from the maker's shop page; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Screech Machine",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-screech-machine",
+   "why": "screech and lead synth; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Sonic Sweep 2",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-sonic-sweep2",
+   "why": "90s console channel strip; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Filterbank",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-filterbank",
+   "why": "multi-mode filter bank; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Alien Drive",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-alien-drive",
+   "why": "wavetable waveshaper; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Master Bus Processor",
+   "developer": "Rave Generation",
+   "url": "https://ravegeneration.io/products/rave-generation-master-bus-processor",
+   "why": "mastering processor; maker found through MOD-3 news (Synthtopia 2026-12-25), no listing yet",
+   "sources": [
+    "https://ravegeneration.io/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Sonic Weather Machine",
+   "developer": "Liquid Sky D-Vices",
+   "url": "https://liquidskyeurope.com/products/liquid-sky-d-vices-sonic-weather-machine",
+   "why": "ambient effect and instrument for iPad, Mac and Windows, first release covered by Synthtopia 2026-12-25",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/25/sonic-weather-machine-turns-any-audio-into-an-evolving-ambient-soundscapes/",
+    "https://sonicstate.com/news/2026/12/24/liquid-sky-introduces-sonic-weather-machine/"
+   ],
+   "score": 7,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "iKeys",
+   "developer": "Lumbeat",
+   "url": "https://lumbeat.com/ikeys/",
+   "why": "improvising keyboard player for iPad and Mac, covered by Synthtopia 2026-12-26",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "iBassist",
+   "developer": "Lumbeat",
+   "url": "",
+   "why": "bass player app by the maker of iKeys; official page to find on lumbeat.com",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "SoundEdit",
+   "developer": "Audiofile Engineering",
+   "url": "https://audiofile.engineering/soundedit/",
+   "why": "audio editor and sampler, version 1.5 adds AUv3; covered by Synthtopia 2026-12-25",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "MidiHit",
+   "developer": "SOUNDSLANKA",
+   "url": "https://soundslanka.com/midihit-download",
+   "why": "16-pad live drum app for Windows, covered by Synthtopia 2026-12-26; prices on the maker's page differ from the article",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/26/midihit-turns-a-windows-pc-into-a-16-pad-live-midi-drum-instrument/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Stochos",
+   "developer": "Squall Audio",
+   "url": "https://squallaudio.com/stochos/",
+   "why": "generative microtonal instrument for the TrimUI Brick handheld with a browser version, covered by Synthtopia 2026-12-25; check how much works in a browser",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "TugPhonon",
+   "developer": "Tuğrul Akyüz",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "LA-210",
+   "developer": "Goodhertz",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Parrot",
+   "developer": "Darkpalace Studio",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "BattleFX",
+   "developer": "Unfiltered Audio",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "purpl",
+   "developer": "tinyant",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Orra Pump",
+   "developer": "Orra Audio",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Chance",
+   "developer": "Friendgineer Labs",
+   "url": "",
+   "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
+   "sources": [
+    "https://www.gearnews.com/best-free-plugins-freeware-2026/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "KONTRA",
+   "developer": "DerpcatMusic",
+   "url": "https://github.com/DerpcatMusic/KONTRA",
+   "why": "open-source sampler that plays its own reading of Kontakt and UVI libraries; check library licensing claims; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/DerpcatMusic/KONTRA"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "DW-303",
+   "developer": "DJ W",
+   "url": "https://github.com/mo0kid/DW-303",
+   "why": "TB-303 style synth and sequencer in Rust; maker's name to confirm; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/mo0kid/DW-303"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Overtonium",
+   "developer": "Dehli Musikk",
+   "url": "https://github.com/benjamindehli/overtonium",
+   "why": "32-partial additive synth; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/benjamindehli/overtonium"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Errasynth",
+   "developer": "Erraticer",
+   "url": "https://github.com/Erraticer/errasynth",
+   "why": "wavetable synth built on Vital; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/Erraticer/errasynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "transit",
+   "developer": "transit-audio",
+   "url": "https://github.com/transit-audio/transit",
+   "why": "open-source DAW written in Rust; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/transit-audio/transit"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "tsov",
+   "developer": "luolianst",
+   "url": "https://github.com/luolianst/tsov",
+   "why": "local-first DAW for working with AI agents; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/luolianst/tsov"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "rondocode",
+   "developer": "Vijay Pemmaraju",
+   "url": "https://github.com/vijaypemmaraju/rondocode",
+   "why": "live-coded synths and patterns in the browser; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/vijaypemmaraju/rondocode"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "PocketTracker",
+   "developer": "conanizer",
+   "url": "https://github.com/conanizer/pockettracker",
+   "why": "Android music tracker; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/conanizer/pockettracker"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "ZL Spectrum Equalizer",
+   "developer": "ZL Audio",
+   "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer",
+   "why": "dynamic spectrum equalizer; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Drumlabooh",
+   "developer": "Peter Semiletov",
+   "url": "https://github.com/psemiletov/drumlabooh",
+   "why": "LV2/VST drum machine; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/psemiletov/drumlabooh"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Kotoist",
+   "developer": "Alexandr Tsurko",
+   "url": "https://github.com/ales-tsurko/kotoist",
+   "why": "plug-in for live coding; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ales-tsurko/kotoist"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Cells",
+   "developer": "Alexandr Tsurko",
+   "url": "https://github.com/ales-tsurko/cells",
+   "why": "live coding environment; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ales-tsurko/cells"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Scribbletune",
+   "developer": "Scribbletune",
+   "url": "https://github.com/scribbletune/scribbletune",
+   "why": "make music with JavaScript; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/scribbletune/scribbletune"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "SpectMorph",
+   "developer": "Stefan Westerfeld",
+   "url": "https://github.com/swesterfeld/spectmorph",
+   "why": "spectral audio morphing; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/swesterfeld/spectmorph"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Dragonfly Reverb",
+   "developer": "Michael Willis",
+   "url": "https://github.com/michaelwillis/dragonfly-reverb",
+   "why": "free reverb effects; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/michaelwillis/dragonfly-reverb"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "ProTrekkr",
+   "developer": "hitchhikr",
+   "url": "https://github.com/hitchhikr/protrekkr",
+   "why": "tracker and synth program; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/hitchhikr/protrekkr"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "AudioMasher",
+   "developer": "pac-dev",
+   "url": "https://github.com/pac-dev/AudioMasher",
+   "why": "generative audio playground on the web; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/pac-dev/AudioMasher"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "MOD Desktop",
+   "developer": "MOD Audio",
+   "url": "https://github.com/mod-audio/mod-desktop",
+   "why": "MOD pedalboard for the desktop; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/mod-audio/mod-desktop"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "vestige",
+   "developer": "ascpixi",
+   "url": "https://github.com/ascpixi/vestige",
+   "why": "generative music synthesizer; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ascpixi/vestige"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "EffeTune",
+   "developer": "Frieve",
+   "url": "https://github.com/Frieve-A/effetune",
+   "why": "real-time effects chain; check it fits, as it's aimed at listening; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/Frieve-A/effetune"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "gary4juce",
+   "developer": "betweentwomidnights",
+   "url": "https://github.com/betweentwomidnights/gary4juce",
+   "why": "open AI music models inside the DAW; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/betweentwomidnights/gary4juce"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "WAV0",
+   "developer": "op0ai",
+   "url": "https://github.com/op0ai/wav0",
+   "why": "AI audio studio on the web; check it isn't a thin wrapper; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/op0ai/wav0"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "ToneShiftEQ",
+   "developer": "brummer10",
+   "url": "https://github.com/brummer10/ToneShiftEQ",
+   "why": "12-band equalizer; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/brummer10/ToneShiftEQ"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Fluida",
+   "developer": "brummer10",
+   "url": "https://github.com/brummer10/Fluida.lv2",
+   "why": "FluidSynth as an LV2 plug-in; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/brummer10/Fluida.lv2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "x42 fil4",
+   "developer": "x42",
+   "url": "https://github.com/x42/fil4.lv2",
+   "why": "parametric equalizer; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/x42/fil4.lv2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "CloudReverb",
+   "developer": "xunil-cloud",
+   "url": "https://github.com/xunil-cloud/CloudReverb",
+   "why": "reverb plug-in based on CloudSeed; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/xunil-cloud/CloudReverb"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Drum Machine",
+   "developer": "Revisto",
+   "url": "https://github.com/Revisto/drum-machine",
+   "why": "GNOME drum machine app; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/Revisto/drum-machine"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "PerceptoMap",
+   "developer": "hqrrr",
+   "url": "https://github.com/hqrrr/PerceptoMap",
+   "why": "spectrogram and analysis plug-in; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/hqrrr/PerceptoMap"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "stftPitchShift",
+   "developer": "Juergen Hock",
+   "url": "https://github.com/jurihock/stftPitchShiftPlugin",
+   "why": "pitch-shifting plug-in; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/jurihock/stftPitchShiftPlugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "JS Rocks",
+   "developer": "Vitaliy Bobrov",
+   "url": "https://github.com/vitaliy-bobrov/js-rocks",
+   "why": "guitar effects in the browser; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/vitaliy-bobrov/js-rocks"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Binary synth",
+   "developer": "Max Alyokhin",
+   "url": "https://github.com/MaxAlyokhin/binary-synth",
+   "why": "turns any file's bytes into sound; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/MaxAlyokhin/binary-synth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "XSound",
+   "developer": "Korilakkuma",
+   "url": "https://github.com/Korilakkuma/XSound",
+   "why": "web audio library; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/Korilakkuma/XSound"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "LabSound",
+   "developer": "LabSound",
+   "url": "https://github.com/LabSound/LabSound",
+   "why": "graph-based audio engine; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/LabSound/LabSound"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Brickworks",
+   "developer": "Orastron",
+   "url": "https://github.com/Orastron/brickworks",
+   "why": "music DSP toolkit; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/Orastron/brickworks"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "slippery chicken",
+   "developer": "Michael Edwards",
+   "url": "https://github.com/mdedwards/slippery-chicken",
+   "why": "algorithmic composition in Common Lisp; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/mdedwards/slippery-chicken"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "maelzel",
+   "developer": "Eduardo Moguillansky",
+   "url": "https://github.com/gesellkammer/maelzel",
+   "why": "computer music framework in Python; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/gesellkammer/maelzel"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Tulip Creative Computer",
+   "developer": "shorepine",
+   "url": "https://github.com/shorepine/tulipcc",
+   "why": "portable Python synthesizer; check the web and desktop versions, as the hardware is out of scope; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/shorepine/tulipcc"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Grisey",
+   "developer": "ZhiyuAlexZhang",
+   "url": "https://github.com/ZhiyuAlexZhang/Grisey",
+   "why": "open-source metering plug-in; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ZhiyuAlexZhang/Grisey"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Actuate",
+   "developer": "Ardura",
+   "url": "https://github.com/ardura/Actuate",
+   "why": "synth, sampler and granulizer; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/ardura/Actuate"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "ZestBay",
+   "developer": "lemonxah",
+   "url": "https://github.com/lemonxah/zestbay",
+   "why": "PipeWire patchbay and plug-in host for Linux; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/lemonxah/zestbay"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "musicaiz",
+   "developer": "Carlos Hernandez-Olivan",
+   "url": "https://github.com/carlosholivan/musicaiz",
+   "why": "symbolic music generation and analysis in Python; found by GitHub topic search 2026-12-27",
+   "sources": [
+    "https://github.com/carlosholivan/musicaiz"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "CA-72",
+   "developer": "Idle Foundry",
+   "url": "",
+   "why": "free open-source Minimoog-style synth, covered by Bedroom Producers Blog 2026-10-06; official page to find",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/10/06/ca-72-minimoog/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Galdr",
+   "developer": "Sognevo",
+   "url": "",
+   "why": "free open-source synth covered by Synth Anatomy 2026-08; official page to find",
+   "sources": [
+    "https://synthanatomy.com/2026/08/sognevo-galdr-free-open-source-synth-plugin-with-a-black-metal-soul.html"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Infernal Synth",
+   "developer": "Sjoerd van Kreel",
+   "url": "https://sjoerdvankreel.github.io/infernal-synth",
+   "why": "free synth, found by web search 2026-12-27",
+   "sources": [
+    "https://sjoerdvankreel.github.io/infernal-synth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "HexoSynth",
+   "developer": "Weird Constructor",
+   "url": "https://github.com/WeirdConstructor/HexoSynth",
+   "why": "open-source modular synth, found by web search 2026-12-27; check it's maintained",
+   "sources": [
+    "https://github.com/WeirdConstructor/HexoSynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Six Sines",
+   "developer": "BaconPaul",
+   "url": "",
+   "why": "free FM synth, found by web search 2026-12-27; official page to find",
+   "sources": [
+    "https://www.kvraudio.com/forum/viewtopic.php?p=9030182"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Odin 2",
+   "developer": "TheWaveWarden",
+   "url": "",
+   "why": "free synth, found by web search 2026-12-27; official page to find",
+   "sources": [
+    "https://www.kvraudio.com/forum/viewtopic.php?p=8576026"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "UltraChannel",
+   "developer": "Eventide",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Channel Strip); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/download-eventide-ultrachannel-plug-free",
+    "https://www.synthtopia.com/content/2014/06/14/eventide-ultrachannel-native-channel-strip-available-as-a-free-download/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "SSL 4K E",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Channel Strip); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/ssl-4k-e-channel-strip-plug-released",
+    "https://www.gearnews.com/ssl-4k-e-plugin-get-that-classic-console-sound/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "SSL X-Gate",
+   "developer": "Solid State Logic",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Gate); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/ssl-x-gate-plugin",
+    "https://www.gearnews.com/solid-state-logic-introduces-the-ssl-x-gate-plug-in/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "American Class A",
+   "developer": "Softube",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Channel Strip); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/new-from-softube-american-class-a-oto-biscuit-weiss-comp-limiter-emulations/",
+    "https://www.musicradar.com/news/expect-a-big-sonic-hit-from-softubes-american-class-a-channel-strip"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "StageOne 2",
+   "developer": "Leapwing Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Stereo Width); named by 2 outlet(s): MusicRadar, Sound on Sound",
+   "sources": [
+    "https://www.musicradar.com/reviews/leapwing-audio-stageone-2-review",
+    "https://www.soundonsound.com/reviews/leapwing-audio-stageone"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Transgressor 3",
+   "developer": "Boz Digital Labs",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Transient Shaper); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/boz-digital-labs-transgressor-plugin/",
+    "https://www.musicradar.com/news/tech/is-boz-digital-labs-transgressor-the-ultimate-drum-manipulation-plugin-647615"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Valves",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/audiothing-thinks-you-should-try-cranking-some-valves/",
+    "https://www.musicradar.com/news/audiothing-turns-up-the-heat-with-the-valves-vintage-tube-overdrive-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "REAMP",
+   "developer": "Klevgrand",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 2 outlet(s): Synthtopia, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/klevgrand-launches-free-edition-of-its-reamp-plugin-freeamp",
+    "https://www.synthtopia.com/content/2018/12/04/klevgrand-intros-reamp-analog-gear-modeler-for-ios-mac-windows/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Saturator X",
+   "developer": "IK Multimedia",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/ik-multimedia-release-t-racks-saturator-x",
+    "https://www.gearnews.com/ik-multimedia-dial-vintage-saturator-x/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Echoes T7E MKII",
+   "developer": "Audiority",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Echo); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.gearnews.com/audiority-echoes-t7e-plug-drops-vintage-italian-disc-echo-right-onto-screen/",
+    "https://www.musicradar.com/news/audiority-goes-for-a-vintage-vibe-with-the-echoes-t7e-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "MasterMind",
+   "developer": "United Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Mastering); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/united-plugins-release-mastermind",
+    "https://www.gearnews.com/united-plugins-mastermind-master-your-tracks-in-seconds-for-e29/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "MasterMagic",
+   "developer": "Rob Papen",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Mastering); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/rob-papens-mastermagic-plugin-aims-to-enhance-any-track-with-ease",
+    "https://www.gearnews.com/rob-papen-mastermagic-a-one-knob-mastering-tool-that-really-works/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Urban Puncher",
+   "developer": "United Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/united-plugins-urban-puncher",
+    "https://www.gearnews.com/united-plugins-urban-puncher-the-ultimate-one-knob-drum-fattener/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Lifeline Expanse",
+   "developer": "Excite Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Attack Magazine, MusicRadar",
+   "sources": [
+    "https://www.attackmagazine.com/technique/tutorials/re-amping-an-acid-bassline-with-excite-audios-lifeline-expanse/",
+    "https://www.musicradar.com/reviews/excite-audio-lifeline-expanse"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Underwater 2",
+   "developer": "Thenatan Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2022/05/09/thenatan-underwater-fx/",
+    "https://www.gearnews.com/thenatan-underwater-a-plug-in-that-makes-your-songs-sound-like-drake/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Finisher NEO",
+   "developer": "UJAM",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Bedroom Producers Blog, Gearnews",
+   "sources": [
+    "https://bedroomproducersblog.com/2020/01/28/ujam-finisher-neo-review/",
+    "https://www.gearnews.com/ujam-finisher-neo-three-knobs-for-instant-gratification/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Vinyl Strip",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Synthtopia, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/audiothing-vinyl-strip-632487",
+    "https://www.synthtopia.com/content/2015/09/27/audiothing-intros-vinyl-strip-multi-effects-plugin-for-mac-windows/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Joe Chiccarelli",
+   "developer": "Leapwing Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.gearnews.com/leapwing-audio-joe-chiccarelli-signature-get-album-ready-sounds-quick/",
+    "https://www.soundonsound.com/news/leapwing-debut-joe-chiccarelli-signature-plug"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Murda Melodies",
+   "developer": "Slate Digital",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/news/slate-digital-murda-beatz-murda-melodies-multi-effects-plugin",
+    "https://www.gearnews.com/slate-digital-murda-melodies/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Lines",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): Synthtopia, Gearnews",
+   "sources": [
+    "https://www.synthtopia.com/content/2023/10/15/audiothing-introduces-lines-a-creative-mangler-for-all-kinds-of-signals/",
+    "https://www.gearnews.com/audiothing-hainbach-lines/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Vague",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 2 outlet(s): CDM, Synthtopia",
+   "sources": [
+    "https://cdm.link/sinevibes-vague-plug-in-binaural-diffusion-is-like-going-nuts-with-early-reflections-review/",
+    "https://www.synthtopia.com/content/2022/12/22/sinevibes-intros-vague-binaural-time-diffusion-processor/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Oxford SuprEsser",
+   "developer": "Sonnox",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / De-Esser); named by 2 outlet(s): Synthtopia, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/sonnox-oxford-supresser",
+    "https://www.synthtopia.com/content/2014/01/23/sonnox-oxford-supresser-now-aax-native/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Front DAW",
+   "developer": "United Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Preamp); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/united-plug-ins-front-daw",
+    "https://www.gearnews.com/deal-united-plugins-front-daw-turns-digital-into-analogue-for-free/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "OmniTec-67A",
+   "developer": "Black Rooster Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Preamp); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/black-rooster-omnitec-67a",
+    "https://www.gearnews.com/black-rooster-audio-omnitec-67a-vintage-tube-saturation-for-your-daw/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Reels",
+   "developer": "AudioThing",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Tape Emulation); named by 2 outlet(s): Bedroom Producers Blog, MusicRadar",
+   "sources": [
+    "https://bedroomproducersblog.com/2020/10/01/audiothing-reels-review/",
+    "https://www.musicradar.com/reviews/audiothing-reels"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Transmutator",
+   "developer": "United Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Utility); named by 2 outlet(s): Gearnews, Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/united-plugins-transmutator",
+    "https://www.gearnews.com/united-plugins-transmutator-lets-you-get-creative-with-crossfades/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "MixChecker Pro",
+   "developer": "Audified",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Referencing Tools); named by 2 outlet(s): Gearnews, MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/audified-mixchecker-pro",
+    "https://www.gearnews.com/audified-mixchecker-pro-lets-you-preview-your-mixes-on-a-wide-range-of-speakers/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Tronic",
+   "developer": "Sampleson",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Drum Machine); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/sampleson-tronic",
+    "https://www.soundonsound.com/news/sampleson-introduce-tronic-drum-synth"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "CUBE Mini",
+   "developer": "Lunacy",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/09/25/lunacy-audio-cube-mini-freebie/",
+    "https://bedroomproducersblog.com/2023/07/14/lunacy-audio-cube-mini/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "SPARKLE 2",
+   "developer": "UJAM",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/ujam-virtual-guitarist-sparkle-2-currently-free",
+    "https://www.soundonsound.com/reviews/ujam-virtual-guitarist-sparkle-amber"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Oxford Drum Gate 2",
+   "developer": "Sonnox",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Gate); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/sonnox-oxford-drum-gate-2",
+    "https://www.soundonsound.com/reviews/sonnox-oxford-drum-gate"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Vapor Dimension",
+   "developer": "Karanyi Sounds",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Modulator); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/09/06/karanyi-sounds-vapor-dimension-free/",
+    "https://bedroomproducersblog.com/2024/08/01/karanyi-vapor-dimension-sanjay/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "U78 Saturator",
+   "developer": "Audified",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/audified-u73b-compressor-u78-saturator-get-major-updates-go-on-sale/",
+    "https://www.gearnews.com/audified-saturation-tool-u78-saturator/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Robotizer v2",
+   "developer": "Sinevibes",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/11/30/sinevibes-robotizer-v2/",
+    "https://www.synthtopia.com/content/2017/07/02/sinevibes-intros-robotizer-rhythmic-audio-granulator-for-os-x/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Dynameter 2",
+   "developer": "MeterPlugs",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Metering); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/meterplugs-dynameter-2",
+    "https://www.soundonsound.com/reviews/meterplugs-dynameter"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Vaelyra Stryn",
+   "developer": "Uryan Modular",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/06/12/uryan-modular-vaelyra-stryn/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Cenere",
+   "developer": "Stagecraft Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/09/11/stagecraft-software-intros-cenere-software-synthesizer/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Envosound",
+   "developer": "Tsuga Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/12/22/tsuga-audio-envosound/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Atmosia",
+   "developer": "Tracktion",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/tracktion-announce-channel-robot-atmosia-3"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "GrainDust",
+   "developer": "Sound Particles",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/sound-particles-introduce-graindust"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Sonic Atlas",
+   "developer": "Pitch Innovations",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/11/09/pitch-innovations-sonic-atlas-a/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "LANDR Sampler",
+   "developer": "LANDR",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/landr-sampler-plug-released"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Cataract 2",
+   "developer": "Glitchmachines",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/glitchmachines-cataract-2-0-sound-design-plug-in-goes-mad-insane/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Memory Rites",
+   "developer": "Minimal Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/news/minimal-audio-launch-memory-rites"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Nagual",
+   "developer": "MNTRA Instruments",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.soundonsound.com/reviews/mntra-nagual"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Tight Studio Drums",
+   "developer": "Ugritone",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Virtual Instruments); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/plugin-picks-modflorus-tight-studio-drums-onetrick-simian-deals/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "TX16Wx Software Sampler",
+   "developer": "CWITEC",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Sampler); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2018/10/23/tx16wx-software-sampler-3/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Spire",
+   "developer": "Reveal Sound",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2015/10/20/reveal-sound-spire-review/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "VPS Avenger 2",
+   "developer": "Vengeance Sound",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/tech/vengeance-sound-vps-avenger-645346",
+    "https://www.musicradar.com/news/tech/vengeance-sound-releases-vps-avenger-an-epic-new-supersynth-644965"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "TAL-BassLine-101",
+   "developer": "TAL Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2015/06/22/sound-force-intros-custom-controller-for-tal-bassline-101/",
+    "https://www.synthtopia.com/content/2013/11/09/new-patch-library-for-tal-bassline-101/",
+    "https://www.synthtopia.com/content/2013/07/09/tal-bassline-101-now-available/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "TAL-Dub-X",
+   "developer": "TAL Software",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 1 outlet(s): MusicRadar",
+   "sources": [
+    "https://www.musicradar.com/reviews/togu-audio-line-tal-dub-x",
+    "https://www.musicradar.com/news/togu-audio-lines-tal-dub-delay-plugin-is-reborn-as-tal-dub-x"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-27"
+  },
+  {
+   "name": "Melodyne 5 Essential",
+   "developer": "Celemony",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Audio Editor); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/06/08/melodyne-5-essential-deal/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "TDR Kotelnikov GE",
+   "developer": "Tokyo Dawn Labs",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Dynamics Processor); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/02/05/tdr-kotelnikov-ge-80-off/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "FreqTube FT1-EMU",
+   "developer": "Freqport",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Saturation); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/freqport-freqtube-ft1-emu-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "thEQred",
+   "developer": "MAAT",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/maat-theqred-deal-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "TilQ Equalizer",
+   "developer": "Kuassa",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / EQ); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/06/26/kuassa-releases-free-tilq-equalizer-for-macos-and-windows/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "DSK Synthopia 2",
+   "developer": "DSK Music",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Instruments / Synth); named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.synthtopia.com/content/2009/08/17/free-windows-synth-dsk-synthopia-2/",
+    "https://www.synthtopia.com/content/2009/01/18/dsk-synthopia/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Tuned Reverb V2",
+   "developer": "Tuned Plugins",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/05/06/tuned-reverb-free/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Resonant Reverb",
+   "developer": "Épica Audio",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Reverb); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/06/04/epica-audio-resonant-reverb/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "UNMASK",
+   "developer": "Three-Body Technology",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Dynamics Processor); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/three-body-technology-unmask-studio/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "VATRA",
+   "developer": "Flame Sound",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/07/29/vatra-flame-sound/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Magic Carpet",
+   "developer": "UnplugRed",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Delay); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2025/03/05/unplugred-magic-carpet-delay/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "Tape Fiasco",
+   "developer": "Jonas Eriksson",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Effects / Multi-Effect); named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://bedroomproducersblog.com/2026/01/20/jonas-eriksson-tape-fiasco/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
+  },
+  {
+   "name": "SoundID Reference for Multichannel",
+   "developer": "Sonarworks",
+   "url": "",
+   "why": "Plugin Boutique catalogue (Studio Tools / Referencing Tools); named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.gearnews.com/soundid-reference-for-multichannel-spatial-calibration-by-sonarworks/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-27",
+   "new_maker": true
   }
  ]
 }
