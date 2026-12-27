@@ -44,3 +44,4 @@ For data/listings/spitfire-audio-resonate.md. Never shown on the site.
 - 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).
 - 2026-12-27 peer check against gary4juce: comparative claims searched by keyword
 - 2026-12-27 peer check against Binary Synth: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Amorph: comparative claims searched, nothing to change (agent loop).

@@ -18,3 +18,4 @@ For data/listings/schrammel-ojd.md. Never shown on the site.
 - 2026-12-24 filed: Saturation & distortion: the developer calls it a guitar overdrive pedal plug-in, used before an amp simulator, so not Amp sims
 - 2026-12-26 peer check against God Mode: comparative claims checked, nothing to change
 - 2026-12-27 peer check against Alien Drive: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Henchman: comparative claims searched, nothing to change (agent loop).

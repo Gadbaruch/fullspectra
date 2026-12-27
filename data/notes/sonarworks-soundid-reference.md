@@ -15,3 +15,4 @@ For data/listings/sonarworks-soundid-reference.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Metering & analysis: it measures and corrects monitoring; the queue item was the Multichannel edition, listed here as one price row.
 - 2026-12-27 peer check against PerceptoMap: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Strata: differentiators read, nothing to change (agent loop).

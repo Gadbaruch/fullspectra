@@ -1,0 +1,15 @@
+# American Class A: curator notes
+
+For data/listings/softube-american-class-a.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Softube doesn’t name the console on its page; YouTube reviewers call it API-style.
+- Picked from the next group in the queue after OCELOT Upmixer had to be left.
+- Used by: Coxon’s quote is on Softube’s own page; no independent source found in one search.
+- Demos checked by title and channel, not watched. Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Channel strips: Softube’s description.

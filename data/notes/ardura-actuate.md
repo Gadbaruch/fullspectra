@@ -13,3 +13,4 @@ For data/listings/ardura-actuate.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Hybrid: the maker calls it a subtractive and additive synth, sampler and granulizer.
+- 2026-12-27 peer check against Orchid V: comparative claims searched, nothing to change (agent loop).

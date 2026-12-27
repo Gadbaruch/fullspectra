@@ -18,8 +18,8 @@ sections:
     picks:
       - tool: waves-paz-analyzer
         why: "One analyser for stereo position, frequency spread and peak/RMS level, for checking balance and stereo image."
-      - tool: brainworx-bx-meter
-        why: "Peak and RMS side by side with the dynamic range between them, in left/right or mid/side, so over-compression is easy to spot."
+      - tool: crickets-audio-strata
+        why: "Draws every track’s spectrum in one coloured graph, so you can see which tracks crowd the low end or cover each other."
       - tool: mastering-the-mix-levels
         why: "Pick a target such as Spotify and every meter (true peak, LUFS, dynamic range, stereo field, bass space) turns red when it breaks it; all green means nothing to fix."
   - heading: Clashes and mud

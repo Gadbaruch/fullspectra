@@ -18,6 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 2.4.2, 15 Dec 2026 (GitHub releases)"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - {"k": "warm", "why": "Models of analogue ladder and Korg-style filters shape the sound."}
   - {"k": "aggressive", "why": "Built for heavy bass and leads, with distortion before the effects."}

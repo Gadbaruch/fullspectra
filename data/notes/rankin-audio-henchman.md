@@ -1,0 +1,17 @@
+# Henchman: curator notes
+
+For data/listings/rankin-audio-henchman.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Category: the maker calls it a multiband processor and, in its video, a multiband distortion and saturation plug-in; Plugin Boutique files it under Saturation. Multiband dynamics was the alternative.
+- Used by: quotes on the maker’s own page only; no independent source found. Figure and Akira the Don are quoted there too.
+- First release: estimated from the maker’s first video, about 348 days old in search results; the maker’s page still says version 1.0 and Plugin Boutique’s says 1.1.1.
+- The $59 price comes from Plugin Boutique’s listing as shown in search results; the page itself showed euros.
+- Plugin Boutique’s install guide says Windows may show a SmartScreen prompt; signing not checked.
+- Demos checked by title and channel, not watched. Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Saturation & distortion: maker’s video description and Plugin Boutique’s section.

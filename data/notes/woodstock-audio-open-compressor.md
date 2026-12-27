@@ -1,0 +1,16 @@
+# Open Compressor: curator notes
+
+For data/listings/woodstock-audio-open-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Price: Sound On Sound gave $122 at launch and Plugin Boutique showed the same in search results; the maker’s site now lists $119.
+- Customers on the maker’s site complain of small text; one reports a crash when opening the waveform view.
+- The maker’s free Waveform Compressor is not listed yet.
+- No community places or social channels found on the maker’s site.
+- Used by: none found in a few searches, not the full famous-use set; Reddit refuses our search tool. Demos checked by title and channel, not watched. Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Compressors: maker’s shop section and description.

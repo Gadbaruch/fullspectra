@@ -16,3 +16,4 @@ For data/listings/izotope-insight-2.md. Never shown on the site.
 - 2026-12-27 comparative claims checked against the new VISION 4X: still hold (agent loop).
 - 2026-12-27 peer check against SoundID Reference: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against PerceptoMap: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Strata: differentiators read, nothing to change (agent loop).

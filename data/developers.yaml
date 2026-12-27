@@ -8520,3 +8520,49 @@ hqrrr:
   about: "Qirui Huang, who writes personal projects after work, among them the PerceptoMap analyser."
   checked: false
   source: https://github.com/hqrrr
+
+telepathic-instruments:
+  name: Telepathic Instruments
+  site: https://telepathicinstruments.com/
+  kind: company
+  about: "Kevin Parker’s instrument company; makes the Orchid chord synth and its software versions."
+  checked: false
+  source: https://www.soundonsound.com/news/telepathic-instruments-launch-orchid-v
+
+artists-in-dsp:
+  name: Artists in DSP
+  site: https://artistsindsp.com/
+  kind: indie
+  based: "Ascona, Switzerland"
+  about: "Makes Amorph, a plug-in that builds instruments, effects and MIDI tools from a description."
+  checked: false
+  source: https://artistsindsp.com/
+
+rankin-audio:
+  name: Rankin Audio
+  site: https://rankinaudio.com/
+  kind: indie
+  about: "Will Rankin’s company; the bass producer known as High Rankin sells sample packs, presets and plug-ins."
+  checked: false
+  source: https://rankinaudio.com/products/henchman
+
+crickets-audio:
+  name: Crickets Audio
+  site: https://www.cricketsaudio.com/
+  kind: indie
+  founded: 2025
+  based: "Adelaide, Australia"
+  size: solo
+  about: "Ross Williams’s one-person plug-in company; makes the Strata multi-track analyser."
+  checked: false
+  source: https://www.cricketsaudio.com/about
+
+woodstock-audio:
+  name: Woodstock Audio
+  site: https://woodstockaudio.com/
+  kind: indie
+  founded: 2025
+  based: "Woodstock, United Kingdom"
+  about: "Plug-in company founded by Rob Mayzes and the team behind the online school Mastering.com."
+  checked: false
+  source: https://www.recordingmag.com/news/woodstock-audio-debuts-with-multipurpose-compressor-plugin/

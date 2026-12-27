@@ -12,3 +12,4 @@ For data/listings/rave-generation-alien-drive.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Saturation & distortion: the maker calls it a “wavetable waveshaper & distortion”.
+- 2026-12-27 peer check against Henchman: comparative claims searched, nothing to change (agent loop).

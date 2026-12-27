@@ -13,3 +13,4 @@ For data/listings/perceptomap.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Metering & analysis: it only displays audio.
+- 2026-12-27 peer check against Strata: differentiators read, nothing to change (agent loop).

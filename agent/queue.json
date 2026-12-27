@@ -20285,8 +20285,9 @@
     "https://www.musicradar.com/news/expect-a-big-sonic-hit-from-softubes-american-class-a-channel-strip"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "softube-american-class-a"
   },
   {
    "name": "StageOne 2",
@@ -21110,8 +21111,9 @@
    ],
    "score": 7,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "telepathic-instruments-orchid-v"
   },
   {
    "name": "Amorph",
@@ -21125,8 +21127,9 @@
    ],
    "score": 5,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "artists-in-dsp-amorph"
   },
   {
    "name": "Cyclop",
@@ -21363,8 +21366,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "rankin-audio-henchman"
   },
   {
    "name": "Pulsatec",
@@ -21417,8 +21421,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "crickets-audio-strata"
   },
   {
    "name": "Articulate",
@@ -21445,7 +21450,8 @@
    "score": 3,
    "new_maker": true,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "checked 27 Dec 2026: fuseaudiolabs.com robots.txt refuses all bots except on its blog; Plugin Alliance also sells it and could be the source"
   },
   {
    "name": "Future MB",
@@ -21484,8 +21490,9 @@
    ],
    "score": 3,
    "new_maker": true,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "woodstock-audio-open-compressor"
   },
   {
    "name": "SSL Native Bus Compressor 2",

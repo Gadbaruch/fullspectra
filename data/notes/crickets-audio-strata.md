@@ -1,0 +1,14 @@
+# Strata: curator notes
+
+For data/listings/crickets-audio-strata.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Bedroom Producers Blog (14 May 2026) and Happy Mag (16 Nov 2026) covered it; both turned our requests away, so neither is linked.
+- Pictures: the two chosen show version 1.2.0; many others on the site show a pre-release version.
+- Used by: none found in a few searches, not the full famous-use set; Reddit refuses our search tool. Demos checked by title and channel, not watched. Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Metering & analysis: the maker calls it a "multi-track spectrum monitor".

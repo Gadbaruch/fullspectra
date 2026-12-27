@@ -53,3 +53,4 @@ For data/listings/fabfilter-pro-c.md. Never shown on the site.
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/compressors when Dynamics was split into subcategories (agent loop).
 - 2026-12-27 peer check against TDR Kotelnikov: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Open Compressor: comparative claims searched, nothing to change (agent loop).

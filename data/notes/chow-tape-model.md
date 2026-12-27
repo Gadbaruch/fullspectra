@@ -42,3 +42,4 @@ For data/listings/chow-tape-model.md. Never shown on the site.
 - 2026-12-24 differentiator rewritten: no longer the only open-source plug-in in the category (Schrammel OJD is GPL too)
 - 2026-12-26 peer check against God Mode: comparative claims checked, nothing to change
 - 2026-12-27 peer check against Alien Drive: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Henchman: comparative claims searched, nothing to change (agent loop).
