@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "1.108 (9 Oct 2026, App Store version history); recent builds added customisable default names for new documents and tap-to-edit cursor and selection positions"
 added: 2026-12-09
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: lightweight
     why: "A 38 MB phone and tablet app for recording and editing one file at a time."
@@ -27,7 +27,7 @@ keywords:
   - k: minimal
     why: "One waveform, a meter and a row of tools, with effects and export in simple list menus."
 differentiators:
-  - text: "A native iPhone and iPad app; of the other editors in this category, only Hokusai also has a native iPhone and iPad app."
+  - text: "A native iPhone and iPad app of 38 MB that works on one file at a time, edited by touch."
   - text: "Hosts any AUv3 effect installed on the device, alongside its own reverb, delay, EQ, dynamics, limiter and ZTX time-stretch and pitch-shift."
   - text: "Records from the built-in or an external mic and from other apps through Audiobus, with no length limit but storage."
   - text: "Its Browser Access lets another computer on the same Wi-Fi play, download and upload files in a web browser."

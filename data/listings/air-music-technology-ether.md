@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2023-04"
 last_update_note: "Release date; no later update found (AIR’s trial installer is 1.0.0 from 2023)"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - k: spacey
     why: Built for big, unreal tails rather than plain rooms.

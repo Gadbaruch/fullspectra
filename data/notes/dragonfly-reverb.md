@@ -1,0 +1,15 @@
+# Dragonfly Reverb: curator notes
+
+For data/listings/dragonfly-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Formats from the build file in the repository (JACK, LV2, VST2, VST3, CLAP); the download archives were not opened.
+- No release since April 2023.
+- The Early Reflections interface is not shown.
+- Used by: a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker calls it "a bundle of free audio effects", all reverbs.

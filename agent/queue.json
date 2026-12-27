@@ -19460,9 +19460,10 @@
     "https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audiofile-engineering-soundedit"
   },
   {
    "name": "MidiHit",
@@ -19495,20 +19496,21 @@
   {
    "name": "TugPhonon",
    "developer": "Tuğrul Akyüz",
-   "url": "",
+   "url": "https://tugrulakyuz.gumroad.com/l/xtwcn",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tugphonon"
   },
   {
    "name": "LA-210",
    "developer": "Goodhertz",
-   "url": "",
+   "url": "https://goodhertz.com/la-210/",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19520,7 +19522,7 @@
   {
    "name": "Parrot",
    "developer": "Darkpalace Studio",
-   "url": "",
+   "url": "https://darkpalace.studio/products/parrot",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19528,12 +19530,13 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: darkpalace.studio robots.txt refuses our bot"
   },
   {
    "name": "BattleFX",
    "developer": "Unfiltered Audio",
-   "url": "",
+   "url": "https://www.unfilteredaudio.com/products/battlefx",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19545,7 +19548,7 @@
   {
    "name": "purpl",
    "developer": "tinyant",
-   "url": "",
+   "url": "https://tinyantproductions.com/purpl",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19558,7 +19561,7 @@
   {
    "name": "Orra Pump",
    "developer": "Orra Audio",
-   "url": "",
+   "url": "https://www.orraaudio.com/products/orra-pump",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19571,7 +19574,7 @@
   {
    "name": "Chance",
    "developer": "Friendgineer Labs",
-   "url": "",
+   "url": "https://tokyospeirs.com/chance",
    "why": "free plug-in picked in Gearnews' best free plugins of 2026 (2026-12-26); official page to find",
    "sources": [
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
@@ -19771,9 +19774,10 @@
     "https://github.com/michaelwillis/dragonfly-reverb"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dragonfly-reverb"
   },
   {
    "name": "ProTrekkr",
@@ -20121,7 +20125,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: Bedroom Producers Blog refused our request (403); official page still to find"
   },
   {
    "name": "Galdr",
@@ -20134,7 +20139,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: page read on Synth Anatomy; official GitHub page still to find"
   },
   {
    "name": "Infernal Synth",
@@ -20789,9 +20795,10 @@
     "https://bedroomproducersblog.com/2018/10/23/tx16wx-software-sampler-3/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tx16wx"
   },
   {
    "name": "Spire",
@@ -20802,9 +20809,10 @@
     "https://bedroomproducersblog.com/2015/10/20/reveal-sound-spire-review/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "reveal-sound-spire"
   },
   {
    "name": "VPS Avenger 2",
@@ -20818,7 +20826,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: guessed product address on vengeance-sound.com is 404; find the right page"
   },
   {
    "name": "TAL-BassLine-101",
@@ -20869,9 +20878,10 @@
     "https://bedroomproducersblog.com/2026/02/05/tdr-kotelnikov-ge-80-off/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tdr-kotelnikov"
   },
   {
    "name": "FreqTube FT1-EMU",
@@ -20989,7 +20999,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: unplug.red robots.txt refuses our bot"
   },
   {
    "name": "Tape Fiasco",

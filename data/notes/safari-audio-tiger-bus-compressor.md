@@ -23,3 +23,4 @@ For data/listings/safari-audio-tiger-bus-compressor.md. Never shown on the site.
 - 2026-12-26 peers checked against VCME: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/compressors when Dynamics was split into subcategories (agent loop).
+- 2026-12-27 peer check against TDR Kotelnikov: differentiators read, nothing to change (agent loop).

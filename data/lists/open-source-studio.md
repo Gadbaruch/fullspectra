@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "Every tool here is open source: the code is public, and you can read it, change it and build it yourself. All of them run on Linux too."
 how_picked: "Only listings marked open source, one or two for each job. All have free downloads except Ardour, whose ready-made installers cost a small amount; its source is free and many Linux distributions package it."
-updated: 2026-12-17
+updated: 2026-12-27
 sections:
   - heading: Record and arrange
     picks:
@@ -24,8 +24,6 @@ sections:
     picks:
       - tool: surge-xt
         why: "A hybrid synth with two layers of three oscillators from 12 types, MPE and microtuning built in, and 3,500+ patches."
-      - tool: ob-xf
-        why: "An OB-X-inspired polysynth that carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift. For brassy pads, leads and 80s polysynth sounds."
       - tool: dexed
         why: "A close model of the Yamaha DX7 that loads original DX7 cartridges and can edit a hardware DX7 or TX7. For 80s FM pianos, bells and basses."
       - tool: tiagolr-ripplerx
@@ -38,6 +36,8 @@ sections:
         why: "Hundreds of small effects in one plug-in, from console emulation to reverb, each with its maker’s notes beside the knobs. A new build follows each new effect."
       - tool: chow-tape-model
         why: "A physical model of reel-to-reel tape: drive, bias, speed, wow and flutter, and worn-tape degradation."
+      - tool: dragonfly-reverb
+        why: "Four small reverbs, for halls, rooms, plates and early reflections, three of which draw the tail as you adjust it. Built on the Freeverb3 library."
   - heading: Patch and host
     picks:
       - tool: cardinal

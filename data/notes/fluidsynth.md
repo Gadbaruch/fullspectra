@@ -14,3 +14,4 @@ For data/listings/fluidsynth.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Samplers: the developer calls it a real-time software synthesizer based on SoundFont 2, next to sfizz and SimpleSF2 (could also sit under Code › Audio & analysis libraries)
+- 2026-12-27 peer check against TX16Wx: differentiators read, nothing to change (agent loop).

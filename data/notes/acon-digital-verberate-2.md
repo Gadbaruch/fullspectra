@@ -17,3 +17,4 @@ For data/listings/acon-digital-verberate-2.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Reverb: Acon Digital calls it an “algorithmic reverb plug-in”.
 - 2026-12-26 peers checked against Poly Space MK2, Verberate Basic and REV6000: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 comparative claims checked against the new Ether: still hold (agent loop).
+- 2026-12-27 peer check against Dragonfly Reverb: comparative claims searched, nothing to change (agent loop).

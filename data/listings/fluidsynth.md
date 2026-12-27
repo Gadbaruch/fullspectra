@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 2.6.4, 13 Dec 2026 (GitHub releases)"
 added: 2026-12-24
+peers_checked: 2026-12-27
 keywords:
   - k: "lightweight"
     why: "Plays recorded samples, which its makers chose for low processor use."

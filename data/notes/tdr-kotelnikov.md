@@ -1,0 +1,14 @@
+# TDR Kotelnikov: curator notes
+
+For data/listings/tdr-kotelnikov.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The changelog has no dates; the file headers give 25 Mar 2026 for 1.6.7 (standard) and 29 Mar 2023 for 1.6.5 (GE).
+- First release from a KVR news item dated 2 Dec 2014, seen in search results only (KVR refuses our requests).
+- Used by: a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Compressors: the interface says "mastering compressor" and the page "wideband dynamics processor".

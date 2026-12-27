@@ -1,0 +1,14 @@
+# TugPhonon: curator notes
+
+For data/listings/tugphonon.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Installer signing not checked; the maker’s page mentions possible installation trouble and gives an email for help.
+- Formats and Linux support from Synth Anatomy and Gearnews; the Gumroad page names Ubuntu 24.04.
+- Used by: a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Delay: the maker calls it a "rotating tape delay plugin"; Spectral & granular is the alternative.

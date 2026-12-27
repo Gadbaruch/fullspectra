@@ -43,6 +43,7 @@ community:
     - { label: "Instagram", url: "https://www.instagram.com/thephonoloop/" }
     - { label: "Facebook", url: "https://www.facebook.com/thephonoloop" }
 added: 2026-12-24
+peers_checked: 2026-12-27
 industry_use: "none found"
 risk_label: "none"
 reality_confidence: "high"

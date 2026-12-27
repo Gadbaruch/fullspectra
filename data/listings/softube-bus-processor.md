@@ -31,7 +31,7 @@ differentiators:
   - text: "Adds a stereo section after the compressor: Air boost, Width, and Mono Bass below a point you set, up to 500 Hz."
   - text: "Release can sync to the DAW tempo, and a sidechain Tone Shift tilt filter changes which frequencies drive the compression."
   - text: "Also loads in Softube's Console 1 mixing system, with the compressor on its compressor section and the saturator on its drive."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 tags: []
 industry_use: used by notable artists
 risk_label: none

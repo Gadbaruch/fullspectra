@@ -12,3 +12,4 @@ For data/listings/rave-generation-mod-3.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style next to the other TB-303 models; the maker calls it a "modded acid bass synth".
+- 2026-12-27 peer check against Spire: comparative claims searched, nothing to change (agent loop).

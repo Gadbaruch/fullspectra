@@ -16,3 +16,4 @@ For data/listings/moog-minimoog-model-d.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Synths › Analog-style: Moog calls it a transmutation of the Minimoog Model D.
 - 2026-12-26 peers checked against Minipol MK2: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against MOD-3: comparative claims searched, nothing to change
+- 2026-12-27 peer check against Spire: comparative claims searched, nothing to change (agent loop).

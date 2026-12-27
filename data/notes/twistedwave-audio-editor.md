@@ -25,3 +25,4 @@ For data/listings/twistedwave-audio-editor.md. Never shown on the site.
 - 2026-12-19 differentiators checked against the new Mastering Console 2 (agent loop): still hold, no change.
 - 2026-12-22 comparative claims checked against the new Restoration Suite 3: still hold (agent loop).
 - 2026-12-26 peers checked against Brusfri: comparative claims searched, none broken.
+- 2026-12-27 peer check against SoundEdit: "only Hokusai also has a native iPhone and iPad app" no longer held, reworded (agent loop).

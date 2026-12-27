@@ -50,3 +50,4 @@ For data/listings/viktor-nv-1.md. Never shown on the site.
 - 2026-12-26 peers checked against Minimoog Model D and DRC: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Minipol MK2: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against MOD-3: comparative claims searched, nothing to change
+- 2026-12-27 peer check against Spire: comparative claims searched, nothing to change (agent loop).

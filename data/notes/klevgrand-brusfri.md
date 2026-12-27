@@ -14,3 +14,4 @@ For data/listings/klevgrand-brusfri.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under utilities/audio-editors: Klevgrand calls it an audio noise reducer for cleaning up recordings.
+- 2026-12-27 peer check against SoundEdit: differentiators read, nothing to change (agent loop).

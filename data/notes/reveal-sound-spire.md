@@ -1,0 +1,16 @@
+# Spire: curator notes
+
+For data/listings/reveal-sound-spire.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The pictures show the interface before 1.5.50 (23 Dec 2026), which made the window resizable and added a wavetable oscillator and spectrum analyzer; swap them when the maker publishes new ones.
+- The AG Cook claim rests on MusicRadar’s report; the Tape Notes video itself was not watched.
+- First release: reviewed July 2013; exact date not found.
+- 1.5.50’s new features come from the maker’s November announcement, so they are not stated in the listing.
+- Used by: a few shared searches, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style: subtractive synth, and MusicRadar describes it as a virtual analogue; Wavetable is the alternative since the 1.5.50 oscillator.

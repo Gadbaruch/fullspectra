@@ -19,3 +19,4 @@ For data/listings/krotos-reformer-pro.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 differentiators checked against the new fades no. 01: still hold (agent loop).
 - 2026-12-24 differentiators checked against FluidSynth; no change
+- 2026-12-27 peer check against TX16Wx: differentiators read, nothing to change (agent loop).

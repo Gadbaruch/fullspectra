@@ -8173,3 +8173,53 @@ rave-generation:
         url: https://www.instagram.com/ravegenerationaudio
       - label: Facebook
         url: https://www.facebook.com/ravegenerationaudio
+
+audiofile-engineering:
+  name: Audiofile Engineering
+  site: https://audiofile.engineering/
+  kind: indie
+  founded: 2004
+  based: Two Harbors, Minnesota, USA
+  about: "Small studio making audio software for the Mac since 2004, among them Wave Editor and Triumph."
+  checked: false
+  source: https://audiofile.engineering/about/
+
+cwitec:
+  name: CWITEC
+  site: https://www.tx16wx.com/
+  kind: indie
+  about: "Maker of the TX16Wx sampler plug-in."
+  checked: false
+  source: https://www.tx16wx.com/
+
+reveal-sound:
+  name: Reveal Sound
+  site: https://www.reveal-sound.com/
+  kind: indie
+  about: "Maker of the Spire synth and sound packs for it."
+  checked: false
+  source: https://www.reveal-sound.com/
+
+tokyo-dawn-labs:
+  name: Tokyo Dawn Labs
+  site: https://www.tokyodawn.net/tokyo-dawn-labs/
+  kind: indie
+  about: "The plug-in side of the Tokyo Dawn Records label: compressors, EQs and other mixing and mastering tools."
+  checked: false
+  source: https://www.tokyodawn.net/tokyo-dawn-labs/
+
+tugrul-akyuz:
+  name: Tuğrul Akyüz
+  site: https://tugrulakyuz.gumroad.com/
+  kind: indie
+  about: "Developer of experimental plug-ins, published on Gumroad."
+  checked: false
+  source: https://tugrulakyuz.gumroad.com/
+
+michael-willis:
+  name: Michael Willis
+  site: https://michaelwillis.github.io/dragonfly-reverb/
+  kind: open-source
+  about: "Developer of the open-source Dragonfly reverbs."
+  checked: false
+  source: https://github.com/michaelwillis/dragonfly-reverb

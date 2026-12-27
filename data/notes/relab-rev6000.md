@@ -14,3 +14,4 @@ For data/listings/relab-rev6000.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Reverb: Relab's description.
 - 2026-12-27 comparative claims checked against the new Ether: still hold (agent loop).
+- 2026-12-27 peer check against Dragonfly Reverb: comparative claims searched, nothing to change (agent loop).
