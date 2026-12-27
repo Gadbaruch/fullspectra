@@ -1,0 +1,16 @@
+# Melodyne: curator notes
+
+For data/listings/celemony-melodyne.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Euro list prices of assistant and editor were not read; the site estimates them (≈).
+- The year of 5.4.2 is inferred from its macOS Sequoia changes; 5.4 came out in June 2024 per KVR (search result).
+- Celemony links a community page; not opened. No official demo video found in one search.
+- More Inside Track articles in search results name Melodyne (Lil Nas X, Pharrell Williams); only the four cited were read.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Pitch & vocal: Celemony describes note-based editing, mainly of vocals; Audio editors is the alternative.

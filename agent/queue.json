@@ -19554,10 +19554,11 @@
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
    "new_maker": true,
-   "note": "27 Dec 2026: the official page needs a browser to read; macOS/Windows/Linux, VST3, CLAP, AU per Gearnews (26 Dec). Ready to list next run"
+   "note": "27 Dec 2026: the official page needs a browser to read; macOS/Windows/Linux, VST3, CLAP, AU per Gearnews (26 Dec). Ready to list next run",
+   "slug": "tinyant-purpl"
   },
   {
    "name": "Orra Pump",
@@ -19582,10 +19583,11 @@
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
    "new_maker": true,
-   "note": "27 Dec 2026: official page opens and shows the free download; macOS/Windows, VST3, AU, AAX per Gearnews (26 Dec). Ready to list next run"
+   "note": "27 Dec 2026: official page opens and shows the free download; macOS/Windows, VST3, AU, AAX per Gearnews (26 Dec). Ready to list next run",
+   "slug": "friendgineer-labs-chance"
   },
   {
    "name": "KONTRA",
@@ -20665,7 +20667,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: free; on Plugin Boutique and MuseHub, no maker’s own page found in one search"
   },
   {
    "name": "Cenere",
@@ -20790,7 +20793,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: ugritone.com answered 429; price unclear ($49 at Plugin Boutique, $29 in an older sale post). Try again later"
   },
   {
    "name": "TX16Wx Software Sampler",
@@ -20871,9 +20875,10 @@
     "https://bedroomproducersblog.com/2026/06/08/melodyne-5-essential-deal/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "celemony-melodyne"
   },
   {
    "name": "TDR Kotelnikov GE",
@@ -20900,7 +20905,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: freqport.com robots.txt blocks ClaudeBot"
   },
   {
    "name": "thEQred",
@@ -20911,9 +20917,10 @@
     "https://www.gearnews.com/maat-theqred-deal-studio/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "maat-theqred"
   },
   {
    "name": "TilQ Equalizer",
@@ -20924,9 +20931,10 @@
     "https://bedroomproducersblog.com/2025/06/26/kuassa-releases-free-tilq-equalizer-for-macos-and-windows/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "kuassa-tilq-equalizer"
   },
   {
    "name": "DSK Synthopia 2",
@@ -20953,7 +20961,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: tunedplugins.com answered 429 to the product page three times; home page (list $99) and help centre are readable. Try again later"
   },
   {
    "name": "Resonant Reverb",
@@ -21034,9 +21043,10 @@
     "https://www.gearnews.com/soundid-reference-for-multichannel-spatial-calibration-by-sonarworks/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sonarworks-soundid-reference"
   }
  ]
 }

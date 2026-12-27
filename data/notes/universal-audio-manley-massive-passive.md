@@ -14,3 +14,4 @@ For data/listings/universal-audio-manley-massive-passive.md. Never shown on the 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under EQ & filter: UA's shop section is Equalizer Plug-Ins.
 - 2026-12-27 peer check against UNMASK: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against TiLQ Equalizer and thEQred: comparative claims searched, nothing to change (agent loop).

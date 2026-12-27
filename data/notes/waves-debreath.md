@@ -44,3 +44,4 @@ For data/listings/waves-debreath.md. Never shown on the site.
 - 2026-12-26 peers checked against Featherbreath: comparative claims searched, one changed. Reworded one: finding breaths automatically no longer sets it apart.
 - 2026-12-26 peers checked against Brigade: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 peer check against Melodyne: comparative claims searched, nothing to change (agent loop).

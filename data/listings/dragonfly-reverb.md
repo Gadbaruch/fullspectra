@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-04"
 last_update_note: "3.2.10, 23 Apr 2023 (GitHub releases)"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - k: realistic
     why: "Halls and rooms with separate early reflections and late reverb."

@@ -1,0 +1,16 @@
+# Chance: curator notes
+
+For data/listings/friendgineer-labs-chance.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Bedroom Producers Blog covered it on 23 Jul 2026 (search result; not opened). It was a KVR Developer Challenge 2026 entry, per Gearnews.
+- Formats come from Gearnews; the maker’s page only says it works in your DAW.
+- A KVR user review in a search result says presets can be very loud; not checked, so not in the listing.
+- A video title calls it an AI plug-in; the maker’s page says no AI was used.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX: the maker describes a randomiser for modulation, pitch, delay, reverb, distortion and compression.

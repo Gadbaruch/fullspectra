@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
-updated: 2026-12-22
+updated: 2026-12-27
 sections:
   - heading: Start free
     picks:
@@ -40,6 +40,6 @@ sections:
         why: "Pick a category such as bass, pad or pluck and roll a new preset. Its free mode keeps generating without limit, and a text code brings any result back."
   - heading: Effect chains
     picks:
-      - tool: baby-audio-spaced-out
-        why: "The full version of the engine behind Magic Dice: roll a chain, then open it up and edit everything."
+      - tool: friendgineer-labs-chance
+        why: "Set how much delay, pitch, reverb, modulation and distortion you want, then roll a big red die. There is no undo, so save or render what you like. Free."
 ---

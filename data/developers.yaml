@@ -8275,3 +8275,56 @@ phase-fiasco:
   about: "Jonas Eriksson’s name for his experimental effects plug-ins."
   checked: false
   source: https://www.erikssonjonas.com/tapefiasco-2
+
+celemony:
+  name: Celemony
+  site: https://www.celemony.com/
+  kind: company
+  based: Germany
+  founded: 2000
+  about: "Founded on Peter Neubäcker’s idea of editing recorded sound note by note; makes Melodyne and Capstan."
+  checked: false
+  source: https://www.celemony.com/en/service1/about-celemony
+
+friendgineer-labs:
+  name: Friendgineer Labs
+  site: https://tokyospeirs.com/
+  kind: indie
+  based: Greater Toronto Area, Canada
+  about: "Plug-ins by Tokyo Speirs, record producer and member of Walk Off The Earth."
+  checked: false
+  source: https://tokyospeirs.com/about
+
+tinyant:
+  name: tinyant
+  site: https://tinyantproductions.com/
+  kind: indie
+  size: solo
+  about: "Anant’s one-person plug-in project, started while studying computer science."
+  checked: false
+  source: https://tinyantproductions.com/about
+
+kuassa:
+  name: Kuassa
+  site: https://www.kuassa.com/
+  kind: company
+  based: Bandung, Indonesia
+  about: "Makes the Amplifikation guitar amps, the Efektor pedals and studio effects."
+  checked: false
+  source: https://www.kuassa.com/products/tilq-equalizer/
+
+maat:
+  name: MAAT
+  site: https://www.maat.digital/
+  kind: company
+  about: "Equalisers, meters and utilities for mastering, founded by mastering engineer Friedemann Tischmeyer."
+  checked: false
+  source: https://www.maat.digital/about/
+
+sonarworks:
+  name: Sonarworks
+  site: https://www.sonarworks.com/
+  kind: company
+  about: "Makes calibration software for headphones and speakers, and the SoundID VoiceAI voice changer."
+  checked: false
+  source: https://www.sonarworks.com/soundid-reference

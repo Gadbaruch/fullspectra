@@ -14,3 +14,4 @@ For data/listings/universal-audio-topline-vocal-suite.md. Never shown on the sit
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Pitch & vocal: UA's shop section is Vocal & Pitch Correction Plug-Ins.
+- 2026-12-27 peer check against Melodyne: comparative claims searched, nothing to change (agent loop).

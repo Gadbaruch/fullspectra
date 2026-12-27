@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Release date; no later update found"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - k: gritty
     why: "The first filter adds harmonic distortion before the reverb."

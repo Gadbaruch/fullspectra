@@ -14,3 +14,4 @@ For data/listings/izotope-insight-2.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under Metering & analysis: iZotope calls it an audio metering plug-in.
 - 2026-12-27 comparative claims checked against the new VISION 4X: still hold (agent loop).
+- 2026-12-27 peer check against SoundID Reference: comparative claims searched, nothing to change (agent loop).

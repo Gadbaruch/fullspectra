@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "A vocal chain in order: clean it, tune it, tame the esses, even out the level, then give it a space."
 how_picked: "One or two tools for each stage of the chain, most of them built for voice. The last section is two plugins that each cover the whole chain for you."
-updated: 2026-12-09
+updated: 2026-12-27
 sections:
   - heading: Clean up
     picks:
@@ -14,8 +14,8 @@ sections:
         why: "Finds breath sounds and turns them down automatically, and can output only the breaths so you can check what it's taking out."
   - heading: Tune
     picks:
-      - tool: brainworx-bx-crispytuner
-        why: "A two-step Simple mode to start, a Graphical mode to draw corrections note by note, and a zero-latency Live mode. Subtle correction through to the hard-tuned effect."
+      - tool: celemony-melodyne
+        why: "Shows a take as notes on a grid, so you can fix the few that are off and leave the rest. David Boucher tunes by hand in it on Encanto's 'We Don't Talk About Bruno' (Sound On Sound)."
       - tool: waves-sync-vx
         why: "Lines up the timing and pitch of doubles, harmonies and stacks to the lead, so stacks sound locked without manual editing."
   - heading: Tame the esses and the level

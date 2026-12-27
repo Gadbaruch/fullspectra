@@ -1,0 +1,16 @@
+# SoundID Reference: curator notes
+
+For data/listings/sonarworks-soundid-reference.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dollar prices: the pricing page showed euros only, so the site estimates them (≈). A search summary gives $99 and $249 for the first two editions.
+- First release is under this name; it replaced Sonarworks Reference 4.
+- The maker’s site quotes engineers who praise it (for example Aaron Mattes on the multichannel page); not used as "used by" this time.
+- Sound On Sound also reviewed it; not opened.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Metering & analysis: it measures and corrects monitoring; the queue item was the Multichannel edition, listed here as one price row.

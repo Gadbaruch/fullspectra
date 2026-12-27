@@ -1,0 +1,16 @@
+# thEQred: curator notes
+
+For data/listings/maat-theqred.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Last update is the file date of the maker’s Mac installer (2.0.0, 26 Feb 2026); it was not downloaded.
+- OS versions come from Plugin Boutique.
+- Bob Olhsson’s quote comes from the maker’s own announcement, not an independent interview.
+- The Mastering Academy channel belongs to MAAT’s founder, Friedemann Tischmeyer, so its video is marked official.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a linear phase equalizer.

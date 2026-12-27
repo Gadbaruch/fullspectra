@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "The DAWs and plugins that keep turning up in professional mix sessions, with the sessions to prove it."
 how_picked: "Only tools our listings mark as studio staples, each with named engineers or producers using them in a cited source, mostly Sound On Sound's Inside Track mix breakdowns. No popularity guesses."
-updated: 2026-12-15
+updated: 2026-12-27
 sections:
   - heading: Where the session lives
     picks:
@@ -20,8 +20,10 @@ sections:
         why: "Models of two Pultec EQs, known for the low-end boost-and-cut trick. On SZA's 'Kill Bill' backing vocals and Cardi B's 'Bodak Yellow' parallel vocal chain, per Sound On Sound."
       - tool: waves-cla-76
         why: "The 1176 FET sound, modelled from Chris Lord-Alge's own units. Sound On Sound finds it on lead vocals in mixes for Haim, Cardi B and Trippie Redd."
-      - tool: waves-ssl-g-master-buss-compressor
-        why: "The SSL 4000 G master bus compressor, licensed from SSL, for glue on mix and drum buses. Slammed on a parallel drum bus on Dave's 'Psychodrama', per Sound On Sound."
+  - heading: Vocal tuning
+    picks:
+      - tool: celemony-melodyne
+        why: "Recorded notes you can drag for pitch and timing. In Sound On Sound's Inside Track it's on vocals for Lady Gaga's 'Rain On Me', Encanto, Pentatonix and KPop Demon Hunters."
   - heading: Colour and space
     picks:
       - tool: soundtoys-decapitator

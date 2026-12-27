@@ -14,3 +14,4 @@ For data/listings/three-body-technology-unmask.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a "psychoacoustically informed dynamic EQ".
+- 2026-12-27 peer check against TiLQ Equalizer and thEQred: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,15 @@
+# TiLQ Equalizer: curator notes
+
+For data/listings/kuassa-tilq-equalizer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Mentions: Bedroom Producers Blog and KVR covered the launch; both refuse our requests, so neither is listed.
+- A Rack Extension for Reason is marked "coming soon" on the product page.
+- Kuassa has a user forum; not opened.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a dual-shelving spectral balance equalizer.

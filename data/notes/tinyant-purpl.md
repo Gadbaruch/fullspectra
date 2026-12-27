@@ -1,0 +1,14 @@
+# purpl: curator notes
+
+For data/listings/tinyant-purpl.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: Bedroom Producers Blog covered it on 8 Nov 2026 (search result; not opened). It had no Mac version then; the maker’s page now offers one.
+- Risk label: the first plug-in from a one-person maker, and the Mac build is not notarized by Apple.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Reverb: the maker calls it "a reverb that blooms"; Modulation is the alternative (chorus).

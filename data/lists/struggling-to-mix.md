@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When a mix sounds off and you can't say why, these make the problem visible or audible."
 how_picked: "Each one points at a specific problem: level, balance against reference tracks, clashing frequencies, harshness, phase, or a room you can't trust. Some also fix what they find."
-updated: 2026-12-14
+updated: 2026-12-27
 sections:
   - heading: Compare
     picks:
@@ -42,6 +42,6 @@ sections:
         why: "Quick phase alignment and correction for multi-miked sources, with fewer controls than the full InPhase."
       - tool: waves-nx-virtual-mix-room
         why: "Recreates a high-end mix room over headphones, so you hear speakers in a room instead of sound inside your head. Optional head tracking."
-      - tool: lewitt-space-replicator
-        why: "Hear a headphone mix as if in a treated studio, a car or a club; the free version has one room."
+      - tool: sonarworks-soundid-reference
+        why: "Measures your speakers and room with a microphone, or loads a profile for your headphones, then corrects the playback so problems in the mix aren’t hidden by the room."
 ---

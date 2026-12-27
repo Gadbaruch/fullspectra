@@ -22,6 +22,7 @@ first_release_confidence: "high"
 last_update: "2024-10"
 last_update_note: "Released 8 Oct 2024 (MusicRadar); later version dates not found"
 added: 2026-12-26
+peers_checked: 2026-12-27
 keywords:
   - k: "warm"
     why: "Preamp, tape-style saturation and compressor based on vintage analogue gear."

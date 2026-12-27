@@ -17,3 +17,4 @@ For data/listings/lunatic-audio-narcotic.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under effects/multi-fx: the developer calls it a multi-effect.
 - 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).

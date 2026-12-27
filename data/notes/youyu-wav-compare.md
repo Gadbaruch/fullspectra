@@ -30,3 +30,4 @@ For data/listings/youyu-wav-compare.md. Never shown on the site.
 - 2026-12-26 peers checked against EXPOSE 2: differentiators read, all still hold (agent loop).
 - 2026-12-26 peers checked against Insight 2: comparative claims searched, none broken (agent loop).
 - 2026-12-27 comparative claims checked against the new VISION 4X: still hold (agent loop).
+- 2026-12-27 peer check against SoundID Reference: comparative claims searched, nothing to change (agent loop).
