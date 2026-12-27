@@ -14,3 +14,4 @@ For data/listings/sampleson-alienize.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Hybrid: the developer lists granular, subtractive, wavetable and sample playback engines.
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).

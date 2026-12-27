@@ -1,0 +1,15 @@
+# rondocode: curator notes
+
+For data/listings/rondocode.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the GitHub repo was created on 21 Jul 2026; the public launch date was not checked.
+- The maker credits TidalCycles and Strudel for the pattern model and notation.
+- Demos and press: none found in two searches. Used by: not the full famous-use set; Reddit not searched.
+- Opened in a browser for the screenshot; sound was not played.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Live coding: the maker calls it a live-coding environment.

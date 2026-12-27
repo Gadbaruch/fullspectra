@@ -14,3 +14,4 @@ For data/listings/noteahead.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Trackers: the developer calls it a MIDI tracker and a complete music studio
+- 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).

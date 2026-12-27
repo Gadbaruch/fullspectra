@@ -19,3 +19,4 @@ For data/listings/8bitbubsy-pt2-clone.md. Never shown on the site.
 - 2026-12-17 audit: last update is now v1.95, 12 Dec 2026 (download page); price, platforms and requirements still match (agent loop).
 - 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).
 - 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).
+- 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).

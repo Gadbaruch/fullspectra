@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 2.19.0 on the product page, 24 Dec 2026; release date not given"
 added: 2026-12-24
+peers_checked: 2026-12-27
 differentiators:
   - text: "Makes only kicks: 36 kits built from 174 layers, sorted as JD, Warehouse, Raw, Reverse and Deep."
   - text: "Hybrid view joins the attack of one kick to the body of a second and the tail of a third, with handles to move the joins."

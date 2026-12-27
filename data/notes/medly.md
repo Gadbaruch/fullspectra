@@ -15,3 +15,4 @@ For data/listings/medly.md. Never shown on the site.
 - 2026-12-22 created and published by the agent loop (listings task), from the scout's queue
 - 2026-12-22 filed under Full DAWs: the maker calls it “A Full Studio”, with tracks, audio recording, automation and a mixer
 - 2026-12-22 differentiators compared with the live listings in Full DAWs
+- 2026-12-27 peer check against transit: comparative claims searched, nothing to change (agent loop).

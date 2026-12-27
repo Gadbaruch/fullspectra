@@ -20,6 +20,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: 0.9.4, 30 Nov 2026 (changelog)
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - k: live
     why: Scripts can be changed while they play.

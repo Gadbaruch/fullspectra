@@ -19649,9 +19649,10 @@
     "https://github.com/Erraticer/errasynth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "errasynth"
   },
   {
    "name": "transit",
@@ -19662,9 +19663,10 @@
     "https://github.com/transit-audio/transit"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "transit-audio-transit"
   },
   {
    "name": "tsov",
@@ -19677,7 +19679,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: Windows-only preview (v0.3) whose download is older than its source, maker unnamed; recheck at the next full release"
   },
   {
    "name": "rondocode",
@@ -19688,9 +19691,10 @@
     "https://github.com/vijaypemmaraju/rondocode"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rondocode"
   },
   {
    "name": "PocketTracker",
@@ -19701,9 +19705,10 @@
     "https://github.com/conanizer/pockettracker"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "pockettracker"
   },
   {
    "name": "ZL Spectrum Equalizer",
@@ -19726,9 +19731,10 @@
     "https://github.com/psemiletov/drumlabooh"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "drumlabooh"
   },
   {
    "name": "Kotoist",
@@ -19741,7 +19747,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: the only builds are betas from 2021, though the code was touched in Sep 2026; check that they still open before listing"
   },
   {
    "name": "Cells",
@@ -19754,7 +19761,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: the only builds are betas from 2019, though the code was touched in Sep 2026; check that they still open before listing"
   },
   {
    "name": "Scribbletune",
@@ -19778,9 +19786,10 @@
     "https://github.com/swesterfeld/spectmorph"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "spectmorph"
   },
   {
    "name": "Dragonfly Reverb",

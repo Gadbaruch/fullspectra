@@ -8373,3 +8373,55 @@ dehli-musikk:
   about: "One-person business of the keyboard player and producer Benjamin Dehli; records keys for artists and makes sampled instruments and free plug-ins."
   checked: false
   source: https://www.dehlimusikk.no/
+
+erraticer:
+  name: Erraticer
+  site: https://errasynth.pages.dev/
+  kind: indie
+  about: "Unnamed maker behind ErraSynth, an open-source synth built on Vital."
+  checked: false
+  source: https://errasynth.pages.dev/
+
+transit-audio:
+  name: transit audio
+  site: https://transit-audio.com/
+  kind: open-source
+  about: "Open-source project making transit, a music workstation written in Rust."
+  checked: false
+  source: https://transit-audio.com/
+
+vijay-pemmaraju:
+  name: Vijay Pemmaraju
+  site: https://vijay.io/
+  kind: indie
+  size: solo
+  about: "Developer of rondocode, a live-coding tool for the browser."
+  checked: false
+  source: https://vijay.io/
+
+conanizer:
+  name: conanizer
+  site: https://conanizer.github.io/pockettracker/
+  kind: indie
+  size: solo
+  about: "Maker of PocketTracker, an open-source tracker for handhelds and phones."
+  checked: false
+  source: https://conanizer.github.io/pockettracker/
+
+peter-semiletov:
+  name: Peter Semiletov
+  site: https://github.com/psemiletov
+  kind: indie
+  size: solo
+  about: "Programmer and musician; makes the Drumlabooh drum plug-in."
+  checked: false
+  source: https://github.com/psemiletov
+
+stefan-westerfeld:
+  name: Stefan Westerfeld
+  site: https://blogs.gnome.org/stw/
+  kind: indie
+  size: solo
+  about: "Linux audio developer; makes SpectMorph and works on Anklang."
+  checked: false
+  source: https://blogs.gnome.org/stw/

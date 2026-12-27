@@ -15,3 +15,4 @@ For data/listings/roland-jv-1080.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (queue). Filed under Hybrid, like Roland's JD-800 and D-50: sampled waveforms played through synth filters and envelopes. Facts from Roland's product page.
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).

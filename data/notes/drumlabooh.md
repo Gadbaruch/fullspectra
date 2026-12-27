@@ -1,0 +1,16 @@
+# Drumlabooh: curator notes
+
+For data/listings/drumlabooh.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Whether the Windows installer is signed was not checked.
+- Screenshot shows version 14.0.0; the current one is 14.2.0.
+- Press: KVR has news items, not opened (its site refused our requests).
+- Used by: one general search, not the full famous-use set; Reddit not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Drum samplers: the maker calls it a drum machine, but it has no sequencer and plays sampled kits from the DAW.

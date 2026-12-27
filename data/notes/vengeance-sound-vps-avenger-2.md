@@ -15,3 +15,4 @@ For data/listings/vengeance-sound-vps-avenger-2.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Hybrid: samples, wavetables and synthesis in one engine (maker’s page and MusicRadar).
+- 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).

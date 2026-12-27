@@ -17,3 +17,4 @@ For data/listings/poketrack.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `8bitbubsy-pt2-clone` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).
 - 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).
+- 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).

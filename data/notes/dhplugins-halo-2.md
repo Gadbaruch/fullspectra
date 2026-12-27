@@ -20,3 +20,4 @@ For data/listings/dhplugins-halo-2.md. Never shown on the site.
 - 2026-12-24 critic: "more than 50 Reese-tagged basses" is on neither the maker's page nor Plugin Boutique; reworded to what the page says. £ list prices re-read, unchanged (on sale).
 - 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).

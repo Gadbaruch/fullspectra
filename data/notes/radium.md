@@ -26,3 +26,4 @@ For data/listings/radium.md. Never shown on the site.
 - 2026-12-13 price: was $0 shown as "Free + subscription", but there is no free tier (only a trial); now the cheapest plan's list price, from price_note (Claude, at Gad's request).
 - 2026-12-17 differentiators checked against the new Efflux: still true (agent loop).
 - 2026-12-24 differentiators checked against the new Noteahead: still true (agent loop).
+- 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).

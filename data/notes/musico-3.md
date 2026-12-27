@@ -23,3 +23,4 @@ For data/listings/musico-3.md. Never shown on the site.
 - 2026-12-24 differentiators checked against the new Wavenerd and Rustel: still true (agent loop).
 - 2026-12-26 peers checked against Universal Plug-In: differentiators read, none broken.
 - 2026-12-27 comparative claims checked against the new pattrns: still hold (agent loop).
+- 2026-12-27 peer check against rondocode: comparative claims searched, nothing to change (agent loop).
