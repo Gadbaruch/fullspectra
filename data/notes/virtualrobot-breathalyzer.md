@@ -15,3 +15,4 @@ For data/listings/virtualrobot-breathalyzer.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/experimental: the README says it is neither a sample player nor a speech synthesizer.
 - 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).
+- 2026-12-27 peer check against gary4juce: comparative claims searched by keyword

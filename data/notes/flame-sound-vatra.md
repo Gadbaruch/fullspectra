@@ -15,3 +15,4 @@ For data/listings/flame-sound-vatra.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX: the maker calls it a "mix finisher and sound enhancer" with five kinds of processing, close to the UJAM Finishers there. Mastering assistants was the alternative.
 - 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Master Bus Processor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against frieve-effetune: comparative claims searched by keyword

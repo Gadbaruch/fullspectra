@@ -28,3 +28,4 @@ For data/listings/kushview-element.md. Never shown on the site.
 - 2026-12-14 differentiators re-checked against new shelf peer(s) steinberg-vst-live: still hold; `peers_checked` updated (Claude, agent loop).
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
+- 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop

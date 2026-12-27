@@ -29,7 +29,7 @@ keywords:
   - k: chaotic
     why: "Drill rolls, reversals, pitch drops and shuffled beats land differently every run."
 differentiators:
-  - text: "The only tool in this category that runs in a web browser: upload a WAV, download the result, no plug-in host needed."
+  - text: "Runs only in a web browser: upload a WAV, download the result, no plug-in host needed."
   - text: "Works offline on a whole loop rather than live on a track: a short 4/4 drum loop in, an eight-bar glitched WAV out."
   - text: "Each bar after the first gets a random pattern (shuffles, drill rolls down to 1/24-beat repeats, reversed beats, pitch drops, tremolo), so every run comes out different."
   - text: "Free and open source (MIT), built on ffmpeg."

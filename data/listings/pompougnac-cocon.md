@@ -20,6 +20,7 @@ added: "2026-12-19"
 keywords: [{"k": "modular", "why": "Plug-ins and built-in modules are wired together with audio and MIDI cables on a canvas."}, {"k": "lightweight", "why": "A small download with no plug-in folders to set up or scan."}, {"k": "transparent", "why": "Passes the hosted plug-ins through as they are; the bridge adds no sound of its own."}]
 differentiators: [{"text": "Loads old 32-bit VST2 plug-ins on Windows, each in its own process, and shows them to a 64-bit DAW as one VST3 or CLAP plug-in."}, {"text": "No plug-in folders to scan: you drag a plug-in's DLL file onto the canvas and connect it with cables."}, {"text": "Free, with built-in mixer, gain and pan, keyboard split, MIDI filter, sub-rack, reverb, delay and EQ modules."}, {"text": "Opens old FXP presets and FXB banks, and can import Bidule files."}]
 tags: []
+peers_checked: 2026-12-27
 industry_use: "none found"
 risk_label: "use at your own risk"
 reality_confidence: "medium"

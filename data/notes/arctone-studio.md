@@ -19,3 +19,4 @@ For data/listings/arctone-studio.md. Never shown on the site.
 - 2026-12-16 differentiators re-checked against new tool in this category (`yabridge`): no claim broken (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
 - 2026-12-23 facts re-verified: now free for life (was $249 list, $199 intro), version 1.2; dropped one demo that YouTube no longer serves; first differentiator added (agent loop, audit).
+- 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop

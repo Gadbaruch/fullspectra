@@ -17,3 +17,4 @@ For data/listings/universal-plug-in.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Live coding: its README says you “live program your own plug-ins in JavaScript”.
 - 2026-12-27 comparative claims checked against the new pattrns: still hold (agent loop).
 - 2026-12-27 peer check against rondocode: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 differentiators checked against new peer audiomasher

@@ -16,3 +16,4 @@ For data/listings/soniclab-thermo3.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/experimental from the developer’s own description.
 - 2026-12-25 differentiators read against the new SSNN: still hold (agent loop).
 - 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).
+- 2026-12-27 peer check against gary4juce: comparative claims searched by keyword

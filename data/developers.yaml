@@ -8425,3 +8425,46 @@ stefan-westerfeld:
   about: "Linux audio developer; makes SpectMorph and works on Anklang."
   checked: false
   source: https://blogs.gnome.org/stw/
+
+walmik-deshpande:
+  name: Walmik Deshpande
+  site: https://scribbletune.com/
+  kind: indie
+  based: San Francisco Bay Area, United States
+  size: solo
+  about: "Software engineer who makes Scribbletune, a JavaScript music library, and free plug-ins built on the same patterns."
+  checked: false
+  source: https://scribbletune.com/about
+
+franck-charlet:
+  name: Franck Charlet
+  site: https://hitchhikr.net/
+  kind: indie
+  size: solo
+  about: "Programmer also known as hitchhikr; makes ProTrekkr and many small tools for the demoscene and old computers."
+  checked: false
+  source: https://hitchhikr.net/
+
+mod-audio:
+  name: MOD Audio
+  site: https://mod.audio/
+  kind: company
+  about: "Maker of the MOD Dwarf, a programmable effects pedal, and of the open-source platform it runs on."
+  checked: false
+  source: https://mod.audio/desktop/
+
+the-collabage-patch:
+  name: The Collabage Patch
+  site: https://thecollabagepatch.com/
+  kind: indie
+  about: "Makes open-source tools that bring AI music models to musicians, among them gary4juce and the phone app gary4beatbox."
+  checked: false
+  source: https://thecollabagepatch.com/
+
+frieve:
+  name: Frieve
+  site: https://effetune.frieve.com/
+  kind: indie
+  about: "Maker of EffeTune, a free set of audio effects, who explains sound topics on the Frieve-A Music YouTube channel."
+  checked: false
+  source: https://effetune.frieve.com/

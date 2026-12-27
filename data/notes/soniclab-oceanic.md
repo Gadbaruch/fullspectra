@@ -17,3 +17,4 @@ For data/listings/soniclab-oceanic.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Instruments › Experimental like the maker’s other instruments: "extract wave data from this dynamic system" to drive oscillators.
+- 2026-12-27 peer check against gary4juce: comparative claims searched by keyword

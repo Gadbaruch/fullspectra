@@ -17,3 +17,4 @@ For data/listings/soniclab-polynodes.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/experimental with the maker’s other synths.
 - 2026-12-27 comparative claims checked against the new Oceanic: still hold (agent loop).
+- 2026-12-27 peer check against gary4juce: comparative claims searched by keyword

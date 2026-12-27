@@ -44,3 +44,4 @@ For data/listings/xln-audio-db-30-drum-butter.md. Never shown on the site.
 - 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Master Bus Processor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against frieve-effetune: comparative claims searched by keyword

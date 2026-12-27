@@ -15,3 +15,4 @@ For data/listings/tape-fiasco.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX, where Plugin Boutique has it too; the maker signs as both Phase Fiasco and Jonas Eriksson.
 - 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Master Bus Processor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against frieve-effetune: comparative claims searched by keyword

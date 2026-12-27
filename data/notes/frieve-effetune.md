@@ -1,0 +1,17 @@
+# EffeTune: curator notes
+
+For data/listings/frieve-effetune.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Aimed at listening first; listed because the Mixwright plug-in (since July 2026) runs the effects in a DAW.
+- Which effects the plug-in leaves out was not compared one by one.
+- First release: the GitHub repo dates from 2 Feb 2025; the oldest listed release is 1.25 (Mar 2025).
+- Whether the installers are signed was not checked.
+- Press: none found.
+- Used by: press-restricted and general searches only, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX: a chain of many effects in one tool.

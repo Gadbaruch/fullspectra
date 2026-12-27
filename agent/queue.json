@@ -19773,9 +19773,10 @@
     "https://github.com/scribbletune/scribbletune"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "scribbletune"
   },
   {
    "name": "SpectMorph",
@@ -19814,9 +19815,10 @@
     "https://github.com/hitchhikr/protrekkr"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "protrekkr"
   },
   {
    "name": "AudioMasher",
@@ -19827,9 +19829,10 @@
     "https://github.com/pac-dev/AudioMasher"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audiomasher"
   },
   {
    "name": "MOD Desktop",
@@ -19840,9 +19843,10 @@
     "https://github.com/mod-audio/mod-desktop"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mod-audio-mod-desktop"
   },
   {
    "name": "vestige",
@@ -19855,7 +19859,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: vestige.ascpixi.dev robots.txt refuses our bot; the GitHub page is readable, but its only builds are Windows ones from Dec 2024 while the code is still changing. Recheck at the next release"
   },
   {
    "name": "EffeTune",
@@ -19866,9 +19871,10 @@
     "https://github.com/Frieve-A/effetune"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "frieve-effetune"
   },
   {
    "name": "gary4juce",
@@ -19879,9 +19885,10 @@
     "https://github.com/betweentwomidnights/gary4juce"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "gary4juce"
   },
   {
    "name": "WAV0",
@@ -19894,7 +19901,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: the web studio in the README has been replaced by wav0 Studio, a Mac app that is a modified version of Device DAW (held for Gad); only a pre-release (0.1.0, 3 Dec 2026)"
   },
   {
    "name": "ToneShiftEQ",

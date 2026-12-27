@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Lays AUv3 instruments and effects out as mixer channels with inserts, sends and busses, on iPhone and iPad."
   - text: "A mixer-style hub with Ableton Link sync and multitrack recording."
-peers_checked: 2026-12-19
+peers_checked: 2026-12-27
 keywords:
   - k: modular
     why: "Route anything to anywhere with busses, sends and multichannel interfaces."

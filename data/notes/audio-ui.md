@@ -14,3 +14,4 @@ For data/listings/audio-ui.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Web audio libraries: controls for web audio apps, used from code. It could also sit under Plugin & app frameworks
+- 2026-12-27 differentiators checked against new peer scribbletune

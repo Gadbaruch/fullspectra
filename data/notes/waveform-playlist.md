@@ -13,3 +13,4 @@ For data/listings/waveform-playlist.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop (listings task), from the queue
 - 2026-12-24 filed: Web audio libraries: the developer calls it a multi-track audio editor for the web, delivered as React and web components
+- 2026-12-27 differentiators checked against new peer scribbletune
