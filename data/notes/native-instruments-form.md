@@ -34,3 +34,4 @@ For data/listings/native-instruments-form.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new JV-1080, XV-5080: still hold (agent loop).
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).

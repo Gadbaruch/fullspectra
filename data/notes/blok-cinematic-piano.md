@@ -22,3 +22,4 @@ For data/listings/blok-cinematic-piano.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Alienize, Sandstorm: still hold (agent loop).
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).

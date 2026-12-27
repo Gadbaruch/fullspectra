@@ -19276,7 +19276,7 @@
    "added": "2026-12-26",
    "shelf": "utilities/midi-tools",
    "note": "turns a chord chart into a playable instrument, transposes rows, exports MIDI; ChatGPT Sites app, no maker named (17 Dec submission). File by what it is; Toys › Musical toys if it is play rather than production",
-   "reason": "checked 26 Dec 2026: the site returns 401 and asks for a ChatGPT login, so visitors can't open it freely and we can't see it; recheck when it is public"
+   "reason": "checked 27 Dec 2026: the site asks for a ChatGPT login before it opens"
   },
   {
    "name": "Verberate Basic",
@@ -19939,7 +19939,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: x42-plugins.com refuses our requests (403); the GitHub README is readable but says little about current builds"
   },
   {
    "name": "CloudReverb",
@@ -19963,9 +19964,10 @@
     "https://github.com/Revisto/drum-machine"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "revisto-drum-machine"
   },
   {
    "name": "PerceptoMap",
@@ -19976,9 +19978,10 @@
     "https://github.com/hqrrr/PerceptoMap"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "perceptomap"
   },
   {
    "name": "stftPitchShift",
@@ -20015,9 +20018,10 @@
     "https://github.com/MaxAlyokhin/binary-synth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "binary-synth"
   },
   {
    "name": "XSound",
@@ -20118,9 +20122,10 @@
     "https://github.com/ardura/Actuate"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ardura-actuate"
   },
   {
    "name": "ZestBay",
@@ -20187,7 +20192,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: its GitHub repo is archived (last change Jan 2026); check for a successor before listing"
   },
   {
    "name": "HexoSynth",
@@ -20211,9 +20217,10 @@
     "https://www.kvraudio.com/forum/viewtopic.php?p=9030182"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "baconpaul-six-sines"
   },
   {
    "name": "Odin 2",
@@ -20224,9 +20231,10 @@
     "https://www.kvraudio.com/forum/viewtopic.php?p=8576026"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "thewavewarden-odin-2"
   },
   {
    "name": "UltraChannel",

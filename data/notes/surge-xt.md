@@ -42,3 +42,4 @@ For data/listings/surge-xt.md. Never shown on the site.
 - 2026-12-25 updated to 1.4.0 (GitHub release 21 Dec 2026, official changelog): last_update, patch count 3,500+ from the product page (was 2,800+), changelog link (agent loop, scout). Three lists that quoted the old count updated too.
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).

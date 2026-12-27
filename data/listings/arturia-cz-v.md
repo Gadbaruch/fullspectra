@@ -18,7 +18,7 @@ last_update: "2025-10"
 last_update_note: "v1.9.4 (2025-10-09, Arturia downloads page)"
 added: 2026-12-07
 differentiators:
-  - text: "The only phase-distortion synth here, from Casio's CZ-1 and CZ-101."
+  - text: "A model of Casio's CZ-1 and CZ-101, built around their phase-distortion synthesis."
   - text: "Arturia reverse-engineered the original code."
 peers_checked: 2026-12-27
 keywords:

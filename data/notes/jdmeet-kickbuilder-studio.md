@@ -14,3 +14,4 @@ For data/listings/jdmeet-kickbuilder-studio.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from a site suggestion; filed under Drum samplers from the product page (layers, kits, WAV import).
 - 2026-12-27 peer check against Drumlabooh: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).

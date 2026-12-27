@@ -38,3 +38,4 @@ For data/listings/arturia-cz-v.md. Never shown on the site.
 - 2026-12-26 peers checked against FM-1 emulator: differentiators read, none broken.
 - 2026-12-26 peers checked against F.'em: all differentiators read, none broken.
 - 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Six Sines: “the only phase-distortion synth” claim reworded, as Six Sines has a phase-distortion mode (agent loop).

@@ -8468,3 +8468,55 @@ frieve:
   about: "Maker of EffeTune, a free set of audio effects, who explains sound topics on the Frieve-A Music YouTube channel."
   checked: false
   source: https://effetune.frieve.com/
+
+baconpaul:
+  name: BaconPaul
+  site: https://github.com/baconpaul
+  kind: open-source
+  size: solo
+  about: "One of the developers of Surge; makes smaller open-source synths such as Six Sines on the side."
+  checked: false
+  source: https://www.gearnews.com/six-sines-rrv-10-state-machine-playtime-free-plugins-of-the-week/
+
+thewavewarden:
+  name: TheWaveWarden
+  site: https://thewavewarden.com/
+  kind: indie
+  about: "Plug-in maker behind the free Odin 2 synth, and the paid Spline synth and Filter Force."
+  checked: false
+  source: https://thewavewarden.com/pages/odin-2
+
+ardura:
+  name: Ardura
+  site: https://github.com/ardura
+  kind: open-source
+  about: "Writes free audio plug-ins in Rust, among them the Actuate synth."
+  checked: false
+  source: https://github.com/ardura/Actuate
+
+max-alyokhin:
+  name: Max Alyokhin
+  site: https://stranno.su/
+  kind: indie
+  size: solo
+  about: "JavaScript developer and musician; founder of the DFAP music project and co-founder of the Kiuss art group."
+  checked: false
+  source: https://github.com/MaxAlyokhin
+
+revisto:
+  name: Revisto
+  site: https://github.com/Revisto
+  kind: open-source
+  size: solo
+  about: "Alireza Shabani, programmer, music producer and GNOME Foundation member who makes Drum Machine."
+  checked: false
+  source: https://github.com/Revisto
+
+hqrrr:
+  name: hqrrr
+  site: https://github.com/hqrrr
+  kind: open-source
+  size: solo
+  about: "Qirui Huang, who writes personal projects after work, among them the PerceptoMap analyser."
+  checked: false
+  source: https://github.com/hqrrr

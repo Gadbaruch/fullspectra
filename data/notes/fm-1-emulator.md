@@ -18,3 +18,4 @@ For data/listings/fm-1-emulator.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under FM & additive: its page describes an emulation of the FM-1, “a pocket FM synthesizer”.
 - 2026-12-26 peers checked against F.'em: all differentiators read, none broken.
 - 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Six Sines: comparative claims searched, nothing to change (agent loop).

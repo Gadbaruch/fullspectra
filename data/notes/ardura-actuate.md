@@ -1,0 +1,15 @@
+# Actuate: curator notes
+
+For data/listings/ardura-actuate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: the README calls it a work in progress/alpha, and whether the builds are signed is not stated or checked.
+- The README screenshot may be older than version 1.4.5.
+- Bedroom Producers Blog covered it (Mar 2024) but answered with a bot check, so it is not linked.
+- Used by: none found, from general and press searches only, not the full famous-use set; Reddit not searched. Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Hybrid: the maker calls it a subtractive and additive synth, sampler and granulizer.

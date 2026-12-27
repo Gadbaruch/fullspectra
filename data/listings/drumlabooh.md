@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "Version 14.2.0, 30 Nov 2026 (GitHub releases)"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - {"k": "hands-on", "why": "Volume, pan, mute and effects for every drum in one list."}
   - {"k": "vintage", "why": "Kits sampled from vintage drum machines."}

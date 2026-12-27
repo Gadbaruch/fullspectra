@@ -27,3 +27,4 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.
 - 2026-12-27 updated for version 3.0 (scout): price $20 to $25, Linux added, macOS 11+, velocity layers and round robins, Synthtopia mention added in place of rekkerd's 2020 v1.0 news (five is the limit); both images replaced with the current interface. Facts read on decomposer.de/sitala/. The older demos show versions 1 and 2.
 - 2026-12-27 peer check against Drumlabooh: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).

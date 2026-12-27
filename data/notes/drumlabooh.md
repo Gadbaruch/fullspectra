@@ -14,3 +14,4 @@ For data/listings/drumlabooh.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Drum samplers: the maker calls it a drum machine, but it has no sequencer and plays sampled kits from the DAW.
+- 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).

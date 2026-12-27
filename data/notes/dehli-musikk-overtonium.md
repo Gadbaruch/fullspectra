@@ -13,3 +13,4 @@ For data/listings/dehli-musikk-overtonium.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under FM & additive: the maker calls it an additive synthesizer.
+- 2026-12-27 peer check against Six Sines: comparative claims searched, nothing to change (agent loop).

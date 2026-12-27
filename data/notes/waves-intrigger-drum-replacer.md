@@ -32,3 +32,4 @@ For data/listings/waves-intrigger-drum-replacer.md. Never shown on the site.
 - 2026-12-22 differentiators re-checked against new shelf peer `beatsurfing-druw`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.
 - 2026-12-27 peer check against Drumlabooh: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).

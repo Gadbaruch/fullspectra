@@ -18,3 +18,4 @@ For data/listings/eastwest-drumx.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-24 comparative claims checked against new category peer JD KickBuilder Studio; no change.
 - 2026-12-27 peer check against Drumlabooh: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).

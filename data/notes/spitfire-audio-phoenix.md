@@ -41,3 +41,4 @@ For data/listings/spitfire-audio-phoenix.md. Never shown on the site.
 - 2026-12-27 critic: image description rewritten. Spitfire's site rate-limited the check (429), so price and formats were not re-read.
 - 2026-12-27 peer check against VPS Avenger 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).
