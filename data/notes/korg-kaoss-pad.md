@@ -50,3 +50,4 @@ For data/listings/korg-kaoss-pad.md. Never shown on the site.
 - 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Master Bus Processor: comparative claims searched, nothing to change (agent loop).

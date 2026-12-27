@@ -17,3 +17,4 @@ For data/listings/paulk-soundworks-carrier-synth.md. Never shown on the site.
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
 - 2026-12-26 peers checked against FM-1 emulator: differentiators read, none broken.
 - 2026-12-26 peers checked against F.'em: all differentiators read, none broken.
+- 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).

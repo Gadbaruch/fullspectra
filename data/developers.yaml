@@ -8355,3 +8355,21 @@ vengeance-sound:
   about: "Manuel Schleis’s sample packs, with plug-ins made together with Rene Keilwerth (Keilwerth Audio)."
   checked: false
   source: https://www.vengeance-sound.com/about
+
+djw-audio:
+  name: DJW Audio
+  site: https://djwaudio.co/
+  kind: indie
+  about: "David John Whiting's plug-in studio; makes reverbs, limiters and other mixing tools, and the RAVET toolkit for audio plug-ins in Rust."
+  checked: false
+  source: https://github.com/mo0kid/DW-303
+
+dehli-musikk:
+  name: Dehli Musikk
+  site: https://www.dehlimusikk.no/
+  kind: indie
+  size: solo
+  based: "Bø i Telemark, Norway"
+  about: "One-person business of the keyboard player and producer Benjamin Dehli; records keys for artists and makes sampled instruments and free plug-ins."
+  checked: false
+  source: https://www.dehlimusikk.no/

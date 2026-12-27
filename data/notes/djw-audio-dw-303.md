@@ -1,0 +1,18 @@
+# DW-303: curator notes
+
+For data/listings/djw-audio-dw-303.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Risk label: the Windows installer is unsigned and the software is at version 0.1.1. The maker also sells paid plug-ins.
+- A commenter on Synthtopia said antivirus software flags it, with no detail; another reader questioned it. Not tested: nothing was installed.
+- First release: version 0.1.0, early November 2026 (press dates and commits); no GitHub releases.
+- Press not opened: Rekkerd and Bedroom Producers Blog (both refuse our requests).
+- No YouTube demo found in two searches.
+- Used by: none found in a few searches, not the full famous-use set; Reddit not searched.
+- Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Analog-style with the other TB-303 models.

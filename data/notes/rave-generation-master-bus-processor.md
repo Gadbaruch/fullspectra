@@ -1,0 +1,16 @@
+# Master Bus Processor: curator notes
+
+For data/listings/rave-generation-master-bus-processor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: Multi-FX, next to bx_masterdesk; Utilities › Mastering assistants is the alternative, but nothing here is automatic.
+- The hardware names (Pultec EQP-1A, Maag, SSL G) come from the maker’s manual.
+- No press mention or YouTube demo found; the maker’s three demo videos are on its product page.
+- Used by: one shared search for the maker’s plug-ins, not the full famous-use set; Reddit not searched. Equipboard lists artists for the brand as a whole, not for this plug-in, so none are used.
+- Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Multi-FX: six different processors in one chain.

@@ -1,0 +1,14 @@
+# Alien Drive: curator notes
+
+For data/listings/rave-generation-alien-drive.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press mention or YouTube demo found; the maker’s two demo videos are on its product page.
+- Used by: one shared search for the maker’s plug-ins, not the full famous-use set; Reddit not searched. Equipboard lists artists for the brand as a whole, not for this plug-in, so none are used.
+- Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Saturation & distortion: the maker calls it a “wavetable waveshaper & distortion”.

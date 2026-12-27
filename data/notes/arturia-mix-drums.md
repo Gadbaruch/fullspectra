@@ -61,3 +61,4 @@ For data/listings/arturia-mix-drums.md. Never shown on the site.
 - 2026-12-27 audit: macOS 10.13+ per its own page (Arturia's shared note says 11+).
 - 2026-12-27 peer check against VATRA, Tape Fiasco: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Chance: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Master Bus Processor: comparative claims searched, nothing to change (agent loop).

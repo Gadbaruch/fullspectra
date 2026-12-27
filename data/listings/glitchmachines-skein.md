@@ -87,7 +87,7 @@ community:
   - label: Instagram
     url: https://www.instagram.com/glitchmachines/
 added: 2026-12-22
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 tags: []
 industry_use: none found
 risk_label: none

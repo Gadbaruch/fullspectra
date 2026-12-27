@@ -33,3 +33,4 @@ For data/listings/tal-software-tal-j-8.md. Never shown on the site.
 - 2026-12-27 peer check against Spire: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Cenere: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Galdr, CA-72, VA-1000, OMEGA-50 and Screech Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against DW-303: comparative claims searched, nothing to change (agent loop).

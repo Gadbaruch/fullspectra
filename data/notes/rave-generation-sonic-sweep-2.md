@@ -1,0 +1,17 @@
+# Sonic Sweep 2: curator notes
+
+For data/listings/rave-generation-sonic-sweep-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product page says only “classic 8-bus”; the manual names Mackie as the desk the neural mode was trained on.
+- No compressor or gate, unlike most channel strips; filed there because the maker calls it a console channel strip.
+- First release is version 1 (September 2023, from search results; its shop page was created in August 2023). Version 2’s date was not found.
+- Demos: the maker’s are on its own page, not YouTube. The YouTube video found shows version 1, so it is not listed.
+- Used by: one shared search for the maker’s plug-ins, not the full famous-use set; Reddit not searched. Equipboard lists artists for the brand as a whole, not for this plug-in, so none are used.
+- Nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under Channel strips: the maker’s shop calls it a “90s console channel strip”.

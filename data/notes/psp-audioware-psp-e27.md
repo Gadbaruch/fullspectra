@@ -20,3 +20,4 @@ For data/listings/psp-audioware-psp-e27.md. Never shown on the site.
 - 2026-12-26 peers checked against Manley Massive Passive EQ: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against UNMASK: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against TiLQ Equalizer and thEQred: comparative claims searched, nothing to change (agent loop).
+- 2026-12-27 peer check against Filterbank: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Filterbank: curator notes
+
+For data/listings/rave-generation-filterbank.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Press: Rekkerd has a news item and a review, not opened (its site refuses our bot).
+- First release: the shop page was created in March 2025; the release itself was not dated.
+- Demo: the thumbnail shows Rave Generation’s plug-ins and watermark; Loot Audio is a shop.
+- Used by: one shared search for the maker’s plug-ins, not the full famous-use set; Reddit not searched. Equipboard lists artists for the brand as a whole, not for this plug-in, so none are used.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a multi-mode filter bank.

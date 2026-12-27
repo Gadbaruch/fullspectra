@@ -18224,7 +18224,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 27 Dec 2026: waproduction.com robots.txt refuses our bot"
   },
   {
    "name": "Noctua",
@@ -18645,7 +18646,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "reason": "checked 27 Dec 2026: waproduction.com robots.txt refuses our bot"
   },
   {
    "name": "Verbum Entropic Hall",
@@ -19368,9 +19370,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-sonic-sweep-2"
   },
   {
    "name": "Filterbank",
@@ -19381,9 +19384,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-filterbank"
   },
   {
    "name": "Alien Drive",
@@ -19394,9 +19398,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-alien-drive"
   },
   {
    "name": "Master Bus Processor",
@@ -19407,9 +19412,10 @@
     "https://ravegeneration.io/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rave-generation-master-bus-processor"
   },
   {
    "name": "Sonic Weather Machine",
@@ -19603,7 +19609,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 27 Dec 2026: free alpha that opens Kontakt and UVI libraries; its README says parser redistribution rights are unresolved and that owning a library may not cover playback elsewhere. Recheck when the legal side is settled and it leaves alpha"
   },
   {
    "name": "DW-303",
@@ -19614,9 +19621,10 @@
     "https://github.com/mo0kid/DW-303"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "djw-audio-dw-303"
   },
   {
    "name": "Overtonium",
@@ -19627,9 +19635,10 @@
     "https://github.com/benjamindehli/overtonium"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dehli-musikk-overtonium"
   },
   {
    "name": "Errasynth",

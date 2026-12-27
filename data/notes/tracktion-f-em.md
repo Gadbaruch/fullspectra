@@ -13,3 +13,4 @@ For data/listings/tracktion-f-em.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under FM & additive: Tracktion calls it an “11-Operator FM Synthesizer”.
+- 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).

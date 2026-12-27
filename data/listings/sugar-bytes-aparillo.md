@@ -28,7 +28,7 @@ keywords:
     why: "Gravitation LFOs and the Orbiter keep it moving."
   - k: spacey
     why: "Wide, swirling unison spreads."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-27
 industry_use: none found
 risk_label: none
 reality_confidence: high

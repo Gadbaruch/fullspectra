@@ -17,6 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-10"
 last_update_note: "Manual updated 13 Oct 2026 (maker’s GitHub); no changelog found"
 added: 2026-12-27
+peers_checked: 2026-12-27
 keywords:
   - {"k":"aggressive","why":"Built for screeches: resonant filter into drive, then a second filter and a waveshaper."}
   - {"k":"gritty","why":"Four drive curves, wave folding and a last saturation stage."}
