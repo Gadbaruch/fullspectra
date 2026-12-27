@@ -58,3 +58,4 @@ For data/listings/arturia-mix-drums.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against Mango; no change
 - 2026-12-25 comparative claims checked against the new omniFX: still hold (agent loop).
 - 2026-12-26 peers checked against ANIMATE: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 audit: macOS 10.13+ per its own page (Arturia's shared note says 11+).

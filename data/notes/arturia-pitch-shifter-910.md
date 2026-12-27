@@ -46,3 +46,4 @@ For data/listings/arturia-pitch-shifter-910.md. Never shown on the site.
 - 2026-12-26 peers checked against Featherbreath: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Brigade: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 audit: macOS 10.13+ per its own page (Arturia's shared note says 11+).

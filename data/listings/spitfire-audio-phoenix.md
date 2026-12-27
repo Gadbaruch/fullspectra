@@ -44,7 +44,7 @@ links:
     url: https://support.spitfireaudio.com/
 images:
   - src: /images/tools/spitfire-audio-phoenix/interface.webp
-    alt: "Phoenix interface"
+    alt: "Phoenix: sub, sampler, transient, noise and two wavetable sections around a 3D wave display, with filters, LFO, envelopes and a keyboard below"
     source: "Image: Spitfire Audio"
     permission: "official product page, https://www.spitfireaudio.com/products/phoenix (smc0938_plugin.png), downloaded 2026-12-07"
 demos:

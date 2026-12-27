@@ -16,3 +16,4 @@ For data/listings/wavesfactory-echo-cat.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Wavesfactory calls it a tape echo.
 - 2026-12-26 peers checked against Wires: comparative claims searched, none broken.
 - 2026-12-26 peers checked against Tube Delay, Galaxy Tape Echo: comparative claims searched, all still hold (agent loop).
+- 2026-12-27 critic: `emulation` tag added (models the Watkins Copicat).

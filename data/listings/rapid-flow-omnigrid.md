@@ -15,7 +15,7 @@ difficulty_reason: "Drawing steps is simple, but it makes no sound, so you route
 first_release: "2026-09"
 first_release_confidence: high
 last_update: "2026-10"
-last_update_note: "Version 1.1, around October 2026 (developer’s site, page undated)"
+last_update_note: "Version 1.1, around October 2026 (developer’s site, page undated); the help centre’s manual covers 1.1.8"
 added: 2026-12-25
 keywords:
   - k: "loop-based"

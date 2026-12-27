@@ -6,7 +6,7 @@ developer: Auburn Sounds and Dplug contributors
 developer_note: "Started by Auburn Sounds (Guillaume Piolat), who make commercial plugins with it"
 category: code/plugin-app-frameworks
 platforms: [macOS, Windows, Linux]
-platforms_note: "Builds VST3, VST2, AU, AAX, CLAP, FLP (FL Studio) and LV2 plugins for Windows, macOS and Linux, written in the D language"
+platforms_note: "Written in the D language · VST3, VST2, CLAP and LV2 on Windows, macOS and Linux · AAX on Windows and macOS · AU on macOS · FL Studio’s own format on Windows"
 formats: [Library]
 price_usd: 0
 price_model: open-source
@@ -21,7 +21,7 @@ last_update_note: "v16.5.6 tag (11 Sep 2026, GitHub)"
 added: 2026-12-07
 differentiators:
   - text: "The only framework here for the D programming language."
-  - text: "Exports VST3, AU, AAX, CLAP, LV2 and FL Studio's native format."
+  - text: "Exports VST3, AU, AAX, CLAP, LV2 and, on Windows, FL Studio's native format."
 peers_checked: 2026-12-25
 keywords:
   - k: minimal
@@ -47,7 +47,7 @@ links:
     url: https://github.com/AuburnSounds/Dplug
 images:
   - src: /images/tools/dplug/examples.webp
-    alt: "Plugins built with Dplug, shown on dplug.org"
+    alt: "Six plug-in panels built with Dplug, tinted red, from the dplug.org home page"
     source: "Image: Dplug"
     permission: "official site, https://dplug.org/ (public/examples.webp), downloaded 2026-12-07"
 demos: []
@@ -69,4 +69,4 @@ used_by_note: "None found."
 ---
 
 ## Summary
-A lightweight, open-source framework for building audio plugins in the D programming language. One codebase exports VST3, AU, AAX, CLAP, LV2 and FL Studio's native format on Windows, macOS and Linux, and it's used to ship commercial plugins as well as free ones.
+A lightweight, open-source framework for building audio plugins in the D programming language. One codebase exports VST3, CLAP and LV2 on Windows, macOS and Linux, plus AAX, AU and FL Studio's native format where those apply. It's used to ship commercial plugins as well as free ones.

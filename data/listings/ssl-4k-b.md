@@ -40,10 +40,10 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-24
-url: https://www.solidstatelogic.com/products/ssl-4k-b
+url: https://store.solidstatelogic.com/plug-ins/ssl-4k-b
 links:
   - label: "Developer"
-    url: https://www.solidstatelogic.com/products/ssl-4k-b
+    url: https://store.solidstatelogic.com/plug-ins/ssl-4k-b
 images:
   - src: /images/tools/ssl-4k-b/interface.webp
     alt: "SSL 4K B interface: filters and EQ on the left, input and output meters around a fader, compressor and gate on the right"
