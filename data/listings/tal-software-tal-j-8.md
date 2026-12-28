@@ -7,9 +7,9 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows, Linux]
 platforms_note: "Windows 10+ (64-bit) · macOS 10.11+, Universal Binary (Intel and Apple silicon) · Linux 64-bit (Ubuntu 18 or similar) · AAX needs Pro Tools 10.3.6+ · also VST2"
 formats: [VST3, AU, AAX, CLAP]
-price_usd: 80
+price_eur: 79
 price_model: paid
-price_note: "$80 + VAT list price on TAL's TAL-J-8 page, read 20 Dec 2026 (a 20% intro discount to $64 was showing) · the demo plays a rising white noise every minute"
+price_note: "€79 plus VAT list price on TAL’s page, on sale for €63.20 (28 Dec 2026) · the demo plays a rising white noise every minute"
 difficulty: intermediate
 difficulty_reason: "A classic one-page subtractive panel with sliders for every stage; the voice modes, calibration and per-voice tuning dialogs take longer to learn."
 first_release: "2020-12"
@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 2.0.7, 25 Oct 2026, per the change log on TAL's product page"
 added: 2026-12-20
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: vintage
     why: "Emulates Roland's early-1980s Jupiter-8 polysynth."

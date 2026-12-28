@@ -17,3 +17,4 @@ For data/listings/air-music-technology-hybrid-3.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Synths › Wavetable: AIR calls it a "six-oscillator subtractive and wavetable virtual synthesizer". AIR’s sitemap gave the page address.
 - 2026-12-27 peer check against ErraSynth: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cyclop: comparative claims searched, nothing to change (agent loop).

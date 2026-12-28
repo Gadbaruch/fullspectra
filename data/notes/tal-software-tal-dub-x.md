@@ -1,0 +1,15 @@
+# TAL-Dub-X: curator notes
+
+For data/listings/tal-software-tal-dub-x.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sources read: product page and changelog, user manual (2017), MusicRadar ×2, Gearnews.
+- TAL’s page shows prices in euros; a "$80 / $64" line in its HTML is commented out and never shown.
+- Feedback range, offset and filter routing are from the 2017 manual; not re-checked in version 2.
+- "Used by": one shared search over the main magazines and Equipboard, none found.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Delay: "create unique delay effects" per the developer.

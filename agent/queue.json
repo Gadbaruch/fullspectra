@@ -20833,8 +20833,9 @@
     "https://www.soundonsound.com/news/landr-sampler-plug-released"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "landr-sampler"
   },
   {
    "name": "Cataract 2",
@@ -20845,8 +20846,9 @@
     "https://www.gearnews.com/glitchmachines-cataract-2-0-sound-design-plug-in-goes-mad-insane/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "glitchmachines-cataract-2"
   },
   {
    "name": "Memory Rites",
@@ -20858,7 +20860,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "not re-checked 28 Dec 2026: minimal.audio serves a bot challenge (403, checked 22 Dec 2026)"
   },
   {
    "name": "Nagual",
@@ -20870,7 +20873,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "not re-checked 28 Dec 2026: mntra.io refuses our requests (403, checked 16 Dec 2026)"
   },
   {
    "name": "Tight Studio Drums",
@@ -20940,8 +20944,9 @@
     "https://www.synthtopia.com/content/2013/07/09/tal-bassline-101-now-available/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "tal-software-tal-bassline-101"
   },
   {
    "name": "TAL-Dub-X",
@@ -20953,8 +20958,9 @@
     "https://www.musicradar.com/news/togu-audio-lines-tal-dub-delay-plugin-is-reborn-as-tal-dub-x"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "tal-software-tal-dub-x"
   },
   {
    "name": "Melodyne 5 Essential",
@@ -21195,8 +21201,9 @@
     "https://www.synthtopia.com/content/2012/06/10/project-presets-sugar-bytes-cyclop/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sugar-bytes-cyclop"
   },
   {
    "name": "SH-2",
@@ -21209,8 +21216,9 @@
     "https://www.synthtopia.com/content/2017/04/18/roland-sh-2-vintage-analog-synthesizer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "roland-sh-2"
   },
   {
    "name": "Dubstation 2",

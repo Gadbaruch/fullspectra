@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "1.5.50, 23 Dec 2026 (developer changelog)"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: bright
     why: "Stacked unison waves for supersaw leads and trance chords."

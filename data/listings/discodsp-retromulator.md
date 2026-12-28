@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.5.2 (discoDSP changelog, undated; 2.5.1 reached the App Store on 6 Dec 2026)"
 added: 2026-12-22
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: "vintage"
     why: "Synths, samplers and sound chips from the 1980s to the early 2000s."

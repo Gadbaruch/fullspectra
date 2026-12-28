@@ -1,0 +1,16 @@
+# Cataract 2: curator notes
+
+For data/listings/glitchmachines-cataract-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sources read: product page, user guide 2.2.0 (first pages), Gearnews, MusicRadar ×2.
+- Gearnews gave $79 at launch in 2022; the maker’s page now says $69.
+- Equipboard has an entry for deadmau5 based on a video; not read, not listed.
+- The date of version 2.2.0 was not found.
+- "Used by": one shared search over the main magazines and Equipboard, none with a source we could read.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Samplers: "similar to a traditional sample slicer" per the developer; it installs on an instrument track.

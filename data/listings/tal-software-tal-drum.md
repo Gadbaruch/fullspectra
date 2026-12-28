@@ -8,9 +8,9 @@ category: instruments/drums-percussion/drum-samplers
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.11 or later (Universal Binary, Intel and Apple Silicon) · Windows 10 or later (64-bit host) · Linux 64-bit (Ubuntu 18 or similar) · AAX needs Pro Tools 10.3.6+ · also VST2"
 formats: [VST3, AU, AAX, CLAP]
-price_usd: 80
+price_eur: 59
 price_model: paid
-price_note: "$80 plus VAT; shown reduced to $64 plus VAT on the product page (8 Dec 2026) · the demo adds a rising white-noise sound every minute and includes one kit"
+price_note: "€59 plus VAT list price on TAL’s page, on sale for €47.20 (28 Dec 2026) · the demo plays a rising white noise every minute and includes one kit"
 difficulty: intermediate
 difficulty_reason: "Dragging samples onto pads is quick; mappings, voice groups, the mod matrix and slicing need some sampler knowledge."
 first_release: "2022-03"

@@ -24,3 +24,4 @@ For data/listings/just-a-sample.md. Never shown on the site.
 - 2026-12-24 differentiators checked against the new fades no. 01: still hold (agent loop).
 - 2026-12-24 differentiators checked against FluidSynth; no change
 - 2026-12-27 peer check against TX16Wx: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against LANDR Sampler and Cataract 2: comparative claims searched, nothing to change (agent loop).

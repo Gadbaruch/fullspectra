@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Release news on Synthtopia, 11 Sep 2026; no version history found"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: evolving
     why: "LFOs and envelopes can move almost every parameter, slowly or at audio rate."

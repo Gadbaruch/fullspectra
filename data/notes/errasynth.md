@@ -15,3 +15,4 @@ For data/listings/errasynth.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Wavetable: the maker calls it a wavetable synthesizer.
+- 2026-12-28 peer check against Cyclop: comparative claims searched, nothing to change (agent loop).

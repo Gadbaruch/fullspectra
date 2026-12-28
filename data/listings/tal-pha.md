@@ -8,9 +8,9 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS, Windows and Linux · VST2 also offered"
 formats: [VST3, AU, AAX, CLAP]
-price_usd: 80
+price_eur: 62
 price_model: paid
-price_note: "$80 on TAL Software's site (+ VAT) · demo available"
+price_note: "€62 plus VAT list price on TAL’s page, on sale for €49.60 (28 Dec 2026) · demo available"
 difficulty: intermediate
 difficulty_reason: "A faithful Alpha Juno-style slider panel."
 first_release: "2024-02"
@@ -29,7 +29,7 @@ keywords:
     why: "Hoover and rave stabs."
   - k: hands-on
     why: "Every parameter on one panel."
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -49,6 +49,7 @@ demos: []
 mentions: []
 community: {"places": [{"type": "GitHub Issues", "status": "official", "url": "https://github.com/Erraticer/errasynth/issues"}]}
 used_by: []
+peers_checked: 2026-12-28
 ---
 
 ## Summary

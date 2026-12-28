@@ -1,0 +1,15 @@
+# TAL-BassLine-101: curator notes
+
+For data/listings/tal-software-tal-bassline-101.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sources read: product page and changelog, user manual (part), MusicRadar review and interview, Gearnews, Synthtopia.
+- TAL’s page shows prices in euros; a "$80 / $64" line in its HTML is commented out and never shown.
+- MusicRadar gave the interview date as April 2018.
+- Equipboard lists Adana Twins, Lenno and Herobust (some for the older free TAL-BassLine); not opened, not listed.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Analog-style: "accurate emulation of the popular SH 101" per the developer.

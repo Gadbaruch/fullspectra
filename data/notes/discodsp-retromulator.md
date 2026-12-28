@@ -38,3 +38,4 @@ For data/listings/discodsp-retromulator.md. Never shown on the site.
 - 2026-12-27 peer check against DW-303: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 critic: version note updated from 2.5.1 to 2.5.2 (discoDSP changelog).
+- 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).

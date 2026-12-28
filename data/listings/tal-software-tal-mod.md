@@ -6,9 +6,9 @@ developer: "TAL Software"
 category: "instruments/synths/analog-style"
 platforms: [macOS, Windows, Linux]
 formats: [VST3, AU, AAX, CLAP]
-price_usd: 80
+price_eur: 39
 price_model: "paid"
-price_note: "$80 + VAT list price on TAL’s page, read 24 Dec 2026 (a 20% discount to $64 was showing) · the demo plays a rising white noise every minute"
+price_note: "€39 plus VAT on TAL’s page (28 Dec 2026) · the demo plays a rising white noise every minute"
 difficulty: "intermediate"
 difficulty_reason: "A familiar subtractive synth to play; the patch cables and modulation envelope reward some sound-design knowledge."
 first_release: "2018"
@@ -16,7 +16,7 @@ first_release_confidence: "medium"
 last_update: "2026-11"
 last_update_note: "Version 2.0.1, 29 Nov 2026, per the change log on TAL’s page"
 added: 2026-12-24
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: modular
     why: "Modulation is routed with virtual patch cables."

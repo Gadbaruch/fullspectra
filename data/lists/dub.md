@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
 how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
-updated: 2026-12-27
+updated: 2026-12-28
 sections:
   - heading: Echoes
     picks:
@@ -16,8 +16,8 @@ sections:
         why: "30 echo styles from tape, oil cans and BBD pedals. Groove and Feel push the repeats ahead of or behind the beat, which suits the offbeat skank."
       - tool: valhalla-freq-echo
         why: "Free: a frequency shifter with an analog echo. Push it and you get endless rising or falling glissandos and runaway dub echoes."
-      - tool: psp-audioware-psp-285
-        why: "Delay lines that change sample rate for tape-like pitch and tone, with cross-feedback for echoes that bounce between channels."
+      - tool: tal-software-tal-dub-x
+        why: "Feedback goes past the point where echoes fade, with saturation and a resonant filter inside the loop. Automate it and let it run."
       - tool: u-he-colour-copy
         why: "A warm BBD delay with a Colour control and a panic button for when the feedback runs away."
       - tool: liquid-sky-xen-fx-lab

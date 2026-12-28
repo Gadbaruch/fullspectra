@@ -13,3 +13,4 @@ For data/listings/idle-foundry-highstead.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Analog-style beside CA-72 and the other SEM models: the maker calls it a synthesizer module modelled from the circuit.
+- 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).

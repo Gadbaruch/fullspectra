@@ -1,0 +1,14 @@
+# SH-2 Software Synthesizer: curator notes
+
+For data/listings/roland-sh-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sources read: Roland product page, Roland Cloud shop, MusicRadar, Synthtopia.
+- Version dates after the 2014 release were not found; the page now asks for macOS 12 and VST 3.7, so it has been updated since.
+- "Used by": one shared search over the main magazines and Equipboard, none found.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Analog-style, next to Roland’s SH-101.
