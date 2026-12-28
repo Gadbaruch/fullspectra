@@ -41,3 +41,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-28 peer check against Environments: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Temperance Lite: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Primavera, ADverb2, PSP 2445 EMT, Albedo: comparative claims searched, nothing to change (agent loop).

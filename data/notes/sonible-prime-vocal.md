@@ -1,0 +1,14 @@
+# prime:vocal: curator notes
+
+For data/listings/sonible-prime-vocal.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The $179 US price comes from shops’ search results; sonible’s page showed euros to us.
+- Whether version 1.1.0 took the plug-in out of beta: sonible’s specs still say beta.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal, with the other voice cleaners (Clarity Vx, DeVerberate 3).

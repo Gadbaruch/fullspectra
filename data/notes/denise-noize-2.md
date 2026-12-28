@@ -16,3 +16,4 @@ For data/listings/denise-noize-2.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Lo-fi & degrade: Denise calls it an adaptive noise generator plug-in that adds texture to tracks.
 - 2026-12-26 peers checked against Wax Theory, Fidelity Theory: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against Reels: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Megaphone: comparative claims searched, nothing to change (agent loop).

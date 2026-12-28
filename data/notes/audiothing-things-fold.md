@@ -12,3 +12,4 @@ For data/listings/audiothing-things-fold.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Saturation & distortion: “dynamic wavefolder” for “dynamic saturation” per the developer.
+- 2026-12-28 peer check against Empirical Labs Professor Punch-Knuckles: comparative claims searched, nothing to change (agent loop).

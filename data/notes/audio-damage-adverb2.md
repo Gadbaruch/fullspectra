@@ -1,0 +1,14 @@
+# ADverb2: curator notes
+
+For data/listings/audio-damage-adverb2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The demo videos show the first version, before Ambience and Hall were added in 2.3.
+- Desktop price: $39 at launch in 2018 and on one of the maker’s own shop pages per a search result; $29 on the product page, with no sale marked.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a vintage digital reverb.

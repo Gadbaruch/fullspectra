@@ -22006,6 +22006,177 @@
    "status": "listed",
    "added": "2026-12-28",
    "slug": "audiothing-minibit"
+  },
+  {
+   "name": "Vocal Tuner",
+   "developer": "Softube",
+   "url": "https://www.softube.com/products/plug-ins/vocal-tuner",
+   "why": "discovery candidate: Effects / Vocal Processing; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/14612-Vocal-Tuner",
+    "https://www.gearnews.com/softube-vocal-tuner-and-deesser-studio/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-vocal-tuner"
+  },
+  {
+   "name": "Empirical Labs Professor Punch-Knuckles",
+   "developer": "Softube",
+   "url": "https://www.softube.com/products/plug-ins/empirical-labs-professor-punch-knuckles",
+   "why": "discovery candidate: Effects / Distortion; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/15824-Empirical-Labs-Professor-Punch-Knuckles",
+    "https://www.gearnews.com/softube-empirical-labs-professor-punch-knuckles-studio/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-professor-punch-knuckles"
+  },
+  {
+   "name": "SSL Native Vocalstrip 2",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/vocalstrip-2",
+   "why": "discovery candidate: Effects / Vocal Processing; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/8662-SSL-Native-Vocalstrip-2",
+    "https://bedroomproducersblog.com/2025/03/14/ssl-native-vocalstrip/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-native-vocalstrip-2"
+  },
+  {
+   "name": "SSL Meter Pro",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/meter-pro",
+   "why": "discovery candidate: Studio Tools / Metering; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/14914-SSL-Meter-Pro",
+    "https://www.gearnews.com/ssl-meter-pro-studio/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-meter-pro"
+  },
+  {
+   "name": "prime:vocal",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/primevocal/",
+   "why": "discovery candidate: Effects / Vocal Processing; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/14147-prime-vocal",
+    "https://www.gearnews.com/sonible-prime-vocal-studio-plugin/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonible-prime-vocal"
+  },
+  {
+   "name": "pure:smooth",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/puresmooth/",
+   "why": "discovery candidate: Effects / Dynamics Processor; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/18391-pure-smooth",
+    "https://bedroomproducersblog.com/2026/11/21/sonible-pure-smooth/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonible-pure-smooth"
+  },
+  {
+   "name": "Primavera",
+   "developer": "Pulsar Audio",
+   "url": "https://pulsar.audio/primavera/",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/12011-Primavera",
+    "https://www.soundonsound.com/reviews/pulsar-audio-primavera",
+    "https://www.soundonsound.com/news/pulsar-audio-unveil-primavera-spring-reverb"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "pulsar-audio-primavera"
+  },
+  {
+   "name": "ADverb2",
+   "developer": "Audio Damage",
+   "url": "https://www.audiodamage.com/products/ad045-adverb2",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/4632-ADverb2",
+    "https://www.synthtopia.com/content/2018/04/28/audio-damage-adverb2-now-available-for-ios/",
+    "https://www.synthtopia.com/content/2018/04/22/audio-damage-intros-adverb2-for-mac-windows/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audio-damage-adverb2"
+  },
+  {
+   "name": "Relooper",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/Relooper/",
+   "why": "discovery candidate: Effects / Multi-Effect; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17077-Relooper",
+    "https://bedroomproducersblog.com/2026/04/06/united-plugins-relooper/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-relooper"
+  },
+  {
+   "name": "PSP 2445 EMT",
+   "developer": "PSPaudioware",
+   "url": "https://www.pspaudioware.com/products/psp-2445-emt",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/2002-PSP-2445-EMT",
+    "https://bedroomproducersblog.com/2026/08/24/psp-2445-emt-deal/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-2445-emt"
+  },
+  {
+   "name": "Megaphone",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/effects/megaphone/",
+   "why": "discovery candidate: Effects / Saturation; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/44-Saturation/3308-Megaphone",
+    "https://www.gearnews.com/audiothing-megaphone-even-better-than-the-real-thing/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-megaphone"
+  },
+  {
+   "name": "Albedo",
+   "developer": "Sinevibes",
+   "url": "https://www.sinevibes.com/albedo/",
+   "why": "discovery candidate: Effects / Granular FX; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/7035-Albedo",
+    "https://www.synthtopia.com/content/2021/02/26/sinevibes-updates-albedo-granular-reverb-for-korg-multi-engine/",
+    "https://www.synthtopia.com/content/2020/10/30/sinevibes-intros-albedo-granular-cloud-reverb/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sinevibes-albedo"
   }
  ]
 }

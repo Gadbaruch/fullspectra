@@ -19,3 +19,4 @@ For data/listings/synchro-arts-vocalign-7.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Queued as “VocAlign 7 Pro”; one listing covers Standard and Pro. Filed under Pitch & vocal beside Revoice Pro 5: “vocal alignment and pitch matching” per the developer.
 - 2026-12-28 peer check against TIMBRE, DeVerberate 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PitchShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).

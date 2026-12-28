@@ -44,3 +44,4 @@ For data/listings/waves-magma-tube-channel-strip.md. Never shown on the site.
 - 2026-12-27 peer check against Sonic Sweep 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against American Class A: differentiators read, nothing to change (agent loop).
 - 2026-12-27 peer check against UltraChannel and SSL 4K E: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Native Vocalstrip 2: comparative claims searched, nothing to change (agent loop).

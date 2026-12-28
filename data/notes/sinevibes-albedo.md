@@ -1,0 +1,14 @@
+# Albedo: curator notes
+
+For data/listings/sinevibes-albedo.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The screenshot shows version 1.1.2; 1.1.3 is current.
+- A separate version for KORG synths came out in March 2020; it is not covered here.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a granular cloud reverb. Spectral & granular would be the other option.

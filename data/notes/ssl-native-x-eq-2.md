@@ -11,3 +11,4 @@ For data/listings/ssl-native-x-eq-2.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under EQ & filter: “24-band parametric EQ” per the developer.
+- 2026-12-28 peer check against pure:smooth: comparative claims searched, nothing to change (agent loop).

@@ -39,6 +39,7 @@ differentiators:
   - text: Pitch-Tracking Modulation (Full Edition) shakes the voice at its own pitch, for growls and monster voices.
   - text: The Full Edition retunes each key, so it can correct to scales outside the usual 12 equal notes, such as maqam.
   - text: Three pitch engines to choose from, one of them keeping the sound of Graillon 2.
+peers_checked: 2026-12-28
 tags: []
 industry_use: none found
 risk_label: none

@@ -15,3 +15,4 @@ For data/listings/eventide-ultrachannel.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/channel-strips: Eventide calls it a channel strip.
+- 2026-12-28 peer check against SSL Native Vocalstrip 2: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,14 @@
+# PSP 2445 EMT: curator notes
+
+For data/listings/psp-audioware-psp-2445-emt.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Date and number of the current version.
+- PSP’s page also quotes Michael Brauer, Gareth Jones and others, but those quotes praise it more than they describe using it on work.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: PSP calls it a reverb processor.

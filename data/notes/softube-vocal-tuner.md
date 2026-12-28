@@ -1,0 +1,14 @@
+# Vocal Tuner: curator notes
+
+For data/listings/softube-vocal-tuner.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The $199 US price comes from search results (Plugin Boutique, launch coverage); Softube’s page showed euros only.
+- Date of the current version.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal: Softube calls it a real-time automatic pitch-correction processor.

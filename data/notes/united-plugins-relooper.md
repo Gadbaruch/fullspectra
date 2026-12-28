@@ -1,0 +1,13 @@
+# Relooper: curator notes
+
+For data/listings/united-plugins-relooper.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog wrote about it, but refuses our requests.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Multi-FX: slicing, 64 effects and level movement in one plug-in; Plugin Boutique also sells it as a multi-effect.

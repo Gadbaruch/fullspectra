@@ -34,3 +34,4 @@ For data/listings/ub-dsp-filter-blender.md. Never shown on the site.
 - 2026-12-28 peer check against Pulsatec: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against FlowFilter, Equalizer, ZL Spectrum Equalizer, ToneShiftEQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Fusion Violet EQ, SSL Native X-EQ 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against pure:smooth: comparative claims searched, nothing to change (agent loop).

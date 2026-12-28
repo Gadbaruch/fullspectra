@@ -1,0 +1,14 @@
+# Megaphone: curator notes
+
+For data/listings/audiothing-megaphone.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch date: a KVR news item and forum posts point to April 2017, seen in search results only (KVR refuses us); the maker’s changelog starts at version 1.5 in 2019.
+- A search result says AudioThing’s Speakers is its successor; Megaphone is still sold and was updated in April 2026.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Lo-fi & degrade: it makes a sound worse on purpose. Plugin Boutique has it under saturation.

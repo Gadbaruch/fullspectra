@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-10"
 last_update_note: "Version 2, with fader, pan and width, came with SSL 360° v1.4 in October 2022; no dated later version found"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: transparent
     why: "The EQ is designed to avoid the squeezed top end of many digital EQs."
@@ -26,7 +26,7 @@ keywords:
   - k: hands-on
     why: "One knob or button per function on a single screen."
 differentiators:
-  - text: "Follows SSL’s 9000 K console, where the other SSL strips here model the older 4000 series."
+  - text: "Follows SSL’s 9000 K console, where SSL’s 4K strips here model the older 4000 series."
   - text: "One button switches the EQ between E Series and G Series curves, instead of selling each as its own plug-in."
   - text: "An “anti-cramping” EQ keeps high-frequency boosts and cuts from being squeezed near the top of the range."
   - text: "Solo and Cut buttons drive the DAW’s own in Ableton Live, Studio One and REAPER (VST3 only)."

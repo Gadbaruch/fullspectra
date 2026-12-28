@@ -13,3 +13,4 @@ For data/listings/zplane-timbre.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Pitch & vocal: “real-time formant-shifting plugin” per the developer; formant tools sit there.
 - 2026-12-28 peer check against PitchShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).

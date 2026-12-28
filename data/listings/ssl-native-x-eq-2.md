@@ -34,6 +34,7 @@ differentiators:
 - text: A Parallel mode copies how the bands of old passive EQs add up.
 - text: Shows phase and step response graphs, so you can see what a boost does beyond level.
 - text: SSL’s anti-cramping processing keeps high-frequency curves from squashing near the top of the range.
+peers_checked: 2026-12-28
 tags: []
 industry_use: none found
 risk_label: none

@@ -16,3 +16,4 @@ For data/listings/united-plugins-transmutator.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX from the maker’s description and manual.
 - 2026-12-28 peer check against Murda Melodies, BattleFX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Relooper: comparative claims searched, nothing to change (agent loop).

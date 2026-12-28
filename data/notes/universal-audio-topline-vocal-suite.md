@@ -19,3 +19,4 @@ For data/listings/universal-audio-topline-vocal-suite.md. Never shown on the sit
 - 2026-12-28 peer check against VocAlign 7: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against TIMBRE, DeVerberate 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PitchShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).

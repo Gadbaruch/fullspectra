@@ -13,3 +13,4 @@ For data/listings/eventide-temperance-lite.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Reverb, beside Temperance Pro. Taken from the discovery candidates to fill the run.
 - 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Primavera, ADverb2, PSP 2445 EMT, Albedo: comparative claims searched, nothing to change (agent loop).

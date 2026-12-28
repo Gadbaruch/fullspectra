@@ -13,3 +13,4 @@ For data/listings/auburn-sounds-graillon-3.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal: the maker calls it a live voice changer and pitch correction tool.
+- 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Manual dated 1 Dec 2026 (maker’s GitHub); no changelog found"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - {"k": "gritty", "why": "Three gain stages to overdrive, one after the other."}
   - {"k": "vintage", "why": "Modelled on a 1990s Mackie 8-bus desk."}

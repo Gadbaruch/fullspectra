@@ -16,3 +16,4 @@ For data/listings/slate-digital-murda-melodies.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: the maker calls it a multi-FX plugin.
 - 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Relooper: comparative claims searched, nothing to change (agent loop).

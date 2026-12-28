@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-10"
 last_update_note: "v1.0.0, the version in Modbap's shop (26 Dec 2026)"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: "lo-fi"
     why: "Lowers sample rate and bit depth on purpose."

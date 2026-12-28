@@ -12,3 +12,4 @@ For data/listings/klevgrand-revolv.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a reverb plugin.
+- 2026-12-28 peer check against Primavera, ADverb2, PSP 2445 EMT, Albedo: comparative claims searched, nothing to change (agent loop).
