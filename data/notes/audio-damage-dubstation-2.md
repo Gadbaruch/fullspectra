@@ -1,0 +1,15 @@
+# Dubstation 2: curator notes
+
+For data/listings/audio-damage-dubstation-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The App Store price ($3.99) was read during the holidays; it may be a seasonal price.
+- Andy Gill said “Dubstation”; the interview doesn’t give the version.
+- The product page says “studio standard for more than 20 years”: the first DubStation came out in 2005.
+- “Used by”: one shared search over the main magazines, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Delay: “a dub delay plugin” per the developer.

@@ -15,3 +15,4 @@ For data/listings/audiority-echoes-t7e-mkii.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Audiority calls it a magnetic echo plug-in.
 - 2026-12-28 peer check against TAL-Dub-X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Dubstation 2 and Tymee: comparative claims searched, nothing to change (agent loop).

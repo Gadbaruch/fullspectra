@@ -1,0 +1,14 @@
+# Psypan 2: curator notes
+
+For data/listings/auburn-sounds-psypan-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog covered the launch (Aug 2026) but refused our request (403); Rekkerd blocks our bot. No other press found.
+- Which modes are Full only: the page and itch.io say the free edition has 10 of 17; the user’s guide marks a slightly different set. Only the count is stated.
+- “Used by”: one shared search over the main magazines, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Stereo imaging: “binaural panner and stereo multi-effect” per the developer.

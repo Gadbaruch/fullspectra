@@ -18,3 +18,4 @@ For data/listings/nugen-audio-stereoizer.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Stereo imaging: NUGEN calls it a natural stereo imager plug-in.
 - 2026-12-26 peers checked against Pana: all differentiators read, none broken.
 - 2026-12-27 peer check against StageOne 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Psypan 2: comparative claims searched, nothing to change (agent loop).

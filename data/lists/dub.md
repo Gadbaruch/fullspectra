@@ -8,8 +8,8 @@ updated: 2026-12-28
 sections:
   - heading: Echoes
     picks:
-      - tool: arturia-delay-tape-201
-        why: "A model of the Roland RE-201 Space Echo, spring reverb included. Wobbly, saturated repeats made for dub."
+      - tool: audio-damage-dubstation-2
+        why: "Built for dub: saturation and filters inside the feedback path, tap tempo from a button or MIDI, and feedback that can run away into sirens."
       - tool: valhalla-delay
         why: "Tape echo modelled on RE-201/301 behaviour, plus BBD and lo-fi modes, and a diffusion section that smears echoes into reverb."
       - tool: soundtoys-echoboy

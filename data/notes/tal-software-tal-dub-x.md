@@ -13,3 +13,4 @@ For data/listings/tal-software-tal-dub-x.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Delay: "create unique delay effects" per the developer.
+- 2026-12-28 peer check against Dubstation 2 and Tymee: comparative claims searched, nothing to change (agent loop).

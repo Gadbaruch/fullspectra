@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "AI reverb removal with multiband control, aimed at dialogue editors."
   - text: "The advanced version of Clarity Vx DeReverb."
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 tags: [ai]
 industry_use: "none found"
 risk_label: none

@@ -45,3 +45,4 @@ For data/listings/waves-tune-real-time.md. Never shown on the site.
 - 2026-12-26 peers checked against Topline Vocal Suite: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against Melodyne: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 comparative claims checked against new peers in this category (stftpitchshift): still hold (agent loop).
+- 2026-12-28 peer check against VocAlign 7: comparative claims searched, nothing to change (agent loop).

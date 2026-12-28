@@ -30,3 +30,4 @@ For data/listings/rob-papen-vecto.md. Never shown on the site.
 - 2026-12-27 comparative claims checked against the new Hybrid 3: still hold (agent loop).
 - 2026-12-27 peer check against ErraSynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Cyclop: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against PPG Wave 3.V: comparative claims searched, nothing to change (agent loop).

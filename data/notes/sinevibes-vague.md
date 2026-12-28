@@ -15,3 +15,4 @@ For data/listings/sinevibes-vague.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/delay: Sinevibes describes a chain of all-pass comb filters with increasing delay times.
 - 2026-12-27 peer check against Echoes T7E mkII: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against TAL-Dub-X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Dubstation 2 and Tymee: comparative claims searched, nothing to change (agent loop).

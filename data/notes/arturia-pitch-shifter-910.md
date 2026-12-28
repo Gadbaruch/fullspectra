@@ -49,3 +49,4 @@ For data/listings/arturia-pitch-shifter-910.md. Never shown on the site.
 - 2026-12-27 audit: macOS 10.13+ per its own page (Arturia's shared note says 11+).
 - 2026-12-27 peer check against Melodyne: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 comparative claims checked against new peers in this category (stftpitchshift): still hold (agent loop).
+- 2026-12-28 peer check against VocAlign 7: comparative claims searched, nothing to change (agent loop).

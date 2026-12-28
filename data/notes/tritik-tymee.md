@@ -1,0 +1,14 @@
+# Tymee: curator notes
+
+For data/listings/tritik-tymee.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog covered it but refused our request (403).
+- Synth Anatomy also mentions VST2; Tritik’s page doesn’t.
+- “Used by”: one shared search over the main magazines, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Delay: “a free delay plugin” per the developer.

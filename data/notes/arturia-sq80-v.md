@@ -42,3 +42,4 @@ For data/listings/arturia-sq80-v.md. Never shown on the site.
 - 2026-12-27 peer check against ErraSynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 audit: product page says macOS 10.13+ (Arturia's shared note says 11+) and no Windows on ARM; $/€149 matches.
 - 2026-12-28 peer check against Cyclop: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against PPG Wave 3.V: comparative claims searched, nothing to change (agent loop).

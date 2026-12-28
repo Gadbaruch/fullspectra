@@ -15,3 +15,4 @@ For data/listings/stftpitchshift.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/pitch-vocal: the README describes poly pitch and timbre shifting.
+- 2026-12-28 peer check against VocAlign 7: comparative claims searched, nothing to change (agent loop).

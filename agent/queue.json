@@ -21223,7 +21223,7 @@
   {
    "name": "Dubstation 2",
    "developer": "Audio Damage",
-   "url": "",
+   "url": "https://www.audiodamage.com/products/ad036-dubstation-2",
    "why": "discovery candidate: Plugin Boutique Effects / Delay; named by 1 outlet(s): Synthtopia; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/4631-Dubstation-2",
@@ -21231,47 +21231,51 @@
     "https://www.synthtopia.com/content/2017/06/14/audio-damage-intros-dubstation-2/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audio-damage-dubstation-2"
   },
   {
    "name": "Nepheton 2",
    "developer": "D16 Group",
-   "url": "",
+   "url": "https://d16.pl/nepheton2",
    "why": "discovery candidate: Plugin Boutique Instruments / Drum Machine; named by 1 outlet(s): Gearnews; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/11709-Nepheton-2",
     "https://www.gearnews.com/d16-group-nepheton-2-is-more-versatile-than-ever/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "d16-group-nepheton-2"
   },
   {
    "name": "PPG Wave 3.V Version 2",
    "developer": "Waldorf",
-   "url": "",
+   "url": "https://waldorfmusic.com/ppg-wave-3-v-en/",
    "why": "discovery candidate: Plugin Boutique Instruments / Synth; named by 1 outlet(s): Synthtopia; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15601-PPG-Wave-3-V-Version-2",
     "https://www.synthtopia.com/content/2025/09/07/ppg-wave-3-v-version-2-adds-new-wavetables-features/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "waldorf-ppg-wave-3-v"
   },
   {
    "name": "VocAlign 7 Pro",
    "developer": "Synchro Arts",
-   "url": "",
+   "url": "https://www.synchroarts.com/vocalign",
    "why": "discovery candidate: Plugin Boutique Effects / Vocal Processing; named by 1 outlet(s): Attack Magazine; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/17930-VocAlign-7-Pro",
     "https://www.attackmagazine.com/reviews/gear-software/synchro-arts-vocalign-7-pro-review-come-together/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "synchro-arts-vocalign-7"
   },
   {
    "name": "Oxford Inflator",
@@ -21290,28 +21294,30 @@
   {
    "name": "Psypan 2",
    "developer": "Auburn Sounds",
-   "url": "",
+   "url": "https://www.auburnsounds.com/products/Psypan.html",
    "why": "discovery candidate: Plugin Boutique Effects / Stereo Width; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/17699-Psypan-2",
     "https://bedroomproducersblog.com/2026/08/01/auburn-sounds-psypan-2-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "auburn-sounds-psypan-2"
   },
   {
    "name": "Tritik Tymee",
    "developer": "Tritik",
-   "url": "",
+   "url": "https://www.tritik.com/product/tymee/",
    "why": "discovery candidate: Plugin Boutique Effects / Delay; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/17612-Tritik-Tymee",
     "https://bedroomproducersblog.com/2025/03/26/tritik-tymee/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "tritik-tymee"
   },
   {
    "name": "Environments",
