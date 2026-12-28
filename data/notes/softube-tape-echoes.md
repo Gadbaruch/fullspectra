@@ -11,3 +11,4 @@ For data/listings/softube-tape-echoes.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Delay: “vintage tape echo” per the developer; Softube’s Echoes in the same category is a separate product.
+- 2026-12-28 peer check against BLEASS Delay, UFX DELAY: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# BLEASS Delay: curator notes
+
+For data/listings/bleass-delay.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The queue’s Synthtopia article is about BLEASS Tides, another delay, so it is not cited.
+- No press review found. System requirements for desktop are Plugin Boutique’s; AAX comes from the App Store description and shops, and Plugin Boutique lists only VST3 and AU.
+- First release is the iOS app’s (App Store); the desktop launch date was not found.
+- The picture shows desktop version 1.5.0.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay from the maker’s product page.

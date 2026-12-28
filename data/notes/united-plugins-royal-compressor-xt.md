@@ -1,0 +1,15 @@
+# Royal Compressor XT: curator notes
+
+For data/listings/united-plugins-royal-compressor-xt.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The dollar list price was not visible (the site served euros), so only the euro price is given.
+- The older single Royal Compressor is still sold and has a free version with ads; not listed separately.
+- The maker names no hardware; Sound On Sound names the EMI RS124.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors from the maker’s product page.

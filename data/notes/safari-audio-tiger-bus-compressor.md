@@ -26,3 +26,4 @@ For data/listings/safari-audio-tiger-bus-compressor.md. Never shown on the site.
 - 2026-12-27 peer check against TDR Kotelnikov: differentiators read, nothing to change (agent loop).
 - 2026-12-27 peer check against Open Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against VLA-2A Mark II, SSL Native Bus Compressor 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Royal Compressor XT, PSP Impressor, PSP DRC: comparative claims searched, nothing to change (agent loop).

@@ -20,6 +20,7 @@ first_release_confidence: high
 last_update: "2021-10"
 last_update_note: "iPad version 1.1.0, 20 Oct 2021 (App Store); desktop 1.1.2 is newer but undated on Klevgrand’s site"
 added: 2026-12-26
+peers_checked: 2026-12-28
 keywords:
   - k: playful
     why: "Car keys, cutlery and a slapped sofa, each with its own drawing."

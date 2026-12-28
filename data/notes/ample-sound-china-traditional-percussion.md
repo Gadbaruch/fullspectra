@@ -17,3 +17,4 @@ For data/listings/ample-sound-china-traditional-percussion.md. Never shown on th
 - 2026-12-23 facts re-verified: 50 instruments (was 49), requirements and iLok account added, last update set to the October 2024 release (agent loop, audit).
 - 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.
 - 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).
+- 2026-12-28 peer check against Groovemate LATIGO: comparative claims searched, nothing to change (agent loop).

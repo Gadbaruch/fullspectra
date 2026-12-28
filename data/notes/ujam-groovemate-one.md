@@ -14,3 +14,4 @@ For data/listings/ujam-groovemate-one.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under Real instruments › Percussion: UJAM's announcement calls it the first plug-in in its "series of virtual percussion".
 - 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).
+- 2026-12-28 peer check against Groovemate LATIGO: comparative claims searched, nothing to change (agent loop).

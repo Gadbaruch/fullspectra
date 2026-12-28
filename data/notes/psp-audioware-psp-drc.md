@@ -1,0 +1,13 @@
+# PSP DRC: curator notes
+
+For data/listings/psp-audioware-psp-drc.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s demo video features David Das, and its page carries unnamed quotes: promotion, not used as “used by”.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors from the maker’s product page.

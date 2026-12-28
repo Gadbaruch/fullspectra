@@ -27,3 +27,4 @@ For data/listings/ample-percussion-cloudrum.md. Never shown on the site.
 - 2026-12-23 facts re-verified: v1.01 dated 29 Dec 2017; the product page now describes a newer version (Riffer 4, dual-layer mixer, VST3) that the downloads page does not offer yet. Recheck next time (agent loop, audit).
 - 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.
 - 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).
+- 2026-12-28 peer check against Groovemate LATIGO: comparative claims searched, nothing to change (agent loop).

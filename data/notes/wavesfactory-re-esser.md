@@ -36,3 +36,4 @@ For data/listings/wavesfactory-re-esser.md. Never shown on the site.
 - 2026-12-28 peer check against Urban Puncher: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Articulate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Enshape, GainAim, Impact: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against PSP Levelizer: comparative claims searched, nothing to change (agent loop).

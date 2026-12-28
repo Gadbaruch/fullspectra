@@ -1,0 +1,17 @@
+# ReContour: curator notes
+
+For data/listings/stagecraft-recontour.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Images checked on the maker’s product page: only a tilted product shot with a reflection. The flat screenshot is from its store page at Plugin Boutique and shows version 8.91; replace it if the maker publishes one.
+- Compressors is the alternative category (Plugin Boutique files it there); the maker’s first line calls it a “distortion and tone shaper”.
+- Formats come from store listings; the maker’s page does not state them.
+- The Bedroom Producers Blog article is cited from search results: the site refuses our requests.
+- The product page says you must register after 15 days, the FAQ says 30.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion from the maker’s product page.

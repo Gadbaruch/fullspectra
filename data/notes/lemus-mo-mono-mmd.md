@@ -16,3 +16,4 @@ For data/listings/lemus-mo-mono-mmd.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style with the other Minimoog models. Needs no ROM.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).

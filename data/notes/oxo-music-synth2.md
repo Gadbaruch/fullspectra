@@ -14,3 +14,4 @@ For data/listings/oxo-music-synth2.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: Synth1 is a virtual analogue synth.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).

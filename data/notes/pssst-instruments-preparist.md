@@ -23,3 +23,4 @@ For data/listings/pssst-instruments-preparist.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer Groovemate ONE; no change.
 - 2026-12-25 critic: price note updated ($49 now, the $29 offer is over; pack with Destruktor $88, list $108; the $168 Avant-Gardist pack is no longer named on the page). (agent loop)
 - 2026-12-26 peers checked against Ting: differentiators read, all still hold (agent loop).
+- 2026-12-28 peer check against Groovemate LATIGO: comparative claims searched, nothing to change (agent loop).

@@ -22383,8 +22383,9 @@
     "https://www.soundonsound.com/news/ujam-release-groovemate-latigo"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-groovemate-latigo"
   },
   {
    "name": "Cubby",
@@ -22396,8 +22397,9 @@
     "https://www.gearnews.com/safari-audio-superkeys-cubby-synth/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "safari-audio-cubby"
   },
   {
    "name": "rePEDAL",
@@ -22409,8 +22411,9 @@
     "https://www.soundonsound.com/news/sampleson-launch-repedal-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sampleson-repedal"
   },
   {
    "name": "PSP Levelizer",
@@ -22422,8 +22425,9 @@
     "https://www.soundonsound.com/news/psp-levelizer-auto-level-adjustment-plug-pspaudioware"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-levelizer"
   },
   {
    "name": "Royal Compressor XT",
@@ -22435,8 +22439,9 @@
     "https://www.soundonsound.com/news/soundevice-digital-release-royal-compressor-xt"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-royal-compressor-xt"
   },
   {
    "name": "PSP Impressor",
@@ -22448,8 +22453,9 @@
     "https://www.gearnews.com/psp-impressor-heir-to-mixpressor-brings-gui-refresh-and-modern-features/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-impressor"
   },
   {
    "name": "ReContour",
@@ -22461,8 +22467,9 @@
     "https://bedroomproducersblog.com/2025/07/18/stagecraft-recontour-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-recontour"
   },
   {
    "name": "PSP DRC",
@@ -22474,8 +22481,9 @@
     "https://www.soundonsound.com/news/pspaudioware-introduce-psp-drc-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-drc"
   },
   {
    "name": "Limit Pro",
@@ -22487,8 +22495,9 @@
     "https://www.gearnews.com/softube-limit-pro-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-limit-pro"
   },
   {
    "name": "BLEASS Delay",
@@ -22500,8 +22509,9 @@
     "https://www.synthtopia.com/content/2025/03/27/bleass-releases-tides-delay-processor-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-delay"
   },
   {
    "name": "UFX DELAY",
@@ -22512,8 +22522,9 @@
     "https://bedroomproducersblog.com/2026/07/13/ujam-ufx-delay-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-ufx-delay"
   },
   {
    "name": "Tilt EQ",
@@ -22525,8 +22536,9 @@
     "https://www.soundonsound.com/news/free-tilt-eq-plug-techivation"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "techivation-tilt-eq"
   },
   {
    "name": "HA-81A EQ",

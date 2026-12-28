@@ -13,3 +13,4 @@ For data/listings/morphoice-unstable.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled CS-80 emulation.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).

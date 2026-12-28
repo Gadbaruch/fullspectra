@@ -14,3 +14,4 @@ For data/listings/gforce-imposcar3.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Analog-style: a model of a 1983 hardware synth with analogue filters; its oscillators are digital.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).

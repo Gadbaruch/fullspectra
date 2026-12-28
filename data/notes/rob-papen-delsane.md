@@ -37,3 +37,4 @@ For data/listings/rob-papen-delsane.md. Never shown on the site.
 - 2026-12-28 peer check against TAL-Dub-X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Dubstation 2 and Tymee: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Tape Echoes, BLEASS Tides: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against BLEASS Delay, UFX DELAY: comparative claims searched, nothing to change (agent loop).

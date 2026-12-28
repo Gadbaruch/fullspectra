@@ -1,0 +1,13 @@
+# PSP Impressor: curator notes
+
+For data/listings/psp-audioware-psp-impressor.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Mixonline found it a little buggy in August 2022; not known whether later versions fixed this.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors from the maker’s product page.

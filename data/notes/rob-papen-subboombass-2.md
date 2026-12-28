@@ -54,3 +54,4 @@ For data/listings/rob-papen-subboombass-2.md. Never shown on the site.
 - 2026-12-28 peer check against PolyRex, XILS V+: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).

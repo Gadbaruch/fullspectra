@@ -1,0 +1,15 @@
+# Limit Pro: curator notes
+
+For data/listings/softube-limit-pro.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Mix engineer Philippe Weiss says on Softube’s page that he uses it on every mix. It is a testimonial on a sales page, so it is not used as “used by”; look for an independent source.
+- Dollar list price not read: Gearnews gives $99 as 33% off. The site showed euros.
+- Plugin Boutique still lists macOS 14 as supported; Softube’s page starts at 15.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers from the maker’s product page.

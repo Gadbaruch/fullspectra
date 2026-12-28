@@ -1,0 +1,15 @@
+# Cubby: curator notes
+
+For data/listings/safari-audio-cubby.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- How the sound is made is not stated by the maker; Gearnews says it is not samples but digital approximations. Filed under Analog-style as the nearest synth category; Hybrid is the alternative.
+- The maker’s page gives both macOS 10.13 and 10.15 as the minimum; the listing uses the higher.
+- Someone who plays with Beck, Flume and Gorillaz reacts to it in a maker video: a promotion, not used as “used by”.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style from the maker’s product page.

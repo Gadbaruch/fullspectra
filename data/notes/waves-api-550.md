@@ -56,3 +56,4 @@ For data/listings/waves-api-550.md. Never shown on the site.
 - 2026-12-28 peer check against SSL Fusion Violet EQ, SSL Native X-EQ 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against pure:smooth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SplineEQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Tilt EQ: comparative claims searched, nothing to change (agent loop).

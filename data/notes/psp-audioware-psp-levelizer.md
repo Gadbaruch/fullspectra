@@ -1,0 +1,13 @@
+# PSP Levelizer: curator notes
+
+For data/listings/psp-audioware-psp-levelizer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Plugin Boutique files it with compressors; the maker and Sound On Sound call it an auto-fader and a gain rider, so it sits with the level riders here.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers from the maker’s product page.

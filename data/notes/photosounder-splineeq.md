@@ -14,3 +14,4 @@ For data/listings/photosounder-splineeq.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter: the maker calls it a linear phase equalizer plugin.
+- 2026-12-28 peer check against Tilt EQ: comparative claims searched, nothing to change (agent loop).

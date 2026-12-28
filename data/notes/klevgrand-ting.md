@@ -16,3 +16,4 @@ For data/listings/klevgrand-ting.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Percussion: Klevgrand calls it a “percussion instrument made by everyday objects”.
+- 2026-12-28 peer check against Groovemate LATIGO: comparative claims searched, nothing to change (agent loop).

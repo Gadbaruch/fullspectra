@@ -10,3 +10,4 @@ For data/listings/bleass-tides.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Delay: “delay processor” per the developer.
+- 2026-12-28 peer check against BLEASS Delay, UFX DELAY: comparative claims searched, nothing to change (agent loop).
