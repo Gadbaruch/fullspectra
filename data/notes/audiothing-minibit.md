@@ -1,0 +1,13 @@
+# miniBit: curator notes
+
+For data/listings/audiothing-minibit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Desktop price: AudioThing’s page showed “Price unavailable”, so the $20 is from search results quoting KVR and Plugin Boutique.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Analog-style next to the other 8-bit synths (Chips, Chip-O-Tronic); the maker calls it an 8-bit/chiptune style synthesizer.

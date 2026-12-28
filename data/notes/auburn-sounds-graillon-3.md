@@ -1,0 +1,15 @@
+# Graillon 3: curator notes
+
+For data/listings/auburn-sounds-graillon-3.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The screenshot shows the third pitch engine as I1; version 3.2 replaced it with I2.
+- Bedroom Producers Blog covers it but refuses our requests, and MusicTech disallows our bot, so no press is cited.
+- Minimum system versions: Plugin Boutique says macOS 10.12 and Windows 7; not confirmed for 3.2.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal: the maker calls it a live voice changer and pitch correction tool.

@@ -1,0 +1,14 @@
+# Dipole v2: curator notes
+
+For data/listings/sinevibes-dipole.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch date of the first Dipole; the date given is version 2’s.
+- Some demo videos may show earlier versions.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Modulation: the maker calls it a through-zero flanger. Not the KORG hardware version of the same name.

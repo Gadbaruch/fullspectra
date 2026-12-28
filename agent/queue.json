@@ -21830,6 +21830,182 @@
    "status": "listed",
    "added": "2026-12-28",
    "slug": "bleass-spectral-reverb"
+  },
+  {
+   "name": "impOSCar3",
+   "developer": "GForce Software",
+   "url": "https://www.gforcesoftware.com/product/imposcar3/",
+   "why": "discovery candidate: Instruments / Synth; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/12272-impOSCar3",
+    "https://www.gearnews.com/gforce-software-imposcar3-bigger-better-now-with-wavetables/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "gforce-imposcar3"
+  },
+  {
+   "name": "wavestate native",
+   "developer": "KORG",
+   "url": "https://www.korg.com/us/products/software/wavestate_native/index.php",
+   "why": "discovery candidate: Instruments / Synth; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/11217-wavestate-native",
+    "https://www.gearnews.com/korg-releases-wavestate-native-and-opsix-native-software-synthesizers/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "korg-wavestate-native"
+  },
+  {
+   "name": "Obscurium",
+   "developer": "Sugar Bytes",
+   "url": "https://sugar-bytes.de/obscurium",
+   "why": "discovery candidate: Instruments / Synth; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/1650-Obscurium",
+    "https://www.synthtopia.com/content/2015/07/14/sugar-bytes-intros-obscurium-synthesis-organism/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sugar-bytes-obscurium"
+  },
+  {
+   "name": "Palindrome 2",
+   "developer": "Glitchmachines",
+   "url": "https://glitchmachines.com/products/palindrome/",
+   "why": "discovery candidate: Instruments / Sampler; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/5-Sampler/11925-Palindrome-2",
+    "https://www.synthtopia.com/content/2024/02/18/glitchmachines-palindrome-granular-sampler-updated-to-v2-0/",
+    "https://www.synthtopia.com/content/2018/06/11/glitchmachines-palindrome-a-sampler-for-experimental-sound-design/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "glitchmachines-palindrome-2"
+  },
+  {
+   "name": "SSL X-Delay",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/ssl-x-delay",
+   "why": "discovery candidate: Effects / Delay; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/8741-SSL-X-Delay",
+    "https://www.gearnews.com/get-over-80-off-the-ssl-x-delay-with-this-limited-time-offer/",
+    "https://www.gearnews.com/ssl-x-delay-4-tap-digital-delay-inspired-by-80s-hardware/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-x-delay"
+  },
+  {
+   "name": "RETUNE",
+   "developer": "zplane",
+   "url": "https://products.zplane.de/products/retune",
+   "why": "discovery candidate: Effects / Pitch Shifter; named by 1 outlet(s): MusicRadar",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4186-reTune",
+    "https://www.musicradar.com/news/hands-on-with-zplane-retune-12",
+    "https://www.musicradar.com/reviews/tech/zplane-retune-637130"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "zplane-retune"
+  },
+  {
+   "name": "Dipole v2",
+   "developer": "Sinevibes",
+   "url": "https://www.sinevibes.com/dipole/",
+   "why": "discovery candidate: Effects / Flanger; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/12-Flanger/4198-Dipole",
+    "https://www.synthtopia.com/content/2022/11/17/sinevibes-dipole-2-the-tastiest-flanger-effect-for-korg-synths/",
+    "https://www.synthtopia.com/content/2021/04/26/sinevibes-dipole-v2-through-zero-flanger-effect-now-available/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sinevibes-dipole"
+  },
+  {
+   "name": "Toraverb 2",
+   "developer": "D16 Group",
+   "url": "https://d16.pl/toraverb2",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): MusicRadar",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/3837-Toraverb-2",
+    "https://www.musicradar.com/reviews/d16-group-toraverb-2",
+    "https://www.musicradar.com/news/d16-goes-deeper-into-space-modulated-reverb-with-toraverb-2"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "d16-toraverb-2"
+  },
+  {
+   "name": "Graillon 3",
+   "developer": "Auburn Sounds",
+   "url": "https://www.auburnsounds.com/products/Graillon.html",
+   "why": "discovery candidate: Effects / Vocal Processing; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/11929-Graillon-3",
+    "https://bedroomproducersblog.com/2024/10/02/auburn-sounds-graillon-3/",
+    "https://bedroomproducersblog.com/2017/08/06/auburn-sounds-graillon-2-free/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "auburn-sounds-graillon-3"
+  },
+  {
+   "name": "CenterOne 3",
+   "developer": "Leapwing Audio",
+   "url": "https://www.leapwingaudio.com/product/centerone3/",
+   "why": "discovery candidate: Effects / Stereo Width; named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/17920-CenterOne-3",
+    "https://www.soundonsound.com/reviews/leapwing-audio-centerone",
+    "https://www.soundonsound.com/reviews/leapwing-centerone-v2"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "leapwing-centerone-3"
+  },
+  {
+   "name": "Revolv",
+   "developer": "Klevgrand",
+   "url": "https://klevgrand.com/products/revolv",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/13205-Revolv",
+    "https://www.soundonsound.com/reviews/klevgrand-revolv",
+    "https://www.soundonsound.com/news/klevgrand-launch-revolv-reverb-plug"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "klevgrand-revolv"
+  },
+  {
+   "name": "miniBit",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/instruments/minibit/",
+   "why": "discovery candidate: Instruments / Synth; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/1384-miniBit",
+    "https://www.synthtopia.com/content/2014/12/26/audiothing-intros-minibit-8-bitchiptune-synthesizer/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-minibit"
   }
  ]
 }

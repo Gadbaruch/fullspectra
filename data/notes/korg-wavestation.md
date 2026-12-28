@@ -40,3 +40,4 @@ For data/listings/korg-wavestation.md. Never shown on the site.
 - 2026-12-27 peer check against ErraSynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Cyclop: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PPG Wave 3.V: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 differentiator reworded: no longer the only wave-sequencing synth in the category, since wavestate native joined it (agent loop, listings).

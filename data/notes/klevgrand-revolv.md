@@ -1,0 +1,14 @@
+# Revolv: curator notes
+
+For data/listings/klevgrand-revolv.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release date of version 1.0.4 (current).
+- iPad price: $14.99 regular on Klevgrand’s site; search results showed $9.99 on the App Store during a holiday sale. The App Store page itself was not opened.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a reverb plugin.

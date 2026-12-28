@@ -1,0 +1,15 @@
+# RETUNE: curator notes
+
+For data/listings/zplane-retune.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch month: MusicRadar’s review is from April 2016; KVR, which announced version 1, refused us (403).
+- Price: Plugin Boutique asked €151.49 on 28 Dec 2026.
+- “Used by”: zplane’s page quotes Benn Jordan as impressed, which doesn’t say it is in use.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal: the maker calls it key, scale and pitch correction.

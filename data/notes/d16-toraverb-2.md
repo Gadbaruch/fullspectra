@@ -1,0 +1,15 @@
+# Toraverb 2: curator notes
+
+For data/listings/d16-toraverb-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dollar price on D16’s page as shown to us.
+- “Used by”: three of the four sources predate version 2 and are about the first Toraverb, so the status stays below “staple”.
+- D16’s page has a version history link we did not open.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a space modulated reverb.

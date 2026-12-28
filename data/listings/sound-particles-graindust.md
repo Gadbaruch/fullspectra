@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Launch, October 2025; the site’s screenshots show 1.0.0 and no later dated version was found"
 added: 2026-12-28
+peers_checked: 2026-12-28
 keywords:
   - k: immersive
     why: "Grains can be placed and moved all around the listener."

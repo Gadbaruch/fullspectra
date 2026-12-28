@@ -1,0 +1,14 @@
+# CenterOne 3: curator notes
+
+For data/listings/leapwing-centerone-3.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Leapwing’s page for the older version gives macOS 10.13 and Windows 8 as minimums; not confirmed for version 3.
+- The demo videos on YouTube may show version 2.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only, plus one for CenterOne on Production Expert; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Stereo imaging: the maker calls it a spatial plugin for the phantom centre.

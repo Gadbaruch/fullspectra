@@ -37,6 +37,7 @@ first_release_confidence: high
 last_update: 2026-09
 last_update_note: Launch month; the App Store still shows version 1.0 (24 Sep 2026)
 added: 2026-12-28
+peers_checked: 2026-12-28
 keywords:
 - k: spacey
   why: Tails up to 60 seconds, and a Freeze button.

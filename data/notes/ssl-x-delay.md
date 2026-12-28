@@ -1,0 +1,13 @@
+# SSL X-Delay: curator notes
+
+For data/listings/ssl-x-delay.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Version history: only the launch month was found.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op and Attack only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Delay: SSL calls it a 4-tap digital delay.
