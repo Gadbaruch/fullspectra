@@ -372,6 +372,7 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Header:** a heart with the count once something is saved. "1 on sale" appears only for tools saved on an earlier day, and goes quiet once the list has been opened, until the price changes.
 - **Links** carry the slugs after a `#`, so the list never reaches our host, and it's cut from the statistics too. Opening one shows it apart from your own list; adding is a button.
 - **Counted:** Save and Unsave (slug), Saved view, Saved share. Tools added from a link aren't counted as saves, so moving a list to a phone doesn't inflate the numbers.
+- **"Save all" on Find my next tool results** (Gad, same day): one tap saves the whole kit, with Undo. Tools already saved keep their date. Counted as one event (`Save all`), so single-tool saves still show what people pick themselves.
 - **"Get notified" (Gad, same day):** the email is asked for here, once a list exists, and nowhere earlier. The button is built (`SaleAlert.astro`) but hidden until a service exists to store the emails and send the alerts (`PUBLIC_SALE_ALERTS_ENDPOINT`). Open: which service, confirmation email, unsubscribe.
 
 ## 2026-12-28 — Visitor reports: bots counted apart, not dropped (Gad)

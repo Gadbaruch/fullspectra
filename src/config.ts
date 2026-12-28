@@ -26,7 +26,7 @@ export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | un
 //   "Cookieless server hash mode" (without it PostHog drops every event), then copy the Project API
 //   key (phc_…, public by design) → PUBLIC_POSTHOG_KEY. Without it, no analytics code loads at all.
 //   Events (src/components/Analytics.astro): $pageview, Search {q, results}, Outbound {slug, kind,
-//   host}, Demo {slug}, Save / Unsave {slug}, Saved view, Saved share. The agent loop reads them with scripts/agent/usage.ts (personal API key with
+//   host}, Demo {slug}, Save / Unsave {slug}, Save all {from, tools}, Saved view, Saved share. The agent loop reads them with scripts/agent/usage.ts (personal API key with
 //   query:read in the keychain, never in the repo).
 export const POSTHOG_KEY = import.meta.env.PUBLIC_POSTHOG_KEY as string | undefined;
 export const POSTHOG_HOST = (import.meta.env.PUBLIC_POSTHOG_HOST as string | undefined) ?? 'https://eu.i.posthog.com';

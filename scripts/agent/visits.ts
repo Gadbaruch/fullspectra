@@ -30,13 +30,13 @@ for (const f of (await readdir(dir)).filter((f) => f.endsWith('.md'))) {
   tools.set(slug, cat ? `${name} (${cat})` : name);
 }
 
-type Row = [string, string, string, string, string, string, string, string, number, number, string, string, string, string, string, string, string, string];
+type Row = [string, string, string, string, string, string, string, string, number, number, string, string, string, string, string, string, string, string, string];
 const rows = async (d: string) => (await sql(`
   SELECT timestamp, distinct_id, event, properties.$pathname, properties.$current_url, properties.$referring_domain,
     properties.$browser, properties.$os, properties.$screen_width, properties.$screen_height, properties.$timezone,
-    properties.kind, properties.slug, properties.q, properties.results, properties.v, properties.w, properties.at
+    properties.kind, properties.slug, properties.q, properties.results, properties.v, properties.w, properties.at, properties.tools
   FROM events
-  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click', 'Save', 'Unsave', 'Saved view', 'Saved share')
+  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click', 'Save', 'Save all', 'Unsave', 'Saved view', 'Saved share')
     AND toDate(toTimeZone(timestamp, '${TZ}')) = toDate('${d}') AND ${NOT_PEOPLE}
   ORDER BY timestamp LIMIT 20000`)) as Row[];
 
@@ -72,6 +72,7 @@ function people(rs: Row[]) {
       if (r[2] === 'Kit click') return `${t} ✓ opened ${tools.get(r[12]) ?? r[12]} from their kit`;
       // Wish list (kept in the visitor's browser, /saved/).
       if (r[2] === 'Save') return `${t} ✓ saved ${tools.get(r[12]) ?? r[12]}`;
+      if (r[2] === 'Save all') return `${t} ✓ saved all ${str(r[18])} tools from their kit`;
       if (r[2] === 'Unsave') return `${t} removed ${tools.get(r[12]) ?? r[12]} from their saved tools`;
       if (r[2] === 'Saved view') return `${t} ✓ looked at their saved tools`;
       if (r[2] === 'Saved share') return `${t} ✓ copied or shared the link to their list`;

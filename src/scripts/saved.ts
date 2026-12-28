@@ -92,6 +92,17 @@ export function save(slug: string) {
   track('Save', { slug });
   toast('Saved in this browser.', location.pathname.startsWith(SAVED_PATH) ? undefined : { label: 'See your list', href: SAVED_PATH });
 }
+/** Several at once (kit results). What was saved already keeps its date, and Undo puts the list back as it was. */
+export function saveAll(slugs: string[], from: string) {
+  const before = readSaved();
+  const next = withSaved(before, slugs, todayIso());
+  const n = next.length - before.length;
+  if (n < slugs.filter((s) => !hasSaved(before, s)).length) return toast(`Your list has no room for all of these (${MAX_SAVED} tools at most). Remove some first.`);
+  if (!n) return;
+  if (!writeSaved(next)) return toast("Your browser isn't letting this site save anything. Private mode can do that.");
+  track('Save all', { from, tools: n });
+  toast(`${n} ${n === 1 ? 'tool' : 'tools'} saved in this browser.`, { label: 'Undo', run: () => { writeSaved(before); } });
+}
 export function unsave(slug: string, name: string) {
   const before = readSaved();
   if (!writeSaved(withoutSaved(before, slug))) return;
