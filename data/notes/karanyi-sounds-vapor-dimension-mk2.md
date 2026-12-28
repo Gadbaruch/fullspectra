@@ -1,0 +1,17 @@
+# Vapor Dimension MK2: curator notes
+
+For data/listings/karanyi-sounds-vapor-dimension-mk2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The demos show the first version; the maker says MK2 keeps the same sound with a new engine and preset browser.
+- First release is the earliest article read (Rekkerd, 14 Nov 2022); the maker says the effect began inside Vapor Keys in 2019.
+- macOS and Windows minimum versions not stated on the product page.
+- Used by: the maker’s quotes are about its plug-ins in general, not this one, and Equipboard’s names are for a bundle, so none are listed.
+- The queue had “Vapor Dimension”; the old address now redirects to MK2.
+- Reddit was not searched (closed to us). Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Modulation: the maker calls it a modulation plugin with chorus, phaser and harmonizer effects.

@@ -1,0 +1,17 @@
+# LA-210: curator notes
+
+For data/listings/goodhertz-la-210.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Still a beta; recheck at the final release.
+- The page shows 3.15 screenshots while the linked manual is for 3.14.
+- Bedroom Producers Blog covered it (8 May 2026) but refused our request (403), so it is not listed.
+- Used by: none found (one query across MusicRadar, MusicTech, Sound On Sound, Mix, Tape Op and Equipboard).
+- Filed under Saturation & distortion; Multi-FX and Compressors were the options.
+- Reddit was not searched (closed to us). Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion like Tupe: clip and tape are two of its three stages, and the maker sells it as gnarly analog colour.

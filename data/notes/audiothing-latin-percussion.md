@@ -25,3 +25,4 @@ For data/listings/audiothing-latin-percussion.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Nithonat 2: still hold (agent loop).
 - 2026-12-25 differentiators read against the new Motto Akemie: still hold (agent loop).
 - 2026-12-27 peer check against MOD-9: comparative claims searched, nothing to change
+- 2026-12-28 peer check against Tronic: comparative claims searched, nothing to change (agent loop).

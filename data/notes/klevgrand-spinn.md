@@ -16,3 +16,4 @@ For data/listings/klevgrand-spinn.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Modulation: Klevgrand calls it a “four-band rotating modulation effect”.
 - 2026-12-26 peers checked against Haze: comparative claims searched, none broken.
 - 2026-12-27 peer check against Orra Pump: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Vapor Dimension MK2: comparative claims searched, nothing to change (agent loop).

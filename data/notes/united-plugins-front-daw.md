@@ -15,3 +15,4 @@ For data/listings/united-plugins-front-daw.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion: the maker calls it a saturating plug-in; Channel strips was the option.
+- 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).

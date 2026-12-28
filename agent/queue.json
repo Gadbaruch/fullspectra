@@ -15375,7 +15375,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "reason": "waproduction.com robots.txt refuses our bot (checked 27 Dec 2026)"
   },
   {
    "name": "DIAL",
@@ -19525,8 +19526,9 @@
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "goodhertz-la-210"
   },
   {
    "name": "Parrot",
@@ -19551,8 +19553,9 @@
     "https://www.gearnews.com/best-free-plugins-freeware-2026/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "unfiltered-audio-battlefx"
   },
   {
    "name": "purpl",
@@ -20159,9 +20162,10 @@
     "https://github.com/carlosholivan/musicaiz"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-27",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "musicaiz"
   },
   {
    "name": "CA-72",
@@ -20370,7 +20374,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "ikmultimedia.com robots.txt blocks ClaudeBot (checked 24 Dec 2026)"
   },
   {
    "name": "Echoes T7E MKII",
@@ -20411,7 +20416,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "checked 28 Dec 2026: robpapen.com/mastermagic.html gave us no product text, and robots.txt disallows its /images/ (same as RAW-2)"
   },
   {
    "name": "Urban Puncher",
@@ -20508,8 +20514,9 @@
     "https://www.gearnews.com/slate-digital-murda-melodies/"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "slate-digital-murda-melodies"
   },
   {
    "name": "Lines",
@@ -20550,7 +20557,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "sonnox.com robots.txt blocks ClaudeBot (checked 22 Dec 2026)"
   },
   {
    "name": "Front DAW",
@@ -20619,7 +20627,8 @@
    ],
    "score": 2,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "audified.com refuses our requests (403, checked 26 Dec 2026)"
   },
   {
    "name": "Tronic",
@@ -20631,8 +20640,9 @@
     "https://www.soundonsound.com/news/sampleson-introduce-tronic-drum-synth"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sampleson-tronic"
   },
   {
    "name": "CUBE Mini",
@@ -20644,8 +20654,10 @@
     "https://bedroomproducersblog.com/2023/07/14/lunacy-audio-cube-mini/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "duplicate",
+   "added": "2026-12-27",
+   "slug": "lunacy-cube",
+   "reason": "28 Dec 2026: free edition of CUBE, covered and linked on that listing"
   },
   {
    "name": "SPARKLE 2",
@@ -20671,7 +20683,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "sonnox.com robots.txt blocks ClaudeBot (checked 22 Dec 2026)"
   },
   {
    "name": "Vapor Dimension",
@@ -20683,8 +20696,9 @@
     "https://bedroomproducersblog.com/2024/08/01/karanyi-vapor-dimension-sanjay/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "karanyi-sounds-vapor-dimension-mk2"
   },
   {
    "name": "U78 Saturator",
@@ -20697,7 +20711,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "audified.com refuses our requests (403, checked 26 Dec 2026)"
   },
   {
    "name": "Robotizer v2",
@@ -21255,7 +21270,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "reason": "sonnox.com robots.txt blocks ClaudeBot (checked 22 Dec 2026)"
   },
   {
    "name": "Psypan 2",

@@ -1,0 +1,17 @@
+# Murda Melodies: curator notes
+
+For data/listings/slate-digital-murda-melodies.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: none listed. Murda Beatz helped make it and is quoted on the product page, so that is a maker’s statement, not independent use. Searched MusicRadar, MusicTech, Sound On Sound, Mix, Attack and Equipboard in one query; the video series were not searched.
+- Pitch range: Slate says “4 octaves”; Gearnews says ±4, Bonedo two up and two down.
+- Bonedo’s page carries an advertising label (seen in search); treat its score with care, it is not quoted.
+- Image: the maker’s page shows only angled renders, so the front view comes from its own video; swap for a larger one if found.
+- Version number and last update not found.
+- Reddit was not searched (closed to us). Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: the maker calls it a multi-FX plugin.

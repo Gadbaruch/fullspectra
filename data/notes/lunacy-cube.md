@@ -7,7 +7,6 @@ For data/listings/lunacy-cube.md. Never shown on the site.
 
 ## Missing / to check
 - Bedroom Producers Blog covered the free CUBE Mini (Jul 2023); headline not read, so not added.
-- CUBE Mini has no separate page found; the link goes to the CUBE page, which offers the Mini download.
 - Images: only one full-interface image found on the official page; add more screenshots.
 
 ## History
@@ -36,3 +35,4 @@ For data/listings/lunacy-cube.md. Never shown on the site.
 - 2026-12-27 peer check against SpectMorph: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Orchid V: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 CUBE Mini now has its own page, showing it as Free; link updated (agent loop).

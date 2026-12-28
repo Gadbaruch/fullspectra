@@ -51,3 +51,4 @@ For data/listings/waves-cobalt-saphira.md. Never shown on the site.
 - 2026-12-27 peer check against Valves: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against REAMP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Front DAW, OmniTec-67A: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-07"
 last_update_note: "Launch month; no version history was found"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: lush
     why: "Chorus, phasing and reverb blend into a wide, soft texture."

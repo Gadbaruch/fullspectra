@@ -46,7 +46,7 @@ links:
   - label: Developer
     url: https://lunacy.audio/products/cube/
   - label: CUBE Mini (free)
-    url: https://lunacy.audio/products/cube/
+    url: https://lunacy.audio/products/cube-mini/
 images:
   - src: /images/tools/lunacy-cube/cube.webp
     alt: "Lunacy CUBE interface with the 3D cube, an orbit path and macro controls"

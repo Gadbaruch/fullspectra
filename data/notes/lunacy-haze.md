@@ -14,3 +14,4 @@ For data/listings/lunacy-haze.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Modulation: Lunacy calls it a “chorus and phase effect”, though it also has a reverb.
 - 2026-12-27 peer check against Orra Pump: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Vapor Dimension MK2: comparative claims searched, nothing to change (agent loop).

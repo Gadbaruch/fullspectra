@@ -15,3 +15,4 @@ For data/listings/audiothing-valves.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/saturation-distortion: AudioThing calls it a “vintage valve emulation plugin” and “Tube Overdrive”.
 - 2026-12-27 peer check against REAMP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Front DAW, OmniTec-67A: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).

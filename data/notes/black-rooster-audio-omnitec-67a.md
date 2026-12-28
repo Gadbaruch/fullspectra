@@ -13,3 +13,4 @@ For data/listings/black-rooster-audio-omnitec-67a.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion beside Radiator, which models the same mixer: the maker says it is built for saturation and harmonic colour.
+- 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).

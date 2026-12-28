@@ -14,3 +14,4 @@ For data/listings/d16-nithonat-2.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/drums-percussion/drum-synths next to D16’s Drumazon 2: D16 calls it a drum machine that emulates the hardware circuits.
 - 2026-12-25 differentiators read against the new Motto Akemie: still hold (agent loop).
 - 2026-12-27 peer check against MOD-9: comparative claims searched, nothing to change
+- 2026-12-28 peer check against Tronic: comparative claims searched, nothing to change (agent loop).

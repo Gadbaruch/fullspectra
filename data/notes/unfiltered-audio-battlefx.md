@@ -1,0 +1,17 @@
+# BattleFX: curator notes
+
+For data/listings/unfiltered-audio-battlefx.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Linux: Synth Anatomy reports a beta, but the maker’s product and beta pages do not mention it, so Linux is not listed.
+- Desktop formats come from Bonedo and Gearnews; the maker’s page gives none. System versions not stated.
+- A Synthtopia commenter reported trouble downloading (seen in search, not checked).
+- Used by: none found (one query across MusicRadar, MusicTech, Sound On Sound, Mix, Attack and Equipboard).
+- Filed under Multi-FX; Delay was the option.
+- Reddit was not searched (closed to us). Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: delay, reverb, EQ and maximiser in one, and the maker offers it as a full creative effect.

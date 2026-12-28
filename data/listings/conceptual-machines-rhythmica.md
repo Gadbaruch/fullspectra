@@ -98,7 +98,7 @@ curator: Gad
 approved_by:
 - claude
 added: '2026-12-15'
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 approved_on: '2026-12-15'
 ---
 

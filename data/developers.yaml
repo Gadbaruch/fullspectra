@@ -8648,3 +8648,11 @@ eduardo-moguillansky:
   about: "Developer in Germany who makes the Python music library maelzel."
   checked: false
   source: https://github.com/gesellkammer
+
+carlos-hernandez-olivan:
+  name: "Carlos Hernandez-Olivan"
+  site: https://github.com/carlosholivan
+  kind: open-source
+  about: "Researcher behind the Python music analysis library musicaiz."
+  checked: false
+  source: https://github.com/carlosholivan/musicaiz
