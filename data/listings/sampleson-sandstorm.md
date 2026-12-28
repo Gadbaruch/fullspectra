@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023"
 last_update_note: "v1.0.9 on the product page, date not found"
 added: 2026-12-24
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 differentiators:
   - text: "A mixer of 17 fixed layers, one level bar each, from strings, horns and male voices to subs, wind noise and three granular textures."
   - text: "Any layer can be tied to one mouse gesture, so a single drag across the picture fades several sounds in and out together."

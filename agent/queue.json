@@ -20669,8 +20669,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-guitarist-sparkle-amber"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "ujam-virtual-guitarist-sparkle-2"
   },
   {
    "name": "Oxford Drum Gate 2",
@@ -20724,8 +20725,9 @@
     "https://www.synthtopia.com/content/2017/07/02/sinevibes-intros-robotizer-rhythmic-audio-granulator-for-os-x/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sinevibes-robotizer"
   },
   {
    "name": "Dynameter 2",
@@ -20737,8 +20739,9 @@
     "https://www.soundonsound.com/reviews/meterplugs-dynameter"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "meterplugs-dynameter-2"
   },
   {
    "name": "Vaelyra Stryn",
@@ -20791,8 +20794,9 @@
     "https://www.soundonsound.com/news/tracktion-announce-channel-robot-atmosia-3"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "tracktion-atmosia"
   },
   {
    "name": "GrainDust",
@@ -20803,8 +20807,9 @@
     "https://www.soundonsound.com/news/sound-particles-introduce-graindust"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sound-particles-graindust"
   },
   {
    "name": "Sonic Atlas",
@@ -20815,8 +20820,9 @@
     "https://bedroomproducersblog.com/2025/11/09/pitch-innovations-sonic-atlas-a/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "pitch-innovations-sonic-atlas"
   },
   {
    "name": "LANDR Sampler",

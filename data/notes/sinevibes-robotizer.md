@@ -1,0 +1,15 @@
+# Robotizer v2: curator notes
+
+For data/listings/sinevibes-robotizer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sources read: product page, manual, updates page (Sinevibes), Synthtopia, Rekkerd, MusicRadar (2017 headline and date).
+- No demo video of version 2 found; audio examples are on the maker’s page.
+- Delay or Spectral & granular would also be defensible: the maker calls it a repeater, and called version 1 a granulator.
+- "Used by": one search over the main magazines and Equipboard, none found.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Multi-FX, where the other stutter effects sit (Stutter Edit 2, Cache).

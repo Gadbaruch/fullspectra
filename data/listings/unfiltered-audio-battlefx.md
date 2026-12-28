@@ -52,6 +52,7 @@ curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-28
 added: 2026-12-28
+peers_checked: 2026-12-28
 used_by: []
 ---
 

@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.00, 21 Dec 2026 (App Store)"
 added: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: automatic
     why: "It bends a short bass line to fit every chord change."

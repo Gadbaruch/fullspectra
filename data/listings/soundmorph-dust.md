@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Version 1.2.7 for Windows and macOS, 22 Jan 2025 (KVR); KVR's product page now lists 1.2.9 for macOS and 1.2.8 for Windows, undated"
 added: 2026-12-19
+peers_checked: 2026-12-28
 keywords:
   - k: immersive
     why: "Grains are panned binaurally around a listener's head."
@@ -29,7 +30,7 @@ keywords:
   - k: cinematic
     why: "Sound On Sound points it at sci-fi and horror soundbeds."
 differentiators:
-  - text: "The only granular instrument in this category that pans its grains binaurally: you drag eight emitters around a head in the middle of the screen and hear their paths around you."
+  - text: "Pans its grains binaurally by hand: you drag eight emitters around a head in the middle of the screen and hear their paths around you."
   - text: "Grains drift along a flow field set by an equation, such as an outward spiral or one you write yourself, while four effectors pull or push them."
   - text: "MIDI notes and a step sequencer switch emitters on and off rather than play pitches, so it makes textures, not melodies."
   - text: "Comes with an effect version that granulates a track's audio, and a convolution stage that loads your own impulse responses."
