@@ -9,6 +9,7 @@ For data/listings/psp-audioware-psp-datamix-a567.md. Never shown on the site.
 - Eddie Kramer endorses the plug-in on the maker’s page; an endorsement is not listed as “used by”.
 - Sonicstate is cited from search results: its robots rules keep us out.
 - “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- The Tape Op review is cited from search results, not opened; its date was not seen.
 - Demos checked by title and channel, not watched; nothing installed.
 
 ## History

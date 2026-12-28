@@ -65,7 +65,7 @@ demos:
     official: false
 mentions:
   - outlet: "Bedroom Producers Blog"
-    title: "Stagecraft Software RingMod"
+    title: "Stagecraft Software RingMod is now FREE for macOS and Windows"
     url: https://bedroomproducersblog.com/2026/08/09/stagecraft-software-ringmod/
     date: "2026-08"
     note: "News that the plug-in, previously $30, is now free."

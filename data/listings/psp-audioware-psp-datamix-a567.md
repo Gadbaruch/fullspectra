@@ -68,6 +68,10 @@ demos:
     source: "Alonso Ararat (YouTube)"
     official: false
 mentions:
+  - outlet: "Tape Op"
+    title: "PSP Datamix A567 EQ Review: Electric Lady Studios Console"
+    url: https://tapeop.com/reviews/gear/164/psp-datamix-a567-eq-plug-in
+    note: "Review: leans towards the bass with a softer top end; very useful on some tracks, less so on others."
   - outlet: "Sound On Sound"
     title: "PSP Datamix a567 review"
     url: https://www.soundonsound.com/reviews/psp-datamix-a567

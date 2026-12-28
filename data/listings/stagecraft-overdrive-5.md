@@ -61,10 +61,10 @@ demos:
     official: false
 mentions:
   - outlet: "Bedroom Producers Blog"
-    title: "Stagecraft Overdrive 5 giveaway"
+    title: "Stagecraft Software offers Overdrive 5 distortion plugin for FREE"
     url: https://bedroomproducersblog.com/2025/06/19/stagecraft-overdrive-free/
     date: "2025-06"
-    note: "News of a limited giveaway through the maker’s site."
+    note: "News of a limited giveaway, with some hands-on use: the sound held up, but it is heavy on the CPU."
 used_by: []
 ---
 

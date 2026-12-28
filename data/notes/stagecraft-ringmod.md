@@ -15,3 +15,4 @@ For data/listings/stagecraft-ringmod.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: “ring modulator” per the maker.
+- 2026-12-29 Bedroom Producers Blog mention corrected to the article’s real title (agent loop).
