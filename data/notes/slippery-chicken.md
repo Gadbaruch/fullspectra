@@ -16,3 +16,4 @@ For data/listings/slippery-chicken.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under code/audio-analysis-libraries: a Common Lisp package for algorithmic composition (README).
 - 2026-12-28 peer check against maelzel: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against musicaiz: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).

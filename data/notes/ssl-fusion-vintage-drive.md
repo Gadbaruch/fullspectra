@@ -1,0 +1,14 @@
+# SSL Fusion Vintage Drive: curator notes
+
+For data/listings/ssl-fusion-vintage-drive.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Exact launch date: MusicTech also has launch news and a review but disallows our bot, so neither is cited.
+- Several engineers in Mix use the Vintage Drive on the Fusion hardware (Michael Badal, for one); hardware use is not listed as use of the plug-in.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Saturation & distortion, beside SSL Fusion Transformer: “harmonic saturation” per the developer. Taken from the discovery candidates to fill the run.

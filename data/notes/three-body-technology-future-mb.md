@@ -1,0 +1,14 @@
+# Future MB: curator notes
+
+For data/listings/three-body-technology-future-mb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Version number and update dates: none on the product page.
+- A KVR forum post in the search results calls it heavy on the CPU; one voice, not used in the listing.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Multiband: “time- and frequency-domain multiband dynamic processor” per the developer.

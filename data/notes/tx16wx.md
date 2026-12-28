@@ -14,3 +14,4 @@ For data/listings/tx16wx.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Samplers: the maker calls it a "software sampler".
 - 2026-12-28 peer check against LANDR Sampler and Cataract 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).

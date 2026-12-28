@@ -12,3 +12,4 @@ For data/listings/acon-digital-deverberate-3.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Pitch & vocal beside the two Clarity Vx DeReverb plug-ins: its main mode is for voice recordings. Utilities › Audio editors holds Acon’s Restoration Suite, and Spectral & granular holds Unveil.
+- 2026-12-28 peer check against PitchShaper: comparative claims searched, nothing to change (agent loop).

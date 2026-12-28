@@ -1,0 +1,14 @@
+# Equalizer: curator notes
+
+For data/listings/wavesfactory-equalizer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- US dollar price: the site shows euros only.
+- The page’s code names other endorsers’ pictures (Rik Simpson, Alan Branch, Adam “Nolly” Getgood), but no quote from them is visible, so they are not listed.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under EQ & filter: “intelligently and dynamically balances your tracks” per the developer. Taken from the discovery candidates to fill the run.

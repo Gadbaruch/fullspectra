@@ -19722,8 +19722,9 @@
     "https://github.com/ZL-Audio/ZLSpectrumEqualizer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "zl-spectrum-equalizer"
   },
   {
    "name": "Drumlabooh",
@@ -19916,8 +19917,9 @@
     "https://github.com/brummer10/ToneShiftEQ"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "toneshifteq"
   },
   {
    "name": "Fluida",
@@ -19928,8 +19930,9 @@
     "https://github.com/brummer10/Fluida.lv2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "fluida"
   },
   {
    "name": "x42 fil4",
@@ -20066,8 +20069,9 @@
     "https://github.com/Orastron/brickworks"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "brickworks"
   },
   {
    "name": "slippery chicken",
@@ -21536,28 +21540,30 @@
   {
    "name": "Future MB",
    "developer": "Three-Body Technology",
-   "url": "",
+   "url": "https://www.threebodytech.com/en/products/futuremb",
    "why": "discovery candidate: Plugin Boutique Effects / Dynamics Processor; named by 1 outlet(s): Gearnews; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/16795-Future-MB",
     "https://www.gearnews.com/three-body-technology-future-mb-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "three-body-technology-future-mb"
   },
   {
    "name": "VLA-2A Mark II",
    "developer": "Black Rooster Audio",
-   "url": "",
+   "url": "https://blackroosteraudio.com/en/products/vla-2a-mark-ii",
    "why": "discovery candidate: Plugin Boutique Effects / Compressor; named by 1 outlet(s): Gearnews; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11340-VLA-2A-Mark-II",
     "https://www.gearnews.com/black-rooster-audio-vla-2a-mark-ii-opto-compressor-plug-in-gets-big-update/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "black-rooster-audio-vla-2a-mark-ii"
   },
   {
    "name": "Open Compressor",
@@ -21577,41 +21583,83 @@
   {
    "name": "SSL Native Bus Compressor 2",
    "developer": "Solid State Logic",
-   "url": "",
+   "url": "https://store.solidstatelogic.com/plug-ins/ssl-native-bus-compressor-2",
    "why": "discovery candidate: Plugin Boutique Effects / Compressor; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/8651-SSL-Native-Bus-Compressor-2",
     "https://bedroomproducersblog.com/2026/05/14/ssl-native-bus-compressor-2/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "ssl-native-bus-compressor-2"
   },
   {
    "name": "FlowFilter",
    "developer": "Stagecraft Software",
-   "url": "",
+   "url": "https://www.stagecraftsoftware.com/products/flowfilter/",
    "why": "discovery candidate: Plugin Boutique Effects / Filter; named by 1 outlet(s): Bedroom Producers Blog; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/17591-FlowFilter",
     "https://bedroomproducersblog.com/2026/06/18/stagecraft-flowfilter/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "stagecraft-flowfilter"
   },
   {
    "name": "PitchShaper",
    "developer": "Cableguys",
-   "url": "",
+   "url": "https://www.cableguys.com/pitchshaper",
    "why": "discovery candidate: Plugin Boutique Effects / Pitch Shifter; named by 1 outlet(s): Sound on Sound; official page to find",
    "sources": [
     "https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/15914-PitchShaper",
     "https://www.soundonsound.com/news/cableguys-introduce-pitchshaper"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "cableguys-pitchshaper"
+  },
+  {
+   "name": "SSL Fusion Vintage Drive",
+   "developer": "Solid State Logic",
+   "url": "https://store.solidstatelogic.com/plug-ins/ssl-fusion-vintage-drive-plug-in",
+   "why": "discovery candidate, taken by the listings task to fill the run",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/44-Saturation/8678-SSL-Fusion-Vintage-Drive"
+   ],
+   "score": 1,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-fusion-vintage-drive"
+  },
+  {
+   "name": "Equalizer",
+   "developer": "Wavesfactory",
+   "url": "https://www.wavesfactory.com/audio-plugins/equalizer/",
+   "why": "discovery candidate, taken by the listings task to fill the run",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/10902-Equalizer"
+   ],
+   "score": 1,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "wavesfactory-equalizer"
+  },
+  {
+   "name": "Temperance Lite",
+   "developer": "Eventide",
+   "url": "https://www.eventideaudio.com/plug-ins/temperance-lite/",
+   "why": "discovery candidate, taken by the listings task to fill the run",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/15746-Temperance-Lite"
+   ],
+   "score": 1,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "eventide-temperance-lite"
   }
  ]
 }

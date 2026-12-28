@@ -1,0 +1,14 @@
+# SSL Native Bus Compressor 2: curator notes
+
+For data/listings/ssl-native-bus-compressor-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog covered it in May 2026 but refuses our fetches (403), so it is not cited.
+- SSL’s support site also returns 403; the version dates come from its release notes as shown in search results.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Compressors: console bus compressor per the developer.

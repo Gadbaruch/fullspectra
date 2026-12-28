@@ -16,3 +16,4 @@ For data/listings/musicaiz.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Audio & analysis libraries beside music21 and MidiTok, from its README.
+- 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).

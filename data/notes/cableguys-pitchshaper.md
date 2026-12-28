@@ -1,0 +1,15 @@
+# PitchShaper: curator notes
+
+For data/listings/cableguys-pitchshaper.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- US dollar price: the site showed euros only from here.
+- Sound On Sound’s launch news says macOS 10.10 or higher; Cableguys’ page says 10.15.
+- Darude is quoted on the maker’s page about what he can imagine doing with it, not about using it, so it is not listed.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Pitch & vocal: “the drawable pitchshifter” per the developer. A module of ShaperBox sold on its own, like the other Shapers we list.

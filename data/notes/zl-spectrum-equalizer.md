@@ -1,0 +1,14 @@
+# ZL Spectrum Equalizer: curator notes
+
+For data/listings/zl-spectrum-equalizer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Still in early versions (0.x): the project’s site may change controls between releases.
+- Bedroom Producers Blog covered it in August 2026 but refuses our fetches (403), so it is not cited.
+- The project says language models have helped with its development since October 2026, with the maintainer reviewing everything.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under EQ & filter, beside ZL Equalizer 2: “dynamic spectrum equalizer plugin” per the developer.

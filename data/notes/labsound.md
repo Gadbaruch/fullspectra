@@ -17,3 +17,4 @@ For data/listings/labsound.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under code/audio-analysis-libraries: a C++ audio engine packaged as a static library (README), used outside the browser. Main contributors on GitHub: Nick Porcino and Dimitri Diakopoulos.
 - 2026-12-28 peer check against maelzel: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against musicaiz: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).

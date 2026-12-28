@@ -1,0 +1,15 @@
+# FlowFilter: curator notes
+
+For data/listings/stagecraft-flowfilter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog covered the launch but refuses our fetches (403), so it is not cited.
+- Whether the AUv3 build runs on iPad: the maker lists it for Windows / Mac only, so iOS is left out.
+- No independent demo found.
+- “Used by”: the maker’s page was read; no search of the magazines was run.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under EQ & filter: “a new filter built for audio rate modulation” per the developer.

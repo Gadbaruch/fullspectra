@@ -85,6 +85,7 @@ mentions:
     date: "2023-09"
     note: "Review: adds gentler ratios to the original design; misses a way to move one control across all bands."
 used_by: []
+peers_checked: 2026-12-28
 ---
 
 ## Summary

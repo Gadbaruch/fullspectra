@@ -12,3 +12,4 @@ For data/listings/tracktion-dawesome-hate.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Saturation & distortion: “innovative take on distortion” per the developer.
+- 2026-12-28 peer check against SSL Fusion Vintage Drive: comparative claims searched, nothing to change (agent loop).

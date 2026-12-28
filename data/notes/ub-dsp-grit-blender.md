@@ -33,3 +33,4 @@ For data/listings/ub-dsp-grit-blender.md. Never shown on the site.
 - 2026-12-27 peer check against Front DAW, OmniTec-67A: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Dawesome HATE: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Fusion Vintage Drive: comparative claims searched, nothing to change (agent loop).

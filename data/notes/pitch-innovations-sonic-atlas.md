@@ -15,3 +15,4 @@ For data/listings/pitch-innovations-sonic-atlas.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Samplers: the maker’s words are "World Music Sampler Platform". Not a single-host library: the player is its own plug-in and app.
 - 2026-12-28 peer check against LANDR Sampler and Cataract 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).

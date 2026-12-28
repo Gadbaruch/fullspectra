@@ -13,3 +13,4 @@ For data/listings/tdr-kotelnikov.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Compressors: the interface says "mastering compressor" and the page "wideband dynamics processor".
 - 2026-12-27 peer check against Open Compressor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against VLA-2A Mark II, SSL Native Bus Compressor 2: comparative claims searched, nothing to change (agent loop).

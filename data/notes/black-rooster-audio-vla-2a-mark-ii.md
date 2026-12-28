@@ -1,0 +1,14 @@
+# VLA-2A Mark II: curator notes
+
+For data/listings/black-rooster-audio-vla-2a-mark-ii.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The page also quotes Joe Barresi and Darrell Thorp, but both speak of the first VLA-2A and the VLA-3A, so they are not listed as users of the Mark II.
+- System requirements: Plugin Boutique still says Mac OS X 10.9; the note follows our other listings of the maker’s v3 plug-ins.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Compressors: “expanded vintage opto leveling amplifier” per the developer.

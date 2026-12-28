@@ -81,6 +81,7 @@ mentions:
     date: "2025-05"
     note: "Launch news: search, slicing, a five-lane step sequencer and built-in effects."
 used_by: []
+peers_checked: 2026-12-28
 ---
 
 ## Summary

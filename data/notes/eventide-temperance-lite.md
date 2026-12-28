@@ -1,0 +1,14 @@
+# Temperance Lite: curator notes
+
+For data/listings/eventide-temperance-lite.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- It was given away until the end of 2025 (video titles); it is a paid plug-in now.
+- A straight-on official screenshot; the site shows the interface at an angle.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Reverb, beside Temperance Pro. Taken from the discovery candidates to fill the run.

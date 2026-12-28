@@ -16,3 +16,4 @@ For data/listings/thephonoloop-fades-no-01.md. Never shown on the site.
 - 2026-12-24 filed under Samplers: maker describes a sample-based instrument; runs directly in a DAW (AU, VST3), so it is not a Kontakt library
 - 2026-12-24 peers: all differentiators in the category read, none affected
 - 2026-12-27 peer check against TX16Wx: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
