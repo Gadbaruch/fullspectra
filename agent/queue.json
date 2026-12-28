@@ -22550,8 +22550,9 @@
     "https://www.soundonsound.com/news/heritage-audio-release-ha-81a-eq-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "heritage-audio-ha-81a-eq"
   },
   {
    "name": "PSP Datamix A567",
@@ -22563,8 +22564,9 @@
     "https://www.soundonsound.com/reviews/psp-datamix-a567"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-datamix-a567"
   },
   {
    "name": "BLEASS Reverb",
@@ -22576,8 +22578,9 @@
     "https://www.soundonsound.com/reviews/bleass-spectral-reverb"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-reverb"
   },
   {
    "name": "HA 240 Gold Foil Verb",
@@ -22589,8 +22592,9 @@
     "https://www.soundonsound.com/reviews/heritage-audio-ha-240-gold-foil-verb"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "heritage-audio-ha-240-gold-foil-verb"
   },
   {
    "name": "UAD Enigmatic '82 Overdrive Special Amp",
@@ -22602,8 +22606,9 @@
     "https://www.soundonsound.com/news/universal-audio-release-uad-enigmatic-82-overdrive-special-amp"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "universal-audio-enigmatic-82"
   },
   {
    "name": "Time Machine V2",
@@ -22614,8 +22619,9 @@
     "https://bedroomproducersblog.com/2026/09/20/safari-audio-time-machine-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "safari-audio-time-machine"
   },
   {
    "name": "UFX FILTER",
@@ -22626,8 +22632,9 @@
     "https://www.soundonsound.com/reviews/ujam-ufx-filter"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-ufx-filter"
   },
   {
    "name": "Chandler Limited Zener-Bender",
@@ -22639,8 +22646,9 @@
     "https://www.gearnews.com/softube-chandler-limited-zener-bender-channel-strip/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-chandler-limited-zener-bender"
   },
   {
    "name": "SLAM2",
@@ -22652,8 +22660,9 @@
     "https://bedroomproducersblog.com/2026/10/13/beatskillz-slam2-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-slam2"
   },
   {
    "name": "Overdrive 5",
@@ -22665,8 +22674,9 @@
     "https://bedroomproducersblog.com/2025/06/19/stagecraft-overdrive-free/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-overdrive-5"
   },
   {
    "name": "RingMod",
@@ -22678,8 +22688,9 @@
     "https://bedroomproducersblog.com/2026/08/09/stagecraft-software-ringmod/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-ringmod"
   },
   {
    "name": "TranSplit",
@@ -22705,8 +22716,9 @@
     "https://www.gearnews.com/universal-audio-little-labs-voice-of-god-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "universal-audio-little-labs-voice-of-god"
   },
   {
    "name": "A-Type Multiband Dynamic Enhancer",

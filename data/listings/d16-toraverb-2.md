@@ -36,7 +36,7 @@ differentiators:
   - text: Early and late reflections have separate size, diffusion, modulation and EQ, then a mixer with left/right or mid/side balance.
   - text: A Crosstalk control bleeds reflections between the channels, as when a sound reaches both ears in a room.
   - text: A built-in ducker lowers the reverb while the dry sound plays, with no sidechain to set up.
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: []
 industry_use: used by notable artists
 risk_label: none

@@ -35,7 +35,7 @@ differentiators:
 - text: Feedback and the envelope follower both go negative as well as positive, so either can work in reverse.
 - text: Input bias and a switch between hard and soft clipping, plus a low cut before the distortion.
 - text: Began in 2014 as The Abuser, and was renamed Pyros in 2022.
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: []
 industry_use: none found
 risk_label: none

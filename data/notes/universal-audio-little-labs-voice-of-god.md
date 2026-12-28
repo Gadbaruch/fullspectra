@@ -1,0 +1,14 @@
+# Little Labs Voice of God: curator notes
+
+For data/listings/universal-audio-little-labs-voice-of-god.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The five “used by” claims were read in Sound On Sound’s Inside Track articles. On “Ski” (Young Thug & Gunna) the effect was the analogue unit, so it is not listed.
+- Artists UA names on its page (Kendrick Lamar and others) are its customers’ credits, not used here.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: an EQ tool per MusicRadar, “resonant filtering” per the maker; Plugin Boutique files it under Enhancer.

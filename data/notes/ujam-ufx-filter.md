@@ -1,0 +1,16 @@
+# UFX FILTER: curator notes
+
+For data/listings/ujam-ufx-filter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sonicstate is cited from search results: its robots rules keep us out.
+- The producer quote on UJAM’s page is a testimonial and is not used.
+- Multi-FX would be the other shelf: it has two effect slots, but the filter is the point.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: UJAM calls it a filter plug-in.

@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two multimode filters in serial or parallel, with no modulation at all."
   - text: "Drag cutoff and resonance directly on the display."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: [minimal]
 keywords:
   - k: gritty

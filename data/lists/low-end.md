@@ -3,8 +3,8 @@ title: "Low end is mud? Sub, kick and bass tools"
 status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
-how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, five dedicated bass synths and a kick designer."
-updated: 2026-12-19
+how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, four dedicated bass synths and a kick designer."
+updated: 2026-12-29
 sections:
   - heading: Make room
     picks:
@@ -30,6 +30,8 @@ sections:
         why: "Follows the pitch of a bass or 808 and adds tuned subharmonics, so the new low end stays in key instead of droning. Saturation, compression and mono-bass in the same strip."
       - tool: unfiltered-audio-bass-mint
         why: "Splits off the low end at a frequency you set and treats only that band: saturate, resonate, add an octave, synthesize or overfold."
+      - tool: universal-audio-little-labs-voice-of-god
+        why: "Two knobs: a resonant boost at the low frequency you pick, with what sits below it rolled off. On the 808 and bass of Jack Harlow's 'Lovin On Me', per Sound On Sound."
   - heading: Build the kick
     picks:
       - tool: d16-group-punchbox-2
@@ -44,6 +46,4 @@ sections:
         why: "A software Novation Bass Station made with Novation: the 1993 analogue bass synth, extended with a sub oscillator and more voices."
       - tool: future-audio-workshop-sublab
         why: "A sub-bass instrument for 808s that layers a synth, a sampler and X-Sub, a sub oscillator meant to stay audible on any speaker."
-      - tool: blok-subr
-        why: "A mono sine sub-bass with Glide and 808-style envelopes, and a sidechain input so the kick ducks it inside the instrument, with no separate compressor."
 ---

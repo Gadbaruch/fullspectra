@@ -1,0 +1,16 @@
+# BLEASS Reverb: curator notes
+
+For data/listings/bleass-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The queue’s Sound On Sound review is of BLEASS Spectral Reverb, another product, so it is not cited; no press review found.
+- First release is the iOS app’s (App Store); the desktop launch date was not found.
+- The picture shows desktop version 1.4.2; the iOS app got a refreshed look in 1.6.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb.

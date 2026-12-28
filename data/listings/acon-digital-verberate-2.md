@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2021-06"
 last_update_note: "Version 2.2, native on Apple Silicon, 24 June 2021 (Acon Digital); no dated later version found"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: realistic
     why: "Built to sound like real rooms and halls."

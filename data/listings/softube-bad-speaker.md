@@ -34,7 +34,7 @@ differentiators:
 - text: 'Distorts by playing sound through one of three speakers: a portable radio, a boombox-style cassette deck or a hi-fi speaker in a room.'
 - text: A tone slider tilts between bass and treble, and a width slider goes from mono to wide.
 - text: Also loads in Softube’s Amp Room and in the shape and drive sections of its Console 1 mixing system.
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: []
 industry_use: none found
 risk_label: none

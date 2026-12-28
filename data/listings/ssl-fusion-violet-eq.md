@@ -34,7 +34,7 @@ differentiators:
 - text: You pick from stepped frequencies, 30 to 90 Hz for lows and 8 to 20 kHz for highs, instead of sweeping.
 - text: A Fat button, not on the hardware, adds a small bump at the high-pass filter’s cut-off to put back some low end.
 - text: An Eco mode cuts latency and CPU use for tracking.
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags:
 - emulation
 industry_use: none found

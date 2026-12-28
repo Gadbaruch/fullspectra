@@ -16,3 +16,4 @@ For data/listings/karanyi-sounds-vapor-dimension-mk2.md. Never shown on the site
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Modulation: the maker calls it a modulation plugin with chorus, phaser and harmonizer effects.
 - 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).

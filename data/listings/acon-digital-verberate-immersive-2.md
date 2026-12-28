@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2025-07
 last_update_note: Version 2.3, free update (Sound On Sound, 11 July 2025)
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: immersive
   why: Reverb for surround and Dolby Atmos mixes.

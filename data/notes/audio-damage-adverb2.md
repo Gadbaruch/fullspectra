@@ -12,3 +12,4 @@ For data/listings/audio-damage-adverb2.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb: the maker calls it a vintage digital reverb.
+- 2026-12-29 peer check against BLEASS Reverb, HA 240 Gold Foil Verb: comparative claims searched, nothing to change (agent loop).

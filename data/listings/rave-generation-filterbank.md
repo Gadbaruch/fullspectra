@@ -17,7 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-09"
 last_update_note: "Manual dated 25 Sep 2026 (maker’s GitHub); screenshot shows version 1.2"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k": "aggressive", "why": "Drive, frequency modulation and feedback that reaches self-oscillation."}
   - {"k": "experimental", "why": "Audio-rate modulation, pitch-tracked cutoffs and sidechain routing."}

@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Five plate models in one, from EMT 140 and 240 to EcoPlate III, each with a choice of preamp."
   - text: "Auto-Decay shortens the tail while the input is loud."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: [emulation]
 industry_use: none found
 risk_label: none

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob, from subtle room to big space."
   - text: "Reverb without settings."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: lush
     why: "Instant depth."

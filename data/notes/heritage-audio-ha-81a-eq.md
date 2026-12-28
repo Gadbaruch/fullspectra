@@ -1,0 +1,15 @@
+# HA-81A EQ: curator notes
+
+For data/listings/heritage-audio-ha-81a-eq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page does not list formats or systems: they are from Sound On Sound.
+- The page calls it both an EQ and a channel plug-in; it has no compressor, so it is filed as an EQ.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker’s “equalizer” wording.

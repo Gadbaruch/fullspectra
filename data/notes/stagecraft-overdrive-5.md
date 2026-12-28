@@ -1,0 +1,18 @@
+# Overdrive 5: curator notes
+
+For data/listings/stagecraft-overdrive-5.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: Plugin Boutique’s page was online by May 2016 (Wayback Machine); no launch date found.
+- The maker shows the whole window only as a tilted product shot, so two flat views of its sections are used.
+- Bedroom Producers Blog is cited from search results, as the site refuses us (403).
+- The maker’s page also carries a paragraph about ring modulation that belongs to its RingMod.
+- Formats and systems are from Plugin Boutique.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: “5 high quality distortions” per the maker.

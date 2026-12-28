@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2025-10
 last_update_note: Launch, October 2025 (Gearnews); no later version date found
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: spacey
     why: Notes you pick hang on in the tail.

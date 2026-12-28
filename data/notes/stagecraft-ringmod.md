@@ -1,0 +1,17 @@
+# RingMod: curator notes
+
+For data/listings/stagecraft-ringmod.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: a KVR news item on a key giveaway ended 2 February 2025 (search results); no launch date found.
+- The picture is Plugin Boutique’s: the maker shows the whole window only as a tilted product shot.
+- Bedroom Producers Blog is cited from search results, as the site refuses us (403).
+- Formats and systems are from Plugin Boutique.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: “ring modulator” per the maker.

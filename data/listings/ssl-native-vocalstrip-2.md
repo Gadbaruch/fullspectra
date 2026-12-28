@@ -34,6 +34,7 @@ differentiators:
 - text: The three-band EQ has an uneven “asymmetric” notch and an air band, chosen for vocals.
 - text: One section compresses loud parts and turns down quiet ones such as breaths.
 - text: The four sections can be put in any order.
+peers_checked: 2026-12-29
 tags: []
 industry_use: used by notable artists
 risk_label: none

@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "v1.0.2, the version in Modbap's shop (26 Dec 2026); the month is that of the release"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: "lo-fi"
     why: "Adds surface noise, wobble and dull highs on purpose."

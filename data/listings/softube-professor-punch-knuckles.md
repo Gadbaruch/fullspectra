@@ -35,6 +35,7 @@ differentiators:
 - text: Made together with Empirical Labs and its founder, Dave Derr.
 - text: A Mode switch adds emphasis filters that imitate a transformer or tape.
 - text: Also loads inside Softube’s Console 1 mixing system.
+peers_checked: 2026-12-29
 tags: []
 industry_use: none found
 risk_label: none

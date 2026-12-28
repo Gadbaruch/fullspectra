@@ -34,6 +34,7 @@ differentiators:
 - text: Made with Dr. Barry Blesser, who designed the original algorithms, and endorsed by EMT Studiotechnik.
 - text: The sound stops at about 8 kHz, like the hardware’s, so the tail stays out of the way of bright parts.
 - text: A panel at the bottom opens onto finer settings that the hardware didn’t have.
+peers_checked: 2026-12-29
 tags: []
 industry_use: used by notable artists
 risk_label: none

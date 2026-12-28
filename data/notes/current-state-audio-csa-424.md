@@ -23,3 +23,4 @@ For data/listings/current-state-audio-csa-424.md. Never shown on the site.
 - 2026-12-26 peers checked against Wax Theory, Fidelity Theory: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 peer check against Reels: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Megaphone: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Time Machine: comparative claims searched, nothing to change (agent loop).

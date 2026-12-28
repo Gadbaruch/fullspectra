@@ -1,0 +1,15 @@
+# PSP Datamix A567: curator notes
+
+For data/listings/psp-audioware-psp-datamix-a567.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Eddie Kramer endorses the plug-in on the maker’s page; an endorsement is not listed as “used by”.
+- Sonicstate is cited from search results: its robots rules keep us out.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: “Tracking and Mixing console equalizer” per the maker.

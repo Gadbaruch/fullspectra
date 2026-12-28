@@ -1,0 +1,19 @@
+# Time Machine: curator notes
+
+For data/listings/safari-audio-time-machine.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The list price is unclear: $49 at the maker, $79 at shops. We use the maker’s.
+- First release: it was on sale by May 2023 (Rekkerd, from search results); no launch date found.
+- The maker gives macOS 10.13; Plugin Boutique says 10.15.
+- Bedroom Producers Blog is cited from search results, as the site refuses us (403).
+- Two demos show version 1.
+- Plugin Boutique files it under Filter.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/lo-fi-degrade: the maker describes era filtering, noise and lo-fi textures.

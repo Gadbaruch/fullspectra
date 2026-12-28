@@ -14,3 +14,4 @@ For data/listings/acon-digital-verberate-immersive-2.md. Never shown on the site
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb, beside Verberate 2.
 - 2026-12-28 peer check against Primavera, ADverb2, PSP 2445 EMT, Albedo: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against BLEASS Reverb, HA 240 Gold Foil Verb: comparative claims searched, nothing to change (agent loop).

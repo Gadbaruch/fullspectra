@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "MK2 went on sale in the developer's store on 25 Nov 2026; the first version came out in July 2022 (Sound On Sound)"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: spacey
     why: "Made for long, cloud-like tails."

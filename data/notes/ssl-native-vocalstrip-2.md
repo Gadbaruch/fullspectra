@@ -12,3 +12,4 @@ For data/listings/ssl-native-vocalstrip-2.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Channel strips: SSL lists it with its instrument strips; EQ and dynamics are half of it. Pitch & vocal would be the other option.
+- 2026-12-29 peer check against Chandler Limited Zener-Bender, Slam2: comparative claims searched, nothing to change (agent loop).

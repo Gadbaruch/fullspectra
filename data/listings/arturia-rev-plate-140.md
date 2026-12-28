@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Arturia's model of the EMT 140 plate."
   - text: "A single dense, bright plate rather than a collection."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: bright
     why: "Shimmery plate tone."

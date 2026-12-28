@@ -34,6 +34,7 @@ differentiators:
 - text: Its eight algorithms include the D-50’s digital Chorus 1, Chorus 2 and Dimension types.
 - text: Rate, depth, delay, width, high cut and low cut each have their own knob.
 - text: Models the hiss of the Juno’s delay chips, with its own noise knob.
+peers_checked: 2026-12-29
 tags:
 - emulation
 industry_use: none found

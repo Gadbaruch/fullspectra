@@ -55,3 +55,4 @@ For data/listings/waves-manny-marroquin-reverb.md. Never shown on the site.
 - 2026-12-28 peer check against Temperance Lite: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Primavera, ADverb2, PSP 2445 EMT, Albedo: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against BLEASS Reverb, HA 240 Gold Foil Verb: comparative claims searched, nothing to change (agent loop).

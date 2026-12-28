@@ -1,0 +1,17 @@
+# Slam2: curator notes
+
+For data/listings/beatskillz-slam2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the product page was online by 29 January 2021 (Wayback Machine).
+- Version 1.4.0 and its date are from KVR’s developer page, seen in search results.
+- Bedroom Producers Blog (403) and Rekkerd (robots) are cited from search results.
+- The maker’s claim of use on “countless hit records” has no source, so it is left out.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/channel-strips: “channel-strip-style plugin” per the maker’s FAQ.

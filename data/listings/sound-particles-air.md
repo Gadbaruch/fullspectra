@@ -43,7 +43,7 @@ keywords:
 - k: minimal
   why: One main knob, plus a few settings around it.
 tags: []
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 industry_use: none found
 risk_label: none
 reality_confidence: high

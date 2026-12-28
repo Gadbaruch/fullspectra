@@ -15,3 +15,4 @@ For data/listings/stagecraft-recontour.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion from the maker’s product page.
+- 2026-12-29 peer check against Overdrive 5: comparative claims searched, nothing to change (agent loop).

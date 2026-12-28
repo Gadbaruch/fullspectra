@@ -1,0 +1,16 @@
+# HA 240 Gold Foil Verb: curator notes
+
+For data/listings/heritage-audio-ha-240-gold-foil-verb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dollar price was read on the maker’s page, which shows euros.
+- Sonicstate is cited from search results: its robots rules keep us out.
+- Mono, stereo and mono-to-stereo use is per Sound On Sound.
+- “Used by”: one shared search over the main magazines and Equipboard named no user; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb plug-in.
