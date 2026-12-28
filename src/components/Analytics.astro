@@ -44,9 +44,9 @@
       request_batching: false,   // send each event at once: pages are separate loads, a batch would be lost on navigation
       disable_session_recording: true,
       disable_surveys: true,
-      // A wish list link carries its tools after the #; keep that out of the statistics.
+      // Wish list links carry the tools after the #, and sale-email links a private code; keep both out.
       before_send: (e) => {
-        for (const [k, x] of Object.entries(e?.properties ?? {})) if (typeof x === 'string' && x.includes('#list=')) e!.properties[k] = x.split('#list=')[0];
+        for (const [k, x] of Object.entries(e?.properties ?? {})) if (typeof x === 'string') e!.properties[k] = x.replace(/#(list|confirm|stop)=.*$/s, '');
         return e;
       },
       advanced_disable_feature_flags: true,

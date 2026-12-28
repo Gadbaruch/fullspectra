@@ -1,47 +1,104 @@
 ---
 // "Get notified": the one moment we ask for an email, on /saved/ after the list exists (Gad, 28 Dec 2026).
-// Shows only when a sending service is set (src/config.ts) AND we read a store price for at least one
-// saved tool. The page's script fills in the numbers and the tools being watched.
-import { SALE_ALERTS_ENDPOINT } from '../config';
+// Shows only when the sale-email service is set (src/config.ts, workers/alerts/) AND we read a store
+// price for at least one saved tool. The saved page calls the `fs:watched` event with those tools.
+import { SALE_ALERTS_ENDPOINT, TURNSTILE_SITEKEY } from '../config';
 ---
-{SALE_ALERTS_ENDPOINT && (
-  <section class="alert" id="sale-alert" data-endpoint={SALE_ALERTS_ENDPOINT} aria-labelledby="alert-h" hidden>
+{SALE_ALERTS_ENDPOINT && TURNSTILE_SITEKEY && (
+  <section class="alert" id="sale-alert" data-endpoint={SALE_ALERTS_ENDPOINT} data-sitekey={TURNSTILE_SITEKEY} aria-labelledby="alert-h" hidden>
     <div>
-      <h2 id="alert-h">Get an email when one of these is discounted</h2>
+      <h2 id="alert-h"></h2>
       <p id="alert-sub"></p>
     </div>
-    <button type="button" class="rainbow" id="alert-open" aria-expanded="false" aria-controls="alert-form">Get notified</button>
+    <button type="button" class="rainbow" id="alert-open" aria-controls="alert-form"></button>
     <form id="alert-form" hidden>
       <input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="you@studio.com" aria-label="Email address" />
       <button type="submit" class="rainbow">Notify me</button>
+      <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="alert-hp" />
+      <div class="alert-ts"></div>
       <p class="alert-legal">Only for discounts on your list. Unsubscribe any time. We store your email and this list; see our <a href="/privacy/">privacy policy</a>.</p>
     </form>
     <p class="alert-msg" role="status" aria-live="polite"></p>
   </section>
 )}
 <script>
-  import { currency } from '../scripts/saved';
+  import { ALERTS_KEY, alertsMatch, parseAlerts } from '../lib/saved-core';
+  import { currency, track } from '../scripts/saved';
   const box = document.getElementById('sale-alert');
   if (box) {
-    const open = document.getElementById('alert-open') as HTMLButtonElement;
-    const form = document.getElementById('alert-form') as HTMLFormElement;
-    const msg = box.querySelector<HTMLElement>('.alert-msg')!;
-    open.addEventListener('click', () => { open.hidden = true; form.hidden = false; form.querySelector('input')!.focus(); });
+    const $ = <T extends HTMLElement>(q: string) => box.querySelector<T>(q)!;
+    const open = $<HTMLButtonElement>('#alert-open'), form = $<HTMLFormElement>('#alert-form'), msg = $('.alert-msg');
+    const go = $<HTMLButtonElement>('#alert-form button'), email = $<HTMLInputElement>('input[type=email]');
+    let slugs: string[] = [], token = '', needsTick = false, widget: string | undefined, sent = false;
+
+    addEventListener('fs:watched', (e) => {
+      const d = (e as CustomEvent<{ slugs: string[]; text: string }>).detail;
+      const same = d.slugs.length === slugs.length && d.slugs.every((s) => slugs.includes(s));
+      slugs = d.slugs;
+      box.hidden = slugs.length === 0;
+      let on;
+      try { on = parseAlerts(localStorage.getItem(ALERTS_KEY)); } catch {}
+      const match = !!on && alertsMatch(on, currency(), slugs);
+      $('#alert-h').textContent = match ? 'Sale emails are on' : on ? 'Your list has changed since you turned on sale emails' : 'Get an email when one of these is discounted';
+      $('#alert-sub').textContent = d.text;
+      open.textContent = on ? 'Update my emails' : 'Get notified';
+      if (!same) { sent = false; if (form.hidden) msg.textContent = ''; }
+      open.hidden = match || sent || !form.hidden;
+    });
+
+    const widgetReady = async () => {
+      const w = window as any;
+      if (!w.turnstile) await new Promise<void>((res, rej) => {
+        const s = document.createElement('script');
+        s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+        s.onload = () => res(); s.onerror = () => { s.remove(); rej(new Error('turnstile')); };
+        document.head.appendChild(s);
+      });
+      widget ??= w.turnstile.render($('.alert-ts'), {
+        sitekey: box.dataset.sitekey, size: 'flexible', appearance: 'interaction-only', action: 'alerts',
+        theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
+        callback: (t: string) => { token = t; needsTick = false; },
+        'before-interactive-callback': () => { needsTick = true; },
+        'expired-callback': () => { token = ''; }, 'error-callback': () => { token = ''; },
+      });
+    };
+    open.addEventListener('click', () => {
+      open.hidden = true; form.hidden = false; msg.textContent = '';
+      email.focus();
+      widgetReady().catch(() => {}); // tried again on submit
+    });
+
+    const TICK = 'Tick "Verify you are human", then press Notify me.';
+    const BOT = "The spam check didn't pass. Reload the page and try again.";
+    const ERR: Record<string, string> = {
+      email: "That email address doesn't look right.", rate: 'Too many tries. Wait a minute, then try again.',
+      busy: "We've had a lot of sign-ups today. Please try again tomorrow.", bot: BOT,
+      none: "We can't watch these tools in this currency right now.",
+    };
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const go = form.querySelector('button')!;
       go.disabled = true;
-      msg.textContent = '';
+      msg.textContent = 'One moment…';
       try {
-        const r = await fetch(box.dataset.endpoint!, {
-          method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(15_000),
-          body: JSON.stringify({ email: (form.elements.namedItem('email') as HTMLInputElement).value.trim(), slugs: (box.dataset.slugs ?? '').split(',').filter(Boolean), currency: currency() }),
+        await widgetReady();
+        for (let i = 0; i < 40 && !token && !needsTick; i++) await new Promise((r) => setTimeout(r, 250));
+        if (!token) { msg.textContent = needsTick ? TICK : BOT; return; }
+        const r = await fetch(`${box.dataset.endpoint}/signup`, {
+          method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(20_000),
+          body: JSON.stringify({ email: email.value.trim(), slugs, currency: currency(), token, botcheck: (form.elements.namedItem('botcheck') as HTMLInputElement).value }),
         });
-        if (!r.ok) throw new Error(String(r.status));
-        form.hidden = true;
-        msg.textContent = 'Done. Check your inbox to confirm.';
-      } catch { msg.textContent = "That didn't go through, and nothing was stored. Please try again."; }
-      go.disabled = false;
+        const d = await r.json().catch(() => ({}));
+        if (d.success) {
+          form.hidden = true; sent = true;
+          msg.textContent = 'Almost done: open the email we just sent and confirm. The link works for two days.';
+          track('Alert signup', { tools: slugs.length });
+        } else msg.textContent = ERR[d.error] ?? "That didn't go through. Please try again later.";
+      } catch { msg.textContent = "That didn't go through. Check your connection and try again."; }
+      finally {
+        go.disabled = false;
+        token = '';
+        try { (window as any).turnstile?.reset(widget); } catch {}
+      }
     });
   }
 </script>
@@ -50,8 +107,12 @@ import { SALE_ALERTS_ENDPOINT } from '../config';
   h2 { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.35; color: var(--text-hi); }
   p { margin: 4px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--text-2b); }
   .rainbow { height: 42px; padding: 0 20px; font-size: 14.5px; }
+  [hidden] { display: none !important; }
   form { display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 100%; max-width: 560px; }
   input { flex: 1 1 200px; min-width: 0; height: 42px; padding: 0 14px; border: 0; border-radius: 9px; background: var(--field-1); box-shadow: 0 0 0 1px var(--border-5); color: var(--text); font: 400 16px var(--font); }
+  .alert-hp { position: absolute; left: -9999px; }
+  .alert-ts { flex-basis: 100%; }
+  .alert-ts:empty { display: none; }
   .alert-legal { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; }
   .alert-legal a { color: inherit; }
   .alert-msg { flex-basis: 100%; margin: 0; color: var(--text); }

@@ -36,7 +36,7 @@ const rows = async (d: string) => (await sql(`
     properties.$browser, properties.$os, properties.$screen_width, properties.$screen_height, properties.$timezone,
     properties.kind, properties.slug, properties.q, properties.results, properties.v, properties.w, properties.at, properties.tools
   FROM events
-  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click', 'Save', 'Save all', 'Unsave', 'Saved view', 'Saved share')
+  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click', 'Save', 'Save all', 'Unsave', 'Saved view', 'Saved share', 'Alert signup', 'Alert confirm', 'Alert stop')
     AND toDate(toTimeZone(timestamp, '${TZ}')) = toDate('${d}') AND ${NOT_PEOPLE}
   ORDER BY timestamp LIMIT 20000`)) as Row[];
 
@@ -75,6 +75,9 @@ function people(rs: Row[]) {
       if (r[2] === 'Save all') return `${t} ✓ saved all ${str(r[18])} tools from their kit`;
       if (r[2] === 'Unsave') return `${t} removed ${tools.get(r[12]) ?? r[12]} from their saved tools`;
       if (r[2] === 'Saved view') return `${t} ✓ looked at their saved tools`;
+      if (r[2] === 'Alert signup') return `${t} ✓ asked for sale emails on ${str(r[18])} tools`;
+      if (r[2] === 'Alert confirm') return `${t} ✓ confirmed their sale emails`;
+      if (r[2] === 'Alert stop') return `${t} turned off sale emails`;
       if (r[2] === 'Saved share') return `${t} ✓ copied or shared the link to their list`;
       return `${t} searched "${str(r[13]).slice(0, 80)}" → ${str(r[14]) || '?'} results`;
     });

@@ -31,7 +31,7 @@ const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, ki
   sql(`SELECT properties.g, properties.l, properties.w, properties.b, properties.on, count() AS n FROM events WHERE ${ev('Kit view')} GROUP BY properties.g, properties.l, properties.w, properties.b, properties.on ORDER BY n DESC LIMIT 100`),
   // Wish list: which tools people keep, and whether they come back to the list or share it.
   sql(`SELECT properties.slug AS slug, countIf(event = 'Save') AS n, countIf(event = 'Unsave'), count(DISTINCT if(event = 'Save', distinct_id, NULL)) FROM events WHERE event IN ('Save', 'Unsave') AND ${since(days)} AND ${PEOPLE} GROUP BY slug ORDER BY n DESC LIMIT 500`),
-  sql(`SELECT event, count(DISTINCT distinct_id), count() FROM events WHERE event IN ('Save', 'Save all', 'Saved view', 'Saved share') AND ${since(days)} AND ${PEOPLE} GROUP BY event`),
+  sql(`SELECT event, count(DISTINCT distinct_id), count() FROM events WHERE event IN ('Save', 'Save all', 'Saved view', 'Saved share', 'Alert signup', 'Alert confirm', 'Alert stop') AND ${since(days)} AND ${PEOPLE} GROUP BY event`),
   // Likely bots, apart from the people above: what kind, how many, how many pages.
   sql(`SELECT b.kind AS kind, count(DISTINCT e.distinct_id), count() FROM events e JOIN (${BOTS}) b ON e.distinct_id = b.distinct_id WHERE e.event = '$pageview' AND e.timestamp > now() - INTERVAL ${days} DAY GROUP BY kind`),
 ]);
@@ -63,7 +63,7 @@ const report = {
   demo_plays: demos.map((r) => ({ slug: str(r[0]), plays: num(r[1]) })),
   // Saves here are clicks on the heart; tools added from a shared link aren't counted.
   saved: {
-    ...Object.fromEntries(([['Save', 'savers'], ['Save all', 'saved_whole_kit'], ['Saved view', 'viewed_list'], ['Saved share', 'shared_list']] as const).map(([e, k]) => {
+    ...Object.fromEntries(([['Save', 'savers'], ['Save all', 'saved_whole_kit'], ['Saved view', 'viewed_list'], ['Saved share', 'shared_list'], ['Alert signup', 'asked_for_sale_emails'], ['Alert confirm', 'confirmed_sale_emails'], ['Alert stop', 'stopped_sale_emails']] as const).map(([e, k]) => {
       const r = savedPage.find((x) => x[0] === e);
       return [k, { visitors: num(r?.[1]), times: num(r?.[2]) }];
     })),

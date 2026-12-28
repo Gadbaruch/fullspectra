@@ -18,6 +18,8 @@ export type Sales = Partial<Record<Currency, SavedSale>>;
 export type SalesFile = Record<string, Sales>;
 /** Which store price we read, and until which day that reading counts as recent. */
 export interface Watch { store: string; checked: string; until: string }
+/** /saved/watched.json: the paid tools whose store price we read, for the sale emails (workers/alerts/). `w`: in which currencies. */
+export type WatchedFile = Record<string, { n: string; d: string; w: Currency[]; sale?: Sales }>;
 /** /saved/tools.json: every live listing, short keys because there are thousands. */
 export interface SavedTool {
   s: string; n: string; d: string; k: string; img?: string; usd: string; eur: string; free?: true;
@@ -109,3 +111,16 @@ export const markSeen = (list: SavedItem[], sales: SalesFile, cur: Currency, tod
 export function parseSeen(raw: string | null | undefined): string[] {
   try { const j = JSON.parse(raw ?? '[]'); return Array.isArray(j) ? j.filter((x) => typeof x === 'string') : []; } catch { return []; }
 }
+
+/** Set in this browser once sale emails are confirmed: which tools and currency they cover. Never the address. */
+export const ALERTS_KEY = 'fs-alerts';
+export interface AlertsOn { cur: Currency; slugs: string[] }
+export function parseAlerts(raw: string | null | undefined): AlertsOn | undefined {
+  try {
+    const j = JSON.parse(raw ?? 'null');
+    return j && (j.cur === 'USD' || j.cur === 'EUR') && Array.isArray(j.slugs) ? { cur: j.cur, slugs: j.slugs.filter(isSlug) } : undefined;
+  } catch { return undefined; }
+}
+/** Do the emails still match what could be watched now? */
+export const alertsMatch = (on: AlertsOn, cur: Currency, watched: string[]) =>
+  on.cur === cur && on.slugs.length === watched.length && watched.every((s) => on.slugs.includes(s));

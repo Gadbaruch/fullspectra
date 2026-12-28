@@ -1,0 +1,66 @@
+---
+// Where the links in our sale emails land: #confirm=<token> starts them, #stop=<key> ends them.
+// Both wait for a click, because mail scanners open links. The code sits after the #, so it reaches
+// neither our host nor the statistics (Analytics.astro cuts it).
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { SALE_ALERTS_ENDPOINT } from '../../config';
+---
+<Base kitPopup={false} noindex title="Sale emails" description="Turn sale emails for your saved tools on or off.">
+  <div id="sa" data-endpoint={SALE_ALERTS_ENDPOINT}>
+    <PageHead title="Sale emails" />
+    <p id="sa-text" role="status">Turning sale emails on or off starts from the link in one of our emails.</p>
+    <div class="sa-go">
+      <button type="button" class="rainbow" id="sa-do" hidden></button>
+      <a class="btn2" id="sa-list" href="/saved/">My saved tools</a>
+    </div>
+  </div>
+</Base>
+<script>
+  import { ALERTS_KEY } from '../../lib/saved-core';
+  import { track } from '../../scripts/saved';
+  const endpoint = document.getElementById('sa')!.dataset.endpoint;
+  const h1 = document.querySelector('#sa h1')!, text = document.getElementById('sa-text')!, go = document.getElementById('sa-do') as HTMLButtonElement;
+  let job: { kind: 'confirm' | 'stop'; code: string } | undefined;
+  function read() {
+    const m = /^#(confirm|stop)=([a-f0-9]{48})$/.exec(location.hash);
+    if (!m || !endpoint) return;
+    job = { kind: m[1] as 'confirm' | 'stop', code: m[2] };
+    const on = job.kind === 'confirm';
+    h1.textContent = on ? 'Turn on sale emails?' : 'Stop sale emails?';
+    text.textContent = on ? "We'll email you when a tool on your list is discounted, at most once a day." : "We'll delete your address and the list we watch for you. Your saved tools stay in your browser.";
+    go.textContent = on ? 'Yes, email me' : 'Stop the emails';
+    go.hidden = false;
+  }
+  go.addEventListener('click', async () => {
+    if (!job) return;
+    const { kind, code } = job;
+    go.disabled = true;
+    try {
+      const r = await fetch(`${endpoint}/${kind}`, { method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(20_000), body: JSON.stringify(kind === 'confirm' ? { token: code } : { key: code }) });
+      const d = await r.json();
+      if (d.success) {
+        try { if (kind === 'confirm') localStorage.setItem(ALERTS_KEY, JSON.stringify({ cur: d.currency, slugs: d.slugs })); else localStorage.removeItem(ALERTS_KEY); } catch {}
+        h1.textContent = kind === 'confirm' ? 'Sale emails are on' : 'Sale emails are off';
+        const n = kind === 'confirm' ? d.slugs.length : 0;
+        text.textContent = kind === 'confirm' ? `We're watching ${n} ${n === 1 ? 'tool' : 'tools'} for you. Every email has an unsubscribe link.` : 'Your address is deleted.';
+        track(kind === 'confirm' ? 'Alert confirm' : 'Alert stop');
+      } else if (d.error === 'expired') {
+        h1.textContent = 'This link has already been used or has expired';
+        text.textContent = 'If you already confirmed, you\'re set. If not, open your saved tools and press Get notified again.';
+      } else throw new Error(d.error);
+      go.hidden = true;
+      history.replaceState(null, '', location.pathname);
+      document.getElementById('sa-list')!.focus();
+    } catch { text.textContent = "That didn't go through. Please try again in a moment."; }
+    go.disabled = false;
+  });
+  addEventListener('hashchange', read);
+  read();
+</script>
+<style>
+  #sa-text { margin: 0 0 22px; max-width: 640px; font-size: 16px; line-height: 1.55; color: var(--text-2); }
+  .sa-go { display: flex; flex-wrap: wrap; gap: 10px; }
+  .sa-go > * { height: 42px; padding: 0 18px; font-size: 14.5px; text-decoration: none; }
+  .sa-go > [hidden] { display: none; }
+</style>

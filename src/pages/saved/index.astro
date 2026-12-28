@@ -107,13 +107,12 @@ import SaleAlert from '../../components/SaleAlert.astro';
     $('sv-gone').hidden = gone === 0;
     $('sv-gone').querySelector('span')!.textContent = `${n(gone, 'saved tool')} ${gone === 1 ? 'is' : 'are'} no longer in the guide.`;
 
-    const alert = document.getElementById('sale-alert');
-    if (alert) {
-      alert.hidden = watched.length === 0;
-      alert.dataset.slugs = watched.map((t) => t.s).join(',');
-      $('alert-sub').textContent = watched.length === items.length ? `We check ${watched.length === 1 ? 'its store price' : 'their store prices'} every night.`
-        : `We can watch ${watched.length} of your ${items.length}: ${watched.slice(0, 3).map((t) => t.n).join(', ')}${watched.length > 3 ? ` and ${watched.length - 3} more` : ''}.`;
-    }
+    // The "Get notified" box, when there is one (SaleAlert.astro).
+    dispatchEvent(new CustomEvent('fs:watched', { detail: {
+      slugs: watched.map((t) => t.s),
+      text: watched.length === items.length ? `We check ${watched.length === 1 ? 'its store price' : 'their store prices'} every night.`
+        : `We can watch ${watched.length} of your ${items.length}: ${watched.slice(0, 3).map((t) => t.n).join(', ')}${watched.length > 3 ? ` and ${watched.length - 3} more` : ''}.`,
+    } }));
     // Looked at: the header hint stays quiet about these until a new price.
     const onSale = Object.fromEntries(items.flatMap((t) => (t.sale ? [[t.s, t.sale]] : [])));
     try { localStorage.setItem(SEEN_KEY, JSON.stringify(markSeen(list, onSale, cur, today))); } catch {}

@@ -1,0 +1,26 @@
+# Fullspectra sale emails ("Get notified" on /saved/). Deploy: npx wrangler deploy (from this folder).
+# Setup, secrets and limits: README.md.
+name = "fullspectra-alerts"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+SITE = "https://fullspectra.org"
+SELF = "SET-AT-SETUP" # this worker's address, https://fullspectra-alerts.<account>.workers.dev
+FROM = "Fullspectra <alerts@mail.fullspectra.org>"
+
+# After the nightly prices (03:17 UTC) are read and published. Each run handles whoever hasn't been
+# checked today, so a run that stops early is picked up 20 minutes later and nobody is mailed twice.
+[triggers]
+crons = ["*/20 8-11 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fullspectra-alerts"
+database_id = "SET-AT-SETUP"
+
+[[ratelimits]]
+name = "SIGNUP_LIMIT"
+namespace_id = "1003"
+simple = { limit = 5, period = 60 }
