@@ -4,12 +4,11 @@
 // Both currencies are in the HTML; html[data-cur] shows one. A sale older than its `until` day is
 // hidden by the script in Base.astro, so a page that wasn't rebuilt can't keep a dead sale.
 import { salesOf, saleUntil } from '../lib/sales';
-import { SYMBOL } from '../lib/currency';
+import { money } from '../lib/currency';
 import type { Cur, Sale } from '../lib/prices';
 interface Props { slug: string; chip?: boolean }
 const { slug, chip } = Astro.props;
 const sales = salesOf(slug);
-const money = (cur: Cur, n: number) => `${SYMBOL[cur]}${n % 1 ? n.toFixed(2) : n}`;
 const fmtDay = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 const cls = (cur: Cur) => (cur === 'USD' ? 'price-usd' : 'price-eur');
 const entries = (['USD', 'EUR'] as Cur[]).map((cur) => [cur, sales[cur]] as [Cur, Sale | undefined]);

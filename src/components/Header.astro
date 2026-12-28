@@ -7,6 +7,19 @@ import { LOGO, letterStyle as letter } from '../lib/logo';
     <a href="/" aria-label="Fullspectra home" class="logo-link logo-wave"><span class="logo">{[...LOGO].map((ch, i) => <span style={letter(i)}>{ch}</span>)}</span></a>
     {Astro.url.pathname !== '/' && <span class="tagline">All the music software, organised for humans.</span>}
     <div class="head-actions">
+      {/* Wish list: shown once something is saved (count and sale hint: src/scripts/saved.ts). */}
+      <a href="/saved/" class="saved-link" id="saved-link" hidden>
+        <svg class="heart on" width="17" height="17" aria-hidden="true"><use href="#i-heart" /></svg>
+        <span class="sr-only">Saved tools:</span><span class="saved-n" data-saved-n></span>
+        <span class="saved-hint" data-saved-hint hidden></span>
+      </a>
+      <script is:inline>
+        // Before first paint, so the header doesn't jump. Checked properly in saved.ts.
+        try {
+          var sv = JSON.parse(localStorage.getItem('fs-saved') || '[]').length, sl = document.getElementById('saved-link');
+          if (sv > 0) { sl.hidden = false; sl.querySelector('[data-saved-n]').textContent = sv; }
+        } catch (e) {}
+      </script>
       <div class="cur-switch" role="group" aria-label="Currency">
         <button type="button" data-cur-set="USD" aria-pressed="false">$</button>
         <button type="button" data-cur-set="EUR" aria-pressed="false">€</button>
@@ -105,5 +118,9 @@ import { LOGO, letterStyle as letter } from '../lib/logo';
     .cur-switch { margin-right: 2px; }
     .cur-switch button { width: 28px; }
     .logo-link :global(.logo) { letter-spacing: 2px; }
+    .head-inner:has(.saved-link:not([hidden])) .logo-link :global(.logo) { font-size: 16px; letter-spacing: 1.6px; }
   }
+  @media (max-width: 374px) { .head-inner:has(.saved-link:not([hidden])) .logo-link :global(.logo) { letter-spacing: .8px; } }
+  /* Tablets: the saved count takes the tagline's place, so the header stays one row. */
+  @media (max-width: 1000px) { .head-inner:has(.saved-link:not([hidden])) .tagline { display: none; } }
 </style>

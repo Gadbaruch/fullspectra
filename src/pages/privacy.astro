@@ -4,8 +4,8 @@
 import '../styles/doc.css';
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import { KIT_FORM_ID, WEB3FORMS_KEY, FLAG_ENDPOINT, POSTHOG_KEY } from '../config';
-const updated = '16 December 2026';
+import { KIT_FORM_ID, WEB3FORMS_KEY, FLAG_ENDPOINT, POSTHOG_KEY, SALE_ALERTS_ENDPOINT } from '../config';
+const updated = '28 December 2026';
 ---
 <Base kitPopup={false} title="Privacy policy" description="What Fullspectra collects (very little), why, how long we keep it, and your rights.">
   <PageHead title="Privacy policy" intro={`Fullspectra is a guide to music software. You don't need an account, so we collect very little. Last updated ${updated}.`} />
@@ -25,6 +25,7 @@ const updated = '16 December 2026';
         <li>the pages you open, and the page or site you came from;</li>
         <li>the words you type into our search, and roughly how many results they gave. Please don't search for personal details;</li>
         <li>which demos are played and which links to developers and stores are clicked;</li>
+        <li>which tools are saved or removed, and that someone opened their saved list or copied its link, not what's in it;</li>
         <li>your browser, device type, operating system, screen size and language.</li>
       </ul>
       <p>Your IP address is used for a moment to make an anonymous code, so we can tell two visitors apart on the same day. It isn't saved with the statistics, and we don't record your location. There are no session recordings, and we don't follow you to other sites. PostHog keeps these statistics for up to a year.</p>
@@ -38,6 +39,7 @@ const updated = '16 December 2026';
       {FLAG_ENDPOINT && <li><strong>The + button</strong>: the link you paste, and the name if you type one, become a private entry in our GitHub repository. To limit spam we keep a scrambled code made from your IP address. It changes every day and is deleted after two days.</li>}
       {FLAG_ENDPOINT && <li><strong>Bot check</strong>: the + button and the interview use Cloudflare Turnstile, which looks at technical signals such as your IP address and browser to tell people from bots.</li>}
       {KIT_FORM_ID && <li><strong>Newsletter</strong>: your email is stored by Kit, our newsletter provider, only to send you the newsletter, until you unsubscribe. Every email has an unsubscribe link.</li>}
+      {SALE_ALERTS_ENDPOINT && <li><strong>Sale emails</strong>: if you ask to be notified on <a href="/saved/">your saved tools</a>, we store your email, your currency and the tools we watch for you, only to email you about their discounts, until you unsubscribe.</li>}
     </ul>
     <p>We keep reports and suggestions as a record of what we changed and why. Ask and we'll delete yours.</p>
 
@@ -48,6 +50,7 @@ const updated = '16 December 2026';
 
     <h2>What stays in your browser</h2>
     <p>Some things are saved only on your device, so the site remembers them: dark or light, euros or dollars, your filters (until you close the tab), your answers in <a href="/kit/">Find my next tool</a>, whether you've seen its invitation, and the choice not to be counted. Clearing your browser's data for this site removes them.</p>
+    <p><strong>Your <a href="/saved/">saved tools</a></strong> work the same way: which tools you saved, on which day, and which of their sales you've already seen stay in this browser. We have no copy, so we can't restore a list you clear. "Copy link to my list" puts the tools in the link itself, after a # that browsers don't send to us; anyone you give the link to can see them.</p>
     <p>We also count, without knowing who you are, how many people start and finish Find my next tool, which answers they pick and which tools they open. We sometimes test two versions of the invitation and record which one was shown.</p>
 
     <h2>AI assistants (MCP connector)</h2>
@@ -72,7 +75,7 @@ const updated = '16 December 2026';
     <p>Fonts and images come from our own site. Videos use YouTube's privacy-enhanced mode and load only when you press play; from then on, Google's privacy policy applies. Developers and stores we link to have their own policies too.</p>
 
     <h2>Why we're allowed to</h2>
-    <p>Under the GDPR we need a legal reason for using personal data. For statistics, security and spam protection it's our legitimate interest in running and improving the site. For reports and suggestions it's our legitimate interest in answering you and keeping the guide right. For interviews{KIT_FORM_ID && ' and the newsletter'} it's your consent, which you can withdraw at any time.</p>
+    <p>Under the GDPR we need a legal reason for using personal data. For statistics, security and spam protection it's our legitimate interest in running and improving the site. For reports and suggestions it's our legitimate interest in answering you and keeping the guide right. For interviews{KIT_FORM_ID && ' and the newsletter'}{SALE_ALERTS_ENDPOINT && ' and sale emails'} it's your consent, which you can withdraw at any time.</p>
 
     <h2>Your rights</h2>
     <p>You can ask for a copy of what we hold about you, and ask us to correct it, delete it, limit how we use it or stop using it. Write to us through the <a href="/report/?about=privacy">report page</a> and leave your email so we can answer. We'll reply within a month. We can't look anyone up in the visitor statistics, because nothing in them says who you are.</p>

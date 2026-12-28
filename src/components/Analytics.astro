@@ -44,6 +44,11 @@
       request_batching: false,   // send each event at once: pages are separate loads, a batch would be lost on navigation
       disable_session_recording: true,
       disable_surveys: true,
+      // A wish list link carries its tools after the #; keep that out of the statistics.
+      before_send: (e) => {
+        for (const [k, x] of Object.entries(e?.properties ?? {})) if (typeof x === 'string' && x.includes('#list=')) e!.properties[k] = x.split('#list=')[0];
+        return e;
+      },
       advanced_disable_feature_flags: true,
     });
     const send = (n: string, p?: Record<string, unknown>) => { try { posthog.capture(n, p); } catch {} };

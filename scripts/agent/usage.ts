@@ -18,7 +18,7 @@ const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND ${
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');
 
-const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, kitAnswers] = await Promise.all([
+const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, kitAnswers, saves, savedPage] = await Promise.all([
   sql(`SELECT count(), count(DISTINCT distinct_id) FROM events WHERE ${ev('$pageview')}`),
   sql(`SELECT properties.$pathname AS page, count(DISTINCT distinct_id), count() AS n FROM events WHERE ${ev('$pageview')} GROUP BY page ORDER BY n DESC LIMIT 500`),
   sql(`SELECT properties.$referring_domain AS src, count(DISTINCT distinct_id) AS v FROM events WHERE ${ev('$pageview')} GROUP BY src ORDER BY v DESC LIMIT 25`),
@@ -29,6 +29,9 @@ const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, ki
   // Find my next tool: the funnel per A/B version, and what people answered.
   sql(`SELECT properties.v AS v, event, count(DISTINCT distinct_id), count() FROM events WHERE event LIKE 'Kit %' AND ${since(days)} AND ${NOT_PEOPLE} GROUP BY v, event`),
   sql(`SELECT properties.g, properties.l, properties.w, properties.b, properties.on, count() AS n FROM events WHERE ${ev('Kit view')} GROUP BY properties.g, properties.l, properties.w, properties.b, properties.on ORDER BY n DESC LIMIT 100`),
+  // Wish list: which tools people keep, and whether they come back to the list or share it.
+  sql(`SELECT properties.slug AS slug, countIf(event = 'Save') AS n, countIf(event = 'Unsave'), count(DISTINCT if(event = 'Save', distinct_id, NULL)) FROM events WHERE event IN ('Save', 'Unsave') AND ${since(days)} AND ${NOT_PEOPLE} GROUP BY slug ORDER BY n DESC LIMIT 500`),
+  sql(`SELECT event, count(DISTINCT distinct_id), count() FROM events WHERE event IN ('Save', 'Saved view', 'Saved share') AND ${since(days)} AND ${NOT_PEOPLE} GROUP BY event`),
 ]);
 // Published listings, to find the ones nobody opened in 28 days.
 const dir = new URL('data/listings/', ROOT);
@@ -54,6 +57,14 @@ const report = {
   // Clicks out per listing view: did the page get people where they wanted to go?
   outbound: outbound.map((r) => ({ slug: str(r[0]), kind: str(r[1]), visitors: num(r[2]), clicks: num(r[3]), views: toolViews.get(str(r[0])) ?? 0 })),
   demo_plays: demos.map((r) => ({ slug: str(r[0]), plays: num(r[1]) })),
+  // Saves here are clicks on the heart; tools added from a shared link aren't counted.
+  saved: {
+    ...Object.fromEntries(([['Save', 'savers'], ['Saved view', 'viewed_list'], ['Saved share', 'shared_list']] as const).map(([e, k]) => {
+      const r = savedPage.find((x) => x[0] === e);
+      return [k, { visitors: num(r?.[1]), times: num(r?.[2]) }];
+    })),
+    tools: saves.map((r) => ({ slug: str(r[0]), saves: num(r[1]), unsaves: num(r[2]), visitors: num(r[3]) })),
+  },
   unseen_listings_28d: published.filter((s) => !seen.has(s)),
   // A/B test "kit-popup" (src/lib/experiments.ts): visitors per step and version. "none" = started from /kit/ or a shared link.
   kit_funnel: Object.entries(kitEvents.reduce((m, r) => {
@@ -76,13 +87,14 @@ if (process.argv.includes('--log')) {
   const day = (offset: number) => new Date(Date.now() + offset * 864e5).toLocaleDateString('sv-SE', { timeZone: tz });
   const [yday, logDay] = [day(-1), day(0)];
   const on = (name: string) => `event = '${name}' AND toDate(toTimeZone(timestamp, '${tz}')) = toDate('${yday}') AND ${NOT_PEOPLE}`;
-  const [t, src, top, out, dem, srch] = await Promise.all([
+  const [t, src, top, out, dem, srch, sav] = await Promise.all([
     sql(`SELECT count(), count(DISTINCT distinct_id) FROM events WHERE ${on('$pageview')}`),
     sql(`SELECT properties.$referring_domain AS s, count(DISTINCT distinct_id) AS v FROM events WHERE ${on('$pageview')} AND coalesce(s, '') NOT IN ('fullspectra.org', 'www.fullspectra.org') GROUP BY s ORDER BY v DESC LIMIT 6`),
     sql(`SELECT properties.$pathname AS p, count(DISTINCT distinct_id) AS v FROM events WHERE ${on('$pageview')} GROUP BY p ORDER BY v DESC, p LIMIT 5`),
     sql(`SELECT properties.slug AS s, count() AS n FROM events WHERE ${on('Outbound')} GROUP BY s ORDER BY n DESC, s LIMIT 50`),
     sql(`SELECT count() FROM events WHERE ${on('Demo')}`),
     sql(`SELECT count(), countIf(properties.results = '0') FROM events WHERE ${on('Search')}`),
+    sql(`SELECT count() FROM events WHERE ${on('Save')}`),
   ]);
   const name = (s: unknown) => (str(s) === '$direct' || !str(s) ? 'direct' : str(s));
   const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -91,7 +103,7 @@ if (process.argv.includes('--log')) {
     `## ${new Date().toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit' })} visitors — ${yday}: ${plural(num(t[0]?.[1]), 'visitor')}, ${plural(num(t[0]?.[0]), 'pageview')}`,
     `- From: ${src.map((r) => `${name(r[0])} ${num(r[1])}`).join(', ') || '—'}`,
     `- Top pages: ${top.map((r) => `${str(r[0])} (${num(r[1])})`).join(', ') || '—'}`,
-    `- Clicks out: ${clicks}${clicks ? ` (${out.slice(0, 8).map((r) => `${str(r[0])}${num(r[1]) > 1 ? ` ×${num(r[1])}` : ''}`).join(', ')})` : ''} · demo plays: ${num(dem[0]?.[0])} · searches: ${num(srch[0]?.[0])} (${num(srch[0]?.[1])} with no results)`,
+    `- Clicks out: ${clicks}${clicks ? ` (${out.slice(0, 8).map((r) => `${str(r[0])}${num(r[1]) > 1 ? ` ×${num(r[1])}` : ''}`).join(', ')})` : ''} · demo plays: ${num(dem[0]?.[0])} · saves: ${num(sav[0]?.[0])} · searches: ${num(srch[0]?.[0])} (${num(srch[0]?.[1])} with no results)`,
     '- Not counted: the agent\'s own QA and headless bots. Visitors are daily cookieless hashes.',
   ];
   const log = new URL(`reports/loop/${logDay}.md`, ROOT);

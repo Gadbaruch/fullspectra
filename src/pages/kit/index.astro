@@ -32,6 +32,7 @@ import KitFlow from '../../components/KitFlow.astro';
 </Base>
 
 <script>
+  import { paintSaves, saveButtonHtml } from '../../scripts/saved';
   import { buildKit, fromQuery, toQuery, why, producerType, GENRES, LEVELS, GOALS, BUDGETS, DEVICES, type KitTool, type Answers } from '../../lib/kit-core';
   type W = Window & { fsTrack?: (n: string, p?: Record<string, unknown>) => void };
   const track = (n: string, p: Record<string, unknown>) => { try { (window as W).fsTrack?.(n, p); } catch {} };
@@ -70,7 +71,7 @@ import KitFlow from '../../components/KitFlow.astro';
       const sec = document.querySelector<HTMLElement>(`.kit-group[data-group="${g}"]`)!;
       sec.hidden = list.length === 0;
       sec.querySelector('.kit-grid')!.innerHTML = list.map((t) => `
-        <a class="kt" href="/tools/${esc(t.s)}/" data-kit-slug="${esc(t.s)}" data-kit-group="${g}">
+        <div class="kt-box"><a class="kt" href="/tools/${esc(t.s)}/" data-kit-slug="${esc(t.s)}" data-kit-group="${g}">
           ${t.img ? `<img src="${esc(t.img)}" alt="" loading="lazy">` : '<span class="kt-noimg" aria-hidden="true"></span>'}
           <span class="kt-body">
             ${t.k ? `<span class="mono kt-kind" style="--k:var(--${ACCENT[t.c.split('/')[0]] ?? 'text-3b'})">${esc(t.k)}</span>` : ''}
@@ -79,8 +80,9 @@ import KitFlow from '../../components/KitFlow.astro';
             <span class="mono kt-why">${esc(why(t, a))}</span>
             <span class="kt-sum">${esc(t.sum)}</span>
           </span>
-        </a>`).join('');
+        </a>${saveButtonHtml(t.s, t.n)}</div>`).join('');
     }
+    paintSaves();
     const count = kit.free.length + kit.paid.length + (kit.wild ? 1 : 0);
     document.getElementById('kit-none')!.hidden = count > 0;
     track('Kit view', { ...ctx, g: a.g.join(','), l: a.l, w: a.w, b: a.b, on: a.on.join(','), tools: count });
@@ -116,6 +118,8 @@ import KitFlow from '../../components/KitFlow.astro';
   .kit-group { margin: 0 0 30px; }
   .kit-group h2 { margin: 0 0 12px; font-size: 20px; }
   .kit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .kt-box { position: relative; display: grid; }
+  .kt-box .save { position: absolute; top: 8px; right: 8px; }
   .kt { display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; color: var(--text); text-decoration: none; background: linear-gradient(180deg, var(--p1), var(--p2)); box-shadow: 0 0 0 1px var(--border-2); transition: box-shadow var(--ease), transform var(--ease); }
   .kt:hover { box-shadow: 0 0 0 1px var(--text-4), var(--shadow-card); transform: translateY(-2px); }
   .kt img, .kt-noimg { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--p0); }
@@ -133,6 +137,8 @@ import KitFlow from '../../components/KitFlow.astro';
     .kt { flex-direction: row; }
     .kt img, .kt-noimg { width: 104px; flex: 0 0 104px; aspect-ratio: auto; min-height: 100%; }
     .kt-body { padding: 10px 12px 12px; }
+    .kt-box .save { top: 4px; right: 4px; }
+    .kt-kind, .kt-name { padding-right: 34px; }
     .kt-name { font-size: 16px; }
     .kt-sum { font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   }

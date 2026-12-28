@@ -1,6 +1,7 @@
 ---
 import Price from '../../components/Price.astro';
 import Sale from '../../components/Sale.astro';
+import SaveButton from '../../components/SaveButton.astro';
 import Base from '../../layouts/Base.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
 import Demo from '../../components/Demo.astro';
@@ -202,6 +203,7 @@ const MENTIONS_SHOWN = 2;
           <Sale slug={d.slug} />
           <div class="actions">
             <a class="rainbow act" href={d.url} {...ext} data-out="developer" data-slug={d.slug}>Visit developer ↗</a>
+            {d.status === 'approved' && <SaveButton slug={d.slug} name={d.name} text />}
             {d.stores.map((s) => <a class="btn2 act" href={s.url} {...ext} data-out="store" data-slug={d.slug}>{s.label} ↗</a>)}
           </div>
         </div>

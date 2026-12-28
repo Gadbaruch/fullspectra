@@ -63,6 +63,7 @@ jobs:
           PUBLIC_WEB3FORMS_KEY: ${{ vars.PUBLIC_WEB3FORMS_KEY }}
           PUBLIC_FLAG_ENDPOINT: ${{ vars.PUBLIC_FLAG_ENDPOINT }}
           PUBLIC_MCP_URL: ${{ vars.PUBLIC_MCP_URL }}
+          PUBLIC_SALE_ALERTS_ENDPOINT: ${{ vars.PUBLIC_SALE_ALERTS_ENDPOINT }}
           PUBLIC_POSTHOG_KEY: ${{ vars.PUBLIC_POSTHOG_KEY }}
           PUBLIC_TURNSTILE_SITEKEY: ${{ vars.PUBLIC_TURNSTILE_SITEKEY }}
       - uses: actions/upload-pages-artifact@v3

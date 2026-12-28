@@ -365,3 +365,11 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **200 listings a day** (was 100): 12 per hourly run, in two batches. Actual output was about 50–90 a day; on 28 Dec 83 of the 104 queued items were held (blocked sites, no official page), so the scout now keeps ≥ 250 workable items and a listings run tops up from the discovery list when short.
 - **Pictures on cards open the tool** (Gad, 28 Dec): on home lists, `/lists/`, `/feels/` and category pages, a tool's picture tilts on hover, names the tool and links to its listing; the rest of the card still opens the list or shelf (`Peek.astro`). On phones category cards show names only, so the whole row opens the shelf.
 - **Free only** switch is bigger and in the Free colour, filled when on.
+
+## 28 Dec 2026: A wish list without an account (Gad: a reason to come back)
+- **Save** (heart) on listings, tool rows and kit results. The list is `fs-saved` in the visitor's browser: slug and day, nothing on a server. Logic in `src/lib/saved-core.ts`, buttons in `src/scripts/saved.ts`.
+- **`/saved/`** (noindex, not in the sitemap): sales first, then newest. "On sale" comes from the same `saleFor()` rule as everywhere, built into `/saved/tools.json` and `/saved/sales.json`. Every paid tool says whether we check its store price, because most have none (about 280 paid tools do).
+- **Header:** a heart with the count once something is saved. "1 on sale" appears only for tools saved on an earlier day, and goes quiet once the list has been opened, until the price changes.
+- **Links** carry the slugs after a `#`, so the list never reaches our host, and it's cut from the statistics too. Opening one shows it apart from your own list; adding is a button.
+- **Counted:** Save and Unsave (slug), Saved view, Saved share. Tools added from a link aren't counted as saves, so moving a list to a phone doesn't inflate the numbers.
+- **"Get notified" (Gad, same day):** the email is asked for here, once a list exists, and nowhere earlier. The button is built (`SaleAlert.astro`) but hidden until a service exists to store the emails and send the alerts (`PUBLIC_SALE_ALERTS_ENDPOINT`). Open: which service, confirmation email, unsubscribe.

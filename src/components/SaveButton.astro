@@ -1,0 +1,8 @@
+---
+// Save to the wish list (kept in the visitor's browser; src/scripts/saved.ts does the work).
+// `text` = the full button on a listing; without it, the heart used on rows.
+// Drawn in scripts too: keep saveButtonHtml() in saved.ts the same as the heart below.
+interface Props { slug: string; name: string; text?: boolean }
+const { slug, name, text = false } = Astro.props;
+---
+<button type="button" class:list={['save', text && 'btn2 act save--text']} data-save={slug} data-name={name} aria-pressed="false" aria-label={`Save ${name}`} title={text ? undefined : 'Save'}><svg class="heart" width="18" height="18" aria-hidden="true"><use href="#i-heart" /></svg>{text && <span>Save</span>}</button>

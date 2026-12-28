@@ -26,7 +26,7 @@ export const FLAG_ENDPOINT = import.meta.env.PUBLIC_FLAG_ENDPOINT as string | un
 //   "Cookieless server hash mode" (without it PostHog drops every event), then copy the Project API
 //   key (phc_…, public by design) → PUBLIC_POSTHOG_KEY. Without it, no analytics code loads at all.
 //   Events (src/components/Analytics.astro): $pageview, Search {q, results}, Outbound {slug, kind,
-//   host}, Demo {slug}. The agent loop reads them with scripts/agent/usage.ts (personal API key with
+//   host}, Demo {slug}, Save / Unsave {slug}, Saved view, Saved share. The agent loop reads them with scripts/agent/usage.ts (personal API key with
 //   query:read in the keychain, never in the repo).
 export const POSTHOG_KEY = import.meta.env.PUBLIC_POSTHOG_KEY as string | undefined;
 export const POSTHOG_HOST = (import.meta.env.PUBLIC_POSTHOG_HOST as string | undefined) ?? 'https://eu.i.posthog.com';
@@ -35,3 +35,8 @@ export const POSTHOG_HOST = (import.meta.env.PUBLIC_POSTHOG_HOST as string | und
 //   widget "fullspectra-add" in Gad's Cloudflare account; its secret is a Worker secret on the flag relay)
 //   → PUBLIC_TURNSTILE_SITEKEY. The + button shows only when this and PUBLIC_FLAG_ENDPOINT are set.
 export const TURNSTILE_SITEKEY = import.meta.env.PUBLIC_TURNSTILE_SITEKEY as string | undefined;
+
+// "Get notified" on /saved/ (src/components/SaleAlert.astro): the service that stores an email with its
+//   list of tools and sends the sale alerts. NOT BUILT YET (28 Dec 2026) → PUBLIC_SALE_ALERTS_ENDPOINT.
+//   It will receive POST { email, slugs, currency }. Until it's set, the button and its privacy text don't appear.
+export const SALE_ALERTS_ENDPOINT = import.meta.env.PUBLIC_SALE_ALERTS_ENDPOINT as string | undefined;

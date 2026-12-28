@@ -36,7 +36,7 @@ const rows = async (d: string) => (await sql(`
     properties.$browser, properties.$os, properties.$screen_width, properties.$screen_height, properties.$timezone,
     properties.kind, properties.slug, properties.q, properties.results, properties.v, properties.w, properties.at
   FROM events
-  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click')
+  WHERE event IN ('$pageview', 'Outbound', 'Demo', 'Search', 'Kit popup', 'Kit open', 'Kit dismiss', 'Kit view', 'Kit click', 'Save', 'Unsave', 'Saved view', 'Saved share')
     AND toDate(toTimeZone(timestamp, '${TZ}')) = toDate('${d}') AND ${NOT_PEOPLE}
   ORDER BY timestamp LIMIT 20000`)) as Row[];
 
@@ -70,6 +70,11 @@ function people(rs: Row[]) {
       if (r[2] === 'Kit dismiss') return `${t} closed "Find my next tool" ${str(r[17]) === 'teaser' ? 'without starting' : `at ${str(r[17]) === 'outside' ? 'a step (clicked outside)' : `step ${str(r[17])} of 4`}`}`;
       if (r[2] === 'Kit view') return `${t} ✓ got a kit (after: ${str(r[16])})${ver}`;
       if (r[2] === 'Kit click') return `${t} ✓ opened ${tools.get(r[12]) ?? r[12]} from their kit`;
+      // Wish list (kept in the visitor's browser, /saved/).
+      if (r[2] === 'Save') return `${t} ✓ saved ${tools.get(r[12]) ?? r[12]}`;
+      if (r[2] === 'Unsave') return `${t} removed ${tools.get(r[12]) ?? r[12]} from their saved tools`;
+      if (r[2] === 'Saved view') return `${t} ✓ looked at their saved tools`;
+      if (r[2] === 'Saved share') return `${t} ✓ copied or shared the link to their list`;
       return `${t} searched "${str(r[13]).slice(0, 80)}" → ${str(r[14]) || '?'} results`;
     });
     const first = views[0] ?? g[0];
@@ -82,6 +87,7 @@ function people(rs: Row[]) {
       pages: views.length,
       exit: views.length ? views[views.length - 1][3] : '',
       success: g.some((r) => r[2] === 'Outbound' || r[2] === 'Demo'),
+      saved: g.filter((r) => r[2] === 'Save').length, came_back_to_list: g.some((r) => r[2] === 'Saved view'),
       kit: g.some((r) => r[2] === 'Kit view') ? 'got a kit' : g.some((r) => r[2] === 'Kit open') ? 'started, didn\'t finish' : g.some((r) => r[2] === 'Kit popup') ? 'saw the invitation' : '',
       steps,
     };
@@ -92,6 +98,7 @@ const [today, before] = await Promise.all([rows(day), rows(prevDay)]);
 const now = people(today), prev = people(before);
 const sum = (ps: ReturnType<typeof people>) => ({
   people: ps.length, pageviews: ps.reduce((a, p) => a + p.pages, 0), successful: ps.filter((p) => p.success).length,
+  saved_something: ps.filter((p) => p.saved > 0).length, opened_saved_list: ps.filter((p) => p.came_back_to_list).length,
   kit_invited: ps.filter((p) => p.kit).length, kit_started: ps.filter((p) => p.kit && p.kit !== 'saw the invitation').length, kit_finished: ps.filter((p) => p.kit === 'got a kit').length,
 });
 const report = {
@@ -102,4 +109,4 @@ const report = {
 await mkdir(OUT, { recursive: true });
 const file = join(OUT, `${day}.json`);
 await writeFile(file, JSON.stringify(report, null, 1) + '\n');
-console.log(`${file}: ${report.totals.people} people (${prevDay}: ${report.previous_day.people}), ${report.totals.successful} reached a developer, store or demo; kit: ${report.totals.kit_invited} invited, ${report.totals.kit_started} started, ${report.totals.kit_finished} finished`);
+console.log(`${file}: ${report.totals.people} people (${prevDay}: ${report.previous_day.people}), ${report.totals.successful} reached a developer, store or demo; ${report.totals.saved_something} saved a tool; kit: ${report.totals.kit_invited} invited, ${report.totals.kit_started} started, ${report.totals.kit_finished} finished`);

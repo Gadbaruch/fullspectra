@@ -3,6 +3,7 @@
 export const CURRENCIES = ['USD', 'EUR'] as const;
 export type Currency = (typeof CURRENCIES)[number];
 export const SYMBOL: Record<Currency, string> = { USD: '$', EUR: '€' };
+export const money = (cur: Currency, n: number) => `${SYMBOL[cur]}${n % 1 ? n.toFixed(2) : n}`;
 /** Rough rate for estimates only; official euro prices always win. Review now and then. */
 export const EUR_PER_USD = 0.86;
 

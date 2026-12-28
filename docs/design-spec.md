@@ -46,6 +46,7 @@ Rainbow (logo, primary buttons): logo `#6FD3FF → #B79CFF → #FF8FC0 → #FFB9
 - **Checkbox option:** 13px box; checked fills with the group colour.
 - **Range slider:** stops as click targets; rail shows the gradient at 22% opacity; the selected range shows it at full strength (clip-path); two white thumbs with a 2px ring in their position's colour; end labels below; value text tinted with the colour at the middle of the range.
 - **Tool row (15 Dec 2026):** grid `200px | 1fr | 150px`, hairline separators, whole row clickable. Picture in a fixed 16:10 frame, shown whole · name 21px/500 + maker · the summary's first sentence, complete · up to two things that set it apart (points the sentence already makes are skipped) · feels · price 19px/500, level, reach, platforms. Curated list picks use the same layout.
+- **Save (28 Dec 2026):** a heart, outline when off, filled `#FF8FC0` when on. On rows a 40px round button at the far right; on a listing a secondary button beside Visit developer ("Save" / "Saved"). A small message at the bottom confirms, with Undo after removing. The header shows heart + count once something is saved, and "1 on sale" in mint (on phones the count turns mint).
 - **Community tile:** type + OFFICIAL / UNOFFICIAL / NONE FOUND badge + one-line note; official = mint outline; none found = 50% opacity.
 - **Buttons:** primary = rainbow; secondary = slate raised; ghost = text only; icon button 38px.
 
