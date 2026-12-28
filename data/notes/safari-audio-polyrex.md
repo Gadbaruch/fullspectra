@@ -1,0 +1,14 @@
+# PolyRex: curator notes
+
+For data/listings/safari-audio-polyrex.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Number of voices isn’t stated on the page.
+- The maker doesn’t name the Juno; the comparison is from Synth Anatomy and Gearnews (which says Juno-106).
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Analog-style: “vintage-inspired poly synth” per the developer.

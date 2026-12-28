@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2022-12"
 last_update_note: "Version 1.5.0, 15 Dec 2022 (native Apple Silicon, 64-bit only), per the change log on Zynaptiq's download page"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: automatic
     why: "Listens to the audio and works out the correction itself."

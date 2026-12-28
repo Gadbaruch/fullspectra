@@ -34,3 +34,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-27 peer check against UNMASK: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against TiLQ Equalizer and thEQred: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Filterbank: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Pulsatec: comparative claims searched, nothing to change (agent loop).

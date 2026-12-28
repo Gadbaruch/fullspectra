@@ -15,3 +15,4 @@ For data/listings/united-plugins-urban-puncher.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed by the maker’s description (a dynamic process with transient treatment and spectral shaping).
+- 2026-12-28 peer check against Articulate: comparative claims searched, nothing to change (agent loop).

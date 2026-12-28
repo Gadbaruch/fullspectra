@@ -1,0 +1,13 @@
+# Descent: curator notes
+
+For data/listings/audio-damage-descent.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Whether $29 is now the regular price: the page shows it with no crossed-out price, Synthtopia expected $39.
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Spectral & granular: “real-time granular effect plugin” per the developer.

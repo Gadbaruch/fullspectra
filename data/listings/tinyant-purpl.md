@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "v1.1.0, read on the maker’s page 27 Dec 2026"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: lush
     why: "A chorus of up to five voices runs into a shimmer reverb."

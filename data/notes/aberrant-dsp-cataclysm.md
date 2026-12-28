@@ -1,0 +1,13 @@
+# Cataclysm: curator notes
+
+For data/listings/aberrant-dsp-cataclysm.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No long written review found.
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Multi-FX: “signal destruction machine” with ten different modules per the developer. Saturation & distortion is the alternative (Plugin Boutique files it there).

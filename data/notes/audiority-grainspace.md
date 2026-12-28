@@ -16,3 +16,4 @@ For data/listings/audiority-grainspace.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under effects/spectral-granular: Audiority describes it as a granular processor.
 - 2026-12-26 peers checked against Graindad: differentiators read, none broken.
 - 2026-12-27 peer check against Sonic Weather Machine: comparative claims searched, nothing to change
+- 2026-12-28 peer check against Seconds, Descent, Transfigure: comparative claims searched, nothing to change (agent loop).

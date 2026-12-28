@@ -15,3 +15,4 @@ For data/listings/unfiltered-audio-battlefx.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Multi-FX: delay, reverb, EQ and maximiser in one, and the maker offers it as a full creative effect.
+- 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).

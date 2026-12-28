@@ -36,7 +36,7 @@ keywords:
 - k: warm
   why: Has a saturation stage based on tape.
 tags: []
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 industry_use: none found
 risk_label: none
 reality_confidence: high

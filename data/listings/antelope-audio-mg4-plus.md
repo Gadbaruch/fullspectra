@@ -2,7 +2,7 @@
 schema_version: 14
 slug: "antelope-audio-mg4-plus"
 added: 2026-12-15
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 tags: ["emulation"]
 industry_use: "none found"
 risk_label: "none"

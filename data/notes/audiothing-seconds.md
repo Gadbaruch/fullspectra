@@ -1,0 +1,14 @@
+# Seconds: curator notes
+
+For data/listings/audiothing-seconds.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Desktop price: seen only at Synthtopia; the maker’s page hides it from us.
+- No written review found (six weeks old).
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Spectral & granular: “spectral sound design effect” per the developer. A filter bank could also sit under EQ & filter.

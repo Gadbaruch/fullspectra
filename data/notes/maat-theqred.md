@@ -15,3 +15,4 @@ For data/listings/maat-theqred.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under EQ & filter: the maker calls it a linear phase equalizer.
 - 2026-12-27 peer check against Filterbank: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Pulsatec: comparative claims searched, nothing to change (agent loop).

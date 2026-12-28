@@ -1,0 +1,14 @@
+# Articulate: curator notes
+
+For data/listings/newfangled-audio-articulate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Production Expert reviewed it; its robots.txt refuses our bot.
+- Tape Op review date: issue 168, 2025 (month not checked).
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Gates, de-essers & shapers: “Envelope & Transient Shaper” per the developer.

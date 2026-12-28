@@ -13,3 +13,4 @@ For data/listings/tal-software-tal-bassline-101.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Analog-style: "accurate emulation of the popular SH 101" per the developer.
+- 2026-12-28 peer check against PolyRex, XILS V+: comparative claims searched, nothing to change (agent loop).

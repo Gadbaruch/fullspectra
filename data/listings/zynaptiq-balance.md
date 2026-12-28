@@ -101,7 +101,7 @@ mentions:
     date: "2025-02"
     note: "Early-access announcement ahead of the full release."
 used_by: []
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 ---
 
 ## Summary

@@ -1,0 +1,14 @@
+# TIMBRE: curator notes
+
+For data/listings/zplane-timbre.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Windows versions: zplane’s page says 11, Gearnews says 10 and 11.
+- Only the maker’s own videos were kept as demos; one independent Russian walkthrough could not be confirmed on YouTube.
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Pitch & vocal: “real-time formant-shifting plugin” per the developer; formant tools sit there.

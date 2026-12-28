@@ -15,3 +15,4 @@ For data/listings/boz-digital-labs-transgressor-3.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/dynamics/gates-de-essers-shapers: the maker calls it a hybrid EQ and transient shaper.
 - 2026-12-28 peer check against Urban Puncher: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Articulate: comparative claims searched, nothing to change (agent loop).

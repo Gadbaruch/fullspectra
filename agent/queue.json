@@ -21329,8 +21329,9 @@
     "https://www.synthtopia.com/content/2026/05/15/audiothing-environments-turns-reverb-into-something-explorable/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-environments"
   },
   {
    "name": "Seconds",
@@ -21342,8 +21343,9 @@
     "https://www.synthtopia.com/content/2026/11/14/audiothing-hainbach-release-seconds-a-48-band-spectral-sound-design-effect/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audiothing-seconds"
   },
   {
    "name": "Descent",
@@ -21355,8 +21357,9 @@
     "https://www.synthtopia.com/content/2026/03/01/audio-damage-intros-descent-real-time-granulator/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "audio-damage-descent"
   },
   {
    "name": "Transfigure",
@@ -21368,8 +21371,9 @@
     "https://www.gearnews.com/sugar-bytes-transfigure-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "sugar-bytes-transfigure"
   },
   {
    "name": "TIMBRE",
@@ -21381,8 +21385,9 @@
     "https://www.gearnews.com/zplane-timbre-studio-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "zplane-timbre"
   },
   {
    "name": "DeVerberate 3",
@@ -21394,8 +21399,9 @@
     "https://www.gearnews.com/acon-digital-releases-deverberate-3-reverb-reduction-with-deep-learning/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "acon-digital-deverberate-3"
   },
   {
    "name": "Dawesome HATE",
@@ -21407,8 +21413,9 @@
     "https://www.soundonsound.com/news/tracktion-present-dawesome-hate"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "tracktion-dawesome-hate"
   },
   {
    "name": "Cataclysm",
@@ -21420,8 +21427,9 @@
     "https://www.gearnews.com/aberrant-dsp-cataclysm-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "aberrant-dsp-cataclysm"
   },
   {
    "name": "Henchman",
@@ -21448,8 +21456,9 @@
     "https://www.gearnews.com/d16-group-pulsatec-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "d16-group-pulsatec"
   },
   {
    "name": "PolyRex",
@@ -21461,8 +21470,9 @@
     "https://www.gearnews.com/safari-audio-polyrex-synth/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "safari-audio-polyrex"
   },
   {
    "name": "XILS V+",
@@ -21475,8 +21485,9 @@
     "https://www.synthtopia.com/content/2013/05/22/xils-v-vs-roland-vp-330-vocoder-comparison/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "xils-lab-xils-v-plus"
   },
   {
    "name": "Strata",
@@ -21503,8 +21514,9 @@
     "https://www.soundonsound.com/reviews/newfangled-audio-articulate"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-27"
+   "status": "listed",
+   "added": "2026-12-27",
+   "slug": "newfangled-audio-articulate"
   },
   {
    "name": "OCELOT Upmixer",

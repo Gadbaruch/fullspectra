@@ -16,3 +16,4 @@ For data/listings/ujam-finisher-neo.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under Multi-FX with the other Finisher plug-ins.
 - 2026-12-28 peer check against Transmutator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Murda Melodies, BattleFX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).

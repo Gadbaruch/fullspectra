@@ -1,0 +1,14 @@
+# Dawesome HATE: curator notes
+
+For data/listings/tracktion-dawesome-hate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- DATABROTH’s video says its maker works for Dawesome; it is marked unofficial because the channel is independent.
+- Exact current version number.
+- “Used by”: shared searches over the main magazines and Equipboard, plus the maker’s page; the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Saturation & distortion: “innovative take on distortion” per the developer.

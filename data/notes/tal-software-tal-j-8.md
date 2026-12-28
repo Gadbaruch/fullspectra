@@ -37,3 +37,4 @@ For data/listings/tal-software-tal-j-8.md. Never shown on the site.
 - 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 price corrected from $80 to €79 plus VAT: the $80 (and $64) came from a commented-out line in the page’s HTML; the price visitors see is in euros (agent loop).
 - 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against PolyRex, XILS V+: comparative claims searched, nothing to change (agent loop).
