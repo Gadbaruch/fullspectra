@@ -4,38 +4,37 @@
 // Hover plays the drawing's own motion (ShelfPrint.astro). Without `tops` it's the compact sub-shelf tile.
 import { cardData, type Listing } from '../lib/listings';
 import type { Category } from '../lib/taxonomy';
+import Peek from './Peek.astro';
 import ShelfPrint from './ShelfPrint.astro';
 interface Props { url: string; slug: string; cat: Category; name: string; desc: string; count: number; tops?: Listing[]; items?: Listing[] }
 const { url, slug, cat, name, desc, count, tops = [], items } = Astro.props;
 ---
-<a class:list={['sc', { 'sc--tile': !tops.length }]} href={url} data-href={url} data-card={items && cardData(items, (e) => { const [k, sh] = e.data.category.split('/'); return k === cat.slug && sh !== slug; })}>
-  <span class="sc-top"><span class="sc-name">{name}</span><span class="sc-n"><span data-card-count>{count}</span><span class="sr-only"> tools</span></span></span>
+<div class:list={['sc', 'print-host', { 'sc--tile': !tops.length }]} data-href={url} data-card={items && cardData(items, (e) => { const [k, sh] = e.data.category.split('/'); return k === cat.slug && sh !== slug; })}>
+  <span class="sc-top"><a class="sc-name card-go" href={url} data-card-link>{name}</a><span class="sc-n"><span data-card-count>{count}</span><span class="sr-only"> tools</span></span></span>
   <span class="sc-print"><ShelfPrint slug={slug} cat={cat} /></span>
   <span class="sc-desc">{desc}</span>
   {tops.length > 0 && (
     <span class="sc-tops">
       <span class="sr-only">Including </span>
       {tops.map((t, i) => (
-        <span class="sc-tool">
-          {t.data.images[0] ? <img src={t.data.images[0].src} alt="" loading="lazy" /> : <span class="sc-noimg"></span>}
-          <span class="sc-tname">{t.data.name}<span class="sep">{i < tops.length - 1 ? ', ' : ''}</span></span>
-        </span>
+        <Peek t={t}><span class="sc-tname">{t.data.name}<span class="sep">{i < tops.length - 1 ? ', ' : ''}</span></span></Peek>
       ))}
     </span>
   )}
-</a>
+</div>
 <style>
-  .sc { --cell: var(--p2); display: flex; flex-direction: column; min-width: 0; padding: 18px 20px 14px; color: var(--text); background: var(--cell); text-decoration: none; transition: background var(--ease); }
-  .sc:hover, .sc:focus-visible { --cell: var(--p0); color: var(--text); }
-  .sc:focus-visible { z-index: 1; border-radius: 0; }
+  .sc { --cell: var(--p2); position: relative; display: flex; flex-direction: column; min-width: 0; padding: 18px 20px 14px; color: var(--text); background: var(--cell); text-decoration: none; transition: background var(--ease); }
+  .sc:hover:not(:has(.peek:hover)) { --cell: var(--p0); }
+  .sc:has(.card-go:focus-visible) { z-index: 1; outline: 2px solid var(--text-2b); outline-offset: 2px; }
+  .card-go { text-decoration: none; }
+  .card-go:focus-visible { outline: none; }
   .sc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   .sc-name { font-size: 20px; font-weight: 500; letter-spacing: -.2px; line-height: 1.25; color: var(--text-hi); }
   .sc-n { flex: none; font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums; color: var(--text-3b); }
   .sc-print { position: relative; display: block; margin: 16px 0 14px; }
   .sc-desc { font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-2); }
   .sc-tops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: auto; padding-top: 16px; }
-  .sc-tool { min-width: 0; }
-  .sc-tool img, .sc-noimg { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--p0); }
+  :global(.peek):hover .sc-tname { color: var(--text-hi); }
   .sc-tname { margin-top: 6px; min-height: 2.6em; font-size: 12px; font-weight: 400; line-height: 1.3; color: var(--text-2b); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
   .sep { display: none; }
 
@@ -53,7 +52,9 @@ const { url, slug, cat, name, desc, count, tops = [], items } = Astro.props;
     .sc-print, .sc--tile .sc-print { grid-column: 2; grid-row: 1 / span 2; margin: 3px 0 0; }
     .sc-desc, .sc--tile .sc-desc { grid-column: 1; margin-top: 4px; font-size: 13.5px; line-height: 1.4; }
     .sc-tops { grid-column: 1 / -1; display: block; padding-top: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; color: var(--text-3b); }
-    .sc-tool, .sc-tname, .sep { display: inline; overflow: visible; min-height: 0; margin: 0; font-size: inherit; color: inherit; }
-    .sc-tool img, .sc-noimg { display: none; }
+    .sc-tops :global(.peek), .sc-tname, .sep { display: inline; overflow: visible; min-height: 0; margin: 0; font-size: inherit; color: inherit; }
+    /* Names only here, too small to tap one by one: the whole row opens the shelf. */
+    .sc-tops :global(.peek) { pointer-events: none; }
+    .sc-tops :global(.peek-pic) { display: none; }
   }
 </style>

@@ -2,6 +2,7 @@
 // Feels, from broad to narrow: high-level entry points that cut across the whole library (tags and
 // a few filter presets), then the most common feels, then each shelf with the feels that matter there.
 import Base from '../../layouts/Base.astro';
+import Peek from '../../components/Peek.astro';
 import PageHead from '../../components/PageHead.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
 import { categories, href, FEELS } from '../../lib/taxonomy';
@@ -60,17 +61,17 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
     <h2 id="h-broad" class="sec">Across the library</h2>
     <div class="broad">
       {broad.map((b) => (
-        <a class="tile" href={b.url} style={`--a:${b.col}`}>
-          <span class="thumbs" aria-hidden="true">
+        <div class="tile" style={`--k:${b.col}`}>
+          <div class="thumbs">
             {[0, 1, 2].map((i) => {
               const t = b.tops[i];
-              return t?.data.images[0] ? <img src={t.data.images[0].src} alt="" loading="lazy" /> : <span class="blank"></span>;
+              return t ? <Peek t={t} tip /> : <span class="blank"></span>;
             })}
-          </span>
-          <span class="t-name"><i class="dot"></i>{b.name}</span>
+          </div>
+          <a class="t-name card-go" href={b.url}><i class="dot"></i>{b.name}</a>
           <span class="t-desc">{b.desc}</span>
           <span class="t-n">{b.items.length} {b.items.length === 1 ? 'tool' : 'tools'} →</span>
-        </a>
+        </div>
       ))}
     </div>
   </section>
@@ -128,13 +129,12 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
 
   .broad { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   @media (max-width: 1100px) { .broad { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .tile { display: flex; flex-direction: column; border-radius: var(--r-card); background: var(--p1); box-shadow: 0 0 0 1px var(--border-2); overflow: hidden; text-decoration: none; color: var(--text); transition: box-shadow var(--ease), transform var(--ease); }
-  .tile:hover { box-shadow: 0 0 0 1px var(--border-4); transform: translateY(-1px); }
+  .tile { position: relative; display: flex; flex-direction: column; border-radius: var(--r-card); background: var(--p1); box-shadow: 0 0 0 1px var(--border-2); color: var(--text); transition: box-shadow var(--ease); }
+  .tile:hover:not(:has(.peek:hover)) { box-shadow: 0 0 0 1px var(--border-4); }
   .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); height: 64px; background: var(--p0); }
-  .thumbs img, .thumbs .blank { width: 100%; height: 64px; object-fit: cover; display: block; }
-  .thumbs img + img, .thumbs img + .blank, .thumbs .blank + img, .thumbs .blank + .blank { border-left: 1px solid var(--hair); }
-  .t-name { display: flex; align-items: center; gap: 9px; padding: 14px 16px 0; font-size: 18px; font-weight: 500; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--a); flex: none; }
+  .thumbs :global(.peek-pic) { height: 64px; aspect-ratio: auto; }
+  .t-name { display: flex; align-items: center; gap: 9px; padding: 14px 16px 0; font-size: 18px; font-weight: 500; color: var(--text); text-decoration: none; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--k); flex: none; }
   .t-desc { padding: 6px 16px 0; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-2); flex: 1; }
   .t-n { padding: 12px 16px 14px; font-size: 13px; font-weight: 400; color: var(--text-3b); }
   .tile:hover .t-n { color: var(--text); }
@@ -167,7 +167,7 @@ const intro = 'Start broad, then narrow down. Feels describe what a tool is like
   @media (max-width: 720px) {
     .broad { grid-template-columns: 1fr 1fr; gap: 8px; }
     .thumbs { height: 48px; }
-    .thumbs img, .thumbs .blank { height: 48px; }
+    .thumbs :global(.peek-pic) { height: 48px; }
     .t-desc { display: none; }
     .t-name { font-size: 15px; padding: 10px 12px 0; }
     .t-n { padding: 6px 12px 10px; }

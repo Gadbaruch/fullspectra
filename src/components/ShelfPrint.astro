@@ -16,7 +16,8 @@ const body = printFor(slug);
 <script>
   // Plays to the end even if the pointer leaves, so it never snaps back halfway.
   const play = (e: Event) => {
-    const card = (e.target as Element).closest?.('a, button');
+    const t = e.target as Element;
+    const card = t.closest?.('.print-host') ?? t.closest?.('a, button');
     if (!card || card.contains((e as PointerEvent).relatedTarget as Node | null)) return; // still inside the same card
     card.querySelectorAll('.print:not(.play)').forEach((p) => {
       p.classList.add('play');

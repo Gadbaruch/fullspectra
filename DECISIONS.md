@@ -363,3 +363,5 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Listing page:** the short version shows first. The rest of the summary, the reasons behind each feel, and mentions past the first two open on a tap. Nothing was deleted, so search engines and AI assistants still read it all.
 - **`/added/`:** Gad's daily check of what went live, by day, with pictures (last 14 days). Not linked and `noindex`, because the public feed was dropped on 7 Dec.
 - **200 listings a day** (was 100): 12 per hourly run, in two batches. Actual output was about 50–90 a day; on 28 Dec 83 of the 104 queued items were held (blocked sites, no official page), so the scout now keeps ≥ 250 workable items and a listings run tops up from the discovery list when short.
+- **Pictures on cards open the tool** (Gad, 28 Dec): on home lists, `/lists/`, `/feels/` and category pages, a tool's picture tilts on hover, names the tool and links to its listing; the rest of the card still opens the list or shelf (`Peek.astro`). On phones category cards show names only, so the whole row opens the shelf.
+- **Free only** switch is bigger and in the Free colour, filled when on.

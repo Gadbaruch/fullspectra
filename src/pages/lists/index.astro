@@ -1,6 +1,7 @@
 ---
 // All curated lists: tools picked for a use, a genre or a way of working, each with the reason it's there.
 import Base from '../../layouts/Base.astro';
+import Peek from '../../components/Peek.astro';
 import PageHead from '../../components/PageHead.astro';
 import { getLists, listHref, LIST_GROUP_LABEL } from '../../lib/lists';
 import { LIST_GROUPS } from '../../content.config';
@@ -17,10 +18,10 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
   <ul class="lists">
     {x.lists.map((l) => (
       <li class="li">
-        <a class="li-title" href={listHref(l.slug)}>{l.data.title}</a>
+        <a class="li-title card-go" href={listHref(l.slug)}>{l.data.title}</a>
         <p class="li-premise">{l.data.premise}</p>
-        <div class="li-thumbs" aria-hidden="true">
-          {l.items.slice(0, 6).map((e) => e.data.images[0] ? <img src={e.data.images[0].src} alt="" loading="lazy" /> : <span></span>)}
+        <div class="li-thumbs">
+          {l.items.slice(0, 6).map((e) => <Peek t={e} tip />)}
         </div>
         <p class="li-meta">{l.items.length} tools{l.data.status === 'draft' && ' (draft)'}</p>
       </li>
@@ -38,15 +39,15 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
   .grp h2 { margin: 0 0 12px; font-size: 20px; }
   .lists { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1px; }
   .li { position: relative; padding: 20px; display: flex; flex-direction: column; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); transition: background var(--ease); }
-  .li:hover { background: var(--p0); }
+  .li:hover:not(:has(.peek:hover)) { background: var(--p0); }
   .li-title { font-size: 19px; font-weight: 500; letter-spacing: -.2px; line-height: 1.3; color: var(--text); text-decoration: none; }
-  .li-title::after { content: ''; position: absolute; inset: 0; }
   .li:hover .li-title { color: var(--text-hi); }
   .li:has(.li-title:focus-visible) { outline: 2px solid var(--text-2b); outline-offset: 3px; }
   .li-title:focus-visible { outline: none; }
   .li-premise { margin: 8px 0 16px; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .li-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: auto; }
-  .li-thumbs img, .li-thumbs span { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; border-radius: 3px; background: var(--p2); }
+  .li-thumbs :global(.peek-pic) { aspect-ratio: 4 / 3; }
+  .li-thumbs :global(.peek-pic img) { object-position: left top; }
   .li-meta { margin: 12px 0 0; font-size: 13px; font-weight: 400; color: var(--text-3b); }
-  @media (max-width: 720px) { .lists { grid-template-columns: 1fr; } }
+  @media (max-width: 720px) { .lists { grid-template-columns: 1fr; } .li-thumbs { grid-template-columns: repeat(3, 1fr); } .li-thumbs > :global(:nth-child(n + 4)) { display: none; } /* three big enough to tap */ }
 </style>

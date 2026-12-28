@@ -203,13 +203,14 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
   .active { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 18px; }
   .list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; margin: 4px 0 14px; font-size: 14px; font-weight: 400; color: var(--text-2b); }
   .count-wrap { display: inline-flex; align-items: center; gap: 14px; white-space: nowrap; }
-  .free-switch { display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px 0 6px; border: 0; border-radius: 14px; background: var(--chip-off); box-shadow: inset 0 0 0 1px var(--border-3); color: var(--text-2b); font: 400 13px var(--font); cursor: pointer; transition: color var(--ease), box-shadow var(--ease); }
-  .free-switch:hover { color: var(--text-hi); }
-  .free-switch .sw { position: relative; width: 26px; height: 16px; border-radius: 8px; background: var(--hover); transition: background var(--ease); }
-  .free-switch .sw i { position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--text-3); transition: transform var(--ease), background var(--ease); }
-  .free-switch[aria-pressed='true'] { color: var(--text); box-shadow: inset 0 0 0 1px #4FD8C8; }
-  .free-switch[aria-pressed='true'] .sw { background: rgba(79, 216, 200, .35); }
-  .free-switch[aria-pressed='true'] .sw i { transform: translateX(10px); background: #4FD8C8; }
+  /* The one filter most people want, so it carries the Free colour even when off and fills with it when on. */
+  .free-switch { --free: #4FD8C8; display: inline-flex; align-items: center; gap: 9px; height: 36px; padding: 0 15px 0 8px; border: 0; border-radius: 18px; background: color-mix(in srgb, var(--free) 13%, transparent); box-shadow: inset 0 0 0 1.5px var(--free); color: var(--text-hi); font: 500 15px var(--font); cursor: pointer; transition: background var(--ease), color var(--ease); }
+  .free-switch:hover { background: color-mix(in srgb, var(--free) 24%, transparent); }
+  .free-switch .sw { position: relative; width: 32px; height: 20px; border-radius: 10px; background: color-mix(in srgb, var(--free) 38%, transparent); transition: background var(--ease); }
+  .free-switch .sw i { position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--text-hi); transition: transform var(--ease), background var(--ease); }
+  .free-switch[aria-pressed='true'] { background: var(--free); color: #0C0F14; }
+  .free-switch[aria-pressed='true'] .sw { background: #0C0F14; }
+  .free-switch[aria-pressed='true'] .sw i { transform: translateX(12px); background: var(--free); }
   .sort { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
   .sort-wrap { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--text-nav); }
   .sort select { appearance: none; field-sizing: content; border: 0; background: none; color: var(--text-nav); font: inherit; padding: 2px 14px 2px 2px; margin-right: -12px; cursor: pointer; }
@@ -234,7 +235,7 @@ const check = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true">
      On desktop the filters stay folded behind the button until opened. */
   .shelf-list[data-mode='cards'] { position: relative; }
   .shelf-list[data-mode='cards'] .mobile-bar { display: flex; position: absolute; top: 0; right: 0; z-index: 2; margin: 0; }
-  .shelf-list[data-mode='cards'] .list-head { min-height: 32px; margin-top: 0; padding-right: 120px; }
+  .shelf-list[data-mode='cards'] .list-head { min-height: 36px; margin-top: 0; padding-right: 120px; }
   .shelf-list[data-mode='cards'] .active { padding-right: 120px; min-height: 32px; }
   @media (min-width: 861px) {
     .shelf-list[data-mode='cards']:not(.filters-open) .layout { grid-template-columns: minmax(0, 1fr); }
