@@ -36,13 +36,18 @@ if (!project) {
 
 /** One SQL (HogQL) query → rows. Only our own fixed queries; no visitor text is ever put into SQL. */
 export async function sql(query: string): Promise<unknown[][]> {
-  const r = await fetch(`${API}/api/projects/${project}/query/`, {
-    method: 'POST', headers: auth,
-    body: JSON.stringify({ query: { kind: 'HogQLQuery', query } }),
-    signal: AbortSignal.timeout(60_000),
-  });
-  if (!r.ok) throw new Error(`PostHog query ${r.status}: ${(await r.text()).slice(0, 300)}`);
-  return ((await r.json()) as { results: unknown[][] }).results;
+  for (let left = 2; ; left--) {
+    const r = await fetch(`${API}/api/projects/${project}/query/`, {
+      method: 'POST', headers: auth,
+      body: JSON.stringify({ query: { kind: 'HogQLQuery', query } }),
+      signal: AbortSignal.timeout(60_000),
+    });
+    if (r.ok) return ((await r.json()) as { results: unknown[][] }).results;
+    const text = (await r.text()).slice(0, 300);
+    // Busy or cancelled on their side: these are read-only, so wait and ask again (twice at most).
+    if (left === 0 || !(r.status === 429 || r.status >= 500)) throw new Error(`PostHog query ${r.status}: ${text}`);
+    await new Promise((ok) => setTimeout(ok, (3 - left) * 5000));
+  }
 }
 // Not people: the agent's own QA in the Claude app (the site stops sending these, see Analytics.astro;
 // this drops older ones), its 375×812 phone emulation (reports as Chrome on Android), and headless
@@ -50,3 +55,26 @@ export async function sql(query: string): Promise<unknown[][]> {
 export const NOT_PEOPLE = `coalesce(properties.$browser, '') != 'Claude'
   AND NOT (properties.$screen_width = 800 AND properties.$screen_height = 600)
   AND NOT (properties.$os = 'Android' AND properties.$screen_width = 375 AND properties.$screen_height = 812)`;
+
+// Likely bots: counted and reported, but apart from people. The site can't see a user agent (cookieless
+// mode drops it), so this goes by screen size and behaviour; it's an estimate, not proof.
+// - "linux-1364": Chrome on Linux at 1364×1024, seen in ~20 time zones. Always a bot.
+// - "square-screen": a desktop with an odd, almost square screen (1374×1292…) that no monitor has, came
+//   from nowhere and never clicked out or played a demo.
+// Programs that read pages without running JavaScript (most AI assistants' own page readers, GPTBot…)
+// never reach PostHog at all, so they are in neither group.
+const W = 'toFloat(properties.$screen_width)', H = 'toFloat(properties.$screen_height)';
+const REAL_MONITORS = [[1280, 1024], [1024, 768], [1152, 864], [1280, 960], [1400, 1050], [1600, 1200], [1920, 1440], [2048, 1536], [1366, 1024]]
+  .map(([w, h]) => `(${W} = ${w} AND ${H} = ${h})`).join(' OR ');
+const SQUARE = `(properties.$os IN ('Mac OS X', 'Windows', 'Linux') AND ${W} / ${H} >= 0.8 AND ${W} / ${H} < 1.45 AND NOT (${REAL_MONITORS}))`;
+const LINUX_1364 = `(properties.$os = 'Linux' AND ${W} = 1364 AND ${H} = 1024)`;
+/** Where a visit came from. ChatGPT often hides the referrer but tags its links. */
+export const SOURCE = `if(properties.$current_url LIKE '%utm_source=chatgpt.com%', 'chatgpt.com', properties.$referring_domain)`;
+/** SQL: one row per likely bot, [distinct_id, kind]. */
+export const BOTS = `SELECT distinct_id, if(countIf(${LINUX_1364}) > 0, 'linux-1364', 'square-screen') AS kind FROM events
+  WHERE ${NOT_PEOPLE} GROUP BY distinct_id
+  HAVING countIf(${LINUX_1364}) > 0 OR (countIf(${SQUARE}) > 0 AND countIf(event IN ('Outbound', 'Demo')) = 0
+    AND countIf(coalesce(${SOURCE}, '$direct') NOT IN ('$direct', '', 'fullspectra.org', 'www.fullspectra.org')) = 0)`;
+export const IS_BOT = `distinct_id IN (SELECT distinct_id FROM (${BOTS}))`;
+/** Real visitors only: use this unless you are counting bots. */
+export const PEOPLE = `${NOT_PEOPLE} AND NOT ${IS_BOT}`;

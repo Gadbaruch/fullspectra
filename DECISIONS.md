@@ -373,3 +373,8 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Links** carry the slugs after a `#`, so the list never reaches our host, and it's cut from the statistics too. Opening one shows it apart from your own list; adding is a button.
 - **Counted:** Save and Unsave (slug), Saved view, Saved share. Tools added from a link aren't counted as saves, so moving a list to a phone doesn't inflate the numbers.
 - **"Get notified" (Gad, same day):** the email is asked for here, once a list exists, and nowhere earlier. The button is built (`SaleAlert.astro`) but hidden until a service exists to store the emails and send the alerts (`PUBLIC_SALE_ALERTS_ENDPOINT`). Open: which service, confirmation email, unsubscribe.
+
+## 2026-12-28 — Visitor reports: bots counted apart, not dropped (Gad)
+- Bots and AI agents are useful to know about, so `npm run visits` and `npm run usage` now label likely bots and report them in their own `bots` section; every other number is likely real people. Rules (screen size + behaviour, because cookieless PostHog gives no user agent): `scripts/agent/posthog.ts`. It's an estimate.
+- Visits tagged `utm_source=chatgpt.com` count as from ChatGPT even when it hides the referrer.
+- Not visible: AI assistants' page readers that don't run JavaScript. GitHub Pages gives no server logs; seeing them would need the site behind a proxy such as Cloudflare.
