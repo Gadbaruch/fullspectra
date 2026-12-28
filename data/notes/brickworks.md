@@ -12,3 +12,4 @@ For data/listings/brickworks.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Audio & analysis libraries: “music DSP toolkit” per the developer. Plugin & app frameworks is the alternative, but it wraps no plug-in formats itself.
+- 2026-12-28 peer check against subsequence: differentiators read, nothing to change (agent loop).

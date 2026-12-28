@@ -14,3 +14,4 @@ For data/listings/cableguys-pitchshaper.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Pitch & vocal: “the drawable pitchshifter” per the developer. A module of ShaperBox sold on its own, like the other Shapers we list.
 - 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against snaptune: comparative claims searched, nothing to change (agent loop).

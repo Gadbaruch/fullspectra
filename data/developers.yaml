@@ -8706,3 +8706,61 @@ noiseworks:
   about: NoiseWorks GmbH, maker of the VoiceAssist, GainAim, Enshape and TranSplit plug-ins.
   checked: false
   source: https://noiseworksaudio.com/products/transplit/
+
+nico-fernandez:
+  name: Nico Fernandez
+  site: https://getsnaptune.com/
+  kind: indie
+  size: solo
+  about: Makes SnapTune, a free, open-source pitch-correction plug-in.
+  checked: false
+  source: https://getsnaptune.com/
+
+ira-rainey:
+  name: Ira Rainey
+  site: https://www.silverdaw.com/
+  kind: indie
+  about: Makes Silverdaw, an open-source Windows DAW for remixes and mashups.
+  checked: false
+  source: https://github.com/irarainey/silverdaw
+
+frozenplain:
+  name: FrozenPlain
+  site: https://www.frozenplain.com/
+  kind: indie
+  about: Sam Windell’s maker of cinematic and ambient sample libraries, and of the open-source player Floe.
+  checked: false
+  source: https://floe.audio/press/
+
+pierrecinema:
+  name: pierrecinema
+  site: https://github.com/pierrecinema
+  kind: indie
+  about: Makes AI Music Studio, a free, open-source AI music program, in spare time.
+  checked: false
+  source: https://github.com/pierrecinema/ai-music-studio
+
+paiheulevrai:
+  name: paiheulevrai
+  site: https://choochootracker.pages.dev/
+  kind: open-source
+  about: Started ChooChooTracker, a tracker for handheld consoles now built by a group of contributors.
+  checked: false
+  source: https://github.com/paiheulevrai/Choochootracker
+
+simon-holliday:
+  name: Simon Holliday
+  site: https://simonholliday.com/
+  kind: indie
+  size: solo
+  about: Technologist and musician who makes Subsequence, Subsample and other open-source music tools in Python.
+  checked: false
+  source: https://github.com/simonholliday/subsequence
+
+andorthehood:
+  name: andorthehood
+  site: https://8f4e.com/
+  kind: open-source
+  about: Created 8f4e, a stack-based live-coding language with a visual editor.
+  checked: false
+  source: https://github.com/8f4e/8f4e

@@ -13,3 +13,4 @@ For data/listings/lemus-ro-mono-303.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style with the other TB-303 models. Works without the ROM, so it stands on its own.
+- 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).

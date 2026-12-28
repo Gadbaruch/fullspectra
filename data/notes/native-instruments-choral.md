@@ -41,3 +41,4 @@ For data/listings/native-instruments-choral.md. Never shown on the site.
 - 2026-12-26 peers checked against Haze: comparative claims searched, none broken.
 - 2026-12-27 peer check against Orra Pump: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Vapor Dimension MK2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).

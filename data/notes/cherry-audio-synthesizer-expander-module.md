@@ -60,3 +60,4 @@ For data/listings/cherry-audio-synthesizer-expander-module.md. Never shown on th
 - 2026-12-27 peer check against Highstead: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PolyRex, XILS V+: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).

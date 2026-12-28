@@ -1,0 +1,14 @@
+# lx-fx-v: curator notes
+
+For data/listings/lemus-lx-fx-v.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- ROM file: Lexicon’s firmware is not included. The listing says so and links to no source for it.
+- KVR has a user review that mentions high CPU load (seen in a search summary only; KVR refuses us, 403). The maker gives 5.8% of one core on an Apple M5 Max.
+- “Used by”: no named, sourced use turned up in the web searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls the original a multi-effects unit.

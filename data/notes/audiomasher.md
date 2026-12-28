@@ -14,3 +14,4 @@ For data/listings/audiomasher.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Live coding: the site calls itself a live, in-browser audio and music programming environment.
 - 2026-12-28 peer check against Tulip Creative Computer: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against 8f4e: differentiators read, nothing to change (agent loop).

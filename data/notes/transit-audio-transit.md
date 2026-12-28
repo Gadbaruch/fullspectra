@@ -14,3 +14,4 @@ For data/listings/transit-audio-transit.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Full DAWs: the maker calls it a digital audio workstation.
+- 2026-12-28 peer check against silverdaw: differentiators read, nothing to change (agent loop).

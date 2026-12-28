@@ -15,3 +15,4 @@ For data/listings/glitchmachines-cataract-2.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Samplers: "similar to a traditional sample slicer" per the developer; it installs on an instrument track.
 - 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against floe: differentiators read, nothing to change (agent loop).

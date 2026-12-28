@@ -88,3 +88,4 @@ For data/listings/arturia-solina-v.md. Never shown on the site.
 - 2026-12-28 audit: price re-checked on the product page, no change.
 - 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PolyRex, XILS V+: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).

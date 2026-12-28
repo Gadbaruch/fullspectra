@@ -1,0 +1,14 @@
+# em-drums-12: curator notes
+
+For data/listings/lemus-em-drums-12.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- ROM files: E-mu’s sound, level, LCD and system ROMs are not included. The listing says so and links to no source for them.
+- Its maker had no SP-12 to compare with; it was checked against recordings and E-mu’s own test program.
+- “Used by”: no named, sourced use turned up in the web searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers: the maker calls the original a sampling drum machine.

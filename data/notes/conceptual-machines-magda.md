@@ -14,3 +14,4 @@ For data/listings/conceptual-machines-magda.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); from the discovery queue; filed under New & experimental: a young DAW built around AI agents; Full DAWs was the alternative.
+- 2026-12-28 peer check against pierrecinema-ai-music-studio: comparative claims searched, nothing to change (agent loop).

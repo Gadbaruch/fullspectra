@@ -50,3 +50,4 @@ For data/listings/waves-ns1-noise-suppressor.md. Never shown on the site.
 - 2026-12-28 peer check against TIMBRE, DeVerberate 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PitchShaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Vocal Tuner, prime:vocal: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against snaptune: comparative claims searched, nothing to change (agent loop).

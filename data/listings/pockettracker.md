@@ -18,6 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 0.9.9.5, public beta, 9 Dec 2026 (GitHub releases)"
 added: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - {"k": "hands-on", "why": "Played with a D-pad and a few buttons, or their on-screen copies."}
   - {"k": "lo-fi", "why": "Bitcrusher, a DUST master setting and small-machine sampling."}

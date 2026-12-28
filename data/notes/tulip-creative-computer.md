@@ -16,3 +16,4 @@ For data/listings/tulip-creative-computer.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Live coding from the maker’s tutorial (“programmed, live, on the Tulip itself”).
+- 2026-12-28 peer check against 8f4e: differentiators read, nothing to change (agent loop).

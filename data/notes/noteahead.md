@@ -16,3 +16,4 @@ For data/listings/noteahead.md. Never shown on the site.
 - 2026-12-24 filed: Trackers: the developer calls it a MIDI tracker and a complete music studio
 - 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 differentiators checked against new peer protrekkr
+- 2026-12-28 peer check against choochootracker: differentiators read, nothing to change (agent loop).

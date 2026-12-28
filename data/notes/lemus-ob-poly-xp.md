@@ -1,0 +1,14 @@
+# ob-poly-xp: curator notes
+
+For data/listings/lemus-ob-poly-xp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- ROM files: Oberheim’s six EPROMs are not included. The listing says so and links to no source for them.
+- The videos linked on the maker’s page are recordings of real hardware used for comparison, not demos of this plug-in.
+- “Used by”: no named, sourced use turned up in the web searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: an emulation of an analogue synth module.

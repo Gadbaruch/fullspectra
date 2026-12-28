@@ -12,3 +12,4 @@ For data/listings/sonible-prime-vocal.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal, with the other voice cleaners (Clarity Vx, DeVerberate 3).
+- 2026-12-28 peer check against snaptune: comparative claims searched, nothing to change (agent loop).

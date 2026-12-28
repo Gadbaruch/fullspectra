@@ -25,3 +25,4 @@ For data/listings/klevgrand-oneshot.md. Never shown on the site.
 - 2026-12-25 iPad app added (App Store page, Klevgrand page, Synthtopia 24 Dec 2026): iOS, AUv3 and Standalone, separate price, link, mention (agent loop, scout). Standalone refers to the iPad app.
 - 2026-12-27 peer check against Drumlabooh: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Drum Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against lemus-em-drums-12, lemus-ya-drums-30: differentiators read, nothing to change (agent loop).

@@ -1,0 +1,14 @@
+# ya-drums-30: curator notes
+
+For data/listings/lemus-ya-drums-30.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- ROM files: Yamaha’s program and wave ROMs are not included. The listing says so and links to no source for them.
+- The original’s sound chip has no public data sheet; the maker worked it out from the firmware.
+- “Used by”: no named, sourced use turned up in the web searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers: its voices play sampled waves from ROM, with filters. Drum synths was the alternative.

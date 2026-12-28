@@ -13,3 +13,4 @@ For data/listings/orra-pump.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Modulation: the maker calls it a "drawable, tempo-synced modulation engine", and LFO Tool is there too.
 - 2026-12-28 peer check against Vapor Dimension MK2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).

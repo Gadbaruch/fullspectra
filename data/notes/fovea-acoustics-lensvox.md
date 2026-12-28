@@ -37,3 +37,4 @@ For data/listings/fovea-acoustics-lensvox.md. Never shown on the site.
 - 2026-12-28 peer check against Murda Melodies, BattleFX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Relooper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against lemus-lx-fx-v: comparative claims searched, nothing to change (agent loop).

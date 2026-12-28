@@ -26834,9 +26834,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-em-drums-12"
   },
   {
    "name": "ob-poly-xp",
@@ -26848,9 +26849,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-ob-poly-xp"
   },
   {
    "name": "lx-fx-v",
@@ -26862,9 +26864,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-lx-fx-v"
   },
   {
    "name": "ya-drums-30",
@@ -26876,9 +26879,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-ya-drums-30"
   },
   {
    "name": "Polymorph",
@@ -27016,9 +27020,10 @@
     "https://www.morphoice.com/plugins/wingmen"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-wingmen"
   },
   {
    "name": "Numa Player 3",
@@ -27085,9 +27090,10 @@
     "https://getsnaptune.com"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "snaptune"
   },
   {
    "name": "Silverdaw",
@@ -27099,9 +27105,10 @@
     "https://www.silverdaw.com"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "silverdaw"
   },
   {
    "name": "Floe",
@@ -27113,9 +27120,10 @@
     "https://floe.audio"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "floe"
   },
   {
    "name": "AI Music Studio",
@@ -27126,9 +27134,10 @@
     "https://github.com/pierrecinema/ai-music-studio"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "pierrecinema-ai-music-studio"
   },
   {
    "name": "ChooChooTracker",
@@ -27140,9 +27149,10 @@
     "https://choochootracker.pages.dev/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "choochootracker"
   },
   {
    "name": "Subsequence",
@@ -27154,9 +27164,10 @@
     "https://subsystem.co/subsequence"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "subsequence"
   },
   {
    "name": "8f4e",
@@ -27168,9 +27179,10 @@
     "https://8f4e.com"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "8f4e"
   },
   {
    "name": "midish",

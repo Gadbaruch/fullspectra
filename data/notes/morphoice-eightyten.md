@@ -12,3 +12,4 @@ For data/listings/morphoice-eightyten.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled JX emulation.
+- 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).

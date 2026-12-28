@@ -1,0 +1,16 @@
+# SnapTune: curator notes
+
+For data/listings/snaptune.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The screenshot shows version 2.3; 2.6.1 is current.
+- GitHub name: Nico Ferni. The site signs as Nico Fernandez, used here.
+- The maker tests in FL Studio only and says so.
+- No demo video found.
+- “Used by”: no named, sourced use turned up in the web searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: the maker calls it an autotune plugin.

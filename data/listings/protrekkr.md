@@ -18,6 +18,7 @@ first_release_confidence: "medium"
 last_update: "2025-08"
 last_update_note: "Version 2.8.3 PRE 5, 18 Aug 2025 (Windows and MorphOS builds, GitHub); the source has moved on to 2.8.5"
 added: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - {"k": "chiptune", "why": "Chip music is one of the styles its maker names."}
   - {"k": "linear", "why": "Songs are typed in rows and columns, tracker style."}

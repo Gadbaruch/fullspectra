@@ -18,3 +18,4 @@ For data/listings/maelzel.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Audio & analysis libraries from its README.
 - 2026-12-28 peer check against musicaiz: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against subsequence: differentiators read, nothing to change (agent loop).

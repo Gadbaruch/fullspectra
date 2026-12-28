@@ -16,3 +16,4 @@ For data/listings/matteo-caldari-sand.md. Never shown on the site.
 - 2026-12-20 created and published by agent loop (listings run, queue item from App Store search). Filed under Workstations › Full DAWs: the developer calls it a "Music Sequencer for Audio, Plugins and MIDI Devices" with audio tracks, plug-in hosting, song mode and stem export. Facts from getsand.app (home, release notes), the App Store page and iTunes lookup, Synthtopia, YouTube oEmbed.
 - 2026-12-22 differentiators re-checked against new shelf peer(s) medly: still hold; `peers_checked` updated (agent loop).
 - 2026-12-27 peer check against transit: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against silverdaw: differentiators read, nothing to change (agent loop).

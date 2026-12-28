@@ -23,6 +23,7 @@ first_release_confidence: high
 last_update: 2026-07
 last_update_note: Version 1.1.0, 9 July 2026 (sonible’s changelog)
 added: 2026-12-28
+peers_checked: 2026-12-28
 keywords:
 - k: automatic
   why: Listens to the recording and sets itself up.

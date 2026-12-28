@@ -32,3 +32,4 @@ For data/listings/ableton-live.md. Never shown on the site.
 - 2026-12-20 differentiators re-checked against new shelf peer SAND (Matteo Caldari): all hold (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) medly: still hold; `peers_checked` updated (agent loop).
 - 2026-12-27 peer check against transit: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against silverdaw: differentiators read, nothing to change (agent loop).

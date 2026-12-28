@@ -47,3 +47,4 @@ For data/listings/spitfire-audio-labs.md. Never shown on the site.
 - 2026-12-27 peer check against TX16Wx: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against LANDR Sampler and Cataract 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against floe: differentiators read, nothing to change (agent loop).

@@ -25,3 +25,4 @@ For data/listings/iannix.md. Never shown on the site.
 - 2026-12-24 differentiators checked against Anklang; no change
 - 2026-12-26 critic review against the maker’s page: no errors found (agent loop).
 - 2026-12-26 peers checked against MAGDA: comparative claims searched, none broken (agent loop).
+- 2026-12-28 peer check against pierrecinema-ai-music-studio: comparative claims searched, nothing to change (agent loop).

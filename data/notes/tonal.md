@@ -30,3 +30,4 @@ For data/listings/tonal.md. Never shown on the site.
 - 2026-12-28 peer check against maelzel: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against musicaiz: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against subsequence: differentiators read, nothing to change (agent loop).
