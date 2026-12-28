@@ -20,3 +20,4 @@ For data/listings/rapid-flow-omnigrid.md. Never shown on the site.
 - 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.
 - 2026-12-26 peers checked against LK: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 critic: manual version 1.1.8 noted from the help centre; the product page returned 429, so the price was not re-read.
+- 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).

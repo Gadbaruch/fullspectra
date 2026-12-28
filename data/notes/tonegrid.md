@@ -29,3 +29,4 @@ For data/listings/tonegrid.md. Never shown on the site.
 - 2026-12-25 "only one on Linux, Windows, macOS and iPad" narrowed to guitar rigs, since the new Gong Amp also runs on all four (agent loop).
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-27 “only guitar rig on Linux, Windows, macOS and iPad” narrowed to rigs you install, since the new JS Rocks runs in any browser (agent loop).
+- 2026-12-28 peer check against Chameleon: comparative claims searched, nothing to change (agent loop).

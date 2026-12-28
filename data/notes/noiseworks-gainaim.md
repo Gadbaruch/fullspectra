@@ -1,0 +1,16 @@
+# GainAim: curator notes
+
+For data/listings/noiseworks-gainaim.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release from the maker’s “out now” video (November 2022).
+- Last update unknown; KVR lists version 2.0.3 without a date (search result).
+- White Sea Studio’s video is quoted and embedded on the maker’s page.
+- The former GainAimPro is a different product, now VoiceAssist.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers, where level riders go (shelf rule of 27 December 2026).

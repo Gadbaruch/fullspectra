@@ -1,0 +1,14 @@
+# Bloom Drum Breaks: curator notes
+
+For data/listings/excite-audio-bloom-drum-breaks.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Last update unknown: the page marks sample import as new, but gives no version or date.
+- Plugin Boutique, whose two videos are embedded on the maker’s own page, is marked as not official.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers, next to Bloom Drum Machine: it plays samples and accepts your own.

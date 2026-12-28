@@ -39,3 +39,4 @@ For data/listings/devious-machines-duck-2.md. Never shown on the site.
 - 2026-12-27 peer check against Transgressor 3: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against Urban Puncher: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Articulate: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Enshape, GainAim, Impact: comparative claims searched, nothing to change (agent loop).

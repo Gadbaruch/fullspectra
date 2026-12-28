@@ -22189,8 +22189,9 @@
     "https://www.soundonsound.com/news/excite-audio-introduce-bloom-drum-breaks"
    ],
    "score": 2,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "excite-audio-bloom-drum-breaks"
   },
   {
    "name": "Vinylistik",
@@ -22202,8 +22203,9 @@
     "https://www.gearnews.com/beatskillz-writes-90s-rap-a-love-letter-with-new-vinylistik-plug-in/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-vinylistik"
   },
   {
    "name": "SUAVE",
@@ -25856,9 +25858,10 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/18196-Enshape"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noiseworks-enshape"
   },
   {
    "name": "COMP.TWO",
@@ -25989,9 +25992,10 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/1357-SplineEQ"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "photosounder-splineeq"
   },
   {
    "name": "MP-EQ",
@@ -26134,9 +26138,10 @@
     "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/8924-Chameleon"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "guitarml-chameleon"
   },
   {
    "name": "UFO Filter",
@@ -26171,9 +26176,10 @@
     "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/1358-spiral"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "photosounder-spiral"
   },
   {
    "name": "Sub Ninja",
@@ -26256,9 +26262,10 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/8921-TS-M1N3"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "guitarml-ts-m1n3"
   },
   {
    "name": "Volt",
@@ -26376,9 +26383,10 @@
     "https://www.pluginboutique.com/product/2-Effects/36-Transient-Shaper/7696-Impact"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "surreal-machines-impact"
   },
   {
    "name": "dime[tt]",
@@ -26701,9 +26709,10 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/47-Gain/18194-GainAim"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noiseworks-gainaim"
   },
   {
    "name": "Simple Stems",
@@ -26820,9 +26829,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-ev-fx-3000"
   },
   {
    "name": "em-drums-12",
@@ -27194,9 +27204,10 @@
     "http://www.midish.org"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "midish"
   },
   {
    "name": "Negasonic",
@@ -27208,9 +27219,10 @@
     "https://merongivian.github.io/negasonic/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "negasonic"
   }
  ]
 }

@@ -15,3 +15,4 @@ For data/listings/stagecraft-flowfilter.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under EQ & filter: “a new filter built for audio rate modulation” per the developer.
 - 2026-12-28 peer check against SSL Fusion Violet EQ, SSL Native X-EQ 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against pure:smooth: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SplineEQ: comparative claims searched, nothing to change (agent loop).

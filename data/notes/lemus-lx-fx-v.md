@@ -12,3 +12,4 @@ For data/listings/lemus-lx-fx-v.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls the original a multi-effects unit.
+- 2026-12-28 peer check against ev-fx-3000: comparative claims searched, nothing to change (agent loop).

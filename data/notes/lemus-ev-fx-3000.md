@@ -1,0 +1,15 @@
+# ev-fx-3000: curator notes
+
+For data/listings/lemus-ev-fx-3000.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- ROM files: Eventide’s software is not included. The listing says so and links to no source for it.
+- The maker reports about 14% of one core on an Apple M5 Max for the heaviest program.
+- Its audio examples are on the maker’s page; no video found.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls the original “multi-effects”.

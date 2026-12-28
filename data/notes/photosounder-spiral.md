@@ -1,0 +1,16 @@
+# Spiral: curator notes
+
+For data/listings/photosounder-spiral.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Old software: last built in 2015. Whether it runs on current macOS is unclear; the maker and Plugin Boutique give different answers, and both are in the listing.
+- Its Windows version is VST2 only, which our format list does not have.
+- First release from the site’s copyright line and the 2013 CM edition.
+- Image: the maker’s site shows only its logo and buttons, and its video’s picture is 120 px wide.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis: the maker calls it a music analysis plugin.

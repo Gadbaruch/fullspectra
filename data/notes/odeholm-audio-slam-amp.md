@@ -22,3 +22,4 @@ For data/listings/odeholm-audio-slam-amp.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) blok-tiny-heat: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-25 comparative claims checked against new peers in this category: still hold (agent loop).
 - 2026-12-27 comparative claims checked against new peers in this category (js-rocks): still hold (agent loop).
+- 2026-12-28 peer check against Chameleon: comparative claims searched, nothing to change (agent loop).

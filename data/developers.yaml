@@ -8764,3 +8764,47 @@ andorthehood:
   about: Created 8f4e, a stack-based live-coding language with a visual editor.
   checked: false
   source: https://github.com/8f4e/8f4e
+
+guitarml:
+  name: GuitarML
+  site: https://guitarml.com/
+  kind: open-source
+  size: solo
+  about: "Keith Bloemer’s project: free, open-source guitar plug-ins and pedals built with machine learning."
+  checked: false
+  source: https://github.com/GuitarML
+
+surreal-machines:
+  name: Surreal Machines
+  site: https://www.surrealmachines.com/
+  kind: indie
+  about: "Berlin maker of the Modnetic and Diffuse delays and the Impact and Crack transient shapers."
+  checked: false
+  source: https://www.surrealmachines.com/
+
+alexandre-ratchov:
+  name: Alexandre Ratchov
+  site: https://midish.org/
+  kind: open-source
+  size: solo
+  about: "Writes midish, a command-line MIDI sequencer for Linux and OpenBSD."
+  checked: false
+  source: https://midish.org/
+
+merongivian:
+  name: merongivian
+  site: https://github.com/merongivian
+  kind: open-source
+  size: solo
+  about: "Makes Negasonic, live coding in Ruby for the browser."
+  checked: false
+  source: https://github.com/merongivian/negasonic
+
+michel-rouzic:
+  name: Michel Rouzic
+  site: https://photosounder.com/
+  kind: indie
+  size: solo
+  about: "Makes Photosounder, SplineEQ and Spiral, sold under the Photosounder name."
+  checked: false
+  source: https://photosounder.com/

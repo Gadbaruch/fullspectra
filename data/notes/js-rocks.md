@@ -15,3 +15,4 @@ For data/listings/js-rocks.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/amp-sims: “electric guitar effects and cabinets” (README).
+- 2026-12-28 peer check against Chameleon: comparative claims searched, nothing to change (agent loop).

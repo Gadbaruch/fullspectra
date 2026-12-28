@@ -1,0 +1,17 @@
+# Impact: curator notes
+
+For data/listings/surreal-machines-impact.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release from the maker’s launch video (11 November 2020).
+- US price: only the euro price was shown to us; older press gave $49.
+- Rekkerd’s news blocks our crawler; not cited.
+- The maker’s free, simpler Crack (desktop and iOS) could have its own listing.
+- Equipboard has an item page; not opened.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers, where the other multi-band transient shapers are; its site calls it a multi-band transient designer.

@@ -12,3 +12,4 @@ For data/listings/sonible-pure-smooth.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under EQ & filter, with the other resonance suppressors (Soft, bx_refinement, Smooth Operator Pro).
+- 2026-12-28 peer check against SplineEQ: comparative claims searched, nothing to change (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Version 1.2, 17 Oct 2025 (changelog)"
 added: 2026-12-25
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: "experimental"
     why: "Plays your sound through a gong."

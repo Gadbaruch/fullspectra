@@ -1,0 +1,16 @@
+# TS-M1N3: curator notes
+
+For data/listings/guitarml-ts-m1n3.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No new version since 2022; the last code change was in January 2023.
+- The official picture is small (294 px wide).
+- Whether 25 settings follow the real pedal everywhere is the maker’s claim; not tested.
+- AudioTechnology has a page on it but refuses us (403); not cited.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: the maker calls it a clone of an overdrive pedal.

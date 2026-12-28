@@ -27,3 +27,4 @@ For data/listings/schrammel-ojd.md. Never shown on the site.
 - 2026-12-28 peer check against SSL Fusion Vintage Drive: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Bad Speaker, Pyros, Things – Fold: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Empirical Labs Professor Punch-Knuckles: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against TS-M1N3: comparative claims searched, nothing to change (agent loop).

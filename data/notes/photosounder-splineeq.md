@@ -1,0 +1,16 @@
+# SplineEQ: curator notes
+
+For data/listings/photosounder-splineeq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Image: the maker’s site, download page and video were checked. The site has no clean still, its browser demo stayed black in our capture, and the video’s picture has a title across it. The store picture shows an older version (1.1).
+- First release from the site’s copyright line (2011).
+- Last update unknown: the free download is 1.3.1, undated.
+- Equipboard lists it for Fox Stevenson; not checked and not used.
+- “Used by”: no named, sourced use turned up in the web searches run; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter: the maker calls it a linear phase equalizer plugin.

@@ -60,3 +60,4 @@ For data/listings/korg-kaoss-pad.md. Never shown on the site.
 - 2026-12-28 peer check against Cataclysm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Relooper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against lemus-lx-fx-v: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against ev-fx-3000: comparative claims searched, nothing to change (agent loop).

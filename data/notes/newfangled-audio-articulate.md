@@ -12,3 +12,4 @@ For data/listings/newfangled-audio-articulate.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Gates, de-essers & shapers: “Envelope & Transient Shaper” per the developer.
+- 2026-12-28 peer check against Enshape, GainAim, Impact: comparative claims searched, nothing to change (agent loop).

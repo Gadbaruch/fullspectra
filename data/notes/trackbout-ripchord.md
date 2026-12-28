@@ -39,3 +39,4 @@ For data/listings/trackbout-ripchord.md. Never shown on the site.
 - 2026-12-25 comparative claims checked against the new SequencAir: still hold (agent loop).
 - 2026-12-26 peers checked against BLEASS Arpeggiator: comparative claims searched, none broken.
 - 2026-12-26 peers checked against LK: comparative claims searched, all still hold (agent loop).
+- 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).

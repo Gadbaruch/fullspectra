@@ -12,3 +12,4 @@ For data/listings/softube-bad-speaker.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Saturation & distortion: “lo-fi speaker distortion plug-in” per the developer.
 - 2026-12-28 peer check against Empirical Labs Professor Punch-Knuckles: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against TS-M1N3: comparative claims searched, nothing to change (agent loop).
