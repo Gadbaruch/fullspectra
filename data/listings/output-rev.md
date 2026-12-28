@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2013"
 last_update_note: "v1.1.1 per Output Help Center (current versions list, Aug 2026); release date of that version not published, so the year shown is the original release"
 added: 2026-12-07
+peers_checked: 2026-12-28
 keywords:
   - k: evolving
     why: "Swells, rises and pulses built from reversed sounds."

@@ -5269,6 +5269,14 @@ komorra:
       - type: Subreddit
         status: none-found
 
+s-k-y-studios:
+  name: S.K.Y. Studios
+  site: https://www.skystudiosplugins.com/
+  kind: indie
+  about: Skyler Young's plug-in brand; makes S.K.Y. Bass and S.K.Y. Keys.
+  checked: false
+  source: https://www.skystudiosplugins.com/sky-bass
+
 skynr-labs:
   name: "Skynr Labs"
   site: https://skynrlabs.itch.io/

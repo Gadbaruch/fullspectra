@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2015"
 last_update_note: "v1.3.1 per Output Help Center (current versions list, Aug 2026); release date of that version not published, so the year shown is the original release"
 added: 2026-12-07
+peers_checked: 2026-12-28
 keywords:
   - k: evolving
     why: "Tempo-locked pulses that morph via LFO, step, arpeggiator and tape-loop engines."

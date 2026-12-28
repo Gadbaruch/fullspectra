@@ -36,3 +36,4 @@ For data/listings/lunacy-cube.md. Never shown on the site.
 - 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Orchid V: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 CUBE Mini now has its own page, showing it as Free; link updated (agent loop).
+- 2026-12-28 peer check against S.K.Y. Bass: comparative claims searched, nothing to change.

@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-03"
 last_update_note: "3.2, March 2026 (KVR forum announcement): granular playback and expansion packs"
 added: 2026-12-28
+peers_checked: 2026-12-28
 keywords:
   - k: cinematic
     why: "Made for film, TV and game underscore."

@@ -16,3 +16,4 @@ For data/listings/output-signal.md. Never shown on the site.
 - 2026-12-07 draft created by agent (catalogue crawl: Output), requested by Gad; filed under instruments/hybrid: Output's description ('analog synths and live instruments combined', 'pulse engine'); Signal Free folded in
 - 2026-12-07 approved by Gad ("approve the Output listings")
 - 2026-12-07 rejected by Gad ("Reject them"): Kontakt library, so a single-host add-on under the scope rule added the same day; linked from native-instruments-kontakt instead
+- 2026-12-28 peer check against S.K.Y. Bass: comparative claims searched, nothing to change.

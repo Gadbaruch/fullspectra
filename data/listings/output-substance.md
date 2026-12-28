@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2016"
 last_update_note: "v1.0.1 per Output Help Center (current versions list, Aug 2026); release date of that version not published, so the year shown is the original release"
 added: 2026-12-07
+peers_checked: 2026-12-28
 keywords:
   - k: aggressive
     why: "Dirty analog synths and heavily processed basses."

@@ -14,3 +14,4 @@ For data/listings/tracktion-atmosia.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Hybrid: sampled sources with synthesis-style modulation and granular playback. Granular would also be defensible since 3.2.
+- 2026-12-28 peer check against S.K.Y. Bass: comparative claims searched, nothing to change.
