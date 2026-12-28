@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Presets work at once; drawing send and volume curves per band takes some learning."
 first_release: "2023-11"
 first_release_confidence: high
-last_update: "2023-11"
-last_update_note: "Launched Nov 2023; later update dates not found"
+last_update: "2026-04"
+last_update_note: "ShaperBox 3.6.3, the plug-in it runs in (KVR Audio news, 22 Apr 2026); ReverbShaper itself launched in Nov 2023"
 added: 2026-12-26
 keywords:
   - k: visual

@@ -6,7 +6,6 @@ For data/listings/chuck.md. Never shown on the site.
 - strongly-timed → suggest: real-time (already used)
 
 ## Missing / to check
-- Images: only the logo; the site has no UI screenshot.
 - Mentions are old (Synthtopia 2008/09). Newer coverage not found.
 
 ## History
@@ -17,3 +16,4 @@ For data/listings/chuck.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-28 critic: checked, no change; removed the out-of-date note about having only a logo.

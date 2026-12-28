@@ -33,3 +33,4 @@ For data/listings/cableguys-timeshaper.md. Never shown on the site.
 - 2026-12-26 peer check against Spinn: comparative claims checked, nothing to change
 - 2026-12-26 peers checked against Haze: comparative claims searched, none broken.
 - 2026-12-27 peer check against Orra Pump: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 critic: last update now follows ShaperBox 3.6.3 (Apr 2026), as on the CrushShaper, DriveShaper and NoiseShaper listings; the KVR source was read for those, not again today.

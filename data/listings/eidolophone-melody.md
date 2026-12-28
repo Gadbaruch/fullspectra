@@ -11,7 +11,7 @@ formats: [Standalone]
 price_usd: 4.99
 price_eur: 5.19
 price_model: paid
-price_note: "$4.99 / €5.19 on Steam, also on itch.io (24 Dec 2026) · free demo on both"
+price_note: "$4.99 / €5.19 on Steam, also on itch.io (24 Dec 2026) · free demo on both, without saving or export"
 difficulty: beginner
 difficulty_reason: "Templates, a guided tour and fixed roles for the voices; a full song takes some theory."
 first_release: "2026-10"
@@ -45,7 +45,7 @@ stores:
   - label: "Steam"
     url: https://store.steampowered.com/app/5233500/
   - label: "itch.io"
-    url: https://eidolophone.itch.io/
+    url: https://eidolophone.itch.io/melody
 links:
   - label: "Developer"
     url: https://eidolophone.com/melody

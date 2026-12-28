@@ -67,3 +67,4 @@ For data/listings/waves-maserati-grp.md. Never shown on the site.
 - 2026-12-27 peer check against MasterMind: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Finisher NEO, Joe Chiccarelli, Lifeline Expanse: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Transmutator: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 critic: the controls are knobs, not faders; the seven group types were missing; image description; manual linked. From Waves' product page and user guide.

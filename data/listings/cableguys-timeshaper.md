@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "You draw curves for playback time; simple to start, deep once you mix bands and triggers."
 first_release: "2017-04"
 first_release_confidence: medium
-last_update: "2022"
-last_update_note: "TimeShaper 3 arrived with ShaperBox 3"
+last_update: "2026-04"
+last_update_note: "ShaperBox 3.6.3, the plug-in it runs in (KVR Audio news, 22 Apr 2026); TimeShaper 3 itself arrived with ShaperBox 3"
 added: 2026-12-08
 differentiators:
   - text: "You draw an LFO curve for playback time, so stutters, half-time, reverse, scratches and tape stops come from one shape."

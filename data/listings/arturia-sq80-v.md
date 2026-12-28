@@ -5,6 +5,7 @@ slug: arturia-sq80-v
 developer: Arturia
 category: instruments/synths/wavetable
 platforms: [macOS, Windows]
+platforms_note: "macOS 10.13+ · Windows 10+ (not ARM) · Also VST2 and NKS · installed and activated through Arturia Software Center"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 149
 price_eur: 149

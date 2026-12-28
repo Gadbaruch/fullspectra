@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Draw pan curves per band; the envelope followers and triggers add options."
 first_release: "2016-03"
 first_release_confidence: high
-last_update: "2022"
-last_update_note: "PanShaper 4 arrived with ShaperBox 3"
+last_update: "2026-04"
+last_update_note: "ShaperBox 3.6.3, the plug-in it runs in (KVR Audio news, 22 Apr 2026); PanShaper 4 itself arrived with ShaperBox 3"
 added: 2026-12-08
 differentiators:
   - text: "Draw panning curves for lows, mids and highs separately, synced to the beat or triggered by MIDI or audio."

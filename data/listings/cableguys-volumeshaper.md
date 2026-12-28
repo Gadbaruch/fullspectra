@@ -14,8 +14,8 @@ difficulty: beginner
 difficulty_reason: "One click loads a ducking curve; drawing your own, per band, takes a little longer."
 first_release: "2008-01"
 first_release_confidence: medium
-last_update: "2022-11"
-last_update_note: "Version 7 runs in ShaperBox 3, announced Nov 2022 (Synthtopia); later update dates not found"
+last_update: "2026-04"
+last_update_note: "ShaperBox 3.6.3, the plug-in it runs in (KVR Audio news, 22 Apr 2026); VolumeShaper 7 itself arrived with ShaperBox 3 in Nov 2022 (Synthtopia)"
 added: 2026-12-26
 keywords:
   - k: visual

@@ -10,7 +10,7 @@ price_usd: 99
 price_model: paid
 price_note: "List price $99 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
 difficulty: beginner
-difficulty_reason: "A few faders driving preset processing chains; no deep settings."
+difficulty_reason: "Pick one of seven group types, then set six knobs; there are no deeper settings."
 first_release: "2013"
 first_release_confidence: low
 last_update: "2026-06"
@@ -19,6 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Made for buses and grouped tracks rather than single instruments."
   - text: "Tony Maserati's chain from records by Jay-Z, Beyoncé and Black Eyed Peas."
+  - text: "Seven group types to start from: live drums, programmed drums, guitars, strings, keys, background vocals and master."
 peers_checked: 2026-12-28
 keywords:
   - k: lush
@@ -40,11 +41,13 @@ stores: []
 links:
   - label: Developer
     url: https://www.waves.com/plugins/maserati-grp
+  - label: "Manual (PDF)"
+    url: https://assets.wavescdn.com/pdf/plugins/maserati-grp.pdf
   - label: Waves forum
     url: https://forum.waves.com
 images:
   - src: /images/tools/waves-maserati-grp/product-1.webp
-    alt: "Maserati GRP interface"
+    alt: "Maserati GRP: sensitivity, lows, mids, highs, compress and output knobs beside a needle meter, above seven group type buttons"
     source: "Image: Waves"
     permission: "official product image from the waves.com plugins catalogue (https://media.wavescdn.com/images/products/plugins/600/maserati-grp.png), downloaded 2026-12-07; transparent margins trimmed"
 demos:
@@ -72,4 +75,4 @@ used_by_note: "Both quotes are published by the developer."
 ---
 
 ## Summary
-A group processor from mixer Tony Maserati, recreating his chain heard on hits by Jay-Z, Beyoncé and Black Eyed Peas, for buses and grouped tracks. For quick bus processing.
+A group processor from mixer Tony Maserati, recreating his chain heard on hits by Jay-Z, Beyoncé and Black Eyed Peas, for buses and grouped tracks. You pick the kind of group, set the input level, then adjust three tone knobs and gentle compression. For mixers who want to glue a group together quickly.

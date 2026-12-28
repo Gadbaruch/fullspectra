@@ -18,3 +18,4 @@ For data/listings/ssl-g3-multibuscomp.md. Never shown on the site.
 - 2026-12-26 peers checked against Capitol Mastering Compressor: comparative claims searched, all still hold (agent loop).
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/multiband when Dynamics was split into subcategories (agent loop).
+- 2026-12-28 audit: the product page now redirects to SSL's store, so Visit developer opens the store page and the duplicate store link is gone; $99 and the 14-day trial confirmed there.

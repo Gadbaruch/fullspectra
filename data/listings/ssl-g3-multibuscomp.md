@@ -38,13 +38,11 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-26
-url: https://solidstatelogic.com/products/g3-multibuscomp
-stores:
-  - label: "SSL store"
-    url: https://store.solidstatelogic.com/plug-ins/g3-multibuscomp
+url: https://store.solidstatelogic.com/plug-ins/g3-multibuscomp
+stores: []
 links:
   - label: "Developer"
-    url: https://solidstatelogic.com/products/g3-multibuscomp
+    url: https://store.solidstatelogic.com/plug-ins/g3-multibuscomp
 images:
   - src: /images/tools/ssl-g3-multibuscomp/interface.webp
     alt: "G3 MultiBusComp: low, mid and high compressors side by side, each with a needle meter and knobs, above a band graph"
