@@ -1,0 +1,15 @@
+# Bloom Synth Analogue: curator notes
+
+For data/listings/excite-audio-bloom-synth-analogue.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Named “Synth”, but filed under Samplers: it plays recordings of synths, with no oscillators of its own.
+- The hardware synths sampled are not named on the page.
+- The dollar price was not seen for this product by name: Plugin Boutique showed the same €59.99 list price as the sibling instruments sourced at $59.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers from the maker’s product page.

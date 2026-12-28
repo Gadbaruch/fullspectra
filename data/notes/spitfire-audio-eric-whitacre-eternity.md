@@ -51,3 +51,4 @@ For data/listings/spitfire-audio-eric-whitacre-eternity.md. Never shown on the s
 - 2026-12-27 peer check against Odin 2, Actuate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Orchid V: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against S.K.Y. Bass: comparative claims searched, nothing to change.
+- 2026-12-28 peer check against Usynth BOUNCE and CINEDREAM: comparative claims searched, nothing to change (agent loop).

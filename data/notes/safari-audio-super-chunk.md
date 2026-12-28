@@ -1,0 +1,14 @@
+# Super Chunk: curator notes
+
+For data/listings/safari-audio-super-chunk.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Artist quotes in the store’s pictures (Noam Wallenberg, Jagwar Twin, Ian James) are testimonials with no named work, so “used by” stays empty.
+- The store shows $49 on the page; $79 is the store’s own compare-at price.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style from the maker’s product page.

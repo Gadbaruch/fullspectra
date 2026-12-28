@@ -85,3 +85,4 @@ For data/listings/arturia-vocoder-v.md. Never shown on the site.
 - 2026-12-28 peer check against TAL-BassLine-101 and SH-2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PolyRex, XILS V+: “the only vocoder in this category” no longer holds beside XILS V+; reworded (agent loop).
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).

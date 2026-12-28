@@ -14,3 +14,4 @@ For data/listings/floe.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Samplers: it plays multisampled instruments, next to Decent Sampler. The maker prefers “sample library platform”.
+- 2026-12-28 peer check against the six new Bloom instruments: comparative claims searched, nothing to change (agent loop).

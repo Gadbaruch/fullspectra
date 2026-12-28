@@ -1,0 +1,14 @@
+# Bloom Bass Groove: curator notes
+
+For data/listings/excite-audio-bloom-bass-groove.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Filed under Samplers, like Bloom Ensemble Mallets and Bloom Mura Masa: it plays phrases and takes your own samples. The other candidate is Real instruments › Strings.
+- $59 comes from launch coverage; Plugin Boutique showed us euros only.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers from the maker’s product page.

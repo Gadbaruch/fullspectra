@@ -15,3 +15,4 @@ For data/listings/lemus-ko-mono-20.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: a fixed synth voice with a patch panel, not a modular system. Needs no ROM.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).

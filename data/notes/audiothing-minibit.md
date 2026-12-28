@@ -12,3 +12,4 @@ For data/listings/audiothing-minibit.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Analog-style next to the other 8-bit synths (Chips, Chip-O-Tronic); the maker calls it an 8-bit/chiptune style synthesizer.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).

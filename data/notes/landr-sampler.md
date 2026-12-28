@@ -16,3 +16,4 @@ For data/listings/landr-sampler.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Samplers: the developer calls it a "sample manager & instrument plugin"; Utilities > Sample management is the alternative.
 - 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against floe: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against the six new Bloom instruments: comparative claims searched, nothing to change (agent loop).

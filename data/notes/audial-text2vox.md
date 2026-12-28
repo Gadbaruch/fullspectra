@@ -13,3 +13,4 @@ For data/listings/audial-text2vox.md. Never shown on the site.
 ## History
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Voices: it is a singing voice you play from notes and lyrics.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
+- 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).

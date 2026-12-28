@@ -12,3 +12,4 @@ For data/listings/xils-lab-xils-v-plus.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Analog-style (string machines included): two of its three sections are playable synth sounds, and Arturia’s Vocoder V is there. The maker’s shop section is Vocoders, so Pitch & vocal is the alternative.
 - 2026-12-28 peer check against lemus-ob-poly-xp: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).

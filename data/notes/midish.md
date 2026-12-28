@@ -14,3 +14,4 @@ For data/listings/midish.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: the maker calls it a “MIDI sequencer/filter”.
+- 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).

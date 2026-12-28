@@ -1,0 +1,14 @@
+# Twinkle: curator notes
+
+For data/listings/sampleson-twinkle.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sound On Sound lists AAX; the maker lists only VST3, AU and a standalone app, and says Pro Tools is not supported. The listing follows the maker.
+- The manual sits in a folder the maker’s robots.txt closes to bots, so we link it but did not open it.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools from the maker’s product page.

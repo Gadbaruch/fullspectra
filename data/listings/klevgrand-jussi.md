@@ -20,6 +20,7 @@ first_release_confidence: "high"
 last_update: "2021-11"
 last_update_note: "iOS version 1.2.0 (App Store, 22 Nov 2021); the newer desktop version 1.2.2 has no date"
 added: 2026-12-24
+peers_checked: 2026-12-28
 keywords:
   - k: playful
     why: "A singing voice that you play from a keyboard, from soft vowels to shouting."

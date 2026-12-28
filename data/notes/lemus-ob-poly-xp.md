@@ -12,3 +12,4 @@ For data/listings/lemus-ob-poly-xp.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: an emulation of an analogue synth module.
+- 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).

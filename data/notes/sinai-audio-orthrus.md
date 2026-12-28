@@ -40,3 +40,4 @@ For data/listings/sinai-audio-orthrus.md. Never shown on the site.
 - 2026-12-28 peer check against LANDR Sampler and Cataract 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against floe: differentiators read, nothing to change (agent loop).
+- 2026-12-28 peer check against the six new Bloom instruments: comparative claims searched, nothing to change (agent loop).

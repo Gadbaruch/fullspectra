@@ -23,3 +23,4 @@ For data/listings/openutau.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-hollywood-choirs` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
+- 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).

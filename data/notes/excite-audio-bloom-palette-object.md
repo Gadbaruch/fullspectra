@@ -1,0 +1,13 @@
+# Bloom Palette Object: curator notes
+
+For data/listings/excite-audio-bloom-palette-object.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The dollar price was not seen for this product by name: Plugin Boutique showed the same €59.99 list price as the sibling instruments sourced at $59.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers from the maker’s product page.

@@ -1,0 +1,15 @@
+# Usynth SUAVE: curator notes
+
+For data/listings/ujam-usynth-suave.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Filed next to Usynth 2080. UJAM doesn’t say how the sound is made (oscillators, samples or both).
+- KAYTRANADA is an inspiration named by UJAM, not a user.
+- The Surprise button is seen in the interface picture.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style from the maker’s product page.

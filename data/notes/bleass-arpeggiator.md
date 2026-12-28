@@ -16,3 +16,4 @@ For data/listings/bleass-arpeggiator.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under MIDI tools: BLEASS describes it as an arpeggiator whose instances act as a MIDI source for other instruments.
 - 2026-12-26 peers checked against LK: comparative claims searched, all still hold (agent loop).
 - 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).

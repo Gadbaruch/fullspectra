@@ -1,0 +1,14 @@
+# Bloom Ensemble Strings: curator notes
+
+For data/listings/excite-audio-bloom-ensemble-strings.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Filed under Samplers, like Bloom Ensemble Mallets. The other candidate is Real instruments › Strings.
+- The page’s introduction names basses, cellos and violins; its preset list adds viola.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers from the maker’s product page.

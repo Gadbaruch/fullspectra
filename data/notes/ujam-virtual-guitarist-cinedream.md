@@ -1,0 +1,15 @@
+# Virtual Guitarist CINEDREAM: curator notes
+
+For data/listings/ujam-virtual-guitarist-cinedream.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- UJAM’s page says five amp models; its interface and Sound On Sound show six. The listing gives no number.
+- Filed under Hybrid, not Real instruments: UJAM’s own line is “Guitars that don’t sound like guitars”.
+- A testimonial by the composer Haukur Karlsson on UJAM’s page says he expects to use it; not counted as “used by”.
+- “Used by”: one shared search over the main magazines and Equipboard found nothing; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/hybrid from the maker’s product page.
