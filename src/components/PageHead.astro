@@ -3,7 +3,9 @@ import type { Resolved } from '../lib/taxonomy';
 import { href } from '../lib/taxonomy';
 import CategoryIcon from './CategoryIcon.astro';
 interface Props { ctx?: Resolved; title: string; intro?: string; crumbsOnly?: boolean }
-const { ctx, title, intro, crumbsOnly } = Astro.props;
+const { ctx, title, intro: full, crumbsOnly } = Astro.props;
+// Library pages show the first sentence only; the whole intro stays in the page description.
+const intro = ctx ? full?.split(/(?<=\.)\s+(?=[A-Z])/)[0] : full;
 const crumbs: { label: string; url: string }[] = [];
 if (ctx) {
   crumbs.push({ label: 'Library', url: '/' });

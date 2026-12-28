@@ -16,7 +16,7 @@ const extras = [g.demos.length ? `${g.demos.length === 1 ? 'a sound' : 'sounds'}
   <span class="pic"><ShelfPrint slug={(x ?? s)!.slug} cat={c} /></span>
   <span class="txt">
     <span class="ttl">{name}, explained from zero</span>
-    <span class="sub">New here? A {g.read_min}-minute read with {extras.join(', ')} and where to start.</span>
+    <span class="sub">{g.read_min} minutes: {extras.join(', ')}.</span>
   </span>
   <span class="go">Open the guide <span aria-hidden="true">→</span></span>
 </a>

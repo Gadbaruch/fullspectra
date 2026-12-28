@@ -44,7 +44,7 @@ const intro = 'Short, curated lists of tools for a use, a sound or a way of work
   .li:hover .li-title { color: var(--text-hi); }
   .li:has(.li-title:focus-visible) { outline: 2px solid var(--text-2b); outline-offset: 3px; }
   .li-title:focus-visible { outline: none; }
-  .li-premise { margin: 8px 0 16px; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: var(--text-2); }
+  .li-premise { margin: 8px 0 16px; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .li-thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: auto; }
   .li-thumbs img, .li-thumbs span { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; border-radius: 3px; background: var(--p2); }
   .li-meta { margin: 12px 0 0; font-size: 13px; font-weight: 400; color: var(--text-3b); }

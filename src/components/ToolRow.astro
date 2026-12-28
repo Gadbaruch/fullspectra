@@ -1,6 +1,6 @@
 ---
-// One tool in a list, read left to right: picture · name, maker, what it is in one sentence, what sets
-// it apart, feels · price, level, where it runs.
+// One tool in a list, read left to right: picture · name, maker, what it is in one short sentence,
+// feels · price, level, where it runs. What sets it apart is on the listing.
 // The whole row opens the listing (stretched link); the developer name, and feel tags on shelf
 // pages, are their own controls on top of it.
 import { LEVEL_COLOR, LEVEL_LABEL, leadOf, tagsOf, sceneOf, type Listing } from '../lib/listings';
@@ -18,14 +18,8 @@ const { item, index, feels = [], pick = false } = Astro.props;
 const d = item.data;
 const img = d.images[0];
 const scene = sceneOf(d);
-// Differentiators compare against the home shelf, so a row shown via `also_in` leaves them out.
 const node = Astro.url.pathname.replace(/^\/|\/$/g, '');
-const at = (p: string) => node !== '' && (p === node || p.startsWith(node + '/'));
 const lead = leadOf(item);
-// Skip points the sentence above already makes (most of their words are in it).
-const words = (t: string) => t.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [];
-const said = new Set(words(lead));
-const diffs = d.also_in.some(at) && !at(d.category) ? [] : d.differentiators.filter((x) => { const w = words(x.text); return w.filter((t) => said.has(t)).length < w.length * 0.6; });
 // What it is, unless the page is this exact shelf (where every row is the same kind).
 const kind = node === d.category ? '' : kindOf(d);
 ---
@@ -43,11 +37,6 @@ const kind = node === d.category ? '' : kindOf(d);
     </div>
     </div>
     <p class="row-summary">{lead}</p>
-    {diffs.length > 0 && (
-      <ul class="row-diffs" aria-label="What sets it apart">
-        {diffs.slice(0, 2).map((x) => <li>{x.text}</li>)}
-      </ul>
-    )}
     <div class="row-tags">
       {d.keywords.map((k) => feels.includes(k.k)
         ? <button type="button" class="kw row-tag" data-row-feel={k.k} aria-pressed="false" aria-label={`Filter by ${k.k}`} style={tint(keywordColor(k.k))}>{k.k}</button>
@@ -82,9 +71,6 @@ const kind = node === d.category ? '' : kindOf(d);
   .row-dev { font-size: 14px; color: var(--text-3b); text-decoration: none; }
   .row-dev:hover { color: var(--text-hi); }
   .row-summary { margin: 7px 0 0; max-width: 640px; font-size: 15px; line-height: 1.5; color: var(--text-strong); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-wrap: pretty; }
-  .row-diffs { margin: 8px 0 0; padding: 0; list-style: none; max-width: 640px; }
-  .row-diffs li { position: relative; padding: 2px 0 2px 16px; font-size: 14px; line-height: 1.5; color: var(--text-2b); }
-  .row-diffs li::before { content: '+'; position: absolute; left: 1px; color: var(--text-3b); }
   .row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   button.row-tag { border: 0; cursor: pointer; font-family: inherit; }
   .row-tag { text-decoration: none; transition: filter var(--ease); }
@@ -95,6 +81,7 @@ const kind = node === d.category ? '' : kindOf(d);
   .row-price-opt { font-size: 13px; color: var(--text-3b); }
   .row-level { margin-top: 6px; }
   .row-runs { margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--text-3b); }
+  @media (min-width: 1200px) { .row-summary { -webkit-line-clamp: 2; } }
   /* Phones: picture beside the name and price; the words below use the full width. */
   @media (max-width: 860px) {
     .row { grid-template-columns: 104px minmax(0, 1fr); gap: 0 14px; padding: 18px 0 20px; }
@@ -106,8 +93,7 @@ const kind = node === d.category ? '' : kindOf(d);
     .row-key > * { margin: 0; }
     .row-price { font-size: 16px; }
     .row-key .scene, .row-runs { display: none; } /* on the listing; here they only push the next tool away */
-    .row-summary, .row-diffs, .row-tags { grid-column: 1 / -1; max-width: none; }
-    .row-summary { margin-top: 12px; display: block; } /* the whole sentence, never cut */
-    .row-diffs li:nth-child(n + 2) { display: none; }
-  }
+    .row-summary, .row-tags { grid-column: 1 / -1; max-width: none; }
+    .row-summary { margin-top: 12px; }
+    }
 </style>

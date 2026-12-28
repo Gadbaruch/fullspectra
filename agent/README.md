@@ -6,7 +6,7 @@ desktop app's **Scheduled** tasks. Six tasks (plus "Fix Fullspectra flags"), one
 | Task | When | What | Playbook |
 |---|---|---|---|
 | Scout | 06:30, 18:30 | reads publication feeds, queues new tools, updates listings from news, adds mentions | `tasks/scout.md` |
-| Listings | hourly 07:05–00:05 | researches ~6 queued tools per run and publishes them (~100/day) | `tasks/listings.md` |
+| Listings | hourly 07:05–00:05 | researches ~12 queued tools per run and publishes them (~200/day) | `tasks/listings.md` |
 | Audit | 03:45 nightly | build/tests, broken links, re-verifies facts; Sundays improves the category tree | `tasks/audit.md` |
 | Stores | Mondays 05:00 | adds official-store price readers so the nightly price check sees more discounts | `tasks/stores.md` |
 | Makers | 01:30 nightly | goes looking for developers we don't list yet (GitHub topics, Hugging Face, plugin-format directories, Show HN, itch.io, App Store charts, empty shelves; a different pair of sources each weekday) and queues their best tools | `tasks/makers.md` |

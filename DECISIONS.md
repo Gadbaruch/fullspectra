@@ -355,3 +355,11 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - The scout reads new posts from maker accounts linked in our listings and a creator list (`agent/instagram.json`) with `npm run instagram`. It uses Business Discovery, which Meta documents as working without App Review for an app that serves only our own account; to be confirmed with the real token. Scraping, logging in and scrolling a feed stay banned (Instagram's terms).
 - Not used: hashtag search (needs App Review and business verification, covers 24 hours, hides usernames, leaves out ads).
 - Captions and state stay on the Mac in `~/.fullspectra/instagram/`; the token is in the keychain and lasts about 60 days.
+
+## 28 Dec 2026: Less text, easier to scan (Gad: "too text heavy… more readable for ADHD")
+- **Home:** the six categories showed three times, with about 50 shelf links. Now: one headline, one short line, one button (Find my next tool), six picture cards, then sounds and four lists. Each card's shelves open behind "13 kinds". "More lists" is gone; `/lists/` has them all.
+- **Everywhere:** body text weight 300 → 400 and lighter greys in the dark theme. Shelf and category pages show one sentence of intro (the full one stays in the page description).
+- **Tool rows:** the "+" points are gone and the sentence is held to 2–3 lines; the points are still on the listing. This replaces the 15 Dec "whole sentence" rule.
+- **Listing page:** the short version shows first. The rest of the summary, the reasons behind each feel, and mentions past the first two open on a tap. Nothing was deleted, so search engines and AI assistants still read it all.
+- **`/added/`:** Gad's daily check of what went live, by day, with pictures (last 14 days). Not linked and `noindex`, because the public feed was dropped on 7 Dec.
+- **200 listings a day** (was 100): 12 per hourly run, in two batches. Actual output was about 50–90 a day; on 28 Dec 83 of the 104 queued items were held (blocked sites, no official page), so the scout now keeps ≥ 250 workable items and a listings run tops up from the discovery list when short.

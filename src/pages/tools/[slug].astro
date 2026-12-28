@@ -4,6 +4,7 @@ import Sale from '../../components/Sale.astro';
 import Base from '../../layouts/Base.astro';
 import KeywordTag from '../../components/KeywordTag.astro';
 import Demo from '../../components/Demo.astro';
+import Mention from '../../components/Mention.astro';
 import Flag from '../../components/Flag.astro';
 import { resolvePath, href } from '../../lib/taxonomy';
 import { kindOf, kindColor } from '../../lib/kind';
@@ -104,6 +105,7 @@ const jsonLd = {
     },
   ],
 };
+const MENTIONS_SHOWN = 2;
 ---
 <Base title={toolTitle(d.name, d.developer, (ctx.sub ?? ctx.shelf ?? ctx.category).name)} description={clipText(summary)} ctx={ctx} image={d.images[0]?.src} jsonLd={jsonLd} noindex={d.fixture || d.status !== 'approved'}>
   <a class="back" href={backUrl} data-back>← Back to {backLabel}</a>
@@ -146,13 +148,11 @@ const jsonLd = {
       <div class="g-main" data-pagefind-ignore>
         <section class="block">
           <h2 class="h2">Mentions</h2>
-          {d.mentions.length ? d.mentions.map((m) => (
-            <a class="mention" href={m.url} {...ext}>
-              <span class="m-src">{m.outlet}<span class="m-date">{[m.date && fmtYearMonth(m.date), m.lang].filter(Boolean).join(' · ')}</span></span>
-              <span><span class="m-title">{m.title}</span><span class="m-note">{m.note}</span></span>
-              <span class="arr" aria-hidden="true">↗</span>
-            </a>
-          )) : <p class="none">No press mentions found yet.</p>}
+          {d.mentions.slice(0, MENTIONS_SHOWN).map((m) => <Mention m={m} />)}
+          {d.mentions.length > MENTIONS_SHOWN && (
+            <details class="fold"><summary>{d.mentions.length - MENTIONS_SHOWN} more</summary>{d.mentions.slice(MENTIONS_SHOWN).map((m) => <Mention m={m} />)}</details>
+          )}
+          {!d.mentions.length && <p class="none">No press mentions found yet.</p>}
         </section>
 
         <section class="block">
@@ -193,7 +193,7 @@ const jsonLd = {
         <p class="tool-kind" style={`--k:${kindColor(d.category)}`}>{kindOf(d)}</p>
         <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
         <div class="dev">by <a class="dev-link" href={`/developers/#${devSlug(d.developer)}`}>{d.developer}</a>{d.developer_note && <span class="dev-note"> · {d.developer_note}</span>}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
-        <div class="summary"><p class="lead">{lead}</p>{rest && <p>{rest}</p>}</div>
+        <div class="summary"><p class="lead">{lead}</p>{rest && <details class="fold"><summary>Read more</summary><p>{rest}</p></details>}</div>
         <div class="buy" data-pagefind-ignore>
           <div class="buy-top">
             <span class="act-price"><Price d={d} /></span>
@@ -204,7 +204,6 @@ const jsonLd = {
             <a class="rainbow act" href={d.url} {...ext} data-out="developer" data-slug={d.slug}>Visit developer ↗</a>
             {d.stores.map((s) => <a class="btn2 act" href={s.url} {...ext} data-out="store" data-slug={d.slug}>{s.label} ↗</a>)}
           </div>
-          <p class="go-note">Links go straight to the developer and official stores. We never host downloads.</p>
         </div>
         {d.differentiators.length > 0 && (
           <section class="block diffs" aria-labelledby="diffs-h">
@@ -214,7 +213,10 @@ const jsonLd = {
         )}
         <section class="block feels" aria-labelledby="feels-h">
           <h2 class="h2" id="feels-h">How it sounds and feels</h2>
-          <dl>{d.keywords.map((k) => <div class="why"><dt><KeywordTag k={k.k} large link /></dt><dd data-pagefind-ignore>{k.why}</dd></div>)}</dl>
+          <div class="feel-tags">{d.keywords.map((k) => <KeywordTag k={k.k} large link />)}</div>
+          <details class="fold" data-pagefind-ignore><summary>Why these words</summary>
+            <dl>{d.keywords.map((k) => <div class="why"><dt>{k.k}</dt><dd>{k.why}</dd></div>)}</dl>
+          </details>
         </section>
       </div>
       <div class="g-facts">
@@ -354,12 +356,14 @@ const jsonLd = {
   .buy-sum { font-size: 14px; line-height: 1.5; color: var(--text-2b); text-align: right; }
   .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .act { height: 42px; padding: 0 18px; font-size: 14.5px; font-weight: 500; text-decoration: none; }
-  .go-note { margin: 12px 0 0; font-size: 13px; line-height: 1.45; color: var(--text-3b); }
 
   .diffs ul { margin: 0; padding: 0; list-style: none; }
   .diffs li { position: relative; padding: 5px 0 5px 20px; font-size: 16px; line-height: 1.5; color: var(--text-strong); }
   .diffs li::before { content: '+'; position: absolute; left: 2px; color: var(--text-3b); }
+  .feel-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .feels .fold { margin-top: 8px; }
   .feels dl { margin: 0; }
+  .summary .fold { margin-top: 4px; }
   .why { display: grid; grid-template-columns: 136px 1fr; gap: 16px; align-items: start; padding: 7px 0; }
   .why dt { min-width: 0; }
   .why dd { margin: 0; padding-top: 2px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
@@ -378,13 +382,6 @@ const jsonLd = {
   .price-opts td { text-align: right; color: var(--text); white-space: nowrap; font-variant-numeric: tabular-nums; }
   .po-sub { display: block; font-size: 13px; color: var(--text-3b); }
 
-  .mention { display: grid; grid-template-columns: 140px 1fr 16px; gap: 20px; padding: 14px 0; border-top: 1px solid var(--hair); align-items: start; font-size: 15px; line-height: 1.45; color: var(--text); text-decoration: none; }
-  .mention:last-child { border-bottom: 1px solid var(--hair); }
-  .mention:hover .m-title { text-decoration: underline; text-underline-offset: 4px; }
-  .m-src { color: var(--text-2); }
-  .m-date, .m-note { display: block; margin-top: 3px; font-size: 13.5px; color: var(--text-3b); }
-  .m-title { display: block; font-weight: 500; }
-  .m-note { font-size: 14px; line-height: 1.5; color: var(--text-2b); }
 
   .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1px; }
   .place { display: block; padding: 14px 16px; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); color: var(--text); text-decoration: none; transition: background var(--ease); }
@@ -442,9 +439,6 @@ const jsonLd = {
     .summary .lead { font-size: 17px; }
     .buy { padding: 16px; }
     .actions .rainbow { flex: 1 1 100%; justify-content: center; }
-    .mention { grid-template-columns: minmax(0, 1fr) 16px; gap: 4px 12px; }
-    .m-src { grid-column: 1 / -1; display: flex; gap: 10px; font-size: 13.5px; }
-    .m-date { margin: 0; }
     /* Alternatives: compact rows, picture left. */
     .alt-sheet { grid-template-columns: minmax(0, 1fr); }
     .alt { flex-direction: row; align-items: center; }

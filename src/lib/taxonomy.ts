@@ -15,7 +15,7 @@ export const categories = (raw as { categories: Category[] }).categories;
 export const FEELS: readonly string[] = (raw as { feels: string[] }).feels;
 
 /** Top-level URL segments that a category slug must never take. */
-export const RESERVED = ['tools', 'feels', 'new', 'search', 'about', 'suggest', 'report', 'developers', 'rss.xml', 'sitemap.xml', 'api', 'llms.txt', 'llms-full.txt', 'privacy', 'ai', 'interview', 'kit'];
+export const RESERVED = ['tools', 'feels', 'new', 'added', 'search', 'about', 'suggest', 'report', 'developers', 'rss.xml', 'sitemap.xml', 'api', 'llms.txt', 'llms-full.txt', 'privacy', 'ai', 'interview', 'kit'];
 
 for (const c of categories) {
   for (const s of c.shelves) if (s.sub_shelves.some((x) => x.slug === 'learn')) throw new Error(`taxonomy: "learn" is reserved for guides (${c.slug}/${s.slug})`);

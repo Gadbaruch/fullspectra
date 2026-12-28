@@ -19,7 +19,7 @@ body {
   background: radial-gradient(120% 60% at 50% 0%, var(--bg-glow) 0%, var(--bg) 60%) no-repeat, var(--bg);
   color: var(--text);
   font-family: var(--font);
-  font-weight: 300;
+  font-weight: 400;
   -webkit-font-smoothing: antialiased;
 }
 img, svg { display: block; }
@@ -37,6 +37,11 @@ a.row, a.kidtile, a.shelf, a.crumb { text-decoration: none; }
 .sheet > * { box-shadow: 0 0 0 1px var(--border-2); }
 .sheet--3 { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
 .sheet--tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); margin-bottom: 34px; }
+
+/* Folded extras: the short version shows, the rest opens on a tap (and stays in the HTML for search). */
+.fold > summary { display: inline-flex; align-items: center; min-height: 36px; font-size: 14px; color: var(--text-2b); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 4px; cursor: pointer; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary:hover { color: var(--text-hi); }
 
 .fixture-flag { font-family: var(--mono); font-size: 9px; letter-spacing: 1.5px; color: var(--flag); opacity: .8; }
 

@@ -1,13 +1,21 @@
 # Listings — research and publish new tools
 
-Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). Follow
+Runs hourly through the day (18 runs); target 12 listings per run (~200 a day; Gad, 28 Dec 2026).
+200 is a target, not a quota: never publish a thinner listing to reach it. Follow
 `agent/LOOP.md` first.
 
 ## Steps
 1. Take the highest-`score` `queued` items from `agent/queue.json` (oldest `added` breaks ties).
    Skip items with `status: claimed` (another session is researching them) unless `claimed_at` is
    more than 6 hours old; then treat them as `queued` again.
-   Take 6; take fewer when they're big (DAWs, environments) and stop at the time budget.
+   Items with a `reason` are **held** (checked before, something blocked them): pass over them,
+   except up to 2 per run whose reason is over 14 days old; re-check those and re-date the reason,
+   or mark them `skipped` if nothing changed.
+   Take 12, as two batches of 6 with one commit and one live check each; take fewer when they're big
+   (DAWs, environments) and stop at the time budget.
+   **Fewer than 12 workable items?** Fill the gap yourself from `reports/discovery/candidates.json`
+   (most outlets / recent mentions first, not listed, not in the queue under any status), adding them
+   to the queue in the scout's format, then carry on.
 2. For each, run the full flow in the repo's `skills/music-tool-listing.md`: read that file, not
    any music-tool-listing skill loaded in the session, which may be an older version (duplicate check, facts from the
    developer's own site and official stores, reality check, classify into the deepest fitting
@@ -26,8 +34,8 @@ Runs hourly through the day (18 runs); target ~6 listings per run (~100 a day). 
    where it genuinely fits the list's premise and `how_picked` (one-line `why` from the listing's
    facts, no prices except "free", 8–14 picks per list, update stated counts such as "Four are
    free", set `updated`). Never create new lists. Same commit as the listings.
-6. Update the queue (`status: listed`, `slug`), `npm run build`, then publish all of this run's
-   listings in **one** commit: `listings: +N (<names>)`.
+6. Update the queue (`status: listed`, `slug`), `npm run build`, then publish each
+   batch in **one** commit: `listings: +N (<names>)`.
 
 ## Quality bar (a fast listing is still a careful listing)
 - **Differentiators (schema v13+):** 2–4 `differentiators`, each one sentence (≤ 200 chars) on

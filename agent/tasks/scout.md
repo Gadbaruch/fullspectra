@@ -57,7 +57,9 @@ current from the news. Follow `agent/LOOP.md` first.
    (`"kind": "developer"` or `"github"`). New editorial outlets only if their robots.txt allows
    Anthropic crawlers. Never retailer deal feeds or social platforms.
 5. Also queue from `reports/discovery/candidates.json`: the top candidates not yet in the queue
-   (most outlets / recent mentions first), enough that the queue holds ≥ 150 `queued` items.
+   (most outlets / recent mentions first), enough that the queue holds ≥ 250 **workable** items:
+   `queued` and without a `reason` (a `reason` means held: a site that blocks us, no official page…).
+   The listings task uses up to ~200 a day (Gad, 28 Dec 2026).
    Think wider than plugin stores too: open-source tools (GitHub topics such as `synthesizer`,
    `daw`, `audio-plugin`, `live-coding`), web audio toys, iOS/Android music apps, AI music
    models on Hugging Face with clear licences.

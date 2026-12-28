@@ -1,0 +1,26 @@
+---
+// One press mention: outlet and date, headline, our one-line note. The whole row is the link out.
+import { fmtYearMonth, type Listing } from '../lib/listings';
+interface Props { m: Listing['data']['mentions'][number] }
+const { m } = Astro.props;
+---
+<a class="mention" href={m.url} rel="nofollow noopener" target="_blank">
+  <span class="m-src">{m.outlet}<span class="m-date">{[m.date && fmtYearMonth(m.date), m.lang].filter(Boolean).join(' · ')}</span></span>
+  <span><span class="m-title">{m.title}</span><span class="m-note">{m.note}</span></span>
+  <span class="arr" aria-hidden="true">↗</span>
+</a>
+<style>
+  .mention { display: grid; grid-template-columns: 140px 1fr 16px; gap: 20px; padding: 14px 0; border-top: 1px solid var(--hair); align-items: start; font-size: 15px; line-height: 1.45; color: var(--text); text-decoration: none; }
+  .mention:last-child { border-bottom: 1px solid var(--hair); }
+  .mention:hover .m-title { text-decoration: underline; text-underline-offset: 4px; }
+  .m-src { color: var(--text-2); }
+  .m-date, .m-note { display: block; margin-top: 3px; font-size: 13.5px; color: var(--text-3b); }
+  .m-title { display: block; font-weight: 500; }
+  .m-note { font-size: 14px; line-height: 1.5; color: var(--text-2b); }
+  .arr { color: var(--text-3b); }
+  @media (max-width: 860px) {
+    .mention { grid-template-columns: minmax(0, 1fr) 16px; gap: 4px 12px; }
+    .m-src { grid-column: 1 / -1; display: flex; gap: 10px; font-size: 13.5px; }
+    .m-date { margin: 0; }
+  }
+</style>

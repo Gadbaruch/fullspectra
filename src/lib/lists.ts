@@ -14,8 +14,8 @@ export const LIST_GROUP_LABEL = {
   character: 'Sound and character',
 } as const;
 
-/** One list per theme on the home page, in this order. */
-export const HOME_LISTS = ['never-made-music', 'struggling-to-mix', 'creative-slump', 'learn-sound-design', 'drum-and-bass', 'ai-in-the-studio', 'classic-hardware'];
+/** The few lists shown on the home page, in this order; the rest are one tap away on /lists/. */
+export const HOME_LISTS = ['never-made-music', 'struggling-to-mix', 'creative-slump', 'learn-sound-design'];
 
 export const listHref = (slug: string) => `/lists/${slug}/`;
 

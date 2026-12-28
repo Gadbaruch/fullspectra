@@ -1,0 +1,60 @@
+---
+// Gad's daily check: every tool that went live, newest day first, as pictures. Linked from nowhere and
+// kept out of search engines on purpose (the public "New & weird" feed was dropped on 7 Dec 2026).
+import Base from '../layouts/Base.astro';
+import { getListings, fmtDate, priceLabel } from '../lib/listings';
+import { kindOf, kindColor } from '../lib/kind';
+import { href } from '../lib/taxonomy';
+const DAYS = 14;
+const byDay = new Map<string, Awaited<ReturnType<typeof getListings>>>();
+for (const e of (await getListings()).filter((e) => !e.data.fixture)) {
+  const k = e.data.added.toISOString().slice(0, 10);
+  byDay.set(k, [...(byDay.get(k) ?? []), e]);
+}
+const days = [...byDay].sort((a, b) => b[0].localeCompare(a[0])).slice(0, DAYS)
+  .map(([day, items]) => ({ day, date: new Date(day), items: items.sort((a, b) => a.data.category.localeCompare(b.data.category) || a.data.name.localeCompare(b.data.name)) }));
+const weekday = (d: Date) => d.toLocaleDateString('en', { weekday: 'long', timeZone: 'UTC' });
+---
+<Base title="Added each day" description="Tools added to Fullspectra, day by day." showTree={false} noindex kitPopup={false}>
+  <h1>Added each day</h1>
+  <nav class="days" aria-label="Days">
+    {days.map((d) => <a href={`#d-${d.day}`}><b>{d.items.length}</b>{weekday(d.date).slice(0, 3)} {d.date.getUTCDate()}</a>)}
+  </nav>
+  {days.map((d) => (
+    <section id={`d-${d.day}`} aria-labelledby={`h-${d.day}`}>
+      <h2 id={`h-${d.day}`}>{weekday(d.date)} <span>{fmtDate(d.date)} · {d.items.length} {d.items.length === 1 ? 'tool' : 'tools'}</span></h2>
+      <ul>
+        {d.items.map(({ data: t }) => (
+          <li><a href={href.tool(t.slug)}>
+            {t.images[0] ? <img src={t.images[0].src} alt="" loading="lazy" /> : <span class="noimg">No picture</span>}
+            <span class="kind" style={`--k:${kindColor(t.category)}`}>{kindOf(t)}</span>
+            <span class="name">{t.name}</span>
+            <span class="meta">{t.developer} · {priceLabel(t)}</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+<style>
+  h1 { margin: 0 0 18px; font-size: 32px; font-weight: 500; letter-spacing: -.6px; color: var(--text-hi); }
+  .days { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+  .days a { display: flex; flex-direction: column; min-width: 68px; padding: 10px 12px; font-size: 13px; color: var(--text-2b); text-decoration: none; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); }
+  .days a:hover { background: var(--p0); }
+  .days b { font-size: 22px; font-weight: 500; line-height: 1.2; color: var(--text-hi); }
+  section { margin-bottom: 44px; scroll-margin-top: 16px; }
+  h2 { margin: 0 0 14px; font-size: 22px; font-weight: 500; color: var(--text-hi); }
+  h2 span { margin-left: 8px; font-size: 15px; font-weight: 400; color: var(--text-2b); }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 22px 16px; }
+  li { min-width: 0; }
+  li a { display: block; color: var(--text); text-decoration: none; }
+  img, .noimg { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); }
+  .noimg { display: grid; place-items: center; font-size: 13px; color: var(--text-3b); }
+  .kind, .name, .meta { display: block; overflow-wrap: anywhere; }
+  .kind { margin-top: 10px; font-size: 12.5px; color: var(--k); }
+  :global(html[data-theme='light']) .kind { color: color-mix(in oklab, var(--k) 45%, #000); }
+  .name { margin-top: 2px; font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--text-hi); }
+  li a:hover .name { text-decoration: underline; text-underline-offset: 4px; }
+  .meta { margin-top: 2px; font-size: 13px; color: var(--text-2b); }
+  @media (max-width: 620px) { ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 27px; } }
+</style>

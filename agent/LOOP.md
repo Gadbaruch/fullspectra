@@ -6,7 +6,7 @@ lives in the repo (`agent/queue.json`, `agent/state/`, `reports/loop/`) and is p
 
 Gad's standing decisions (8 Dec 2026): **everything goes live** — listings, fixes, backfills and
 category-tree changes publish straight to `main` with no approval step; Gad fixes after the fact.
-Target ~100 new listings a day. Reports go to a daily log file in the repo.
+Target ~200 new listings a day (raised from 100 by Gad, 28 Dec 2026); quality rules unchanged. Reports go to a daily log file in the repo.
 
 ## 1. Start
 ```bash
