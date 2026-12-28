@@ -38,3 +38,4 @@ For data/listings/slate-digital-mo-tt.md. Never shown on the site.
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/multiband when Dynamics was split into subcategories (agent loop).
 - 2026-12-28 peer check against Future MB: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Fusion HF Compressor: comparative claims searched, nothing to change (agent loop).

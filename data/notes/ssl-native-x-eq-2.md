@@ -1,0 +1,13 @@
+# SSL Native X-EQ 2: curator notes
+
+For data/listings/ssl-native-x-eq-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Chris Lord-Alge is quoted on X-EQ 2 in a Mix press item according to search results, but Mix answered 429 twice, so it is not listed as a “used by”.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under EQ & filter: “24-band parametric EQ” per the developer.

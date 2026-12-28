@@ -1,0 +1,14 @@
+# Things – Fold: curator notes
+
+For data/listings/audiothing-things-fold.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Desktop price: Plugin Boutique’s crossed-out €19.31 with VAT, and videos calling it a $19 plug-in; AudioThing’s own price did not load.
+- No press cited: Bedroom Producers Blog covered it but refuses our requests (403).
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Saturation & distortion: “dynamic wavefolder” for “dynamic saturation” per the developer.

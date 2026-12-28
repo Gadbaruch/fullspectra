@@ -1,0 +1,15 @@
+# Verberate Immersive 2: curator notes
+
+For data/listings/acon-digital-verberate-immersive-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The product page says layouts up to 7.1.6; the 2.3 news on the maker’s blog and in Sound On Sound says 9.1.6.
+- First release: April 2019 is from the maker’s advance announcement as shown in search results; the page itself was not opened.
+- UI: the picture is the one the maker labels “new UI”.
+- “Used by” are quotes and an interview on the maker’s site; the video series, Equipboard and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Reverb, beside Verberate 2.

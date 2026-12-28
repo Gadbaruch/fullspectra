@@ -56,3 +56,4 @@ For data/listings/arturia-rev-spring-636.md. Never shown on the site.
 - 2026-12-28 audit: price re-checked on the product page, no change.
 - 2026-12-28 peer check against Environments: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Temperance Lite: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).

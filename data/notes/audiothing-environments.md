@@ -13,3 +13,4 @@ For data/listings/audiothing-environments.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Reverb: “Acoustic Spaces Reverb Plugin” per the developer.
 - 2026-12-28 peer check against Temperance Lite: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).

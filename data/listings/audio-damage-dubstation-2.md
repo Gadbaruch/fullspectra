@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 2.4.3 on the App Store, 14 Oct 2026"
 added: 2026-12-28
+peers_checked: 2026-12-28
 keywords:
   - k: warm
     why: "The top end rolls off and saturation builds with each repeat."

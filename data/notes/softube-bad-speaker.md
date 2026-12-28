@@ -1,0 +1,13 @@
+# Bad Speaker: curator notes
+
+For data/listings/softube-bad-speaker.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- dälek appears in Softube’s own video about the plug-in; the video was not watched, so no “used by” is claimed.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Saturation & distortion: “lo-fi speaker distortion plug-in” per the developer.

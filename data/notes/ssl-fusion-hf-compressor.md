@@ -1,0 +1,13 @@
+# SSL Fusion HF Compressor: curator notes
+
+For data/listings/ssl-fusion-hf-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- A live engineer in Mix uses this circuit on the Fusion hardware; hardware use is not listed as use of the plug-in.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Dynamics › Multiband, which takes anything that treats frequency ranges separately; compressors was the alternative.

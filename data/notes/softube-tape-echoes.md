@@ -1,0 +1,13 @@
+# Tape Echoes: curator notes
+
+For data/listings/softube-tape-echoes.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Which hardware was modelled: Softube does not say.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Delay: “vintage tape echo” per the developer; Softube’s Echoes in the same category is a separate product.

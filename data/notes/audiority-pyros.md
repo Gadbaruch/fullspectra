@@ -1,0 +1,13 @@
+# Pyros: curator notes
+
+For data/listings/audiority-pyros.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture shows version 2.1; 2.3 replaced the algorithm list with a menu.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, Mix, Tape Op, Attack and Sonicstate only; Equipboard, the video series and Reddit were not searched.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Saturation & distortion: “aggressive multi-mode distortion unit” per the developer.

@@ -12,3 +12,4 @@ For data/listings/ssl-fusion-vintage-drive.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Saturation & distortion, beside SSL Fusion Transformer: “harmonic saturation” per the developer. Taken from the discovery candidates to fill the run.
+- 2026-12-28 peer check against Bad Speaker, Pyros, Things – Fold: comparative claims searched, nothing to change (agent loop).

@@ -17,3 +17,4 @@ For data/listings/cloudreverb.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/reverb: the README calls it a plug-in for algorithmic reverb. Control behaviour from the CloudSeed manual the README points to.
 - 2026-12-28 peer check against Environments: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Temperance Lite: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against SSL Native FlexVerb, Verberate Immersive 2, BLEASS Spectral Reverb: comparative claims searched, nothing to change (agent loop).

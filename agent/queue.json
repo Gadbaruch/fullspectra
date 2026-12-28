@@ -21660,6 +21660,176 @@
    "status": "listed",
    "added": "2026-12-28",
    "slug": "eventide-temperance-lite"
+  },
+  {
+   "name": "SSL Fusion Violet EQ",
+   "developer": "Solid State Logic",
+   "url": "https://store.solidstatelogic.com/plug-ins/ssl-fusion-violet-eq-plug-in",
+   "why": "discovery candidate: Effects / EQ; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/8681-SSL-Fusion-Violet-EQ",
+    "https://www.gearnews.com/ssl-fusion-violet-eq-plug-in-2-band-shelving-eq-of-hardware-origin/",
+    "https://www.gearnews.com/crazy-deal-ssl-fusion-violet-eq-is-down-almost-90-percent-right-now/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-fusion-violet-eq"
+  },
+  {
+   "name": "SSL Fusion HF Compressor",
+   "developer": "Solid State Logic",
+   "url": "https://store.solidstatelogic.com/plug-ins/fusion-hf-compressor",
+   "why": "discovery candidate: Effects / Compressor; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/8680-SSL-Fusion-HF-Compressor",
+    "https://www.gearnews.com/ssl-fusion-hf-compressor-plug-in-smooth-compression-and-tape-roll-off/",
+    "https://www.gearnews.com/ssl-fusion-hf-compressor-is-down-85-percent-for-a-limited-time/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-fusion-hf-compressor"
+  },
+  {
+   "name": "SSL Native X-EQ 2",
+   "developer": "Solid State Logic",
+   "url": "https://store.solidstatelogic.com/plug-ins/ssl-native-x-eq-2",
+   "why": "discovery candidate: Effects / EQ; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/8665-SSL-Native-X-EQ-2",
+    "https://www.gearnews.com/ssl-native-x-eq-studio/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-native-x-eq-2"
+  },
+  {
+   "name": "SSL Native FlexVerb",
+   "developer": "Solid State Logic",
+   "url": "https://store.solidstatelogic.com/plug-ins/ssl-native-flexverb",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/8661-SSL-Native-FlexVerb",
+    "https://www.gearnews.com/deal-ssl-native-flexverb/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-native-flexverb"
+  },
+  {
+   "name": "Tape Echoes",
+   "developer": "Softube",
+   "url": "https://www.softube.com/products/plug-ins/tape-echoes",
+   "why": "discovery candidate: Effects / Delay; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/7729-Tape-Echoes",
+    "https://www.gearnews.com/softube-makes-tape-delays-lovingly-dirty-again-with-new-tape-echoes-plug-in/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-tape-echoes"
+  },
+  {
+   "name": "Bad Speaker",
+   "developer": "Softube",
+   "url": "https://www.softube.com/products/plug-ins/bad-speaker",
+   "why": "discovery candidate: Effects / Distortion; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/12184-Bad-Speaker",
+    "https://bedroomproducersblog.com/2025/05/05/audio-deluxe-softube-bad-speaker/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-bad-speaker"
+  },
+  {
+   "name": "KR-55C Drum Machine",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/kr-55c",
+   "why": "discovery candidate: Instruments / Drum Machine; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/14523-KR-55C-Drum-Machine",
+    "https://www.synthtopia.com/content/2025/03/11/cherry-audio-intros-kr-55c-drum-machine-vst/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "cherry-audio-kr-55c"
+  },
+  {
+   "name": "Verberate Immersive 2",
+   "developer": "Acon Digital",
+   "url": "https://acondigital.com/products/verberate-immersive/",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/5384-Verberate-Immersive-2",
+    "https://www.soundonsound.com/news/acon-digital-release-verberate-immersive-23"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "acon-digital-verberate-immersive-2"
+  },
+  {
+   "name": "Pyros",
+   "developer": "Audiority",
+   "url": "https://www.audiority.com/shop/pyros/",
+   "why": "discovery candidate: Effects / Distortion; named by 1 outlet(s): Gearnews",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/3451-Pyros",
+    "https://www.gearnews.com/audiority-pyros-1-plug-in-20-distortions/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiority-pyros"
+  },
+  {
+   "name": "Things – Fold",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/effects/things-fold/",
+   "why": "discovery candidate: Effects / Distortion; named by 1 outlet(s): Bedroom Producers Blog",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/12378-Things-Fold",
+    "https://bedroomproducersblog.com/2025/10/20/audiothing-things-fold/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-things-fold"
+  },
+  {
+   "name": "BLEASS Tides",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/tides/",
+   "why": "discovery candidate: Effects / Delay; named by 1 outlet(s): Synthtopia",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/14663-BLEASS-Tides",
+    "https://www.synthtopia.com/content/2025/03/27/bleass-releases-tides-delay-processor-plugin/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-tides"
+  },
+  {
+   "name": "BLEASS Spectral Reverb",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/spectral-reverb/",
+   "why": "discovery candidate: Effects / Reverb; named by 1 outlet(s): Sound on Sound",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17956-BLEASS-Spectral-Reverb",
+    "https://www.soundonsound.com/reviews/bleass-spectral-reverb"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-spectral-reverb"
   }
  ]
 }

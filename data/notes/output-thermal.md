@@ -50,3 +50,4 @@ For data/listings/output-thermal.md. Never shown on the site.
 - 2026-12-28 peer check against LA-210: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Dawesome HATE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Fusion Vintage Drive: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Bad Speaker, Pyros, Things – Fold: comparative claims searched, nothing to change (agent loop).

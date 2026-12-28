@@ -17,3 +17,4 @@ For data/listings/goodhertz-la-210.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Saturation & distortion like Tupe: clip and tape are two of its three stages, and the maker sells it as gnarly analog colour.
 - 2026-12-28 peer check against Dawesome HATE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Fusion Vintage Drive: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peer check against Bad Speaker, Pyros, Things – Fold: comparative claims searched, nothing to change (agent loop).
