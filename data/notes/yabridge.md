@@ -19,3 +19,4 @@ For data/listings/yabridge.md. Never shown on the site.
 - 2026-12-16 differentiators compared with the live listings in workstations/plugin-hosts
 - 2026-12-19 differentiators re-checked against new shelf peer Cocon (Daniel Pompougnac); all hold (agent loop).
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
+- 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).

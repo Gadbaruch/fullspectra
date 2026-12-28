@@ -22665,9 +22665,10 @@
     "https://bedroomproducersblog.com/2025/10/09/noiseworks-transplit-free/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "noiseworks-transplit"
   },
   {
    "name": "Little Labs - Voice of God",
@@ -26774,9 +26775,10 @@
     "https://lemusdev.org/ro-mono-303/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-ro-mono-303"
   },
   {
    "name": "ko-mono-20",
@@ -26788,9 +26790,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-ko-mono-20"
   },
   {
    "name": "mo-mono-mmd",
@@ -26802,9 +26805,10 @@
     "https://lemusdev.org/"
    ],
    "score": 4,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "lemus-mo-mono-mmd"
   },
   {
    "name": "ev-fx-3000",
@@ -26886,9 +26890,10 @@
     "https://www.morphoice.com/polymorph"
    ],
    "score": 7,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-polymorph"
   },
   {
    "name": "EightyEight",
@@ -26899,9 +26904,10 @@
     "https://www.morphoice.com/eightyeight"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-eightyeight"
   },
   {
    "name": "EightySix",
@@ -26912,9 +26918,10 @@
     "https://www.morphoice.com/eightysix"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-eightysix"
   },
   {
    "name": "EightyTen",
@@ -26925,9 +26932,10 @@
     "https://www.morphoice.com/eightyten"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-eightyten"
   },
   {
    "name": "Unstable",
@@ -26938,9 +26946,10 @@
     "https://www.morphoice.com/unstable"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-unstable"
   },
   {
    "name": "HexaDrum",
@@ -26951,9 +26960,10 @@
     "https://www.morphoice.com/hexadrum"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "morphoice-hexadrum"
   },
   {
    "name": "HeatBurn",
@@ -26966,7 +26976,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "held 2026-12-28: the maker’s page says it is no longer sold, and is being updated for an effects suite"
   },
   {
    "name": "TapeWow",
@@ -26979,7 +26990,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "held 2026-12-28: the maker’s page says it is no longer sold, and is being updated for an effects suite"
   },
   {
    "name": "MQP-1A",
@@ -26992,7 +27004,8 @@
    "score": 3,
    "status": "queued",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "held 2026-12-28: the maker’s page says it is no longer sold, and is being updated for an effects suite"
   },
   {
    "name": "WingMen",
@@ -27016,8 +27029,9 @@
     "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "studiologic-numa-player-3"
   },
   {
    "name": "StudioPort",
@@ -27029,9 +27043,10 @@
     "https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dubspot-studioport"
   },
   {
    "name": "Oxo Synth2",
@@ -27043,9 +27058,10 @@
     "https://github.com/chab/oxo_synth2"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-28",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "oxo-music-synth2"
   },
   {
    "name": "AddStation",
@@ -27055,8 +27071,9 @@
     "https://synthanatomy.com/2026/12/virsyn-addstation-futuristic-additive-synthesizer-with-morph-sequencing-for-ios.html"
    ],
    "score": 4,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "virsyn-addstation"
   },
   {
    "name": "SnapTune",

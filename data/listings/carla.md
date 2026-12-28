@@ -29,7 +29,7 @@ differentiators:
   - text: "Two ways to run plugins: a rack that processes them top to bottom, or a patchbay where you wire audio and MIDI ports yourself; with JACK, each plugin can also be its own client."
   - text: "Loads LADSPA, DSSI, LV2, VST2, VST3 and AU plugins plus SF2, SF3 and SFZ sound banks, and itself runs inside a DAW as an LV2 or VST2 plugin."
   - text: "Plugin parameters can be automated by MIDI CC, and the whole host controlled over the network with OSC."
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 tags: [open-source]
 industry_use: none found
 risk_label: none

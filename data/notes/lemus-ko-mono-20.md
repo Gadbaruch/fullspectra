@@ -1,0 +1,16 @@
+# ko-mono-20: curator notes
+
+For data/listings/lemus-ko-mono-20.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the earliest build seen on GitHub is 0.1.5, 16 December 2026; earlier ones may exist.
+- No video or press article about this one found; the maker’s page has audio demos.
+- Uses a lot of CPU at extreme settings, by the maker’s own figures.
+- Gearnews (28 Dec 2026) says the developer codes with AI.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: a fixed synth voice with a patch panel, not a modular system. Needs no ROM.

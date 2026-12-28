@@ -41,3 +41,4 @@ For data/listings/arturia-synclavier-v.md. Never shown on the site.
 - 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Six Sines: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 audit: price re-checked on the product page, no change.
+- 2026-12-28 peers checked against virsyn-addstation: differentiators read, nothing to change (agent loop).

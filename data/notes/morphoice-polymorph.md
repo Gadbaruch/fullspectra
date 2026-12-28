@@ -1,0 +1,14 @@
+# Polymorph (ПОЛИМОРФ): curator notes
+
+For data/listings/morphoice-polymorph.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The €49 price is from SYNTH ANATOMY; the maker’s page only says a licence costs money from 1 January. Check the Gumroad price then.
+- A second YouTube video about a Polivoks plug-in (kTy6-I6ONtM) was left out: its title does not say which one.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled two-oscillator synth. List price used, not the launch offer.

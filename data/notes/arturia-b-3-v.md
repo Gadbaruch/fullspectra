@@ -44,3 +44,4 @@ For data/listings/arturia-b-3-v.md. Never shown on the site.
 - 2026-12-26 peers checked against The Grand 3, SRX PIANO II: differentiators read, none broken.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
 - 2026-12-27 peer check against iKeys: tonewheel claim reworded, since iKeys also has organ sounds
+- 2026-12-28 peers checked against studiologic-numa-player-3: differentiators read, nothing to change (agent loop).

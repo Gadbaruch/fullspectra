@@ -1,0 +1,14 @@
+# Oxo Synth2: curator notes
+
+For data/listings/oxo-music-synth2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Independent project: the maker says they wrote to Daichi Laboratory twice and got no reply.
+- The picture shows version 1.0; 1.1.13 is current.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: Synth1 is a virtual analogue synth.

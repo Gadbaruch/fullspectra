@@ -39,3 +39,4 @@ For data/listings/arturia-dx7-v.md. Never shown on the site.
 - 2026-12-26 peers checked against F.'em: all differentiators read, none broken.
 - 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Six Sines: comparative claims searched, nothing to change (agent loop).
+- 2026-12-28 peers checked against virsyn-addstation: differentiators read, nothing to change (agent loop).

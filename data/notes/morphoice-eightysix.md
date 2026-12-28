@@ -1,0 +1,14 @@
+# EightySix: curator notes
+
+For data/listings/morphoice-eightysix.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page says arpeggio, hold and tuning are not in yet; the changelog and the panel show an arpeggiator. The listing leaves it out.
+- The screenshot shows version 1.1.0; 1.2.0 is current.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled Juno-6 emulation.

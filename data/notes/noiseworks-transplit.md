@@ -1,0 +1,15 @@
+# TranSplit: curator notes
+
+For data/listings/noiseworks-transplit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: the maker’s page fills its price in by script, so $49 comes from search results.
+- Bedroom Producers Blog has articles on it but refuses us (403); not cited.
+- Given away for a limited time in 2023 and, by a Bedroom Producers Blog headline, October 2025.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers: the maker calls it a transient shaper.

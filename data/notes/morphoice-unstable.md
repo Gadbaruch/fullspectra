@@ -1,0 +1,13 @@
+# UNSTABLE: curator notes
+
+For data/listings/morphoice-unstable.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The videos show earlier versions; Unstable was free while in beta.
+- “Used by”: Marius de Vries is quoted on the maker’s page only; no independent source found.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled CS-80 emulation.

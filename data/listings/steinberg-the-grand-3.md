@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2019"
 last_update_note: "v3.2.0, which added AAX (KVR, seen in search results); later maintenance dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-28
 keywords:
   - k: realistic
     why: "Up to 20 velocity samples per key, with pedal and hammer noises."

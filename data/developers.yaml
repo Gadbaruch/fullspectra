@@ -8664,3 +8664,45 @@ carlos-hernandez-olivan:
   about: "Researcher behind the Python music analysis library musicaiz."
   checked: false
   source: https://github.com/carlosholivan/musicaiz
+
+morphoice:
+  name: Morphoice
+  site: https://www.morphoice.com/
+  kind: indie
+  based: Germany
+  size: solo
+  about: Synthwave producer who makes circuit-modelled versions of vintage synths and drum machines.
+  checked: false
+  source: https://www.morphoice.com/about
+
+lemus:
+  name: Lemus
+  site: https://lemusdev.org/
+  kind: open-source
+  about: 'Legacy Electronic Music Systems: free, open-source emulations of classic synths, drum machines and effects.'
+  checked: false
+  source: https://lemusdev.org/about/
+
+oxo-music:
+  name: OXO-Music
+  site: https://oxo-music.com/
+  kind: indie
+  about: François Chabloz’s label for music apps; makes Oxo Synth2.
+  checked: false
+  source: https://oxo-music.com/products/oxo_synth2
+
+dubspot:
+  name: Dubspot
+  site: https://blog.dubspot.com/
+  kind: company
+  about: Known for its electronic music tutorials; now also makes music apps and plug-ins.
+  checked: false
+  source: https://blog.dubspot.com/studioport-desktop-vsts-iphone-ipad
+
+noiseworks:
+  name: NoiseWorks
+  site: https://noiseworksaudio.com/
+  kind: company
+  about: NoiseWorks GmbH, maker of the VoiceAssist, GainAim, Enshape and TranSplit plug-ins.
+  checked: false
+  source: https://noiseworksaudio.com/products/transplit/

@@ -1,0 +1,15 @@
+# EightyEight: curator notes
+
+For data/listings/morphoice-eightyeight.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page says 16 voices per layer, the changelog 32 since 1.0.2; the listing leaves the number out.
+- The screenshot on the maker’s page shows version 0.9.1; 1.0.2 is current.
+- No video of this plug-in found; the maker’s page has audio demos.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a circuit-modelled Jupiter-8 emulation.

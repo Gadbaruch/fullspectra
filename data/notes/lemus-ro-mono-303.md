@@ -1,0 +1,15 @@
+# ro-mono-303: curator notes
+
+For data/listings/lemus-ro-mono-303.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Needs a ROM image for the sequencer: Roland’s copyrighted work, not included. Never link to ROMs.
+- First release: the earliest build seen in the first page of GitHub releases is 0.4.0, 15 December 2026; earlier ones may exist (the repository dates from 30 October 2026).
+- Gearnews (28 Dec 2026) says the developer codes with AI.
+- “Used by”: no named, sourced use turned up in the searches run; Equipboard, the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style with the other TB-303 models. Works without the ROM, so it stands on its own.
