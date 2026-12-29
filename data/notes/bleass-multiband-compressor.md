@@ -11,3 +11,4 @@ For data/listings/bleass-multiband-compressor.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multiband dynamics from the maker’s product page.
+- 2026-12-29 peer check against Multiband X6: comparative claims searched, nothing to change (agent loop).

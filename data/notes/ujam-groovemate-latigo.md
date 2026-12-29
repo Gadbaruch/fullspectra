@@ -11,3 +11,4 @@ For data/listings/ujam-groovemate-latigo.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/real-instruments/percussion from the maker’s product page.
+- 2026-12-29 peer check against Symphonic Elements DRUMS: comparative claims searched, nothing to change (agent loop).

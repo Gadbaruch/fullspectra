@@ -1,0 +1,15 @@
+# MTurboComp: curator notes
+
+For data/listings/meldaproduction-mturbocomp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- USD list price not read on the maker’s site (Plugin Boutique showed $220 in search results).
+- First release: a 2016 KVR thread seen in search results; MusicRadar reviewed it in May 2017.
+- “Used by”: two shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker describes it as a compressor emulating classic analogue compressors.
+- 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).

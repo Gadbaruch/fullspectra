@@ -1,0 +1,14 @@
+# pure:limit: curator notes
+
+For data/listings/sonible-pure-limit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture is a small crop: the maker’s page shows the interface only inside a composite.
+- “Used by”: shared searches over the main magazines and Equipboard; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: maker calls it a limiter plug-in.

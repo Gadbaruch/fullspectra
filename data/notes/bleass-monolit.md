@@ -1,0 +1,14 @@
+# BLEASS Monolit: curator notes
+
+For data/listings/bleass-monolit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The interface pictures on the maker’s site show version 1.0.4.
+- The product page’s compatibility line names another BLEASS plug-in, Phase Mutant.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes “rich analogue sound” in a compact mono-synth.

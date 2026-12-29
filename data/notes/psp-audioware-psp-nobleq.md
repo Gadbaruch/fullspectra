@@ -1,0 +1,15 @@
+# PSP NobleQ: curator notes
+
+For data/listings/psp-audioware-psp-nobleq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Whether NobleQex comes with the $69 purchase: it did at launch (Rekkerd, 2011), but the current page doesn’t say. Plugin Boutique lists about €100 (€50 on sale) for its NobleQ page, more than the maker’s $69.
+- “Used by” rests on quotes on the maker’s page.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: maker calls it an equalizer.

@@ -32,3 +32,4 @@ For data/listings/spitfire-audio-bbc-symphony-orchestra.md. Never shown on the s
 - 2026-12-27 peer check against iBassist: comparative claims searched, nothing to change
 - 2026-12-29 audit: last update corrected from 2019-08 to 2026-11, from Spitfire’s changelog (v1.15.0); Discover still free. Core and Professional pages showed pounds only, so the dollar and euro prices were not re-read (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (Virtual Bassist MELLOW 2, Virtual Bassist ROWDY 2); no change.
+- 2026-12-29 peer check against Virtual Guitarist CARBON: comparative claims searched, nothing to change (agent loop).

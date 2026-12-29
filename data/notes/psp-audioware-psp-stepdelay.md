@@ -1,0 +1,15 @@
+# PSP stepDelay: curator notes
+
+For data/listings/psp-audioware-psp-stepdelay.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch month (end of October 2023) and version 1.0.1 come from search results; KVR refused our reader (403).
+- “Used by”: none listed. Shared Sound On Sound and Equipboard searches covered only some of this batch, not every source in the skill; the video series were not searched.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: maker calls it a delay effect.

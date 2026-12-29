@@ -23,7 +23,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Softube's catalogue-wide version 2.6.49 (15 Dec 2026, Softube release notes); no Tube Delay-specific changelog found"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: "vintage"
     why: "A retro echo-box panel with a passive-style EQ."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Launch month (Sound On Sound, 30 March 2026); no later version date found"
 added: 2026-12-28
+peers_checked: 2026-12-29
 instrument: [percussion]
 keywords:
   - k: realistic

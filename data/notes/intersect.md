@@ -28,3 +28,4 @@ For data/listings/intersect.md. Never shown on the site.
 - 2026-12-28 peer check against Fluida: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against floe: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against the six new Bloom instruments: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against SampleWiz 2, Polygon 2, Bloom Vocal Aether, Bloom Vocal Edit, Igniter: comparative claims searched, nothing to change (agent loop).

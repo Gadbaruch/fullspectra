@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Launch month; the page marks sample import as new, but gives no version or date"
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: funky
     why: "Slap, fingerstyle and picked bass grooves are the core of the library."

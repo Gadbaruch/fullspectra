@@ -1,0 +1,15 @@
+# Trident A-Range: curator notes
+
+For data/listings/softube-trident-a-range.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: MusicRadar’s review is from April 2010; January 2010 comes from the title of a NAMM ’10 video.
+- Sound On Sound and Tape Op reviews: dates not shown to our reader.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: maker calls it an equalizer.

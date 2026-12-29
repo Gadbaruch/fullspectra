@@ -1,0 +1,14 @@
+# SUBCRAFT: curator notes
+
+For data/listings/ujam-subcraft.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker does not say how the bass tones are made (synthesis or samples); the kicks are samples.
+- Low end is mud? is the list it fits, but that is full and SubLab already fills the same place.
+- “Used by”: two shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid, next to SubLab: processed bass tones plus sampled kicks.

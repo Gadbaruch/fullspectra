@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "1.3.0 (reported by Synth Anatomy, 9 June 2026)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: experimental
     why: "A tape disc with eight heads that turns a sound into textures, chords or noise."

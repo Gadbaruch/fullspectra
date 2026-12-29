@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "Launch month; the page marks sample import as new, but gives no version or date"
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: loop-based
     why: "Tempo-synced phrases and percussion loops spread over the keyboard."

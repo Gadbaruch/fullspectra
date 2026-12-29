@@ -11,3 +11,4 @@ For data/listings/audiority-tube-modulator.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it a vintage modulations plug-in.
+- 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).

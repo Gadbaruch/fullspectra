@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 1.9.0 on the App Store, 23 October 2026; no date found for the desktop build"
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: evolving
     why: "Three LFOs keep the echoes moving."

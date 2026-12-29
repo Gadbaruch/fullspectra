@@ -13,3 +13,4 @@ For data/listings/softube-model-72.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker calls it a fully modelled vintage monophonic synthesizer.
+- 2026-12-29 peer check against BLEASS Monolit, Model 80: comparative claims searched, nothing to change (agent loop).

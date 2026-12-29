@@ -32,3 +32,4 @@ For data/listings/cherry-audio-wurlybird-140b.md. Never shown on the site.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
 - 2026-12-27 peer check against iKeys: comparative claims searched, nothing to change
 - 2026-12-28 peers checked against studiologic-numa-player-3: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).

@@ -13,3 +13,4 @@ For data/listings/ujam-mellow-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Real instruments › Strings: the maker describes “acoustic realism” from a meticulously recorded double bass.
+- 2026-12-29 peer check against Virtual Guitarist CARBON: comparative claims searched, nothing to change (agent loop).

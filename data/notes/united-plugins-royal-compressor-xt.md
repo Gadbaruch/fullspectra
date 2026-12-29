@@ -15,3 +15,4 @@ For data/listings/united-plugins-royal-compressor-xt.md. Never shown on the site
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors from the maker’s product page.
 - 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.
+- 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).

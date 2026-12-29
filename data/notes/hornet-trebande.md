@@ -1,0 +1,16 @@
+# HoRNet TreBande: curator notes
+
+For data/listings/hornet-trebande.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Image: cropped from a picture on the maker’s site; the product page itself only has a photo of a screen.
+- Bedroom Producers Blog covered it in December 2023, but the page asked our reader for a security check, so it is not linked.
+- “Used by”: none listed. Shared Sound On Sound and Equipboard searches covered only some of this batch, not every source in the skill; the video series were not searched.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: maker calls it a semi-parametric equalizer.
