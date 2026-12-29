@@ -14,3 +14,4 @@ For data/listings/mellowmuse-cp1a.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under compressors: the maker calls it an audio dynamics compressor.
+- 2026-12-29 peer check against GRIP: comparative claims searched, nothing to change (agent loop).

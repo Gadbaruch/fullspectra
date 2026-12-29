@@ -31,3 +31,4 @@ For data/listings/tal-software-tal-drum.md. Never shown on the site.
 - 2026-12-28 price corrected from $80 to €59 plus VAT: the $80 (and $64) came from a commented-out line in the page’s HTML; the price visitors see is in euros (agent loop).
 - 2026-12-28 peer check against lemus-em-drums-12, lemus-ya-drums-30: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against Bloom Drum Breaks, Vinylistik: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Tactic 2: comparative claims searched, nothing to change (agent loop).

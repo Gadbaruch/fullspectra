@@ -33,3 +33,4 @@ For data/listings/universal-audio-paradise-guitar-studio.md. Never shown on the 
 - 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).

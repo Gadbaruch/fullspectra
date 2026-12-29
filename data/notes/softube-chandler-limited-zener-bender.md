@@ -16,3 +16,4 @@ For data/listings/softube-chandler-limited-zener-bender.md. Never shown on the s
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/channel-strips: “plug-in channel strip” per the maker.
 - 2026-12-29 peer check against VWB-1X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Avalon VT-737 Tube Channel Strip, Dials, UniChannel: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Goliath, MPC Channel Strip: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/syre-beats-opal.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under Metering & analysis: the maker calls it an audio visualizer with loudness meters.
+- 2026-12-29 peer check against Realphones 2: comparative claims searched, nothing to change (agent loop).

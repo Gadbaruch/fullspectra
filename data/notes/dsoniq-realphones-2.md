@@ -1,0 +1,16 @@
+# Realphones 2: curator notes
+
+For data/listings/dsoniq-realphones-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The download page still says 2.2.0 and macOS up to 15.7; the release notes go to 2.3.2.
+- Realphones 1 came out in January 2020; the first release here is version 2.
+- EUR prices not on the page.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis beside SoundID Reference, the closest tool; Stereo & imaging, where the Waves Nx rooms sit, is the alternative.

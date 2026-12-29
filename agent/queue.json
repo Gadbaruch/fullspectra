@@ -24609,8 +24609,9 @@
     "https://www.gearnews.com/beatskillz-intros-tone-empire-high-end-plug-brand-goliath-retro-channel/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "tone-empire-goliath"
   },
   {
    "name": "MPC Channel Strip",
@@ -24622,8 +24623,9 @@
     "https://www.soundonsound.com/reviews/harrison-mpc-channel-strip"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "harrison-mpc-channel-strip"
   },
   {
    "name": "Consequence",
@@ -24635,8 +24637,9 @@
     "https://www.synthtopia.com/content/2008/11/01/sugar-bytes-intros-consequence-chord-groovebox/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sugar-bytes-consequence"
   },
   {
    "name": "Tactic 2",
@@ -24648,8 +24651,9 @@
     "https://www.gearnews.com/glitchmachines-tactic-metamorphic-rhythm-generator/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "glitchmachines-tactic-2"
   },
   {
    "name": "PSP StereoController2",
@@ -28584,7 +28588,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 29 Dec 2026: virharmonic.com answered 429 to our requests; try again later"
   },
   {
    "name": "Bohemian Cello",
@@ -28597,7 +28602,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 29 Dec 2026: virharmonic.com answered 429 to our requests; try again later"
   },
   {
    "name": "Realphones 2",
@@ -28608,9 +28614,10 @@
     "https://www.dsoniq.com/realphones"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dsoniq-realphones-2"
   },
   {
    "name": "GRIP Valve Drive Compressor",
@@ -28621,9 +28628,10 @@
     "https://www.resonance-sound.com/product/cfa-sound-grip-valve-drive-compressor/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "cfa-sound-grip"
   },
   {
    "name": "Altar",
@@ -28634,9 +28642,10 @@
     "https://iamlamprey.com/plugins/altar/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "iamlamprey-altar"
   },
   {
    "name": "TrackPlug 7",
@@ -28649,7 +28658,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 29 Dec 2026: wavearts.com refuses our requests (403, robots.txt included)"
   },
   {
    "name": "Panorama 7",
@@ -28662,7 +28672,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 29 Dec 2026: wavearts.com refuses our requests (403, robots.txt included)"
   },
   {
    "name": "Melody Sauce 3",
@@ -28673,9 +28684,10 @@
     "https://evabeat.com/melody-sauce-3/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "evabeat-melody-sauce-3"
   },
   {
    "name": "Hand Clap Studio",
@@ -28686,9 +28698,10 @@
     "https://roboticbean.com/products/hand-clap-studio/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "robotic-bean-hand-clap-studio"
   },
   {
    "name": "Beat Machine 2",
@@ -28715,9 +28728,10 @@
     "https://www.dopesonix.com/bass-engine-2-vst-au-is-out-now/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dopesonix-bass-engine-2"
   },
   {
    "name": "Distinct",
@@ -28902,9 +28916,10 @@
     "https://sixthsample.com/deelay/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sixth-sample-deelay"
   },
   {
    "name": "Cramit",
@@ -28915,9 +28930,10 @@
     "https://sixthsample.com/cramit/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sixth-sample-cramit"
   },
   {
    "name": "Weaponiser",

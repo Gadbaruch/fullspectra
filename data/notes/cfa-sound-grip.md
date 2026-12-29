@@ -1,0 +1,15 @@
+# GRIP Valve Drive Compressor: curator notes
+
+For data/listings/cfa-sound-grip.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker asks Mac users on systems newer than 10.15 to try the demo first; no Apple silicon build is mentioned.
+- VST2 can’t be shown in our formats list, so Windows shows no format; the system note says it.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker calls it a compressor with character.

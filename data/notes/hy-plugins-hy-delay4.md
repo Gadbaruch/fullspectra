@@ -13,3 +13,4 @@ For data/listings/hy-plugins-hy-delay4.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker’s page lists five delay modes as its core.
+- 2026-12-29 peer check against Deelay: comparative claims searched, nothing to change (agent loop).

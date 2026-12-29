@@ -40,3 +40,4 @@ For data/listings/mastering-the-mix-levels.md. Never shown on the site.
 - 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.
 - 2026-12-29 peer check against Night and Day: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against OPAL: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Realphones 2: comparative claims searched, nothing to change (agent loop).

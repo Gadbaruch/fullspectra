@@ -1,0 +1,16 @@
+# Tactic 2: curator notes
+
+For data/listings/glitchmachines-tactic-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month from Synth Anatomy’s August 2024 headline in search results; its robots.txt refuses our reader.
+- Tactic 2 doesn’t open Tactic 1 projects (search result, not confirmed).
+- EUR price not found.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers: eight sample slots, a trigger sequencer and a percussion bank. The maker calls it a phrase generator, so Samplers is the alternative.

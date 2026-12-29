@@ -14,3 +14,4 @@ For data/listings/kern-audio-check.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis: the maker calls it a mono compatibility analyzer.
 - 2026-12-29 peer check against Night and Day: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against OPAL: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Realphones 2: comparative claims searched, nothing to change (agent loop).

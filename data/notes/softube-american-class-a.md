@@ -17,3 +17,4 @@ For data/listings/softube-american-class-a.md. Never shown on the site.
 - 2026-12-28 peer check against SSL Native Vocalstrip 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Chandler Limited Zener-Bender, Slam2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against VWB-1X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Goliath, MPC Channel Strip: comparative claims searched, nothing to change (agent loop).

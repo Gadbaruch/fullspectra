@@ -12,3 +12,4 @@ For data/listings/ujam-subcraft.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid, next to SubLab: processed bass tones plus sampled kicks.
+- 2026-12-29 peer check against Bass Engine 2: comparative claims searched, nothing to change (agent loop).

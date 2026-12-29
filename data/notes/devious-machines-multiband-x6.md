@@ -13,3 +13,4 @@ For data/listings/devious-machines-multiband-x6.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/multiband: maker calls it an advanced multiband compressor.
+- 2026-12-29 peer check against Cramit: comparative claims searched, nothing to change (agent loop).

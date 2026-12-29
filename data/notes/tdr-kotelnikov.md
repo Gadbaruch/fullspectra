@@ -20,3 +20,4 @@ For data/listings/tdr-kotelnikov.md. Never shown on the site.
 - 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against GRIP: comparative claims searched, nothing to change (agent loop).

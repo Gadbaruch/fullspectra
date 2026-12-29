@@ -19,3 +19,4 @@ For data/listings/woodstock-audio-open-compressor.md. Never shown on the site.
 - 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.
 - 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against GRIP: comparative claims searched, nothing to change (agent loop).

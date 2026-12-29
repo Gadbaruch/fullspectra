@@ -14,3 +14,4 @@ For data/listings/dopesonix-beat-machine-3.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/drums-percussion/drum-kits: 300 ready-made drum kits; the maker calls it a drum machine plug-in.
+- 2026-12-29 peer check against Hand Clap Studio: comparative claims searched, nothing to change (agent loop).

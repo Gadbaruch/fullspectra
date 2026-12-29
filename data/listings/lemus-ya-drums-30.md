@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 0.1.3, 28 December 2026 (GitHub)
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: vintage
   why: Models the 1991 Yamaha RY30.

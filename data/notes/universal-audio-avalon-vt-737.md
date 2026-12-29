@@ -12,3 +12,4 @@ For data/listings/universal-audio-avalon-vt-737.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/channel-strips: the maker calls it a channel strip.
+- 2026-12-29 peer check against Goliath, MPC Channel Strip: comparative claims searched, nothing to change (agent loop).

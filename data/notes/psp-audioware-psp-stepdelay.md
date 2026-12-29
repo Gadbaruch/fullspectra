@@ -15,3 +15,4 @@ For data/listings/psp-audioware-psp-stepdelay.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: maker calls it a delay effect.
 - 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-Delay4: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Deelay: comparative claims searched, nothing to change (agent loop).

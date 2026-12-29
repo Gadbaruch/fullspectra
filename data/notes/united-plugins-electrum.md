@@ -15,3 +15,4 @@ For data/listings/united-plugins-electrum.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Amp & cab sims: the maker calls it an all-in-one guitar solution with amps, cabinets and pedals.
 - 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).

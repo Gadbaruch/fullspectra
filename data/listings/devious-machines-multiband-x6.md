@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-06"
 last_update_note: "Launch month (Sound On Sound); no dated changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: visual
     why: "Bands, gain changes and levels are drawn over the spectrum."

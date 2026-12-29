@@ -13,3 +13,4 @@ For data/listings/softube-marshall-murder-one-lemmy-signature.md. Never shown on
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the maker calls it an emulation of an amp and its cabs.
+- 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).

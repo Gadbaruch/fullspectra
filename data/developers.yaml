@@ -9073,3 +9073,45 @@ mucoder:
         status: official
         url: https://www.kvraudio.com/forum/viewforum.php?f=163
         note: Mucoder forum at KVR Audio, linked from the maker's pages
+
+dsoniq:
+  name: dSONIQ
+  site: https://www.dsoniq.com/
+  kind: company
+  about: "Makes Realphones, software for mixing on headphones, and rooms to add to it."
+  checked: false
+  source: https://www.dsoniq.com/realphones
+
+cfa-sound:
+  name: CFA-Sound
+  site: https://www.resonance-sound.com/
+  kind: indie
+  based: Germany
+  about: "Sound design label, one of two behind the Resonance Sound store; makes presets, samples and a few plug-ins."
+  checked: false
+  source: https://www.resonance-sound.com/product/cfa-sound-grip-valve-drive-compressor/
+
+iamlamprey:
+  name: iamlamprey
+  site: https://iamlamprey.com/
+  kind: indie
+  about: "Makes the open-source guitar amp Altar, along with sampled instruments and sample packs."
+  checked: false
+  source: https://iamlamprey.com/plugins/altar/
+
+evabeat:
+  name: EVAbeat
+  site: https://evabeat.com/
+  kind: indie
+  about: "Makes Melody Sauce, a plug-in that writes melodies, chords and bass lines."
+  checked: false
+  source: https://evabeat.com/melody-sauce-3/
+
+robotic-bean:
+  name: Robotic Bean
+  site: https://roboticbean.com/
+  kind: indie
+  founded: 2015
+  about: "Makes Hand Clap Studio, the Portatron tape synthesizer and Rack Extensions for Reason."
+  checked: false
+  source: https://roboticbean.com/products/hand-clap-studio/

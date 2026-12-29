@@ -15,3 +15,4 @@ For data/listings/510k-peach.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: a MIDI effect; it needs an instrument to make sound.
 - 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).

@@ -28,3 +28,4 @@ For data/listings/mercurial-tones-blink.md. Never shown on the site.
 - 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).

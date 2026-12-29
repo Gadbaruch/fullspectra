@@ -19,3 +19,4 @@ For data/listings/softube-tube-delay.md. Never shown on the site.
 - 2026-12-28 peer check against Tape Echoes, BLEASS Tides: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against BLEASS Delay, UFX DELAY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Mantis, Lexicon PSP 42, PSP stepDelay, Hysteresis: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Deelay: comparative claims searched, nothing to change (agent loop).
