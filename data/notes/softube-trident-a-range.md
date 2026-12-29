@@ -13,3 +13,4 @@ For data/listings/softube-trident-a-range.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: maker calls it an equalizer.
+- 2026-12-29 peer check against Ultracomb: comparative claims searched, nothing to change (agent loop).

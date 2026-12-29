@@ -15,3 +15,4 @@ For data/listings/photosounder-spiral.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis: the maker calls it a music analysis plugin.
 - 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.
+- 2026-12-29 peer check against Night and Day: comparative claims searched, nothing to change (agent loop).

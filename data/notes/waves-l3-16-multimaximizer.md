@@ -54,3 +54,4 @@ For data/listings/waves-l3-16-multimaximizer.md. Never shown on the site.
 - 2026-12-27 filed under effects/dynamics/limiters-clippers when Dynamics was split into subcategories (agent loop).
 - 2026-12-28 peer check against Limit Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Faraday Limiter, LimitOne, PSP Twin-L, pure:limit, Maximal 3: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).

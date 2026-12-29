@@ -20,3 +20,4 @@ For data/listings/harmony-hands.md. Never shown on the site.
 - 2026-12-19 filed under toys/musical-toys from the App Store and developer copy: a webcam music app for children aged 4–16, pitched as "active, creative play"
 - 2026-12-19 differentiators compared with every live listing in Toys › Musical toys
 - 2026-12-24 comparative claims checked against new category peer LUMA Air Strings; no change.
+- 2026-12-29 peer check against Fart FX: comparative claims searched, nothing to change (agent loop).

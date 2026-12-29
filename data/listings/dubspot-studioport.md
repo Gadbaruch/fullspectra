@@ -20,6 +20,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.2.3, 27 December 2026 (App Store)
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: experimental
   why: Runs desktop plug-ins on a phone by emulating parts of macOS.

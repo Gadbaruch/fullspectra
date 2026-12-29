@@ -27350,6 +27350,204 @@
    "added": "2026-12-28",
    "new_maker": true,
    "slug": "negasonic"
+  },
+  {
+   "name": "Ultracomb",
+   "developer": "Xynth Audio",
+   "url": "https://www.xynth.audio/plugins/ultracomb",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/DhTqejjhFpJ/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "xynth-audio-ultracomb"
+  },
+  {
+   "name": "LOWTENCY",
+   "developer": "null.audio",
+   "url": "https://null.audio/lowtency/",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/Dg3QfQdxX7I/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "null-audio-lowtency"
+  },
+  {
+   "name": "GARNET",
+   "developer": "Syre Beats",
+   "url": "https://syrebeats.com/plugins/#garnet",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/DhVXrhkzKdP/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "syre-beats-garnet"
+  },
+  {
+   "name": "Night and Day",
+   "developer": "The Secret Beach",
+   "url": "https://www.thesecretbeach.ca/plugins",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/DhWXetWNmNc/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "the-secret-beach-night-and-day"
+  },
+  {
+   "name": "μcor",
+   "developer": "ucor",
+   "url": "https://ucor.net/",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/DhZFmeKJuC8/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "ucor"
+  },
+  {
+   "name": "Fart FX",
+   "developer": "ucor",
+   "url": "https://fart.ucor.net/",
+   "why": "curator link from Gad (Instagram), 29 Dec 2026",
+   "sources": [
+    "https://instagram.com/p/DhZFmeKJuC8/"
+   ],
+   "score": 3,
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "ucor-fart-fx"
+  },
+  {
+   "name": "SYNTRA LAB",
+   "developer": "Syre Beats",
+   "url": "https://syrebeats.com/plugins/",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://syrebeats.com/plugins/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "OPAL (Syre Beats)",
+   "developer": "Syre Beats",
+   "url": "https://syrebeats.com/plugins/",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://syrebeats.com/plugins/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "RUBY",
+   "developer": "Syre Beats",
+   "url": "https://syrebeats.com/plugins/",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://syrebeats.com/plugins/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "AMETHYST",
+   "developer": "Syre Beats",
+   "url": "https://syrebeats.com/plugins/",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://syrebeats.com/plugins/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "The Rumpus Room",
+   "developer": "The Secret Beach",
+   "url": "https://www.thesecretbeach.ca/plugins",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.thesecretbeach.ca/plugins"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Scripple",
+   "developer": "The Secret Beach",
+   "url": "https://www.thesecretbeach.ca/plugins",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.thesecretbeach.ca/plugins"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Cool Zone",
+   "developer": "The Secret Beach",
+   "url": "https://www.thesecretbeach.ca/plugins",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.thesecretbeach.ca/plugins"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "HUG",
+   "developer": "The Secret Beach",
+   "url": "https://www.thesecretbeach.ca/plugins",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.thesecretbeach.ca/plugins"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Chroma",
+   "developer": "Xynth Audio",
+   "url": "https://www.xynth.audio/plugins/chroma",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.xynth.audio/plugins/chroma"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Rezonator",
+   "developer": "Xynth Audio",
+   "url": "https://www.xynth.audio/docs/plugins/rezonator",
+   "why": "same maker as a tool Gad sent on 29 Dec 2026",
+   "sources": [
+    "https://www.xynth.audio/docs/plugins/rezonator"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29"
   }
  ]
 }

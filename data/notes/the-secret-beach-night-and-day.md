@@ -1,0 +1,16 @@
+# Night and Day: curator notes
+
+For data/listings/the-secret-beach-night-and-day.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month: from the maker’s Instagram post (25 Dec 2026).
+- Whether the installers are signed is not stated.
+- “Used by”: none listed. No separate famous-use search was made for this new tool.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhWXetWNmNc/). Filed under utilities/metering-analysis: it compares levels and before/after, like the A/B tools there.

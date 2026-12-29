@@ -15,3 +15,4 @@ For data/listings/ssl-meter-pro.md. Never shown on the site.
 - 2026-12-28 peer check against Spiral: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 critic: Visit developer now opens SSL’s store page, where the old address redirects; $99, 14-day trial and features confirmed there (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.
+- 2026-12-29 peer check against Night and Day: comparative claims searched, nothing to change (agent loop).

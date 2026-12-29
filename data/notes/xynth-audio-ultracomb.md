@@ -1,0 +1,16 @@
+# Ultracomb: curator notes
+
+For data/listings/xynth-audio-ultracomb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Whether there is a trial: none shown on the product or purchase page.
+- Which effects are on the FX page is taken from the manual and Au5’s Instagram post; the order can be changed.
+- “Used by”: none listed. No separate famous-use search was made for this new tool.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhTqejjhFpJ/). Filed under effects/eq-filter: maker calls it a dynamic filter.

@@ -12,3 +12,4 @@ For data/listings/sonible-pure-limit.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: maker calls it a limiter plug-in.
+- 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).

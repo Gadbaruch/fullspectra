@@ -32,3 +32,4 @@ For data/listings/kymatica-aum.md. Never shown on the site.
 - 2026-12-22 first differentiator rewritten: "only iPad-only host" was wrong (AUM also runs on iPhone, and Audiobus is an iOS-only host in the same category) (agent loop, scout).
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).

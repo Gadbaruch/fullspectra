@@ -12,3 +12,4 @@ For data/listings/heritage-audio-lang-peq-2.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter: the maker calls it a program equalizer plug-in.
 - 2026-12-29 peer check against HoRNet TreBande, MOTORCITY EQ, Trident A-Range, Blindfold EQ, PSP NobleQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Ultracomb: comparative claims searched, nothing to change (agent loop).

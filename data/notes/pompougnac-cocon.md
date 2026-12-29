@@ -24,3 +24,4 @@ For data/listings/pompougnac-cocon.md. Never shown on the site.
 - 2026-12-19 swapped the "vintage" keyword for "transparent": Feels describe sound, and a host adds none of its own (agent loop).
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).

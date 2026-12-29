@@ -16,3 +16,4 @@ For data/listings/ujam-ufx-filter.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: UJAM calls it a filter plug-in.
 - 2026-12-29 differentiators checked against new shelf peers (MMicSim, MIXVAULT, LANG PEQ-2); no change.
 - 2026-12-29 peer check against HoRNet TreBande, MOTORCITY EQ, Trident A-Range, Blindfold EQ, PSP NobleQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Ultracomb: comparative claims searched, nothing to change (agent loop).

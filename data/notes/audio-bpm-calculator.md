@@ -25,3 +25,4 @@ For data/listings/audio-bpm-calculator.md. Never shown on the site.
 - 2026-12-28 peer check against SSL Meter Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Spiral: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.
+- 2026-12-29 peer check against Night and Day: comparative claims searched, nothing to change (agent loop).

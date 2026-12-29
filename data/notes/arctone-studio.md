@@ -21,3 +21,4 @@ For data/listings/arctone-studio.md. Never shown on the site.
 - 2026-12-23 facts re-verified: now free for life (was $249 list, $199 intro), version 1.2; dropped one demo that YouTube no longer serves; first differentiator added (agent loop, audit).
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).

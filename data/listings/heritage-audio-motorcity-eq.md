@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "Launch month (Rekkerd, 18 Nov 2025); no dated changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: vintage
     why: "After the EQ used at Motown."

@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Site version 0.27.3 on 24 Dec 2026; privacy page updated 19 Dec 2026"
 added: 2026-12-24
+peers_checked: 2026-12-29
 differentiators:
   - text: "Five toys in one page: strings you draw, bubbles you blow, air keys, a ball with sounds on its panels and a stretchy singing jelly."
   - text: "The bubbles are played with your face: the camera reads your lips as you blow, and a wink or a tongue out pops one."

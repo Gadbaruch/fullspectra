@@ -12,3 +12,4 @@ For data/listings/leapwing-limitone.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: maker’s page: “Limiter Plugin”.
+- 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).

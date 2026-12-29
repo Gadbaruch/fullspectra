@@ -28,3 +28,4 @@ For data/listings/carla.md. Never shown on the site.
 - 2026-12-22 critic: licence confirmed from the README (GPL 2 or later); differentiators rewritten, the first one said nothing specific.
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,17 @@
+# GARNET: curator notes
+
+For data/listings/syre-beats-garnet.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month: from the maker’s Instagram post (25 Dec 2026) and file version 1.0.0; no release date on the site.
+- Risk label: installers are unsigned, as the maker says, and no independent reviews were found.
+- The plug-in shows up under the name SONETIQ in a DAW.
+- “Used by”: none listed. No separate famous-use search was made for this new tool.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhVXrhkzKdP/). Filed under effects/dynamics/limiters-clippers: maker calls it a clipper.

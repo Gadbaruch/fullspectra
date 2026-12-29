@@ -8828,3 +8828,45 @@ michel-rouzic:
   about: "Makes Photosounder, SplineEQ and Spiral, sold under the Photosounder name."
   checked: false
   source: https://photosounder.com/
+
+xynth-audio:
+  name: Xynth Audio
+  site: https://www.xynth.audio/
+  kind: indie
+  about: "Makes the plug-ins Ultracomb, Chroma, Rezonator and Le Phonk."
+  checked: false
+  source: https://www.xynth.audio/docs
+
+null-audio:
+  name: null.audio
+  site: https://null.audio/
+  kind: indie
+  based: Germany
+  about: "Founded by musician and developer Jan Rothmann; makes the monitoring app LOWTENCY and vocal tools for Ableton Live."
+  checked: false
+  source: https://null.audio/press/
+
+syre-beats:
+  name: Syre Beats
+  site: https://syrebeats.com/
+  kind: indie
+  about: "Sells drum and loop kits, and gives away its own plug-ins, some under the name SONETIQ."
+  checked: false
+  source: https://syrebeats.com/plugins/
+
+the-secret-beach:
+  name: The Secret Beach
+  site: https://www.thesecretbeach.ca/
+  kind: indie
+  based: Canada
+  about: "Micah Erenberg’s music project and studio; also gives away small mixing plug-ins."
+  checked: false
+  source: https://www.thesecretbeach.ca/plugins
+
+ucor:
+  name: ucor
+  site: https://ucor.net/
+  kind: indie
+  about: "Makes the browser modular synth μcor and the toy Fart FX."
+  checked: false
+  source: https://ucor.net/about.html
