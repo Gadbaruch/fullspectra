@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-29 — The roulette follows the filters; Feels filter on the home and category pages (Gad)
+- **With any filter set** (Free only, Feels, Tags, price, platform…), the roulette picks from every tool that matches, well-known ones included, says so under the tool, and spins again when the filters change. Without filters it keeps its mix of about 60 lesser-known tools.
+- **Feels join the filters on the home and category pages**, which had every filter but that one. A tool with a tag that is also a Feel (Experimental, Generative, Acoustic realism, Hyper minimal) counts for both, so links like `/?tag=experimental` find the same tools as before.
+- **Cost:** `/roulette/tools.json` loads only once a filter is set, and the reel uses the listings' own pictures (about 60 KB each, nine a spin), so nothing new is built.
+- *Undo:* revert this commit.
+
 ## 2026-12-29 — Landing cut back: one promise, one button (Gad: "super clear and to the point")
 - **Copy settled:** "Find your next obsession." for everyone (Gad's line; "…one you’ve never heard of" sounded a bit AI). The line under it says it's about plugins, apps and instruments, because the headline doesn't. The "Find my next tool" button stays. The `home-promise` test ends as Gad's pick, not as a result: about 15 home page visitors a week could never have named a winner.
 - **Removed the four reasons to stay** (discover, hear, compare, wish list). They repeated what the page shows and pushed the library down; it now follows the opening directly.

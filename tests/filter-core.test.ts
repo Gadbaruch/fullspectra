@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { devSlug, parseState, serializeState, matches, priceFor, rangeText, clickStop, colorAt, emptyState, anyActive, mergeQuery, rememberState } from '../src/lib/filter-core';
+import { readdirSync } from 'node:fs';
+import { devSlug, tinyId, parseState, serializeState, matches, priceFor, rangeText, clickStop, colorAt, emptyState, anyActive, mergeQuery, rememberState } from '../src/lib/filter-core';
 
 const row = { price: 49, level: 'intermediate', runs: ['macOS', 'Windows'], fmt: ['VST3', 'AU'], feels: ['warm', 'gritty', 'lush'] };
 const st = (q: string) => parseState(new URLSearchParams(q), ['warm', 'gritty', 'lush', 'cold']);
@@ -20,6 +21,15 @@ describe('URL state', () => {
     expect(s.price).toEqual([2, 5]);
     expect(s.level).toEqual([0, 3]);
     expect(s.sort).toBe('known');
+  });
+});
+
+describe('tinyId', () => {
+  it('gives every listing its own six characters', () => {
+    const slugs = readdirSync('data/listings').filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3));
+    const ids = new Set(slugs.map(tinyId));
+    expect(ids.size).toBe(slugs.length);
+    for (const id of ids) expect(id).toMatch(/^[0-9a-z]{6}$/);
   });
 });
 

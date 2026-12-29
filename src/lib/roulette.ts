@@ -67,4 +67,8 @@ export const rouletteCard = (e: Listing) => ({
   s: e.data.slug, n: e.data.name, k: kindOf(e.data), c: kindColor(e.data.category),
   l: LINES[e.data.slug] ?? leadOf(e), u: priceLabel(e.data, 'USD'), e: priceLabel(e.data, 'EUR'),
 });
-export type RouletteCard = ReturnType<typeof rouletteCard>;
+export type RouletteCard = Omit<ReturnType<typeof rouletteCard>, 'l'> & { l?: string };
+/** Any tool with a picture, for a spin through filtered tools: the reel shows its listing's own image. */
+export const libraryCards = (all: Listing[]) => all.flatMap(({ data: d }) => (d.images[0] ? [{
+  s: d.slug, n: d.name, k: kindOf(d), c: kindColor(d.category), u: priceLabel(d, 'USD'), e: priceLabel(d, 'EUR'), i: d.images[0].src,
+}] : []));

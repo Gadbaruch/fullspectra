@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, bothCurrencies, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA, type Place, type Link } from '../content.config';
-import { devSlug, TAG_FEEL, THIS_YEAR } from './filter-core';
+import { devSlug, tinyId, TAG_FEEL, THIS_YEAR } from './filter-core';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 type Raw = CollectionEntry<'listings'>;
@@ -184,7 +184,10 @@ export const cardData = (items: Listing[], dup: (e: Listing) => boolean) => JSON
 export function filterData(e: Listing) {
   const d = e.data;
   const eur = priceIn(d, 'EUR').value;
-  return { tags: tagsOf(d), inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, opts: filterOpts(d), level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels: [] as string[] };
+  const tags = tagsOf(d);
+  // A tag with a matching Feel (Experimental, Generative…) counts as that Feel, so both filters find the same tools.
+  const feels = [...new Set([...d.keywords.map((k) => k.k), ...tags.flatMap((t) => TAG_FEEL[t] ?? [])])];
+  return { id: tinyId(d.slug), tags, inst: d.instrument, dev: devSlug(d.developer), price: d.price_usd, usd: d.price_usd, eur, opts: filterOpts(d), level: d.difficulty, year: Number(d.first_release.slice(0, 4)), runs: d.platforms, fmt: d.formats, scene: sceneOf(d), feels };
 }
 
 

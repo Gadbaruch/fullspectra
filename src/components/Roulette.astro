@@ -1,6 +1,7 @@
 ---
 // Tool roulette on the home page: a reel of lesser-known tools that spins fast, slows down and stops on
 // one. Spins once by itself when the page opens (not with reduced motion), then on the button.
+// Follows the library's filters: with any set, it picks from every tool that matches (pages/roulette/tools.json).
 // Tools: src/lib/roulette.ts. The whole reel is drawn from the JSON below; without JavaScript, the first tool shows.
 import { rouletteTools, rouletteCard, rouletteImg } from '../lib/roulette';
 const cards = (await rouletteTools()).map(rouletteCard);
@@ -16,6 +17,7 @@ const z = cards.at(-1)!;
       <p class="rl-top"><span class="rl-kind" data-rl-kind style={`--k:${a.c}`}>{a.k}</span><span class="rl-price"><span class="price-usd" data-rl-usd>{a.u}</span><span class="price-eur" data-rl-eur>{a.e}</span></span></p>
       <a class="rl-name" href={`/tools/${a.s}/`} data-rl-name>{a.n}</a>
       <button type="button" class="rl-spin" data-rl-spin>Spin again</button>
+      <p class="rl-note" data-rl-note hidden></p>
     </div>
     <p class="sr-only" role="status" data-rl-say></p>
     <script type="application/json" data-rl-data set:html={JSON.stringify(cards).replace(/</g, '\\u003c')} />
@@ -23,67 +25,133 @@ const z = cards.at(-1)!;
 )}
 <script>
   import type { RouletteCard } from '../lib/roulette';
+  import { tinyId } from '../lib/filter-core';
+  type Card = RouletteCard & { i?: string };
   const box = document.querySelector<HTMLElement>('[data-rl]');
   if (box) {
     const $ = <T extends HTMLElement>(k: string) => box.querySelector<T>(`[data-rl-${k}]`)!;
-    const cards = JSON.parse($('data').textContent!) as RouletteCard[];
+    const mix = JSON.parse($('data').textContent!) as Card[];
     const strip = $('strip');
+    const button = $<HTMLButtonElement>('spin');
     const still = matchMedia('(prefers-reduced-motion: reduce)');
-    const src = (c: RouletteCard) => `/roulette/${c.s}.webp`;
-    const at = (i: number) => cards[((i % cards.length) + cards.length) % cards.length];
-    let pos = 0, spinning = false; // pos = the card in the middle; the reel goes round the whole list
-    const words = (c: RouletteCard) => {
+    const src = (c: Card) => c.i ?? `/roulette/${c.s}.webp`;
+    let pool = mix, deck: Card[] = [], run = 0;
+    let shown: Card[] = []; // the picture above, the one in the window, the one below
+
+    const shuffled = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+    // Deals through the whole pool before any tool comes up again.
+    const draw = () => {
+      if (!deck.length) deck = shuffled(pool);
+      if (deck.length > 1 && deck.at(-1)!.s === shown[1]?.s) deck.unshift(deck.pop()!);
+      return deck.pop()!;
+    };
+    const others = (n: number, not: Card) => {
+      const rest = pool.length > 1 ? pool.filter((c) => c.s !== not.s) : pool;
+      const some = new Set<Card>();
+      if (rest.length <= n) rest.forEach((c) => some.add(c)); else while (some.size < n) some.add(rest[Math.floor(Math.random() * rest.length)]);
+      const a = shuffled([...some]);
+      return Array.from({ length: n }, (_, i) => a[i % a.length]);
+    };
+    const words = (c: Card) => {
       $('kind').textContent = c.k; $('kind').style.setProperty('--k', c.c);
       $('usd').textContent = c.u; $('eur').textContent = c.e;
       $('name').textContent = c.n;
     };
     const land = (say: boolean) => {
-      const c = at(pos);
+      const c = shown[1];
       words(c);
       for (const k of ['link', 'name']) $<HTMLAnchorElement>(k).href = `/tools/${c.s}/`;
-      if (say) $('say').textContent = `${c.n}. ${c.k}. ${c.l}`;
+      if (say) $('say').textContent = `${c.n}. ${c.k}. ${c.l ?? ''}`;
     };
-    const tiles = (from: number, to: number) => strip.replaceChildren(...Array.from({ length: to - from + 1 }, (_, i) => {
-      const im = new Image(640, 400); im.alt = ''; im.src = src(at(from + i)); return im;
-    }));
+    const tiles = (cards: Card[]) => strip.replaceChildren(...cards.map((c) => { const im = new Image(640, 400); im.alt = ''; im.src = src(c); return im; }));
     const spin = async (steps: number, ms: number, say: boolean) => {
-      if (spinning) return;
-      spinning = true;
-      const from = pos;
-      pos += steps;
-      if (still.matches) { tiles(pos - 1, pos + 1); land(say); spinning = false; return; }
+      const id = ++run; // a newer spin takes over from one still turning
+      const to = draw();
+      // Filtered tools show their own, heavier pictures: fewer of them, going round more than once.
+      const passing = others(pool === mix ? steps : 6, to);
+      const [above, below] = others(2, to);
+      const reel = [...shown, ...Array.from({ length: steps - 3 }, (_, i) => passing[i % passing.length]), above, to, below];
+      shown = [above, to, below];
+      strip.style.removeProperty('--y');
+      if (still.matches) { tiles(shown); land(say); return; }
       box.classList.add('on');
-      tiles(from - 1, pos + 1);
+      tiles(reel);
       // Wait for the pictures, but not long: a slow connection still gets its spin.
       await Promise.race([Promise.all([...strip.children].map((i) => (i as HTMLImageElement).decode().catch(() => {}))), new Promise((r) => setTimeout(r, 1200))]);
+      if (id !== run) return;
       const step = (strip.children[1] as HTMLElement).offsetTop - (strip.children[0] as HTMLElement).offsetTop;
-      let shown = from, t0 = 0;
+      let at = 0, t0 = 0;
       const frame = (t: number) => {
+        if (id !== run) return;
         t0 ||= t;
         const p = Math.min(1, (t - t0) / ms), y = steps * (1 - (1 - p) ** 3.4); // fast, then slower and slower
         strip.style.setProperty('--y', `${-y * step}px`);
-        const now = from + Math.round(y);
-        if (now !== shown) { shown = now; words(at(now)); }
+        const now = Math.round(y);
+        if (now !== at) { at = now; words(reel[at + 1]); }
         if (p < 1) return void requestAnimationFrame(frame);
-        tiles(pos - 1, pos + 1);
+        tiles(shown);
         strip.style.removeProperty('--y');
         box.classList.remove('on');
         land(say);
-        spinning = false;
       };
       requestAnimationFrame(frame);
     };
-    $('spin').addEventListener('click', () => {
+    button.addEventListener('click', () => {
+      if (box.classList.contains('on')) return;
       window.dispatchEvent(new CustomEvent('fs:home-act', { detail: 'spin' }));
       void spin(20 + Math.floor(Math.random() * 12), 3200, true);
     });
+
+    // The library's filters (scripts/shelf.ts) apply here too: any matching tool can come up, and the
+    // reel spins again when they change, as soon as it's in view and the phone's filter sheet is closed.
+    let matches: string[] | null = null, key = '', due = false, inView = false, opened = false, wait = 0;
+    let library: Promise<Map<string, Card>> | undefined;
+    const byId = (a: Card[]) => new Map(a.map((c) => [tinyId(c.s), c]));
+    const load = () => (library ??= fetch('/roulette/tools.json')
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<Card[]>; })
+      .then((a) => byId(a))
+      .catch(() => { library = undefined; return byId(mix); })); // offline: the usual mix, filtered
+    const note = (text: string) => { $('note').textContent = text; $('note').hidden = !text; };
+    const go = () => {
+      if (!due || !inView || document.querySelector('[data-filters].open')) return;
+      due = false;
+      const first = !opened;
+      opened = true;
+      if (pool.length) void spin(16, first ? 2800 : 1800, !first);
+    };
+    const apply = async () => {
+      const want = key;
+      const next = matches ? await load().then((all) => matches!.flatMap((id) => all.get(id) ?? [])) : mix;
+      if (want !== key) return; // the filters changed again meanwhile
+      pool = next; deck = [];
+      const none = !pool.length;
+      if (none) { run++; box.classList.remove('on'); strip.style.removeProperty('--y'); if (shown.length) tiles(shown); }
+      box.classList.toggle('none', none);
+      $('link').toggleAttribute('inert', none);
+      button.hidden = pool.length < 2;
+      note(!matches ? '' : none ? 'Nothing to spin with these filters.' : 'Picked from your filters.');
+      due = !none;
+      go();
+    };
+    const heard = (ids: string[] | null) => {
+      const k = ids ? ids.join() || '-' : '';
+      if (k === key) return;
+      key = k; matches = ids;
+      clearTimeout(wait);
+      wait = window.setTimeout(() => void apply(), 350); // several quick taps, one spin
+    };
+    window.addEventListener('fs:matches', (e) => heard((e as CustomEvent<string[] | null>).detail));
+    window.addEventListener('fs:sheet-closed', () => setTimeout(go, 250));
+
     // Everyone starts somewhere else in the mix, then one spin to show what it does.
-    pos = Math.floor(Math.random() * cards.length);
-    tiles(pos - 1, pos + 1); land(false);
-    if (!still.matches) {
-      const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.disconnect(); setTimeout(() => void spin(16, 2800, false), 500); } }, { threshold: .4 });
-      seen.observe(box);
-    }
+    const start = draw();
+    const [above, below] = others(2, start);
+    shown = [above, start, below];
+    tiles(shown); land(false);
+    new IntersectionObserver(([e]) => { inView = e.isIntersecting; go(); }, { threshold: .4 }).observe(box);
+    const already = (window as Window & { fsMatches?: string[] | null }).fsMatches;
+    if (already) heard(already);
+    setTimeout(() => { if (!key && !opened) { due = !still.matches; go(); } }, 500);
   }
 </script>
 <style>
@@ -101,4 +169,7 @@ const z = cards.at(-1)!;
   .rl-spin { padding: 8px 0; border: 0; background: none; color: var(--text-2b); font: 400 14px var(--font); text-decoration: underline; text-decoration-color: var(--border-5); text-underline-offset: 4px; cursor: pointer; }
   .rl-spin:hover { color: var(--text-hi); }
   .rl.on .rl-spin { opacity: .55; }
+  .rl-note { grid-column: 1 / -1; margin: 2px 0 0; font-size: 14px; color: var(--text-2b); }
+  .rl.none .rl-win { opacity: .2; }
+  .rl.none .rl-top, .rl.none .rl-name { display: none; }
 </style>

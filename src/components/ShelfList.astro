@@ -4,7 +4,7 @@ import Price from './Price.astro';
 // Shelf / sub-shelf (mode 'rows'): Feels (the ones this page's tools use, most used first), Instrument (when mixed), Tags, Price, Level, Runs on, Format · count, sort, tool rows.
 // Curated list (mode 'list'): the same filter column as a shelf; the picks (slot, ListPick rows in
 // [data-pick-section] groups) keep their order and sections, and a section with no match hides.
-// Home / category (mode 'cards'): Tags, Price, Level, Runs on, Format · the card grid (slot); cards
+// Home / category (mode 'cards'): Feels, Tags, Price, Level, Runs on, Format · the card grid (slot); cards
 // show how many of their tools match, hide at zero, and pass the filters on when clicked.
 // Everything is server-rendered; the script only shows/hides and reorders. Filter state lives in
 // the URL query so a filtered page can be shared.
@@ -17,7 +17,7 @@ import { PRICE_LABELS, LEVEL_LABELS, RUNS, RUNS_LABEL, FORMATS, SORTS, GRAD, TAG
 interface Props { items: Listing[]; category?: Category; mode?: 'rows' | 'cards' | 'list' }
 const { items, category, mode = 'rows' } = Astro.props;
 const feelCount = new Map<string, number>();
-if (mode !== 'cards') for (const i of items) for (const { k } of i.data.keywords) feelCount.set(k, (feelCount.get(k) ?? 0) + 1);
+for (const i of items) for (const { k } of i.data.keywords) feelCount.set(k, (feelCount.get(k) ?? 0) + 1);
 const feels = [...feelCount].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k]) => k);
 
 // Format filter: hide Library unless something on this page is a library; hide the group

@@ -36,7 +36,7 @@ export function initShelf(root: HTMLElement) {
     optsRaw: el.dataset.opts ? (JSON.parse(el.dataset.opts) as { l: string; r: string[]; u: number; e: number }[]) : [],
   }));
   // Card mode (home, category): each card carries its tools' filter data as JSON.
-  type CardRow = RowData & { dup?: 1; usd: number; eur: number; opts?: { r: string[]; u: number; e: number; price: number }[] };
+  type CardRow = RowData & { id: string; dup?: 1; usd: number; eur: number; opts?: { r: string[]; u: number; e: number; price: number }[] };
   // A card is either one link, or (home) a panel with its own link plus one link per shelf inside it;
   // data-in on a shelf link lists which of the card's tools are on that shelf.
   const cards = $$<HTMLElement>('[data-card]').map((el) => ({
@@ -146,6 +146,13 @@ export function initShelf(root: HTMLElement) {
     }
   }
   devSearch?.addEventListener('input', showDevs);
+
+  // Tell the page which tools match, as tinyIds (null = no filter set), for the home page roulette.
+  // Kept on window too, for a listener that starts after this one.
+  const announce = (ids: string[] | null) => {
+    (window as Window & { fsMatches?: string[] | null }).fsMatches = ids;
+    window.dispatchEvent(new CustomEvent('fs:matches', { detail: ids }));
+  };
 
   function render() {
     // Feels chips
@@ -257,10 +264,12 @@ export function initShelf(root: HTMLElement) {
     }
     // Cards: matching count per card, hide empty ones, carry the filters into the link.
     if (cards.length) {
-      const q = serializeState({ ...s, feels: [], sort: 'known' });
+      const found = new Set<string>();
+      const q = serializeState({ ...s, sort: 'known' });
       for (const c of cards) {
         const hit = c.items.map((it) => matches(it, s));
         const m = hit.filter(Boolean).length;
+        hit.forEach((ok, i) => { if (ok) found.add(c.items[i].id); });
         shown += hit.filter((ok, i) => ok && !c.items[i].dup).length;
         c.el.hidden = active && m === 0;
         c.link.setAttribute('href', c.base + (q ? `?${q}` : ''));
@@ -270,6 +279,7 @@ export function initShelf(root: HTMLElement) {
         }
         if (c.countEl) c.countEl.textContent = active ? `${m} of ${c.items.length}` : c.label;
       }
+      announce(active ? [...found] : null);
     }
     $<HTMLElement>('[data-count]').textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     $<HTMLElement>('[data-count-short]').textContent = String(shown);
@@ -372,7 +382,7 @@ export function initShelf(root: HTMLElement) {
     openBtn.setAttribute('aria-expanded', String(open));
     document.documentElement.style.overflow = open ? 'hidden' : '';
     if (open) (filtersEl.querySelector('[data-close-filters]') as HTMLElement).focus();
-    else openBtn.focus();
+    else { openBtn.focus(); window.dispatchEvent(new Event('fs:sheet-closed')); }
   }
   filtersEl.addEventListener('keydown', (e) => { if (e.key === 'Escape' && filtersEl.classList.contains('open')) sheet(false); });
   matchMedia('(min-width: 861px)').addEventListener('change', (m) => { if (m.matches && filtersEl.classList.contains('open')) sheet(false); });

@@ -30,6 +30,13 @@ export const INSTRUMENT_LABEL: Record<string, string> = {
 /** URL-safe developer id: "Valhalla DSP" → "valhalla-dsp". */
 export const devSlug = (name: string) =>
   name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** A tool's slug as six characters, so a page listing every tool stays light. */
+export function tinyId(slug: string): string {
+  let h = 2166136261;
+  for (let i = 0; i < slug.length; i++) h = Math.imul(h ^ slug.charCodeAt(i), 16777619);
+  h = Math.imul(h ^ (h >>> 15), 2246822507);
+  return ((h ^ (h >>> 13)) >>> 0).toString(36).padStart(7, '0').slice(-6);
+}
 export const SORTS = { known: 'best known', newest: 'newest', price: 'price, low to high', name: 'name, A–Z' } as const;
 export type SortKey = keyof typeof SORTS;
 
