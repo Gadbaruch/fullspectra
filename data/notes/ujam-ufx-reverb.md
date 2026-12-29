@@ -14,3 +14,4 @@ For data/listings/ujam-ufx-reverb.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb effects plug-in.
+- 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).

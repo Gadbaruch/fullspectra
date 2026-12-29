@@ -14,3 +14,4 @@ For data/listings/lese-eigen.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: Sound on Sound calls it a room modelling reverb and the maker a space simulator.
+- 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).

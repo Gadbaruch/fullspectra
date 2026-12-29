@@ -13,3 +13,4 @@ For data/listings/klevgrand-kleverb.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it an algorithmic reverb.
+- 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).

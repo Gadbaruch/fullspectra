@@ -13,3 +13,4 @@ For data/listings/softube-fet-compressor-mk-ii.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: maker’s page: a remodel of an analog compressor.
 - 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).

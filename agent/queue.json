@@ -28321,9 +28321,10 @@
     "https://www.mellowmuse.com/CP1A"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mellowmuse-cp1a"
   },
   {
    "name": "CP2V",
@@ -28334,9 +28335,10 @@
     "https://www.mellowmuse.com/CP2V"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mellowmuse-cp2v"
   },
   {
    "name": "EQ1A",
@@ -28347,9 +28349,10 @@
     "https://www.mellowmuse.com/EQ1A"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mellowmuse-eq1a"
   },
   {
    "name": "IR1A",
@@ -28360,9 +28363,10 @@
     "https://www.mellowmuse.com/IR1A"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mellowmuse-ir1a"
   },
   {
    "name": "SATV",
@@ -28373,9 +28377,10 @@
     "https://www.mellowmuse.com/SATV"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mellowmuse-satv"
   },
   {
    "name": "ATA",
@@ -28386,9 +28391,10 @@
     "https://www.mellowmuse.com/ATA"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "skipped",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "single-host tool: AAX only, so it runs only in Pro Tools (mellowmuse.com, 29 Dec 2026)"
   },
   {
    "name": "Rhodes V8 Virtual Instrument",
@@ -28450,9 +28456,10 @@
     "https://510k.de/products/polyllop-sequencer-au-vst"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "510k-polyllop"
   },
   {
    "name": "SEQUND",
@@ -28463,10 +28470,11 @@
     "https://510k.de/products/seqund-au-vst-vst3-sequencer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "SEQUND Lite is a cheaper edition: same listing"
+   "note": "SEQUND Lite is a cheaper edition: same listing",
+   "slug": "510k-seqund"
   },
   {
    "name": "Entonal Studio",
@@ -28492,9 +28500,10 @@
     "https://node.audio/products/tonebank"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "node-audio-tonebank"
   },
   {
    "name": "Vocalo Changer",
@@ -28517,9 +28526,10 @@
     "https://www.accentize.com/product/dxrevive/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "accentize-dxrevive"
   },
   {
    "name": "Accentize Chameleon",
@@ -28530,9 +28540,10 @@
     "https://www.accentize.com/product/chameleon/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "accentize-chameleon"
   },
   {
    "name": "Hypercyclic",
@@ -28543,9 +28554,10 @@
     "https://www.mucoder.net/en/hypercyclic"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mucoder-hypercyclic"
   },
   {
    "name": "Tonespace",
@@ -28556,9 +28568,10 @@
     "https://www.mucoder.net/en/tonespace"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mucoder-tonespace"
   },
   {
    "name": "Bohemian Violin",

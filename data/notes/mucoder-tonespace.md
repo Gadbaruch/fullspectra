@@ -1,0 +1,15 @@
+# Tonespace: curator notes
+
+For data/listings/mucoder-tonespace.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: MusicRadar says it was made for KVR’s Developer Challenge in 2006.
+- Not updated since 2022: the page names macOS Big Sur and Monterey, nothing newer.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: a chord generator and visualizer. Added in place of ATA, which was skipped.

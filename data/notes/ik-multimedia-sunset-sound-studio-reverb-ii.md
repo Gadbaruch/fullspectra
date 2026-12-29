@@ -46,3 +46,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-29 peer check against AMETHYST: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Springs, SP2016 Reverb, smart:reverb 2, Lair, HoRNet Molla, MorphVerb, Spring: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Convolver, miniVerb, Kleverb, Atlantis Dual Chambers, Eigen, UFX REVERB 2, Plate, Hitsville Reverb Chambers, RO-140: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).

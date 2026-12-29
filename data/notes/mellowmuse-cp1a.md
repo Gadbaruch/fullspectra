@@ -1,0 +1,16 @@
+# CP1A: curator notes
+
+For data/listings/mellowmuse-cp1a.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s own price loads in its checkout, which its robots.txt keeps closed; the dollar price is Plugin Boutique’s, read in search results.
+- First release from a KVR headline (June 2008, five Mac VST effects including CP1A) seen in search results; Windows may be earlier.
+- No press or independent demo found.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under compressors: the maker calls it an audio dynamics compressor.

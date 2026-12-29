@@ -54,3 +54,4 @@ For data/listings/ik-multimedia-comprexxor.md. Never shown on the site.
 - 2026-12-29 peer check against MTurboComp, FirePresser: both include a Distressor-style model, so the claim that no other tool here models it was corrected (agent loop).
 - 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).

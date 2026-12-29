@@ -1,0 +1,15 @@
+# SATV: curator notes
+
+For data/listings/mellowmuse-satv.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s own price loads in its checkout, which its robots.txt keeps closed; the dollar price is Plugin Boutique’s, read in search results.
+- SonicScoop reviewed it, but its robots.txt refuses our reader, so it is not cited.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: the maker calls it a saturation plug-in.

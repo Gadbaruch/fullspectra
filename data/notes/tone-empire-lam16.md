@@ -14,3 +14,4 @@ For data/listings/tone-empire-lam16.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation, beside the other preamp models: the maker describes a preamp used for drive and harmonics.
 - 2026-12-29 peer check against ENFORCER: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).

@@ -45,3 +45,4 @@ For data/listings/universal-audio-topline-vocal-tune.md. Never shown on the site
 - 2026-12-29 peer check against Chroma: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SyncTune: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against dxRevive: comparative claims searched, nothing to change (agent loop).

@@ -13,3 +13,4 @@ For data/listings/hy-plugins-hy-rpe2.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: the maker calls it a MIDI sequencer plugin; it makes no sound.
 - 2026-12-29 peer check against PEACH: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).

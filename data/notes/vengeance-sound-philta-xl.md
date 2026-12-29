@@ -15,3 +15,4 @@ For data/listings/vengeance-sound-philta-xl.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker describes it as a filter.
 - 2026-12-29 peer check against HY-Filter4: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against EQ1A: comparative claims searched, nothing to change (agent loop).

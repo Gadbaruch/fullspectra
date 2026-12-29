@@ -1,0 +1,15 @@
+# Hypercyclic: curator notes
+
+For data/listings/mucoder-hypercyclic.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the maker says the original took second place in the KVR Developer Challenge 2007.
+- Not updated since 2022: the page names macOS Big Sur and Monterey, nothing newer.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: its main use is generating MIDI for other instruments.

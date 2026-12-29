@@ -1,0 +1,16 @@
+# IR1A: curator notes
+
+For data/listings/mellowmuse-ir1a.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s own price loads in its checkout, which its robots.txt keeps closed; the dollar price is Plugin Boutique’s, read in search results.
+- First release from a KVR headline (June 2008) seen in search results.
+- What the starter library contains.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Reverb: a convolver; the maker lists natural reverbs, guitar cabinets and special effects, and Plugin Boutique files it under Reverb.

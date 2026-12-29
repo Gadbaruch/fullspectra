@@ -15,3 +15,4 @@ For data/listings/syre-beats-ruby.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under Compressors: the maker calls it an opto compressor.
+- 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).

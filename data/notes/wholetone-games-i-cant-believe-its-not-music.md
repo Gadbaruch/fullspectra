@@ -36,3 +36,4 @@ For data/listings/wholetone-games-i-cant-believe-its-not-music.md. Never shown o
 - 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-SeqCollection2, HY-RPE2, HY-MPS3, HY-SEQ32: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against PEACH: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).

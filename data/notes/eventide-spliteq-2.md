@@ -62,3 +62,4 @@ For data/listings/eventide-spliteq-2.md. Never shown on the site.
 - 2026-12-29 peer check against LFO-EQ, DeBoom, Sheen Machine, pure:EQ, KH-EQ1: the “only EQ that splits transient and tonal” claim rewritten, since DeBoom and Sheen Machine use the same split (agent loop).
 - 2026-12-29 peer check against Mutronics Mutator, Philta XL, Dub Filter, Frohmager, PSP stompFilter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-Filter4: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against EQ1A: comparative claims searched, nothing to change (agent loop).

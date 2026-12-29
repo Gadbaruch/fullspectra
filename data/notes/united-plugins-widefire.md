@@ -17,3 +17,4 @@ For data/listings/united-plugins-widefire.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation: the maker’s page calls it “an analogue-style saturator plugin”.
 - 2026-12-29 peer check against ENFORCER: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).

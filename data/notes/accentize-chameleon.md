@@ -1,0 +1,15 @@
+# Chameleon: curator notes
+
+For data/listings/accentize-chameleon.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Current minimum macOS and Windows versions are not on the page; Sound On Sound gave macOS 10.12 and Windows 7 for Surround in 2024.
+- GuitarML’s Chameleon (amp sim) is a different product with the same name.
+- “Used by” got a light search only; Equipboard and Reddit were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Reverb: the maker describes a reverb-matching plug-in.

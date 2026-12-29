@@ -9017,3 +9017,59 @@ hy-plugins:
   about: "Makes sequencers and other MIDI plug-ins, designed by the producer Alexkid."
   checked: false
   source: https://510k.de/products/peach-arpeggiator-au-vst
+
+mellowmuse:
+  name: Mellowmuse
+  site: https://www.mellowmuse.com/
+  kind: indie
+  founded: 2008
+  about: "Makes mixing plug-ins (compressors, equalisers, a convolver) and iOS music apps."
+  checked: false
+  source: https://www.mellowmuse.com/support
+  platforms_note: "macOS 10.13+ · Windows 7+ · 64-bit only · also VST2 · needs an internet connection or a licence file to activate · up to 3 computers"
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://www.kvraudio.com/forum/viewforum.php?f=305
+        note: Mellowmuse forum at KVR Audio, linked from the maker's support page
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCXnorH2R4FZfx_9dfMrC_RQ
+      - label: Facebook
+        url: https://www.facebook.com/mellowmuse
+      - label: X
+        url: https://twitter.com/mellowmuse
+
+accentize:
+  name: Accentize
+  site: https://www.accentize.com/
+  kind: company
+  founded: 2019
+  based: Darmstadt, Germany
+  about: "Makes voice repair and reverb plug-ins for film, TV and podcasts, built on neural networks."
+  checked: false
+  source: https://www.accentize.com/about/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCQlTU4GyR2sEvTJfT1kqKJw
+      - label: Instagram
+        url: https://www.instagram.com/accentize/
+      - label: Facebook
+        url: https://www.facebook.com/accentize/
+
+mucoder:
+  name: Mucoder
+  site: https://www.mucoder.net/
+  kind: indie
+  about: "Makes two free MIDI plug-ins, Tonespace and Hypercyclic."
+  checked: false
+  source: https://www.mucoder.net/en/tonespace
+  platforms_note: "macOS 10.11+ · Windows 10+ · 64-bit Linux (tested on Ubuntu 20.04) · the plug-in is VST2, plus AU on Mac"
+  community:
+    places:
+      - type: Forum
+        status: official
+        url: https://www.kvraudio.com/forum/viewforum.php?f=163
+        note: Mucoder forum at KVR Audio, linked from the maker's pages

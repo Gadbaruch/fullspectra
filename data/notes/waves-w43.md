@@ -60,3 +60,4 @@ For data/listings/waves-w43.md. Never shown on the site.
 - 2026-12-29 peer check against Chroma: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SyncTune: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against dxRevive: comparative claims searched, nothing to change (agent loop).

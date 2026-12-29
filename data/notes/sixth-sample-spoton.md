@@ -13,3 +13,4 @@ For data/listings/sixth-sample-spoton.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/pitch-vocal: the maker calls it an automatic pitch correction plugin.
+- 2026-12-29 peer check against dxRevive: comparative claims searched, nothing to change (agent loop).
