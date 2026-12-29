@@ -387,6 +387,10 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **App Store dropped** from the affiliate plan: Apple's programme lists music, TV, books and podcasts, not apps.
 - **Hosting has to move soon:** the site is 696 MB of GitHub Pages' 1 GB, and 16,942 files of the 20,000 on Cloudflare's free plan. Prepared for Cloudflare Workers Paid ($5 a month); the steps and the switch are in `workers/site/README.md`. Off until Gad does his part.
 
+## 29 Dec 2026: Affiliate labels on the link itself (Gad)
+- Plugin Boutique's terms want the label visible wherever the link is, naming them. Every paid link gets a "paid link" tag inside it, and the note by the buttons names the shop. Still hidden until a programme is on.
+- Links in sale emails stay plain, never affiliate links, until Plugin Boutique allows them in email. Terms summary: `docs/affiliates.md`.
+
 ## 29 Dec 2026: the home page leads with a promise (Gad: "why should you care about this website?")
 - **Headline:** "Your next favourite music tool is one you’ve never heard of." replaces the tagline, which said what the site is and not what a visitor gets. The tagline stays beside the logo, now on the home page too.
 - **Tool roulette** in place of the line figure (Gad): a reel of 60 lesser-known tools spins fast, slows down and stops on one. It spins once on arrival, then on "Spin again". A new mix every day, picked by rule (`src/lib/roulette.ts`): one per shelf in turn, one per developer, no big makers (over 10 listings, or a household name), never tools with a rank, notable use or "used by" on record. Off for people who ask for reduced motion.
