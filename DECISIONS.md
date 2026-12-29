@@ -6,7 +6,7 @@ Newest first. Each entry: what, why, how to undo.
 - **Copy settled:** "Find your next obsession." for everyone (Gad's line; "…one you’ve never heard of" sounded a bit AI). The line under it says it's about plugins, apps and instruments, because the headline doesn't. The "Find my next tool" button stays. The `home-promise` test ends as Gad's pick, not as a result: about 15 home page visitors a week could never have named a winner.
 - **Removed the four reasons to stay** (discover, hear, compare, wish list). They repeated what the page shows and pushed the library down; it now follows the opening directly.
 - **Roulette trimmed** to picture, kind, name, price and a small "Spin again". The description and Save button live on the tool's own page.
-- **No "Find my next tool" popup on the landing.** It covered the opening after about five seconds to offer what the button already offers. Other pages keep it, so the `kit-popup` test goes on there.
+- **The "Find my next tool" popup stays on the landing** (Gad: "we need the popup, its more important"). It opens after about four seconds, once per browser, as on other pages.
 - **Side-by-side compare page: built, not published** (Gad: "not sure we need this"). It waits on branch `claude/priceless-chatelet-0da0f3`.
 - *Undo:* revert this commit.
 
