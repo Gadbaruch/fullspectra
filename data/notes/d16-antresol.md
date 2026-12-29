@@ -22,3 +22,4 @@ For data/listings/d16-antresol.md. Never shown on the site.
 - 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).

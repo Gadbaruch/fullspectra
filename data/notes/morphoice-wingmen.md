@@ -15,3 +15,4 @@ For data/listings/morphoice-wingmen.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it a chorus plugin.
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).

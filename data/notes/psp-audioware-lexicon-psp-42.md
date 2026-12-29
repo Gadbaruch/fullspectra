@@ -1,0 +1,16 @@
+# Lexicon PSP 42: curator notes
+
+For data/listings/psp-audioware-lexicon-psp-42.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: 2003 is an estimate. Mixdown (2023) puts it almost 20 years before version 2; no dated page was found.
+- “Used by”: search results say Equipboard names Richie Hawtin, Matador and Paul Epworth; its page refused our reader (403), so none is listed.
+- “Used by”: none listed. Shared Sound On Sound and Equipboard searches covered only some of this batch, not every source in the skill; the video series were not searched.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: maker calls it a stereo delay and phrase sampler.

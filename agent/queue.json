@@ -23830,8 +23830,9 @@
     "https://www.musicradar.com/news/audiothing-mantis-delay-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-mantis"
   },
   {
    "name": "Lexicon PSP 42",
@@ -23843,8 +23844,9 @@
     "https://www.gearnews.com/a-legend-returns-psp-audioware-lexicon-psp-42-version-2/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-lexicon-psp-42"
   },
   {
    "name": "PSP stepDelay",
@@ -23856,8 +23858,9 @@
     "https://bedroomproducersblog.com/2023/11/01/psp-stepdelay/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-stepdelay"
   },
   {
    "name": "Slappy",
@@ -23869,8 +23872,9 @@
     "https://www.gearnews.com/denise-audio-my-crush-bad-tape-slappy-free-plugins-of-the-week/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "skipped",
+   "added": "2026-12-28",
+   "reason": "legacy product: the maker no longer maintains it and says to write to support to buy it (deniseaudio.com, 29 Dec 2026)"
   },
   {
    "name": "Hysteresis",
@@ -23882,8 +23886,9 @@
     "https://www.synthtopia.com/content/2014/06/30/free-glitch-delay-plugin-for-mac-windows-glitchmachines-hysteresis/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "glitchmachines-hysteresis"
   },
   {
    "name": "Delirion",
@@ -23895,8 +23900,9 @@
     "https://bedroomproducersblog.com/2024/08/30/igorski-delirion/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "igorski-delirion"
   },
   {
    "name": "Chorust",
@@ -23908,8 +23914,9 @@
     "https://bedroomproducersblog.com/2023/05/15/beatskillz-chorust/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-chorust"
   },
   {
    "name": "Fix Flanger and Doubler",
@@ -23921,8 +23928,9 @@
     "https://www.musicradar.com/reviews/tech/softube-fix-flanger-and-doubler-636146"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-fix-flanger-and-doubler"
   },
   {
    "name": "HoRNet TreBande",
@@ -23934,8 +23942,9 @@
     "https://bedroomproducersblog.com/2023/12/22/hornet-trebande/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "hornet-trebande"
   },
   {
    "name": "MOTORCITY EQ",
@@ -23947,8 +23956,9 @@
     "https://www.musicradar.com/news/heritage-audio-motorcity-eq"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "heritage-audio-motorcity-eq"
   },
   {
    "name": "Trident A-Range",
@@ -23960,8 +23970,9 @@
     "https://www.attackmagazine.com/news/pulsar-audio-release-poseidon-eq-plug-in-inspired-by-trident-a-range-console/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-trident-a-range"
   },
   {
    "name": "Blindfold EQ",
@@ -23973,8 +23984,9 @@
     "https://bedroomproducersblog.com/2019/12/12/audiothing-blindfold-eq/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-blindfold-eq"
   },
   {
    "name": "PSP NobleQ",
@@ -23986,8 +23998,9 @@
     "https://www.soundonsound.com/reviews/psp-nobleq"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-nobleq"
   },
   {
    "name": "PSP ConsoleQ",

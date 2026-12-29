@@ -1,0 +1,14 @@
+# Fix Flanger and Doubler: curator notes
+
+For data/listings/softube-fix-flanger-and-doubler.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- “Used by” rests on two quotes on the maker’s page.
+- Reddit does not allow our search tool, so no sentiment is given.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: maker calls them a flanger and a doubler.
