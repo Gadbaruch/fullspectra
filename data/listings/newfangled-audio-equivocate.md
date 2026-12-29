@@ -22,6 +22,7 @@ first_release_confidence: medium
 last_update: 2017-09
 last_update_note: Month of the earliest dated coverage found; the release notes run past version 1.12 without dates
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
 - k: transparent
   why: Linear phase, with bands spaced the way we hear.

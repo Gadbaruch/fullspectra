@@ -1,0 +1,16 @@
+# Springs: curator notes
+
+For data/listings/audiothing-springs.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- “Used by” leads not listed: MusicTech’s interview with Weval refused our reader (403), and a MusicRadar interview with 808 State was seen only in a search result.
+- 148Apps shows the iOS price going from $19.99 to $12.99 in April 2024 (search result); recheck after the sale.
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a collection of vintage spring reverbs.

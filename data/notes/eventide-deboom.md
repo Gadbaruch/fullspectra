@@ -1,0 +1,14 @@
+# DeBoom: curator notes
+
+For data/listings/eventide-deboom.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker describes it as corrective low-frequency EQ.

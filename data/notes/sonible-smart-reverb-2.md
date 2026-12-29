@@ -1,0 +1,17 @@
+# smart:reverb 2: curator notes
+
+For data/listings/sonible-smart-reverb-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- MusicTech refused our reader (403); its review was seen in search results only.
+- The picture is a small crop of the maker’s composite.
+- No dollar list price was read.
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a content-aware reverb.

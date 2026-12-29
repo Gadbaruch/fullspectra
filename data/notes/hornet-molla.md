@@ -1,0 +1,16 @@
+# HoRNet Molla: curator notes
+
+For data/listings/hornet-molla.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog refused our reader (403); its article was seen in search results only. It says a social share was needed for the download in 2022; the page still shows that lock’s code as plain text next to the free button, so it looks switched off; the checkout was not tried.
+- The picture is a photo of a screen, at an angle; the maker’s page has no plain screenshot.
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a spring reverb.

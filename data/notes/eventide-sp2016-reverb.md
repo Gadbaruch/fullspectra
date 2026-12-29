@@ -1,0 +1,16 @@
+# SP2016 Reverb: curator notes
+
+For data/listings/eventide-sp2016-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The exact launch month was not found; MusicRadar’s review is from December 2018.
+- Dave Pensado and Mick Guzauski are also quoted on the maker’s page.
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a stereo reverb plug-in.

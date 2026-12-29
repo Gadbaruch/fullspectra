@@ -1,0 +1,16 @@
+# pure:EQ: curator notes
+
+For data/listings/sonible-pure-eq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture is a small crop: the maker’s page shows the whole interface only inside a composite.
+- No dollar list price was read.
+- “Used by”: shared searches over the main magazines; the video series and Reddit were not searched.
+- No community search was made.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker calls it an EQ plug-in.

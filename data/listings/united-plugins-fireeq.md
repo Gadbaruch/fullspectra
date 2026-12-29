@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2024-03
 last_update_note: Launch month (Sound On Sound); no dated changelog found
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
 - k: hardware-like
   why: Drawn as a blue unit with sliders and glowing tubes.

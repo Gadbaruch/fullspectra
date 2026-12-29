@@ -13,3 +13,4 @@ For data/listings/united-plugins-fireeq.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it an equalizer.
+- 2026-12-29 peer check against LFO-EQ, DeBoom, Sheen Machine, pure:EQ, KH-EQ1: comparative claims searched, nothing to change (agent loop).

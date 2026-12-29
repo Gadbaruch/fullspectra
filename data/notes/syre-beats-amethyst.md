@@ -13,3 +13,4 @@ For data/listings/syre-beats-amethyst.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under Reverb: the maker calls it a reverb.
+- 2026-12-29 peer check against Springs, SP2016 Reverb, smart:reverb 2, Lair, HoRNet Molla, MorphVerb, Spring: comparative claims searched, nothing to change (agent loop).

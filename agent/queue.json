@@ -24096,8 +24096,9 @@
     "https://www.musicradar.com/music-tech/plugins/offers-an-excellent-bridge-between-traditional-eq-and-auto-filter-plugins-dhplugins-lfo-eq-1-review"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "dhplugins-lfo-eq"
   },
   {
    "name": "DeBoom",
@@ -24108,8 +24109,9 @@
     "https://www.synthtopia.com/content/2023/11/19/eventide-launches-split-essentials-series-with-deboom-sheen-machine/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "eventide-deboom"
   },
   {
    "name": "Sheen Machine",
@@ -24120,8 +24122,9 @@
     "https://www.synthtopia.com/content/2023/11/19/eventide-launches-split-essentials-series-with-deboom-sheen-machine/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "eventide-sheen-machine"
   },
   {
    "name": "pure:EQ",
@@ -24133,8 +24136,9 @@
     "https://www.soundonsound.com/reviews/sonible-pure-eq"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonible-pure-eq"
   },
   {
    "name": "KH-EQ1",
@@ -24146,8 +24150,9 @@
     "https://www.gearnews.com/black-rooster-audio-teams-up-with-koen-heldens-for-the-kh-eq1-equalizer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "black-rooster-audio-kh-eq1"
   },
   {
    "name": "Springs",
@@ -24159,8 +24164,9 @@
     "https://www.gearnews.com/audiothing-springs-8-vintage-spring-reverbs-in-one-plug-in/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-springs"
   },
   {
    "name": "SP2016 Reverb",
@@ -24171,8 +24177,9 @@
     "https://www.musicradar.com/reviews/eventide-sp2016-reverb"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "eventide-sp2016-reverb"
   },
   {
    "name": "smart:reverb 2",
@@ -24184,8 +24191,9 @@
     "https://www.gearnews.com/sonible-wants-to-reinvent-digital-reverbs-with-smart-reverb/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonible-smart-reverb-2"
   },
   {
    "name": "Lair",
@@ -24197,8 +24205,9 @@
     "https://www.musicradar.com/news/lair-aberrant-dsp"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "aberrant-dsp-lair"
   },
   {
    "name": "HoRNet Molla",
@@ -24210,8 +24219,9 @@
     "https://www.musicradar.com/news/hornet-molla-free-spring-reverb-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "hornet-molla"
   },
   {
    "name": "MorphVerb",
@@ -24223,8 +24233,9 @@
     "https://www.soundonsound.com/reviews/united-plugins-morphverb"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-morphverb"
   },
   {
    "name": "Spring",
@@ -24235,8 +24246,9 @@
     "https://www.soundonsound.com/reviews/eventide-spring"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "eventide-spring"
   },
   {
    "name": "Convolver",
