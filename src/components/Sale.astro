@@ -6,6 +6,7 @@
 import { salesOf, saleUntil } from '../lib/sales';
 import { money } from '../lib/currency';
 import { outAttrs } from '../lib/out';
+import PaidTag from './PaidTag.astro';
 import type { Cur, Sale } from '../lib/prices';
 interface Props { slug: string; chip?: boolean }
 const { slug, chip } = Astro.props;
@@ -19,7 +20,7 @@ const entries = (['USD', 'EUR'] as Cur[]).map((cur) => [cur, sales[cur]] as [Cur
   : entries.map(([cur, s]) => s && (
       <span class={`sale ${cls(cur)}`} data-sale-until={saleUntil(s.checked)}>
         On sale{s.platform && ` for ${s.platform}`}: <strong>{money(cur, s.current)}</strong>{' '}<s>{money(cur, s.regular)}</s>{' '}<span class="sale-pct">−{Math.round(s.pct * 100)}%</span>{' '}
-        at <a {...outAttrs(s.url)} data-out="sale" data-slug={slug}>{s.store} ↗</a>{' '}
+        at <a {...outAttrs(s.url)} data-out="sale" data-slug={slug}>{s.store} ↗<PaidTag url={s.url} /></a>{' '}
         <span class="sale-when mono">checked {fmtDay(s.checked)}</span>
       </span>
     )))}

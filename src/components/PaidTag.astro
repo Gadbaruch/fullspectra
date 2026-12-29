@@ -1,0 +1,11 @@
+---
+// "paid link" inside every link that can earn us a commission, so the label is always where the link is.
+// Draws nothing for plain links, or while no programme is on (docs/affiliates.md).
+import { affiliateName } from '../lib/out';
+interface Props { url: string }
+const on = affiliateName(Astro.props.url) !== undefined;
+---
+{on && <span class="paid-tag">paid link</span>}
+<style>
+  .paid-tag { display: inline-block; margin-left: 8px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 3px; font-size: 12px; font-weight: 500; line-height: 1.4; white-space: nowrap; text-decoration: none; }
+</style>

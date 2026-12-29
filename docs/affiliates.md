@@ -16,7 +16,8 @@ an unfinished one changes nothing on the site. IDs aren't secret (they're visibl
 - Listings keep plain official links. Tracked ones are made at build time, only on the Visit
   developer, store, sale and Links buttons. The feeds, AI connector and schema.org data stay plain,
   and the link checker never clicks an affiliate link.
-- Pages with a tracked link say so next to the buttons; footer and privacy page say so too. All of it
+- Every tracked link carries a "paid link" tag inside it (`PaidTag.astro`: use it with every `outAttrs()`),
+  and a note by the buttons names the shop; footer and privacy page say so too. All of it
   appears on its own when the first programme is on.
 - Tracked links carry `rel="sponsored"`.
 
@@ -34,3 +35,11 @@ an unfinished one changes nothing on the site. IDs aren't secret (they're visibl
 - **`hold`** in that file leaves a maker out, with the reason. Waves is held: the shop sells at full list
   price while waves.com runs deals most of the year.
 - Links the script finds stay out of the public feed, the AI connector and schema.org data.
+
+## Plugin Boutique's terms (Beatport Group, read 29 Dec 2026)
+- 15% of the price before tax, paid quarterly. Nothing counts before full approval, and it isn't paid later.
+- Every link must be labelled on the same page, visible without scrolling or clicking, naming the relationship.
+- Links are allowed on our own site and social pages. **Emails aren't mentioned:** links in
+  sale emails stay plain (no ID) until they say yes in writing.
+- No paid search or social ads without written permission, no buying through our own links, and our own
+  banners need approval (plain text links are fine).

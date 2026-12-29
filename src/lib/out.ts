@@ -13,4 +13,5 @@ export function outAttrs(url: string) {
   const l: OutLink = outLink(url, programs);
   return { href: l.href, rel: l.rel, target: '_blank', 'data-host': l.host, ...(l.program && { 'data-aff': l.program.id }) };
 }
-export const isAffiliate = (url: string) => Boolean(outLink(url, programs).program);
+/** Who pays us for this link, or undefined for a plain link. */
+export const affiliateName = (url: string) => outLink(url, programs).program?.name;
