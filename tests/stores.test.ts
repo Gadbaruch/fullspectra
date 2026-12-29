@@ -26,12 +26,14 @@ describe('shop links', () => {
     expect(pageProblem(parseStorePage(page('Bus EXCITER-104', 'Arturia', '')), tool)).toBe('not for sale');
     expect(pageProblem(parseStorePage('<p>nothing</p>'), tool)).toBe('page not understood');
   });
-  it('hides a dearer shop, allowing for tax and rounding', () => {
-    expect(dearer({ price: 49, currency: 'USD' }, 49, 1.16)).toBe(false);
-    expect(dearer({ price: 49, currency: 'USD' }, 29, 1.16)).toBe(true);
-    expect(dearer({ price: 51.85, currency: 'EUR' }, 49, 1.16)).toBe(false); // €51.85 with VAT = $49
-    expect(dearer({ price: 60, currency: 'GBP' }, 49, 1.16)).toBe(true);
-    expect(dearer({ price: 60, currency: 'EUR' }, undefined, 1.16)).toBe(false);
+  it('hides a dearer shop, allowing for tax and rounding, and one it cannot compare', () => {
+    expect(dearer({ price: 49, currency: 'USD' }, 49)).toBe(false);
+    expect(dearer({ price: 49, currency: 'USD' }, 29)).toBe(true);
+    expect(dearer({ price: 245.02, currency: 'EUR' }, 199)).toBe(false); // €199 + VAT, list $199
+    expect(dearer({ price: 245.02, currency: 'EUR' }, 149)).toBe(true);
+    expect(dearer({ price: 60, currency: 'GBP' }, 99)).toBe(true);
+    expect(dearer({ price: 60, currency: 'EUR' }, 0)).toBe(true);
+    expect(dearer({ price: 60, currency: 'EUR' }, undefined)).toBe(true);
   });
   it('drops links not seen for a long time', () => {
     expect(isCurrent('2026-12-01', new Date('2026-12-29'))).toBe(true);

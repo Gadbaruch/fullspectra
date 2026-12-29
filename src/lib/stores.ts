@@ -20,9 +20,9 @@ export interface StoreFile {
 
 /** Links not seen live for this long are hidden, in case the nightly job stops. */
 export const STORE_DAYS = 45;
-/** How much dearer than the developer a store may be before we stop showing it (rounding, exchange rates). */
-export const TOLERANCE = { USD: 0.05, EUR: 0.15 } as const;
-/** Shops show euro prices with Italian VAT; our list prices are without tax. */
+/** How much dearer than the developer a shop may be before we stop showing it (rounding, odd cents). */
+export const TOLERANCE = 0.05;
+/** Shops show euro prices with VAT (22% in Italy); our list prices are without tax. */
 const VAT = 1.22;
 
 export const norm = (s: string) =>
@@ -72,12 +72,15 @@ export function pageProblem(p: StorePage | undefined, l: { name: string; develop
   return undefined;
 }
 
-/** True when the shop charges clearly more than `best`, the lowest dollar price we know elsewhere. */
-export function dearer(hit: { price: number; currency: string }, best: number | undefined, usdPerEur: number): boolean {
-  if (best === undefined || !(best > 0)) return false;
-  if (hit.currency === 'USD') return hit.price > best * (1 + TOLERANCE.USD);
-  if (hit.currency === 'EUR') return (hit.price / VAT) * usdPerEur > best * (1 + TOLERANCE.EUR);
-  return true; // a currency we can't compare
+/**
+ * True when the shop asks clearly more than `best`, the lowest dollar price we know elsewhere, or when
+ * we can't tell. Most makers charge the same number in euros (before tax) as in dollars, so euro
+ * readings are compared that way. The nightly job runs in the US and reads dollars.
+ */
+export function dearer(hit: { price: number; currency: string }, best: number | undefined): boolean {
+  if (best === undefined || !(best > 0)) return true;
+  const beforeTax = hit.currency === 'USD' ? hit.price : hit.currency === 'EUR' ? hit.price / VAT : Infinity;
+  return beforeTax > best * (1 + TOLERANCE);
 }
 
 export function isCurrent(checked: string, now: Date): boolean {

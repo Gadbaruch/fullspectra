@@ -25,11 +25,12 @@ an unfinished one changes nothing on the site. IDs aren't secret (they're visibl
 ## Shop links (Plugin Boutique)
 - `npm run stores` finds our paid tools in Plugin Boutique's public sitemap, opens each page and links it
   only when the maker and name match ours and it's for sale. It runs nightly in the deploy workflow, so new
-  listings get their link by themselves. At most two pages a second, 60 a night; pages are re-checked every 14 days.
+  listings get their link by themselves. At most two pages a second, 100 a night; pages are re-checked every 14 days.
 - Results live in `data/stores/plugin-boutique.json`, written by the script only. Listings aren't edited;
   a link added by hand to a listing's `stores` wins.
 - **Never send people to a dearer shop:** the button is hidden when the shop asks clearly more than the
-  best price we know (list price, or the developer's current sale). `src/lib/stores.ts`, `src/lib/shops.ts`.
+  best price we know (list price, or the developer's current sale), or when we have no price to compare.
+  iPad app prices don't count. `src/lib/stores.ts`, `src/lib/shops.ts`.
 - **`hold`** in that file leaves a maker out, with the reason. Waves is held: the shop sells at full list
   price while waves.com runs deals most of the year.
 - Links the script finds stay out of the public feed, the AI connector and schema.org data.

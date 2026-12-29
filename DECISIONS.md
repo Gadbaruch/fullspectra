@@ -385,3 +385,4 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **Plugin Boutique links:** `npm run stores` adds an "also sold at" button to paid tools it finds there, nightly, checking maker, name and that it's for sale. Kept in `data/stores/`, never in the listings. Useful to visitors whether or not the shop pays us.
 - **Never a dearer shop:** the button hides when the shop asks clearly more than the best price we know. Waves is left out for that reason.
 - **App Store dropped** from the affiliate plan: Apple's programme lists music, TV, books and podcasts, not apps.
+- **Hosting has to move soon:** the site is 696 MB of GitHub Pages' 1 GB, and 16,942 files of the 20,000 on Cloudflare's free plan. Prepared for Cloudflare Workers Paid ($5 a month); the steps and the switch are in `workers/site/README.md`. Off until Gad does his part.
