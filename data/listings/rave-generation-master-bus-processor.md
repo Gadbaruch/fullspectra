@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "Manual dated 30 Nov 2026 (maker’s GitHub); no changelog found"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - {"k": "vintage", "why": "EQ and compressor modelled on Pultec, Maag and SSL hardware."}
   - {"k": "warm", "why": "Tube-style EQ bands and a harmonic drive stage."}

@@ -30,7 +30,7 @@ differentiators:
   - text: "A two-position bias switch runs the tubes cold and thin or hot and saturated."
   - text: "Adds a mid band to the original’s bass and treble, inside the tube path."
   - text: "A mic/line switch changes the input’s character and evens out the level at the output."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: [emulation]
 industry_use: none found
 risk_label: none

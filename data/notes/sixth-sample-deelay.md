@@ -15,3 +15,4 @@ For data/listings/sixth-sample-deelay.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Delay: maker’s description.
+- 2026-12-30 peer check against Echobode: comparative claims searched, nothing to change (agent loop).

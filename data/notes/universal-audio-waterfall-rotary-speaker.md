@@ -13,3 +13,4 @@ For data/listings/universal-audio-waterfall-rotary-speaker.md. Never shown on th
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: Universal Audio’s own shop section is Delay & Modulation.
+- 2026-12-30 peer check against Fazortan 2, Fix Phaser, Phase Motion 2: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Fazortan 2: curator notes
+
+For data/listings/d16-fazortan-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- D16 doesn’t name the unit it modelled; the page says only “iconic ’70s hardware”.
+- All “used by” entries are about the first Fazortan, as the listing says.
+- Only two demo videos of version 2 found; one is in Spanish.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: D16 calls it a phaser.

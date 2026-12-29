@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "1.1, reported by Bedroom Producers Blog on 21 Aug 2026 (search result); AAX added since launch"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: warm
     why: "Tape-style saturation is one of the five stages."

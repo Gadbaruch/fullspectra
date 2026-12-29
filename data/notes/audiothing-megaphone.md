@@ -13,3 +13,4 @@ For data/listings/audiothing-megaphone.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Lo-fi & degrade: it makes a sound worse on purpose. Plugin Boutique has it under saturation.
 - 2026-12-29 peer check against Time Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).

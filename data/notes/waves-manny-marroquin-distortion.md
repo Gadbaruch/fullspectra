@@ -62,3 +62,4 @@ For data/listings/waves-manny-marroquin-distortion.md. Never shown on the site.
 - 2026-12-29 peer check against ENFORCER: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Green Reaper GR9, FURY, Devastor 2: comparative claims searched, nothing to change (agent loop).

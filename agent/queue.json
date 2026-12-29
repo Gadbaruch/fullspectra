@@ -24665,8 +24665,9 @@
     "https://www.soundonsound.com/news/psp-stereocontroller2-pspaudioware"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-stereocontroller2"
   },
   {
    "name": "Halo Downmix",
@@ -24678,8 +24679,9 @@
     "https://www.gearnews.com/nugen-audio-announce-halo-downmix-downmixing-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "nugen-audio-halo-downmix"
   },
   {
    "name": "SSL Fusion Stereo Image",
@@ -24691,8 +24693,9 @@
     "https://www.gearnews.com/get-86-percent-off-for-ssl-fusion-stereo-image-for-a-limited-time/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ssl-fusion-stereo-image"
   },
   {
    "name": "Echobode",
@@ -24704,8 +24707,9 @@
     "https://www.synthtopia.com/content/2015/04/27/sonic-charge-brings-echobode-frequency-shifter-delay-to-mac-windows/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonic-charge-echobode"
   },
   {
    "name": "Fazortan 2",
@@ -24717,8 +24721,9 @@
     "https://www.musicradar.com/reviews/d16-group-fazortan-2"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "d16-fazortan-2"
   },
   {
    "name": "Fix Phaser",
@@ -24730,8 +24735,9 @@
     "https://www.musicradar.com/news/softube-announces-ua-apollo-support-in-console-1-the-fix-phaser-plugin-and-updates-for-modular"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-fix-phaser"
   },
   {
    "name": "Phase Motion 2",
@@ -24743,8 +24749,9 @@
     "https://www.synthtopia.com/content/2014/11/14/audiothing-intros-phase-motion-16-stage-phaser-for-mac-windows/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-phase-motion-2"
   },
   {
    "name": "Devastor 2",
@@ -24756,8 +24763,9 @@
     "https://www.musicradar.com/reviews/tech/d16-group-devastor-2-637211"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "d16-devastor-2"
   },
   {
    "name": "Subvert 2",
@@ -24769,8 +24777,9 @@
     "https://www.synthtopia.com/content/2015/05/15/glitchmachines-intros-savage-subvert-distortion-processor/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "glitchmachines-subvert-2"
   },
   {
    "name": "Green Reaper GR9",
@@ -24782,8 +24791,9 @@
     "https://www.gearnews.com/audiority-green-reaper-gr9-tubescreamer-stompbox-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiority-green-reaper-gr9"
   },
   {
    "name": "FURY",
@@ -24795,8 +24805,9 @@
     "https://www.gearnews.com/heavyocity-fury-is-a-crazy-modulated-distortion-playground/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "heavyocity-fury"
   },
   {
    "name": "BITPUNK",
@@ -24808,8 +24819,9 @@
     "https://www.soundonsound.com/news/united-plugins-jmg-sound-announce-bitpunk"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-bitpunk"
   },
   {
    "name": "PCM2612 Retro Decimator Unit",

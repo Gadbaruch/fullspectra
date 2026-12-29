@@ -12,3 +12,4 @@ For data/listings/boom-library-recenter.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/stereo-imaging: the maker calls it a stereo processor.
+- 2026-12-30 peer check against SSL Fusion Stereo Image, Halo Downmix, PSP stereoController2: comparative claims searched, nothing to change (agent loop).

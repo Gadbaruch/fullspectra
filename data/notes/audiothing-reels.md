@@ -15,3 +15,4 @@ For data/listings/audiothing-reels.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/lo-fi-degrade: AudioThing says it recreates “a very distinct Lo-Fi analog sound” and is not for hi-fi use.
 - 2026-12-28 peer check against Megaphone: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Time Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).

@@ -31,7 +31,7 @@ differentiators:
   - text: "Runs as a synced loop, free in Hz, once per sidechain hit, or as a loop that restarts on every hit."
   - text: "The grid has its own swing setting, with late, early and gallop types, and curve points snap to the swung lines."
   - text: "The free version has no time limit; the paid Pro runs four curves at once and adds six targets such as distortion and chorus."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

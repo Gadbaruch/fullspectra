@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "Launch; no changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Models an early-1960s Langevin preamp."

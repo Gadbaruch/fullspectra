@@ -27,3 +27,4 @@ For data/listings/rhodes-v-pan.md. Never shown on the site.
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Phase Motion 2, Fazortan 2, Fix Phaser: comparative claims searched, nothing to change (agent loop).

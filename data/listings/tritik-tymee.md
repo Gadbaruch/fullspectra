@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "Version 1.0.0, 26 Mar 2025 (release notes)"
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: "A scrolling spectrogram shows the echoes as they fade."

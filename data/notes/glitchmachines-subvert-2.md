@@ -1,0 +1,17 @@
+# Subvert 2: curator notes
+
+For data/listings/glitchmachines-subvert-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launched at $69 (Rekkerd); the maker’s page now shows $59 with no sale mark.
+- The Overview video on the maker’s page may show the first version.
+- Equipboard lists Billain as a user; the page wasn’t read, so it isn’t cited.
+- Could also sit in Saturation & distortion: the first version was sold as a distortion.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls version 2 a modular multi-effects processor.

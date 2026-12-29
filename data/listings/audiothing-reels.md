@@ -33,7 +33,7 @@ differentiators:
   - text: "Has a tape echo built in, with clean or dirty routing and a wet-only switch."
   - text: "Stop and record buttons slow the tape down or bring it up to speed, each with its own speed knob."
   - text: "Three tape types, named after Japan, Italy and France, run at 1.87 or 3.75 ips and change wobble and dropouts too."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

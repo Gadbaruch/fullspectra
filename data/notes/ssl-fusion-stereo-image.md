@@ -1,0 +1,16 @@
+# SSL Fusion Stereo Image: curator notes
+
+For data/listings/ssl-fusion-stereo-image.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch price was $199 (MusicRadar); the store now shows $99 with no sale mark.
+- Minimum macOS and Windows versions not on the store page. Formats are from MusicRadar’s 2021 review.
+- The store thanks several engineers for presets; that isn’t counted as use.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Stereo & imaging: the maker’s description.

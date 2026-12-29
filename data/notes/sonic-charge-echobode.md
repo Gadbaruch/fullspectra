@@ -1,0 +1,16 @@
+# Echobode: curator notes
+
+For data/listings/sonic-charge-echobode.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Began as a Reason Rack Extension in 2012; the plug-in followed in April 2015.
+- Equipboard lists several users, but the page refused us (403), so none are cited.
+- The picture is the maker’s, but small (525 px).
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Delay: the maker calls it a delay effect with a frequency shifter in the feedback loop.

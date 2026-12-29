@@ -4,7 +4,7 @@ status: approved
 group: character
 premise: "Plug a guitar into your interface and record without a mic, an amp or a pedalboard."
 how_picked: "Amp simulators for recording direct, a few single pedals, the tools mixers use to make guitars sit, and a DAW with guitar amps built in. Three have a free version; the rest are paid."
-updated: 2026-12-08
+updated: 2026-12-30
 sections:
   - heading: Amps and rigs
     picks:
@@ -26,8 +26,8 @@ sections:
         why: "Roland's own model of its JC-120 Jazz Chorus: the clean amp and stereo chorus, with speaker, mic and room options."
   - heading: Single pedals
     picks:
-      - tool: native-instruments-kolor
-        why: "Ten distortions modelled on classic hardware circuits, taken out of Guitar Rig 7 Pro, with a boost and a three-band EQ."
+      - tool: audiority-green-reaper-gr9
+        why: "The green Tube Screamer overdrive many players put in front of an amp, with 12 versions of the circuit and a noise gate."
       - tool: native-instruments-psyche-delay
         why: "A small delay from Guitar Rig 7 Pro for ambient echoes and 1960s-style backwards-tape repeats on solos and chords."
       - tool: u-he-twangstrom

@@ -24,3 +24,4 @@ For data/listings/frieve-effetune.md. Never shown on the site.
 - 2026-12-28 peer check against lemus-lx-fx-v: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against CHEat Code, Rocket Fuel: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Glitch Bitch, Finisher FLUXX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Subvert 2: comparative claims searched, nothing to change (agent loop).

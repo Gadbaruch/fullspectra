@@ -37,7 +37,7 @@ differentiators:
 - text: A Hum oscillator adds a low mains-style drone under the sound.
 - text: Three tone circuits start from classic guitar amps and get them wrong on purpose.
 - text: A tuned resonator and an envelope follower make the ringing and the drive react to your playing.
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

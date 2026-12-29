@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2019"
 last_update_note: "v1.2 on the legacy downloads page; its date isn’t given, so this is the release year"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: gritty
     why: "Adds hiss and texture to clean drums, bass and vocals."

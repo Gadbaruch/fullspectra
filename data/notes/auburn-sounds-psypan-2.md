@@ -14,3 +14,4 @@ For data/listings/auburn-sounds-psypan-2.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Stereo imaging: “binaural panner and stereo multi-effect” per the developer.
 - 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ReCenter, STEREOLAB: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SSL Fusion Stereo Image, Halo Downmix, PSP stereoController2: comparative claims searched, nothing to change (agent loop).

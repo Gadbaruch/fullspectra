@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2018"
 last_update_note: "Version 3 was current in Mix’s June 2018 review; no later release date found"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Widens without adding reverb, chorus or delay, and keeps the character of the source."

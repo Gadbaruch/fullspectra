@@ -31,7 +31,7 @@ differentiators:
   - text: "A pedal you like can be saved and loaded again."
   - text: "Five controls in all: drive, remake, a gate with a threshold, and post gain."
   - text: "Free, and still a beta; the maker suggests a 48 kHz session for more accurate results."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

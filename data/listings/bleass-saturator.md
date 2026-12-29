@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2025-09"
 last_update_note: "Version 1.2.0 on the App Store, 12 September 2025; no date found for the desktop build"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: aggressive
     why: "Up to 60 dB of drive into a waveshaper."

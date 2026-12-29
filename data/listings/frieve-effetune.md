@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "App 2.24.0 and plug-in 0.24.0, December 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - {"k": "detailed", "why": "Meters and graphs show what each effect does to the signal."}
   - {"k": "lo-fi", "why": "Nineteen lo-fi effects, among them vinyl and old digital sound."}

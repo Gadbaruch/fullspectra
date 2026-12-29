@@ -14,3 +14,4 @@ For data/listings/boom-library-uberbass.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: a bass enhancer built on added harmonics, filed with ENFORCER and the category’s other low-end tools.
 - 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Green Reaper GR9, FURY, Devastor 2: comparative claims searched, nothing to change (agent loop).

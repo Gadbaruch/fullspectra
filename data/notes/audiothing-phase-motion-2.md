@@ -1,0 +1,15 @@
+# Phase Motion 2: curator notes
+
+For data/listings/audiothing-phase-motion-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The product page shows its price only through a script; €9 is the regular price in the shop’s own data. It launched at about €30.
+- Only one demo of version 2 found.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it a stereo phaser.

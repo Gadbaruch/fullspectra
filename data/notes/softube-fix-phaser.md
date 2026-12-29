@@ -1,0 +1,16 @@
+# Fix Phaser: curator notes
+
+For data/listings/softube-fix-phaser.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- “Used by” entries are testimonials on the maker’s own page.
+- Softube has given it away to newsletter subscribers; whether that offer still runs wasn’t checked.
+- Envelope, stage and light-strip details are read from the picture of the panel.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: a phaser.

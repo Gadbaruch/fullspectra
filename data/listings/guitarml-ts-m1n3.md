@@ -29,7 +29,7 @@ differentiators:
   - text: "Clones the TS-9 Tube Screamer with a neural network trained on 25 recordings of the pedal at different knob settings."
   - text: "Drive and Tone are both part of the trained model, so it follows the pedal across their whole range."
   - text: "Just Drive, Tone and Level: it is meant to sit in front of an amp plug-in, as the pedal would."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: [emulation, open-source]
 industry_use: none found
 risk_label: none

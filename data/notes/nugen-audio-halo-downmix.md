@@ -1,0 +1,16 @@
+# Halo Downmix: curator notes
+
+For data/listings/nugen-audio-halo-downmix.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- “Used by”: Jonathan Wales is a testimonial on the maker’s own page, which gives credits but no job title.
+- The picture shows the version with the 3D extension (7.1.2).
+- Current version and date not found.
+- “Used by” got a light search only (shared queries); Reddit was not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Stereo & imaging, next to the UM225/UM226 upmixer; Utilities was the alternative.

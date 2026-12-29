@@ -27,3 +27,4 @@ For data/listings/rankin-audio-henchman.md. Never shown on the site.
 - 2026-12-29 peer check against WideFire, BLEASS Saturator, LAM16: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ENFORCER: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Green Reaper GR9, Devastor 2, FURY: comparative claims searched, nothing to change (agent loop).
