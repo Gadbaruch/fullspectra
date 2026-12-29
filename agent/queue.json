@@ -24012,8 +24012,9 @@
     "https://www.soundonsound.com/news/pspaudioware-upgrade-psp-consoleq-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-consoleq"
   },
   {
    "name": "4U+ DynamicTiltEQ",
@@ -24025,8 +24026,9 @@
     "https://www.gearnews.com/hofa-gives-us-new-balancing-act-4u-dynamictilteq/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "hofa-4u-dynamictilteq"
   },
   {
    "name": "EQuivocate",
@@ -24038,8 +24040,9 @@
     "https://www.musicradar.com/news/eventide-and-newfangled-audio-are-letting-you-download-their-99-equivocate-human-ear-eq-plugin-for-free"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "newfangled-audio-equivocate"
   },
   {
    "name": "FireEQ",
@@ -24051,8 +24054,9 @@
     "https://www.soundonsound.com/news/firesonic-united-plugins-announce-fireeq"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-fireeq"
   },
   {
    "name": "thEQorange",
@@ -24064,8 +24068,9 @@
     "https://www.gearnews.com/maat-theqorange-the-usd-990-linear-phase-eq-for-spendy-professionals/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "maat-theqorange"
   },
   {
    "name": "thEQblue12",
@@ -24077,8 +24082,9 @@
     "https://www.soundonsound.com/reviews/maat-theqblue12"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "maat-theqblue"
   },
   {
    "name": "LFO-EQ",
@@ -27438,8 +27444,9 @@
     "https://syrebeats.com/plugins/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "syre-beats-syntra-lab"
   },
   {
    "name": "OPAL (Syre Beats)",
@@ -27450,8 +27457,9 @@
     "https://syrebeats.com/plugins/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "syre-beats-opal"
   },
   {
    "name": "RUBY",
@@ -27462,8 +27470,9 @@
     "https://syrebeats.com/plugins/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "syre-beats-ruby"
   },
   {
    "name": "AMETHYST",
@@ -27474,8 +27483,9 @@
     "https://syrebeats.com/plugins/"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "syre-beats-amethyst"
   },
   {
    "name": "The Rumpus Room",
@@ -27487,7 +27497,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "reason": "checked 29 Dec 2026: the Payhip pages with the picture, formats and price refuse our requests (403), and the maker’s own page has no picture or formats"
   },
   {
    "name": "Scripple",
@@ -27499,7 +27510,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "reason": "checked 29 Dec 2026: the Payhip pages with the picture, formats and price refuse our requests (403), and the maker’s own page has no picture or formats"
   },
   {
    "name": "Cool Zone",
@@ -27511,7 +27523,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "reason": "checked 29 Dec 2026: the Payhip pages with the picture, formats and price refuse our requests (403), and the maker’s own page has no picture or formats"
   },
   {
    "name": "HUG",
@@ -27523,7 +27536,8 @@
    ],
    "score": 3,
    "status": "queued",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "reason": "checked 29 Dec 2026: the Payhip pages with the picture, formats and price refuse our requests (403), and the maker’s own page has no picture or formats"
   },
   {
    "name": "Chroma",
@@ -27534,8 +27548,9 @@
     "https://www.xynth.audio/plugins/chroma"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "xynth-audio-chroma"
   },
   {
    "name": "Rezonator",
@@ -27546,8 +27561,9 @@
     "https://www.xynth.audio/docs/plugins/rezonator"
    ],
    "score": 3,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "xynth-audio-rezonator"
   }
  ]
 }

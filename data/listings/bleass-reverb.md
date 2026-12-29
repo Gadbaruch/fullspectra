@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.6.0 on the App Store, 3 November 2026; the latest desktop update found is 1.4.2, 30 December 2022"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: evolving
     why: "The Transform pad morphs the reverb while it plays."

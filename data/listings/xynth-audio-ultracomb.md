@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Launch month (Sonicstate, 15 Dec 2026, from search results)"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: experimental
     why: "Its maker sells it as a filter for chaos."

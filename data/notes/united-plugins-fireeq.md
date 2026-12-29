@@ -1,0 +1,15 @@
+# FireEQ: curator notes
+
+For data/listings/united-plugins-fireeq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dollar list price was read, only euros.
+- “Used by” rests on a quote on the maker’s own page.
+- Made by the FireSonic team, sold by United Plugins.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it an equalizer.

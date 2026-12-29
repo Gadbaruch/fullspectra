@@ -12,3 +12,4 @@ For data/listings/uvi-opal.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: Plugin Boutique has it under limiters; UVI describes models of optical compressors.
+- 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).

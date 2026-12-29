@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2023-05"
 last_update_note: "Launch month (Sound On Sound); no dated changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: vintage
     why: "Modelled on a tube compressor from the Altec 436 line."

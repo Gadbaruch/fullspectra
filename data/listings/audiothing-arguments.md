@@ -40,6 +40,7 @@ first_release_confidence: high
 last_update: 2024-11
 last_update_note: Version 1.0, 19 November 2024 (changelog; same version on the App Store)
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: experimental
     why: Combines two sounds with maths from nuclear-lab equipment.

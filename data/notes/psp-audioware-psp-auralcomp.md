@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-auralcomp.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker calls it a multi-channel compressor and limiter.
 - 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).

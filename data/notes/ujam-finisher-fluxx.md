@@ -13,3 +13,4 @@ For data/listings/ujam-finisher-fluxx.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX with the rest of the Finisher series.
+- 2026-12-29 peer check against SYNTRA LAB: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,15 @@
+# SYNTRA LAB: curator notes
+
+For data/listings/syre-beats-syntra-lab.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release unknown: older versions (1.1.0) and preset banks V3 and V4 exist, with no dates.
+- Risk label: the installers are unsigned, as the maker says, and no independent review was found.
+- “Used by”: nothing found in shared searches of the main magazines.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under Multi-FX: the maker calls it a sample flipper and multi-FX.

@@ -1,0 +1,16 @@
+# thEQorange: curator notes
+
+For data/listings/maat-theqorange.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Tape Op notes audible pre-ring is lower than in rivals but not absent, that it needs a fair amount of CPU, and that its delay is unavoidable.
+- “Used by” rests on quotes on the maker’s own page.
+- The Mastering Academy channel belongs to MAAT’s founder, Friedemann Tischmeyer, so its videos are marked official.
+- The PDF links on the maker’s page (manual and guides) gave 404 on 29 Dec 2026, so they are left out.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it a linear phase equalizer.

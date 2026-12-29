@@ -1,0 +1,18 @@
+# thEQblue: curator notes
+
+For data/listings/maat-theqblue.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The six-design edition came first, in August 2019; thEQblue12 followed later.
+- FiDef being switchable comes from the maker’s suggestion to compare versions with and without it.
+- “Used by” rests on a quote on the maker’s own page.
+- The Mastering Academy channel belongs to MAAT’s founder, Friedemann Tischmeyer, so its videos are marked official.
+- Picture shows the display without the band controls below it.
+- The PDF links on the maker’s page (manual and guides) gave 404 on 29 Dec 2026, so they are left out.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it a minimum phase mastering EQ.

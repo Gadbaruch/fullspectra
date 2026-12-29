@@ -13,3 +13,4 @@ For data/listings/universal-audio-api-2500-bus-compressor.md. Never shown on the
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: maker’s “Compressor & Limiter Plug-Ins” section.
+- 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).

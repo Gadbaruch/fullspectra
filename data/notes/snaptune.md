@@ -16,3 +16,4 @@ For data/listings/snaptune.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: the maker calls it an autotune plugin.
 - 2026-12-29 peer check against Harrison DeNoiser: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Vocal Flow: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Chroma: comparative claims searched, nothing to change (agent loop).

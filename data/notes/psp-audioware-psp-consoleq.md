@@ -1,0 +1,15 @@
+# PSP ConsoleQ: curator notes
+
+For data/listings/psp-audioware-psp-consoleq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: it came out in the sQuad bundle, reviewed by Sound On Sound in September 2009; the exact month was not found.
+- Sound On Sound names Amek desk EQs as the model; the maker says only “British console-style”, so no emulation tag.
+- “Used by”: nothing found in shared searches of the main magazines.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it a console equalizer.

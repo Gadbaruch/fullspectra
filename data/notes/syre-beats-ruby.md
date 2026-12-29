@@ -1,0 +1,17 @@
+# RUBY: curator notes
+
+For data/listings/syre-beats-ruby.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month taken from the date of the maker’s download files; the site gives no release date.
+- The panel picture shows RUBY-1 v1.2.0 while the download is named 1.0.0; the maker does not explain it.
+- Risk label: the installers are unsigned, as the maker says, and no independent review was found.
+- The saturation order is read from the page, not tested.
+- “Used by”: nothing found in shared searches of the main magazines.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under Compressors: the maker calls it an opto compressor.

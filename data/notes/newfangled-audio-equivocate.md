@@ -1,0 +1,15 @@
+# EQuivocate: curator notes
+
+For data/listings/newfangled-audio-equivocate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the user guide carries a 2016 copyright and the maker’s site 2017; the first dated coverage read is September 2017.
+- “Used by” rests on Eventide’s own “Artists Using EQuivocate” list; two of the names also made presets for it or are credited beside their work.
+- macOS minimum: Eventide says 10.14, Newfangled 10.9; the higher one is used.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: Eventide calls it a multi-band graphic EQ.

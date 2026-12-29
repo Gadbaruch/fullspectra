@@ -14,3 +14,4 @@ For data/listings/heritage-audio-ha-240-gold-foil-verb.md. Never shown on the si
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb plug-in.
+- 2026-12-29 peer check against AMETHYST: comparative claims searched, nothing to change (agent loop).

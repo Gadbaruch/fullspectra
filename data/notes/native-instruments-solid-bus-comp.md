@@ -58,3 +58,4 @@ For data/listings/native-instruments-solid-bus-comp.md. Never shown on the site.
 - 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.
 - 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,17 @@
+# 4U+ DynamicTiltEQ: curator notes
+
+For data/listings/hofa-4u-dynamictilteq.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The product page shows only the paid price as a number; the free version is described in its text and heading.
+- HOFA calls it the only free tilt EQ; other free ones are listed here, so that claim is left out.
+- Picture shows the paid version (dynamics and analyser).
+- No dated update found, though the listed systems and hosts are current.
+- “Used by”: nothing found in shared searches of the main magazines.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the maker calls it a tilt EQ.

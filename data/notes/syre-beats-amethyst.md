@@ -1,0 +1,15 @@
+# AMETHYST: curator notes
+
+For data/listings/syre-beats-amethyst.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month taken from the date of the maker’s download files; the site gives no release date.
+- Risk label: the installers are unsigned, as the maker says, and no independent review was found.
+- “Used by”: nothing found in shared searches of the main magazines.
+- Demos checked by title and channel, not watched; nothing installed. Reddit not searched.
+
+## History
+- 2026-12-29 created and published by the agent loop from the queue. Filed under Reverb: the maker calls it a reverb.

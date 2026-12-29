@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "Version 1.2, 15 September 2023: dark mode and resizing (maker’s update log)"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: gritty
     why: "Drive with two models and an asymmetry control."

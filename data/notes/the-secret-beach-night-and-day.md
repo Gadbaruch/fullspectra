@@ -14,3 +14,4 @@ For data/listings/the-secret-beach-night-and-day.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhWXetWNmNc/). Filed under utilities/metering-analysis: it compares levels and before/after, like the A/B tools there.
+- 2026-12-29 peer check against OPAL: comparative claims searched, nothing to change (agent loop).
