@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Manual updated in Dec 2026 (maker’s GitHub)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k":"vintage","why":"Modelled on the Roland MKS-50, the rack Alpha Juno."}
   - {"k":"aggressive","why":"The synth behind the rave hoover, with presets by The Viper and DJ Isaac."}

@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2021-07"
 last_update_note: "Version 2 appeared in the developer's store in July 2021; later point releases not dated on the product page"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: visual
     why: "Red marks on the waveform show where each problem is."

@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "Version 0.3.2, 5 Nov 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k":"vintage","why":"Modelled on a Minimoog Model D of about 1972–73."}
   - {"k":"warm","why":"Three oscillators into a four-pole ladder filter, with drive and feedback."}

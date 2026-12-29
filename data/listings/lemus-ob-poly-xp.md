@@ -71,6 +71,7 @@ community:
     url: https://lemus.discourse.group
     note: Lemus forum, linked from lemusdev.org
 used_by: []
+peers_checked: 2026-12-29
 ---
 
 ## Summary

@@ -1,0 +1,14 @@
+# MIXVAULT: curator notes
+
+For data/listings/mastering-the-mix-mixvault.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The dollar and euro prices come from Bedroom Producers Blog’s article as shown in search results; the maker’s site showed us pounds.
+- MusicRadar’s piece about it is sponsored content, so it isn’t listed.
+- “Used by”: only testimonials on the maker’s own page. The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter: the maker’s page calls it an EQ.

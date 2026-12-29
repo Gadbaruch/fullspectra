@@ -12,3 +12,4 @@ For data/listings/lumbeat-ibassist.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Real instruments › Strings (bass), next to UJAM’s Virtual Bassist: the maker describes "natural bass sounds" from ten sampled basses.
+- 2026-12-29 differentiators checked against new shelf peers (Virtual Bassist MELLOW 2, Virtual Bassist ROWDY 2); no change.

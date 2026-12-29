@@ -15,3 +15,4 @@ For data/listings/ujam-royal-2.md. Never shown on the site.
 - 2026-12-24 created and published by the agent loop from the queue; filed under Real instruments › Strings (bass): UJAM describes a hand-selected vintage bass played by a pro, with a virtual instrument "adding realism".
 - 2026-12-26 peer check against Guitarist: differentiators read, nothing to change
 - 2026-12-27 peer check against iBassist: comparative claims searched, nothing to change
+- 2026-12-29 differentiators checked against new shelf peers (Virtual Bassist MELLOW 2, Virtual Bassist ROWDY 2); no change.

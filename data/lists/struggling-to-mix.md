@@ -4,7 +4,7 @@ status: approved
 group: fix
 premise: "When a mix sounds off and you can't say why, these make the problem visible or audible."
 how_picked: "Each one points at a specific problem: level, balance against reference tracks, clashing frequencies, harshness, phase, or a room you can't trust. Some also fix what they find."
-updated: 2026-12-27
+updated: 2026-12-29
 sections:
   - heading: Compare
     picks:
@@ -38,8 +38,8 @@ sections:
         why: "Listens for spiky upper-mid and treble content and turns it down only when it appears. One amount control; developed with engineer Gebre Waddell."
   - heading: Phase and room
     picks:
-      - tool: waves-inphase-lt
-        why: "Quick phase alignment and correction for multi-miked sources, with fewer controls than the full InPhase."
+      - tool: kern-audio-check
+        why: "Free: draws how well the mix survives in mono across 40 frequency bands, names the frequency that cancels and suggests a likely cause."
       - tool: waves-nx-virtual-mix-room
         why: "Recreates a high-end mix room over headphones, so you hear speakers in a room instead of sound inside your head. Optional head tracking."
       - tool: sonarworks-soundid-reference

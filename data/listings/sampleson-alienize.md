@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "v1.0.4 on the product page, date not found"
 added: 2026-12-24
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 differentiators:
   - text: "Moving the mouse across the picture plays and modulates the sound; the gesture can be recorded as automation or assigned to a MIDI controller."
   - text: "Made for sci-fi scenes: 41 sound modules such as Theremin, Alien Speech, Siren and Ufo."

@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-08"
 last_update_note: "Version 1.1.0, 9 Aug 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k":"dark","why":"Made with black metal in mind: vowel filter, cavern reverb and presets such as Frozen Choir."}
   - {"k":"aggressive","why":"FM, hard sync, ring modulation and four kinds of distortion."}

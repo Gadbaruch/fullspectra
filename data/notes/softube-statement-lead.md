@@ -1,0 +1,13 @@
+# Statement Lead: curator notes
+
+For data/listings/softube-statement-lead.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The MusicTech review was cited from search results (its robots rules refuse our reader).
+- “Used by”: no sourced use found in shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid with its sister Monoment Bass: recorded synth sources with synthesis on top.

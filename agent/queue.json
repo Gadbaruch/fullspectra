@@ -22925,8 +22925,9 @@
     "https://www.soundonsound.com/news/fiedler-audio-release-armada"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "fiedler-audio-armada"
   },
   {
    "name": "PSP StereoAligner2",
@@ -22952,8 +22953,9 @@
     "https://bedroomproducersblog.com/2025/12/17/meldaproduction-mmicsim-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "meldaproduction-mmicsim"
   },
   {
    "name": "MIXVAULT",
@@ -22965,8 +22967,9 @@
     "https://bedroomproducersblog.com/2026/08/04/mastering-the-mix-mixvault/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "mastering-the-mix-mixvault"
   },
   {
    "name": "QRonicle",
@@ -22978,8 +22981,9 @@
     "https://www.soundonsound.com/news/fsk-audio-release-qronicle"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "fsk-audio-qronicle"
   },
   {
    "name": "CHECK",
@@ -22991,8 +22995,9 @@
     "https://bedroomproducersblog.com/2026/03/16/kern-check/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "kern-audio-check"
   },
   {
    "name": "RetroMod 106",
@@ -23005,8 +23010,9 @@
     "https://www.gearnews.com/tracktion-capture-44-years-of-analog-monosynths-in-two-lofreq-retromod-vstis/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "tracktion-retromod-106"
   },
   {
    "name": "Statement Lead",
@@ -23019,8 +23025,9 @@
     "https://www.gearnews.com/softube-statement-lead-no-nonsense-polyphonic-lead-synthesizer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-statement-lead"
   },
   {
    "name": "MELLOW 2",
@@ -23032,8 +23039,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-bassist-2-royal-mellow-rowdy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-mellow-2"
   },
   {
    "name": "ROWDY 2",
@@ -23045,8 +23053,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-bassist-2-royal-mellow-rowdy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-rowdy-2"
   },
   {
    "name": "BLEASS Compressor",
@@ -23089,8 +23098,9 @@
     "https://www.soundonsound.com/reviews/psp-flare"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-flare"
   },
   {
    "name": "PSP auralComp",
@@ -23103,8 +23113,9 @@
     "https://www.soundonsound.com/news/pspaudioware-introduce-psp-auralcomp"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-auralcomp"
   },
   {
    "name": "LANG PEQ-2",
@@ -23117,8 +23128,9 @@
     "https://www.soundonsound.com/reviews/heritage-audio-lang-peq-2-audio-examples"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "heritage-audio-lang-peq-2"
   },
   {
    "name": "Electrum",

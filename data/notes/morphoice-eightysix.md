@@ -16,3 +16,4 @@ For data/listings/morphoice-eightysix.md. Never shown on the site.
 - 2026-12-28 peer check against Usynth SUAVE and Super Chunk: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 critic: the arpeggiator was missing (in the changelog and on the panel, though the maker’s page text still says “not yet implemented”); effects sit on their own tab, so the hands-on reason was reworded (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (RetroMod 106); no change.

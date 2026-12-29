@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2017-12
 last_update_note: Added to Roland Cloud in Dec 2017 (Synth Anatomy, Rekkerd); later version dates not found
 added: 2026-12-24
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 differentiators:
 - text: Keeps the 1994 module's 448 original waveforms and factory patches, and adds more for a total of over 1,000.
 - text: 'Goes beyond the hardware''s effects: 78 multi-effect types instead of 40, with extra reverb and chorus algorithms.'

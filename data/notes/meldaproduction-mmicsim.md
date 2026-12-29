@@ -1,0 +1,14 @@
+# MMicSim: curator notes
+
+For data/listings/meldaproduction-mmicsim.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker sells it as a “unique tool”, not an EQ; filed here because it changes tone the way Waves Abbey Road King’s Microphones does.
+- Bedroom Producers Blog and Rekkerd were cited from search results: both refuse our reader.
+- “Used by”: no sourced use found in shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter, with the other microphone model in the library.

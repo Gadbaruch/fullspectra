@@ -27,3 +27,4 @@ For data/listings/level-mirror.md. Never shown on the site.
 - 2026-12-28 peer check against Grisey: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Meter Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Spiral: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.

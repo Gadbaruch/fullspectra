@@ -39,7 +39,7 @@ first_release_confidence: high
 last_update: 2026-02
 last_update_note: Version 1.8, 5 Feb 2026 (AudioThing’s changelog)
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: chiptune
     why: Made to sound like 1980s consoles and home computers.

@@ -13,3 +13,4 @@ For data/listings/bleass-compressor.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors from the maker’s product page.
+- 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.

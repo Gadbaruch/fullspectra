@@ -14,3 +14,4 @@ For data/listings/sugar-bytes-guitarist.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Real instruments › Strings with instrument guitar: Sugar Bytes says it is “designed to emulate rhythm parts played on an electric guitar”.
 - 2026-12-27 peer check against iBassist: comparative claims searched, nothing to change
+- 2026-12-29 differentiators checked against new shelf peers (Virtual Bassist MELLOW 2, Virtual Bassist ROWDY 2); no change.

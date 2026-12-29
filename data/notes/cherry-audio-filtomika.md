@@ -38,3 +38,4 @@ For data/listings/cherry-audio-filtomika.md. Never shown on the site.
 - 2026-12-28 peer check against SplineEQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Tilt EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HA-81A EQ, PSP Datamix A567, UFX FILTER, Little Labs Voice of God: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (MMicSim, MIXVAULT, LANG PEQ-2); no change.

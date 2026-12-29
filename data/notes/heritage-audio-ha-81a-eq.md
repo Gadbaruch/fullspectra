@@ -13,3 +13,4 @@ For data/listings/heritage-audio-ha-81a-eq.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker’s “equalizer” wording.
+- 2026-12-29 differentiators checked against new shelf peers (MMicSim, MIXVAULT, LANG PEQ-2); no change.
