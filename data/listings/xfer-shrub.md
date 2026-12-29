@@ -93,6 +93,11 @@ mentions:
     url: "https://www.musicradar.com/music-tech/shrub-is-a-free-stripped-down-version-of-serum-that-will-run-on-the-m-vave-fm-1-and-in-your-daw"
     date: "2026-11"
     note: "Launch news with the features and limits of the first beta."
+  - outlet: "Synthtopia"
+    title: "SHRUB Expands Across Hardware And Software As A Free Synthesis Platform"
+    url: "https://www.synthtopia.com/content/2026/12/28/shrub-expands-across-hardware-and-software-as-a-free-synthesis-platform/"
+    date: "2026-12"
+    note: "How the keyboards, the browser editor and the plug-in share presets, and what recent updates added."
 community:
   places:
     - {type: "Discord", status: official, url: "https://discord.gg/8fDZKYvARA"}

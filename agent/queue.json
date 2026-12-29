@@ -27601,6 +27601,1573 @@
    "status": "listed",
    "added": "2026-12-29",
    "slug": "xynth-audio-rezonator"
+  },
+  {
+   "name": "ATUM Studio",
+   "developer": "ATUM Plugins",
+   "url": "https://www.atumplugins.com/",
+   "why": "new release covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/atum-studio-brings-analogue-inspired-recording-and-mixing-to-macos/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "The Infinity",
+   "developer": "Home Records Label",
+   "url": "https://homerecordslabel.com/the-infinity/",
+   "why": "new release covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "intro price $149 until 31 Dec 2026, then $199: use the regular price"
+  },
+  {
+   "name": "Twenty47",
+   "developer": "Klangbureau (Joker Nies)",
+   "url": "https://www.klangbureau.de/2047/",
+   "why": "new release covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "AX-H2 Vintage Program EQ",
+   "developer": "AnalogX",
+   "url": "https://analogx.co.uk/ax-h2-program-equaliser",
+   "why": "new release covered by Sound on Sound 2026-12-29",
+   "sources": [
+    "https://www.soundonsound.com/news/analogx-release-ax-h2-vintage-program-eq"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "intro price £34.99 until 31 Dec 2026, regular £49.99 (Sound on Sound); its other modelling packs load inside Genesis"
+  },
+  {
+   "name": "SyncTune",
+   "developer": "Hens Hensen",
+   "url": "https://www.henshensen.de/synctune/en/",
+   "why": "covered by Synthtopia 2026-12-28",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "sold as a bundle with FastTune and ChoirTune: one listing. Synthtopia says coming soon, the maker’s site says available now for Logic: check it can be bought"
+  },
+  {
+   "name": "Guitar Vocals Pro",
+   "developer": "Hens Hensen",
+   "url": "https://www.henshensen.de/guitar-vocals-pro/en/",
+   "why": "same maker as SyncTune, found on the maker’s site 2026-12-29",
+   "sources": [
+    "https://www.henshensen.de/software/en/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "iPad app"
+  },
+  {
+   "name": "Band Amigo",
+   "developer": "Hens Hensen",
+   "url": "https://www.henshensen.de/bandamigo/en/",
+   "why": "same maker as SyncTune, found on the maker’s site 2026-12-29",
+   "sources": [
+    "https://www.henshensen.de/software/en/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "playback and show software for the stage: check it fits a shelf"
+  },
+  {
+   "name": "Verdandi",
+   "developer": "ha1dcre",
+   "url": "https://eugenschott.de/verdandi/",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/ha1dcre/verdandi"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "unofficial macOS port of monome norns, standalone and AUv3"
+  },
+  {
+   "name": "Atavachron",
+   "developer": "Arcane Harmonics",
+   "url": "https://github.com/neea410-cell/atavachron",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/neea410-cell/atavachron"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "macOS and Linux builds are alpha"
+  },
+  {
+   "name": "asd.4op",
+   "developer": "asd-303",
+   "url": "https://asd303.dev",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/asd-303/asd.4op"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "first release 23 Dec 2026"
+  },
+  {
+   "name": "Frodhes",
+   "developer": "Leonardo Mirabal",
+   "url": "https://leonardomirabal.github.io/frodhes/",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/leonardoMirabal/frodhes"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "free on desktop, paid iPhone/iPad app; also firmware for small keyboards"
+  },
+  {
+   "name": "MCP Music Studio",
+   "developer": "linxule",
+   "url": "https://music-studio.linxule.com",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/linxule/mcp-music-studio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "DJ Claude",
+   "developer": "p-poss",
+   "url": "https://www.claude.dj/",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/p-poss/dj-claude"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "UniversalThroat",
+   "developer": "babysor",
+   "url": "https://babysor.github.io/UniversalThroat/",
+   "why": "open source, found in a GitHub topic search 2026-12-29",
+   "sources": [
+    "https://github.com/babysor/UniversalThroat"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "the repo was made in 2021, so its stars may be from an earlier project; includes voice cloning: check consent wording, licence and that it is a music tool"
+  },
+  {
+   "name": "TAL-U-NO-LX",
+   "developer": "TAL Software",
+   "url": "https://tal-software.com/products/tal-u-no-lx",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://tal-software.com/products/tal-u-no-lx"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "HY-POLY",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hypoly/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hypoly/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-Slicer 2",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hyslicer2/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hyslicer2/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-Delay4",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hydelay4/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hydelay4/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-Filter4",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hyfilter4/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hyfilter4/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-SeqCollection2",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hyseqcol2/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hyseqcol2/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-RPE2",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hyrpe2/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hyrpe2/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-MPS3",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hymps3/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hymps3/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-SEQ32",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hyseq32/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hyseq32/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "HY-MBMFX3",
+   "developer": "HY-Plugins",
+   "url": "https://hy-plugins.com/hymbmfx3/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://hy-plugins.com/hymbmfx3/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "TDR Limiter 6 GE",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-limiter6-ge/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-limiter6-ge/",
+    "https://www.gearnews.com/tokyo-dawn-records-releases-tdr-limiter-6-ge-toolkit-for-windows-and-macos/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Molot GE",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-molot-ge/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-molot-ge/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Nova",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-nova-ge/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-nova-ge/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29",
+   "note": "free edition and paid GE: one listing, link the free one first"
+  },
+  {
+   "name": "TDR SlickEQ M",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-slickeq-m/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-slickeq-m/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Infrasonic",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-infrasonic/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-infrasonic/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Ultrasonic",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-ultrasonic/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-ultrasonic/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Arbiter",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-arbiter/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-arbiter/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR Elliptical",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-elliptical/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-elliptical/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TDR SimuLathe",
+   "developer": "Tokyo Dawn Labs",
+   "url": "https://www.tokyodawn.net/tdr-simulathe-cut/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.tokyodawn.net/tdr-simulathe-cut/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29",
+   "note": "CUT and REF editions: one listing"
+  },
+  {
+   "name": "UBERLOUD",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/uberloud/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/uberloud/",
+    "https://www.gearnews.com/boom-library-uberloud-insanely-loud-maximizer-plug-in/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "TURBINE",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/turbine/",
+   "why": "discovery: named by MusicRadar",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/turbine/",
+    "https://www.musicradar.com/news/boom-librarys-turbine-sound-design-plugin-could-make-your-music-go-with-a-bang-and-a-whoosh-or-squeal"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "RECENTER",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/recenter/",
+   "why": "discovery: named by MusicRadar",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/recenter/",
+    "https://www.musicradar.com/reviews/boom-library-recenter"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "STEREOLAB",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/stereolab/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/stereolab/",
+    "https://www.gearnews.com/stereolab-boom-library-studio-freeware/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "LIFTFX",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/liftfx/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/liftfx/",
+    "https://www.gearnews.com/boom-library-liftfx-creates-playable-build-ups-and-risers-on-the-fly/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "ENFORCER",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/enforcer/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/enforcer/",
+    "https://www.gearnews.com/boom-library-deploys-enforcer-kick-drum-enhancer-bass-synth-plug/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "RAIN",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/rain/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/rain/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "UBERBASS",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/uberbass/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/uberbass/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "ENRAGE",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/enrage/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/enrage/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "DEBIRD",
+   "developer": "BOOM Library",
+   "url": "https://www.boomlibrary.com/sound-effects/debird/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.boomlibrary.com/sound-effects/debird/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Wow Control",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/wow-ctrl",
+   "why": "discovery: named by Synthtopia",
+   "sources": [
+    "https://goodhertz.com/wow-ctrl",
+    "https://www.synthtopia.com/content/2016/09/28/goodhertz-wow-control-brings-old-school-analog-recording-flaws-to-your-mac/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Vulf Compressor",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/vulf-comp",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/vulf-comp"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Tone Control",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/tone-ctrl",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/tone-ctrl"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Tiltshift",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/tiltshift",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/tiltshift"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Megaverb",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/megaverb",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/megaverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Lohi",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/lohi",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/lohi"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Midside",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/midside",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/midside"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Panpot",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/panpot",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/panpot"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Trem Control",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/trem-ctrl",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://goodhertz.com/trem-ctrl"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "CP1A",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/CP1A",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/CP1A"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "CP2V",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/CP2V",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/CP2V"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "EQ1A",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/EQ1A",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/EQ1A"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "IR1A",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/IR1A",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/IR1A"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "SATV",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/SATV",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/SATV"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "ATA",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/ATA",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mellowmuse.com/ATA"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Rhodes V8 Virtual Instrument",
+   "developer": "Rhodes Music",
+   "url": "https://rhodesmusic.com/rhodes-v8-plugin/",
+   "why": "discovery: named by Synthtopia",
+   "sources": [
+    "https://rhodesmusic.com/rhodes-v8-plugin/",
+    "https://www.synthtopia.com/content/2023/01/18/rhodes-intros-v8-virtual-instrument-a-deeply-sampled-and-modeled-rhodes-mk8/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Rhodes Chroma",
+   "developer": "Rhodes Music",
+   "url": "https://rhodesmusic.com/rhodes-chroma/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://rhodesmusic.com/rhodes-chroma/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Wurlitzer by Rhodes",
+   "developer": "Rhodes Music",
+   "url": "https://rhodesmusic.com/wurlitzer-by-rhodes-plugin/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://rhodesmusic.com/wurlitzer-by-rhodes-plugin/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "PEACH",
+   "developer": "510k",
+   "url": "https://510k.de/products/peach-arpeggiator-au-vst",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://510k.de/products/peach-arpeggiator-au-vst"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "POLYLLOP",
+   "developer": "510k",
+   "url": "https://510k.de/products/polyllop-sequencer-au-vst",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://510k.de/products/polyllop-sequencer-au-vst"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "SEQUND",
+   "developer": "510k",
+   "url": "https://510k.de/products/seqund-au-vst-vst3-sequencer",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://510k.de/products/seqund-au-vst-vst3-sequencer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true,
+   "note": "SEQUND Lite is a cheaper edition: same listing"
+  },
+  {
+   "name": "Entonal Studio",
+   "developer": "Node Audio",
+   "url": "https://node.audio/products/entonal-studio",
+   "why": "discovery: named by Sound on Sound",
+   "sources": [
+    "https://node.audio/products/entonal-studio",
+    "https://www.soundonsound.com/news/node-audio-release-entonal-studio"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Tonebank",
+   "developer": "Node Audio",
+   "url": "https://node.audio/products/tonebank",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://node.audio/products/tonebank"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Vocalo Changer",
+   "developer": "Yamaha",
+   "url": "https://www.vocaloid.com/en/learn-cat/vocalo-changer",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.vocaloid.com/en/learn-cat/vocalo-changer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "dxRevive",
+   "developer": "Accentize",
+   "url": "https://www.accentize.com/product/dxrevive/",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://www.accentize.com/product/dxrevive/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Accentize Chameleon",
+   "developer": "Accentize",
+   "url": "https://www.accentize.com/product/chameleon/",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://www.accentize.com/product/chameleon/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Hypercyclic",
+   "developer": "Mucoder",
+   "url": "https://www.mucoder.net/en/hypercyclic",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mucoder.net/en/hypercyclic"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Tonespace",
+   "developer": "Mucoder",
+   "url": "https://www.mucoder.net/en/tonespace",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.mucoder.net/en/tonespace"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Bohemian Violin",
+   "developer": "Virharmonic",
+   "url": "https://virharmonic.com/products/bohemian-violin",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://virharmonic.com/products/bohemian-violin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Bohemian Cello",
+   "developer": "Virharmonic",
+   "url": "https://virharmonic.com/products/bohemian-cello",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://virharmonic.com/products/bohemian-cello"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Realphones 2",
+   "developer": "dSONIQ",
+   "url": "https://www.dsoniq.com/realphones",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.dsoniq.com/realphones"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "GRIP Valve Drive Compressor",
+   "developer": "Resonance Sound",
+   "url": "https://www.resonance-sound.com/product/cfa-sound-grip-valve-drive-compressor/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.resonance-sound.com/product/cfa-sound-grip-valve-drive-compressor/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Altar",
+   "developer": "Iamlamprey",
+   "url": "https://iamlamprey.com/plugins/altar/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://iamlamprey.com/plugins/altar/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "TrackPlug 7",
+   "developer": "Wave Arts",
+   "url": "https://wavearts.com/products/plugins/trackplug-7",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://wavearts.com/products/plugins/trackplug-7"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Panorama 7",
+   "developer": "Wave Arts",
+   "url": "https://wavearts.com/products/plugins/panorama-7",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://wavearts.com/products/plugins/panorama-7"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Melody Sauce 3",
+   "developer": "EVAbeat",
+   "url": "https://evabeat.com/melody-sauce-3/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://evabeat.com/melody-sauce-3/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Hand Clap Studio",
+   "developer": "Robotic Bean",
+   "url": "https://roboticbean.com/products/hand-clap-studio/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://roboticbean.com/products/hand-clap-studio/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Beat Machine 2",
+   "developer": "DopeSONIX",
+   "url": "https://www.dopesonix.com/beat-machine-2-2/",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.dopesonix.com/beat-machine-2-2/",
+    "https://www.gearnews.com/check-out-dopesonix-beat-machine-3-an-affordable-drum-rompler-for-nearly-all-genres/",
+    "https://www.gearnews.com/check-out-dopesonix-beat-machine-3-an-affordable-drum-rompler-for-nearly-all-genres/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Bass Engine 2",
+   "developer": "DopeSONIX",
+   "url": "https://www.dopesonix.com/bass-engine-2-vst-au-is-out-now/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.dopesonix.com/bass-engine-2-vst-au-is-out-now/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Distinct",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/distinct",
+   "why": "discovery: named by Gearnews",
+   "sources": [
+    "https://www.kiiveaudio.com/products/distinct",
+    "https://www.gearnews.com/kiive-audio-s-quick-strip-and-distinct-new-analog-channel-strip-and-saturation-plug-ins/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "NFuse",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/nfuse",
+   "why": "discovery: named by Bedroom Producers Blog",
+   "sources": [
+    "https://www.kiiveaudio.com/products/nfuse",
+    "https://bedroomproducersblog.com/2024/03/07/kiive-audio-nfuse/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Complexx",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/complexx",
+   "why": "discovery: named by Bedroom Producers Blog",
+   "sources": [
+    "https://www.kiiveaudio.com/products/complexx",
+    "https://bedroomproducersblog.com/2023/11/20/kiive-audio-complexx/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "XBus",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/xbus",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kiiveaudio.com/products/xbus"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "MK-609",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/mk-609",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kiiveaudio.com/products/mk-609"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "XL-305R",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/xl-305r",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kiiveaudio.com/products/xl-305r"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "KC1",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/kc1",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kiiveaudio.com/products/kc1"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Pivot",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/pivot",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/pivot"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "DeeQ",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/deeq",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/deeq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Plenum",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/plenum",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/plenum"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Complexer 2",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/complexer-2",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/complexer-2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Lowtility 2",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/lowtility-2",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/lowtility-2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Phrasebox 2",
+   "developer": "Venomode",
+   "url": "https://venomode.com/plugins/phrasebox-2",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://venomode.com/plugins/phrasebox-2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Spoton",
+   "developer": "Sixth Sample",
+   "url": "https://sixthsample.com/spoton/",
+   "why": "discovery: named by Bedroom Producers Blog",
+   "sources": [
+    "https://sixthsample.com/spoton/",
+    "https://bedroomproducersblog.com/2024/04/28/sixth-sample-spoton/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Deelay",
+   "developer": "Sixth Sample",
+   "url": "https://sixthsample.com/deelay/",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://sixthsample.com/deelay/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Cramit",
+   "developer": "Sixth Sample",
+   "url": "https://sixthsample.com/cramit/",
+   "why": "discovery: on the site of a maker found through discovery",
+   "sources": [
+    "https://sixthsample.com/cramit/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-29",
+   "new_maker": true
+  },
+  {
+   "name": "Weaponiser",
+   "developer": "Krotos",
+   "url": "https://krotos.studio/weaponiser",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://krotos.studio/weaponiser"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Efektor DL3606 Delay",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-dl3606-delay/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-dl3606-delay/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Efektor CP3603 Compressor",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-cp3603-compressor/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-cp3603-compressor/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Efektor RV3604 Reverb",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-rv3604-reverb/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-rv3604-reverb/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Amplifikation Vermilion",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-vermilion",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-vermilion"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Amplifikation Rectifor",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-rectifor/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-rectifor/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Cerberus Bass Amplifikation",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/cerberus-bass-amplifikation",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/cerberus-bass-amplifikation"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Efektor CH3604 Chorus",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-ch3604-chorus/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-ch3604-chorus/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "BasiQ",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/basiq",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/basiq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "EVE-MP5",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/eve-mp5-equalizer/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.kuassa.com/products/eve-mp5-equalizer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Fracture",
+   "developer": "Glitchmachines",
+   "url": "https://glitchmachines.com/products/fracture/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://glitchmachines.com/products/fracture/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Quadrant 2",
+   "developer": "Glitchmachines",
+   "url": "https://glitchmachines.com/products/quadrant/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://glitchmachines.com/products/quadrant/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Tectonic",
+   "developer": "Aberrant DSP",
+   "url": "https://aberrantdsp.com/plugins/tectonic/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://aberrantdsp.com/plugins/tectonic/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "RANDOM",
+   "developer": "BEATSURFING",
+   "url": "https://beatsurfing.com/audio-plugins/random/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://beatsurfing.com/audio-plugins/random/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "LunchTable",
+   "developer": "BEATSURFING",
+   "url": "https://beatsurfing.com/audio-plugins/lunchtable-1st-pen-tapping-plugin/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://beatsurfing.com/audio-plugins/lunchtable-1st-pen-tapping-plugin/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "7DeadlySnares",
+   "developer": "BEATSURFING",
+   "url": "https://beatsurfing.com/audio-plugins/7deadlysnares/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://beatsurfing.com/audio-plugins/7deadlysnares/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Beatfader",
+   "developer": "BEATSURFING",
+   "url": "https://beatsurfing.com/audio-plugins/beatfader/",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://beatsurfing.com/audio-plugins/beatfader/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Phalanx",
+   "developer": "Vengeance Sound",
+   "url": "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-phalanx",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-phalanx"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Metrum",
+   "developer": "Vengeance Sound",
+   "url": "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-metrum",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-metrum"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Multiband Sidechain 3",
+   "developer": "Vengeance Sound",
+   "url": "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-multiband-sidechain3",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-multiband-sidechain3"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Tape Stop",
+   "developer": "Vengeance Sound",
+   "url": "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-tape-stop",
+   "why": "discovery: picked by hand from the Plugin Boutique catalogue",
+   "sources": [
+    "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-tape-stop"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TAL-Chorus-LX",
+   "developer": "TAL Software",
+   "url": "https://tal-software.com/products/tal-chorus-lx",
+   "why": "on the site of a maker we list, 2026-12-29",
+   "sources": [
+    "https://tal-software.com/products/tal-chorus-lx"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TAL-Reverb-4",
+   "developer": "TAL Software",
+   "url": "https://tal-software.com/products/tal-reverb-4",
+   "why": "on the site of a maker we list, 2026-12-29",
+   "sources": [
+    "https://tal-software.com/products/tal-reverb-4"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TAL-DAC",
+   "developer": "TAL Software",
+   "url": "https://tal-software.com/products/tal-dac",
+   "why": "on the site of a maker we list, 2026-12-29",
+   "sources": [
+    "https://tal-software.com/products/tal-dac"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "TAL-G-Verb",
+   "developer": "TAL Software",
+   "url": "https://tal-software.com/products/tal-g-verb",
+   "why": "on the site of a maker we list, 2026-12-29",
+   "sources": [
+    "https://tal-software.com/products/tal-g-verb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-29"
   }
  ]
 }

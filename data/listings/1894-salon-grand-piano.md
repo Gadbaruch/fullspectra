@@ -70,6 +70,11 @@ mentions:
     url: "https://plugg-supply.net/forum/gear-plugins/1894-aliquot-salon-grand-piano-free-bl%C3%BCthner-piano-plugin"
     date: "2026-12"
     note: "Short news post on the piano and its sound controls."
+  - outlet: "Synthtopia"
+    title: "1894 Salon Grand Piano: Free Virtual Instrument Samples A 130-Year-Old Blüthner Grand"
+    url: "https://www.synthtopia.com/content/2026/12/29/1894-salon-grand-piano-free-virtual-instrument-samples-a-130-year-old-bluthner-grand/"
+    date: "2026-12"
+    note: "News post on how the piano was sampled, the controls and the licence."
 community:
   channels:
     - {label: "YouTube", url: "https://www.youtube.com/@NoahBenedikt"}

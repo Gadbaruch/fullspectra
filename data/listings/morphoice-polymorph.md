@@ -72,6 +72,11 @@ mentions:
   url: https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html
   date: 2026-12
   note: Launch article that walks through the signal path and gives the price from January.
+- outlet: Synthtopia
+  title: Morphoice Polymorph Recreates The Formanta Polivoks As A Plugin (Free Through Year-End)
+  url: https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/
+  date: 2026-12
+  note: News post on the oscillators, filter and looping envelopes, and how the demo works.
 community:
   places:
   - type: Discord
