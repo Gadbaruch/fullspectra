@@ -12,6 +12,7 @@ Gad's steps:
 2. Cloudflare dashboard: add the domain `fullspectra.org` (free plan). Check that the scan copied every record:
    the four GitHub `A` records, `www`, both `privateemail.com` MX records, and the two `TXT` records
    (Google verification, SPF). Email stops working if the MX records are missing.
+   If the sale-email records for `mail.fullspectra.org` are already at Namecheap, check those were copied too.
 3. Cloudflare dashboard → API Tokens: make one from the "Edit Cloudflare Workers" template. In the GitHub repo,
    add it as the **secret** `CLOUDFLARE_API_TOKEN`, and the account ID as the **variable** `CLOUDFLARE_ACCOUNT_ID`.
    Every deploy now also goes to Cloudflare.
