@@ -379,3 +379,8 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - Bots and AI agents are useful to know about, so `npm run visits` and `npm run usage` now label likely bots and report them in their own `bots` section; every other number is likely real people. Rules (screen size + behaviour, because cookieless PostHog gives no user agent): `scripts/agent/posthog.ts`. It's an estimate.
 - Visits tagged `utm_source=chatgpt.com` count as from ChatGPT even when it hides the referrer.
 - Not visible: AI assistants' page readers that don't run JavaScript. GitHub Pages gives no server logs; seeing them would need the site behind a proxy such as Cloudflare.
+
+## 29 Dec 2026: the home page leads with a promise (Gad: "why should you care about this website?")
+- **Headline:** "Your next favourite music tool is one you’ve never heard of." replaces the tagline, which said what the site is and not what a visitor gets. The tagline stays beside the logo, now on the home page too.
+- **The promise is kept on the spot:** the turning line figure is gone. In its place, six sounds; picking one shows a lesser-known tool with its picture, one line and the price, and "Show me another" brings the next.
+- **Picks are chosen by hand** (`src/lib/hero-picks.ts`, three per sound, no famous tools). A pick that is unpublished or loses its Feel drops out by itself. No new visitor data is collected.

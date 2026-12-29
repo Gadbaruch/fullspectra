@@ -5,7 +5,7 @@ import { LOGO, letterStyle as letter } from '../lib/logo';
 <header class="site-header">
   <div class="wrap head-inner">
     <a href="/" aria-label="Fullspectra home" class="logo-link logo-wave"><span class="logo">{[...LOGO].map((ch, i) => <span style={letter(i)}>{ch}</span>)}</span></a>
-    {Astro.url.pathname !== '/' && <span class="tagline">All the music software, organised for humans.</span>}
+    <span class="tagline">All the music software, organised for humans.</span>
     <div class="head-actions">
       {/* Wish list: shown once something is saved (count and sale hint: src/scripts/saved.ts). */}
       <a href="/saved/" class="saved-link" id="saved-link" hidden>

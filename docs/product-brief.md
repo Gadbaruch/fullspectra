@@ -30,14 +30,14 @@ Founder and lead curator: Gad (music producer and product builder, Milan).
 
 ## Design direction (approved)
 See `docs/design-spec.md` for tokens and components. Summary:
-- **A library, not a SaaS site.** No hero, no big headline, no hero search.
+- **A library, not a SaaS site.** The home page opens with one promise and a tool to meet; no hero search, no marketing sections.
 - **Looks like an expensive synth plugin** (the feel of Serum-class interfaces, not a copy): dark slate panels, soft top highlights, hairline borders, smooth surfaces.
 - **Thin type:** Manrope light; JetBrains Mono light for small-caps labels.
 - **No graphics besides iconography.** One custom stroke icon per category, always small, like a mark. Cards use **product images** and text.
 - **Colour:** each category has its own accent. Filter groups have colours (platform cyan, format violet; price slider teal → purple; level slider green → yellow → red; each feel keyword its own hue). **Primary buttons use the rainbow gradient**; secondary buttons are slate.
 
 ### Navigation layers (Thomann-style: each layer is its own grid; only the bottom is a list)
-- **Library** (home): grid of 6 category cards.
+- **Library** (home): the promise ("Your next favourite music tool is one you’ve never heard of."), a button into "Find my next tool" and a pick-a-sound card, then the grid of 6 category cards.
 - **Category** (e.g. Instruments): grid of its shelves.
 - **Shelf** (e.g. Synths): if it has sub-shelves, small text tiles for them, then the list of all tools on the shelf. Otherwise just the list.
 - **Sub-shelf** (e.g. Wavetable): the list.
