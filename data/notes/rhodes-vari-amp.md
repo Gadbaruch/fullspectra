@@ -23,3 +23,4 @@ For data/listings/rhodes-vari-amp.md. Never shown on the site.
 - 2026-12-28 peer check against Chameleon: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against UAD Enigmatic ’82 Overdrive Special Amp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).

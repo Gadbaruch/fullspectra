@@ -1,0 +1,17 @@
+# RO-140: curator notes
+
+For data/listings/black-rooster-audio-ro-140.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dollar list price was read.
+- The minimum macOS version is not stated.
+- The maker also gives away RO-GOLD, a cut-down version of this one; it is not listed yet.
+- “Used by”: searched the main magazines only; the video series, Equipboard and Reddit were not searched.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a vintage plate reverb.

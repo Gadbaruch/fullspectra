@@ -1,0 +1,16 @@
+# UFX REVERB 2: curator notes
+
+For data/listings/ujam-ufx-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Launch news for version 2 gave $39; the maker’s page now says $49.
+- The first four demos show version 2; the last one shows version 1.
+- “Used by”: searched the main magazines only; the video series, Equipboard and Reddit were not searched.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb effects plug-in.

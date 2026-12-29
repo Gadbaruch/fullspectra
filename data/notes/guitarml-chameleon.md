@@ -15,3 +15,4 @@ For data/listings/guitarml-chameleon.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Amp & cab sims: the maker calls it a guitar plugin modelling a vintage-style amp head.
 - 2026-12-29 peer check against UAD Enigmatic ’82 Overdrive Special Amp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).

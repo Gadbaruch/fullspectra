@@ -24260,8 +24260,9 @@
     "https://www.musicradar.com/reviews/kilohearts-convolver"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "kilohearts-convolver"
   },
   {
    "name": "miniVerb",
@@ -24273,8 +24274,9 @@
     "https://www.synthtopia.com/content/2018/09/21/audiothing-intros-miniverb-8-bit-chiptune-echo-reverb-effect/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-miniverb"
   },
   {
    "name": "Kleverb",
@@ -24286,8 +24288,9 @@
     "https://www.synthtopia.com/content/2018/11/02/klevgrand-intros-kleverb-algorithmic-reverb-for-ios-mac-windows/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "klevgrand-kleverb"
   },
   {
    "name": "Perfect Plate XL",
@@ -24299,8 +24302,9 @@
     "https://www.gearnews.com/denise-perfect-plate-xl-fun-with-plate-reverbs-times-two/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "skipped",
+   "added": "2026-12-28",
+   "reason": "legacy product: the maker no longer maintains it and says to write to support to buy it (deniseaudio.com, 29 Dec 2026)"
   },
   {
    "name": "Atlantis Dual Chambers",
@@ -24312,8 +24316,9 @@
     "https://www.gearnews.com/softube-atlantis-dual-chambers-swedish-hit-reverbs-for-your-daw/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-atlantis-dual-chambers"
   },
   {
    "name": "Eigen",
@@ -24325,8 +24330,9 @@
     "https://www.soundonsound.com/news/eigen-space-simulator-lese"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-eigen"
   },
   {
    "name": "UFX REVERB Version 2",
@@ -24337,8 +24343,9 @@
     "https://www.soundonsound.com/news/ujam-launch-ufx-reverb-version-2"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-ufx-reverb"
   },
   {
    "name": "Plate",
@@ -24350,8 +24357,9 @@
     "https://www.gearnews.com/uvi-plate-goes-above-and-beyond-that-classic-plate-reverb-sound/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "uvi-plate"
   },
   {
    "name": "Hitsville Reverb Chambers",
@@ -24363,8 +24371,9 @@
     "https://www.synthtopia.com/content/2022/11/15/hitsville-reverb-chambers-brings-motown-sound-reverb-to-your-daw/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "universal-audio-hitsville-reverb-chambers"
   },
   {
    "name": "RO-140",
@@ -24376,8 +24385,9 @@
     "https://www.musicradar.com/news/rooster-audios-ro-140-reverb-plugin-goes-beyond-the-classic-emt-hardware-and-puts-even-more-on-your-plate"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "black-rooster-audio-ro-140"
   },
   {
    "name": "AmpKnob RevC",
@@ -24389,8 +24399,9 @@
     "https://www.gearnews.com/bogren-digital-ampknob-revc-offers-one-knob-to-rule-them-all/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bogren-digital-ampknob-revc"
   },
   {
    "name": "Solidus VS8100",
@@ -24402,8 +24413,9 @@
     "https://www.gearnews.com/audiority-solidus-vs8100-plug-in-models-marshalls-classic-death-metal-amp/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiority-solidus-vs8100"
   },
   {
    "name": "Marshall Plexi Super Lead 1959",
@@ -24415,8 +24427,9 @@
     "https://www.soundonsound.com/reviews/softube-marshall-plexi-super-lead-1959"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-marshall-plexi-super-lead-1959"
   },
   {
    "name": "Marshall Murder One Lemmy Signature",

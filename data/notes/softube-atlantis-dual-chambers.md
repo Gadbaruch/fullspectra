@@ -1,0 +1,15 @@
+# Atlantis Dual Chambers: curator notes
+
+For data/listings/softube-atlantis-dual-chambers.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Producers’ quotes on Softube’s page praise the plug-in but name no record, so they are not listed as “used by”.
+- “Used by”: searched the main magazines only; the video series, Equipboard and Reddit were not searched.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a chamber reverb.

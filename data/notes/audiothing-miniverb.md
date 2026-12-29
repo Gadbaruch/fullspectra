@@ -1,0 +1,16 @@
+# miniVerb: curator notes
+
+For data/listings/audiothing-miniverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The App Store price was read during AudioThing’s sale; the regular iOS price is unknown.
+- The $19 price is from 2018 launch news; the maker shows us euros.
+- “Used by”: searched the main magazines only; the video series, Equipboard and Reddit were not searched.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a reverb effect.

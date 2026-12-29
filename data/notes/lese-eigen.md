@@ -1,0 +1,16 @@
+# Eigen: curator notes
+
+For data/listings/lese-eigen.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page was first published on 18 Dec 2022, while the news is from January 2023; the exact release day is not confirmed.
+- Minimum macOS and Windows versions are not stated.
+- “Used by”: searched the main magazines only; the video series, Equipboard and Reddit were not searched.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: Sound on Sound calls it a room modelling reverb and the maker a space simulator.

@@ -1,0 +1,15 @@
+# Hitsville Reverb Chambers: curator notes
+
+For data/listings/universal-audio-hitsville-reverb-chambers.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The formats come from Universal Audio’s other native plug-ins; this product page doesn’t list them.
+- “Used by” is an event listing for a session where Balding presents the plug-in, not a record credit.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a chamber reverb.

@@ -1,0 +1,15 @@
+# Kleverb: curator notes
+
+For data/listings/klevgrand-kleverb.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s picture shows version 1.0.2 or so; the desktop version is now 1.1.3.
+- The current desktop version has no release date on the site.
+- Reddit and community places were not searched.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it an algorithmic reverb.
