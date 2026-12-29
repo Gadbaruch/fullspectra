@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:38:06.794Z",
+  "updated": "2026-12-29T10:59:44.268Z",
   "listings": {
     "1bitdragon": [
       {
@@ -2156,6 +2156,25 @@
         }
       }
     ],
+    "bleass-monolit": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1589410030",
+        "platform": "iOS",
+        "checked": "2026-12-29",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
     "bleass-multiband-compressor": [
       {
         "source": "appstore",
@@ -2228,6 +2247,25 @@
           "EUR": {
             "regular": 6.99,
             "current": 6.99
+          }
+        }
+      }
+    ],
+    "bleass-samplewiz-2": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1501504776",
+        "platform": "iOS",
+        "checked": "2026-12-29",
+        "prices": {
+          "USD": {
+            "regular": 19.99,
+            "current": 19.99
+          },
+          "EUR": {
+            "regular": 19.99,
+            "current": 19.99
           }
         }
       }
@@ -4717,8 +4755,8 @@
         "checked": "2026-12-29",
         "prices": {
           "USD": {
-            "regular": 19.99,
-            "current": 19.99
+            "regular": 39.99,
+            "current": 39.99
           },
           "EUR": {
             "regular": 44.99,
@@ -4754,8 +4792,8 @@
         "checked": "2026-12-29",
         "prices": {
           "USD": {
-            "regular": 9.99,
-            "current": 9.99
+            "regular": 19.99,
+            "current": 19.99
           },
           "EUR": {
             "regular": 22.99,
