@@ -1,0 +1,15 @@
+# BLEASS Compressor: curator notes
+
+For data/listings/bleass-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture shows desktop version 1.0.1.
+- First release is the iOS app’s (App Store, 10 Nov 2020); the desktop launch date was not found.
+- MusicTech’s review is cited from search results: its robots rules keep us from reading it.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors from the maker’s product page.

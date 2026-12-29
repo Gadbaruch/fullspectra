@@ -22938,8 +22938,9 @@
     "https://www.soundonsound.com/news/pspaudioware-announce-psp-stereoaligner2"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-stereoaligner2"
   },
   {
    "name": "MMicSim",
@@ -23058,8 +23059,9 @@
     "https://www.synthtopia.com/content/2024/04/04/bleass-introduces-multiband-compressor-for-ios-desktop/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-compressor"
   },
   {
    "name": "BLEASS Multiband Compressor",
@@ -23072,8 +23074,9 @@
     "https://www.synthtopia.com/content/2024/04/04/bleass-introduces-multiband-compressor-for-ios-desktop/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-multiband-compressor"
   },
   {
    "name": "PSP Flare",

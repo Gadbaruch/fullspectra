@@ -11,3 +11,4 @@ For data/listings/ssl-fusion-hf-compressor.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Dynamics › Multiband, which takes anything that treats frequency ranges separately; compressors was the alternative.
+- 2026-12-29 peer check against BLEASS Multiband Compressor: comparative claims searched, nothing to change (agent loop).

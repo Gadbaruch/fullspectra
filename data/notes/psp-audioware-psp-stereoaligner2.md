@@ -1,0 +1,13 @@
+# PSP stereoAligner2: curator notes
+
+For data/listings/psp-audioware-psp-stereoaligner2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Phase alignment could also sit in a utility category; filed with the stereo tools because it works between left and right.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Stereo imaging: the maker sells it as part of its stereo tools series.

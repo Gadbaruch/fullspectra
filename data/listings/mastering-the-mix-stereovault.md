@@ -2,7 +2,7 @@
 schema_version: 14
 slug: "mastering-the-mix-stereovault"
 added: 2026-12-15
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: []
 industry_use: "used by notable artists"
 risk_label: "none"

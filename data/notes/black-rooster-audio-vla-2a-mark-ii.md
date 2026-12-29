@@ -13,3 +13,4 @@ For data/listings/black-rooster-audio-vla-2a-mark-ii.md. Never shown on the site
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Compressors: “expanded vintage opto leveling amplifier” per the developer.
 - 2026-12-28 peer check against Royal Compressor XT, PSP Impressor, PSP DRC: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).

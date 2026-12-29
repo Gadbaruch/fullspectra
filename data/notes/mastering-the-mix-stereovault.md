@@ -22,3 +22,4 @@ For data/listings/mastering-the-mix-stereovault.md. Never shown on the site.
 - 2026-12-26 peers checked against Pana: all differentiators read, none broken.
 - 2026-12-27 peer check against StageOne 2: all differentiators read, none broken (agent loop).
 - 2026-12-28 peer check against Psypan 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).

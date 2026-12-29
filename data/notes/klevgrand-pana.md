@@ -17,3 +17,4 @@ For data/listings/klevgrand-pana.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Stereo imaging: Klevgrand calls it a “natural panner” and “stereo tool”.
 - 2026-12-27 peer check against StageOne 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Psypan 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).

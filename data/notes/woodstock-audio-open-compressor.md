@@ -16,3 +16,4 @@ For data/listings/woodstock-audio-open-compressor.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Compressors: maker’s shop section and description.
 - 2026-12-28 peer check against VLA-2A Mark II, SSL Native Bus Compressor 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Royal Compressor XT, PSP Impressor, PSP DRC: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).

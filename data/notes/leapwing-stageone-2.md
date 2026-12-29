@@ -15,3 +15,4 @@ For data/listings/leapwing-stageone-2.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/stereo-imaging: Leapwing calls it a “Width & Depth Plugin”.
 - 2026-12-28 peer check against Psypan 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).

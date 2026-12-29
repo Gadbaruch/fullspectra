@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2023-02
 last_update_note: Version 1.2.3, February 2023 (SSL support release notes, seen in search results)
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: hardware-like
     why: Models the centre-section compressor of SSL’s G Series desks.
