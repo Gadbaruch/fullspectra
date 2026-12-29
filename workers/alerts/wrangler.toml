@@ -7,7 +7,7 @@ workers_dev = true
 
 [vars]
 SITE = "https://fullspectra.org"
-SELF = "SET-AT-SETUP" # this worker's address, https://fullspectra-alerts.<account>.workers.dev
+SELF = "https://fullspectra-alerts.jamscreen.workers.dev" # this worker's own address, used in unsubscribe links
 FROM = "Fullspectra <alerts@mail.fullspectra.org>"
 
 # After the nightly prices (03:17 UTC) are read and published. Each run handles whoever hasn't been
@@ -18,7 +18,7 @@ crons = ["*/20 8-11 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "fullspectra-alerts"
-database_id = "SET-AT-SETUP"
+database_id = "b7a917a2-e800-407f-aa65-61848ba953a3"
 
 [[ratelimits]]
 name = "SIGNUP_LIMIT"

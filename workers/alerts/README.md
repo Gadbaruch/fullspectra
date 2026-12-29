@@ -16,9 +16,11 @@ confirmation email; once they click it, a daily job emails them when a tool on t
 
 ## Setup
 
+Done 29 Dec 2026: steps 2 and 3. Still to do: 1, 4 and 5.
+
 1. Resend: add the domain `mail.fullspectra.org` (region: Ireland), add the DNS records it shows at
    the domain's registrar, leave open and click tracking off. Make an API key with *Sending access*, that domain only.
-2. `npx wrangler d1 create fullspectra-alerts`, put its id in `wrangler.toml`, then
+2. `npx wrangler d1 create fullspectra-alerts --jurisdiction eu` (stored in the EU; can't be changed later), put its id in `wrangler.toml`, then
    `npx wrangler d1 execute fullspectra-alerts --remote --file schema.sql`.
 3. `npx wrangler deploy`, put the address it prints in `SELF` in `wrangler.toml`, deploy again.
 4. `npx wrangler secret put RESEND_API_KEY` and `npx wrangler secret put TURNSTILE_SECRET` (the secret
