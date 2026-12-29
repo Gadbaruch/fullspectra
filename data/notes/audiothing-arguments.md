@@ -1,0 +1,13 @@
+# Arguments: curator notes
+
+For data/listings/audiothing-arguments.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Plugin Boutique files it under Generator; the maker files it under Effects, next to Lines.
+- “Used by”: two shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX, next to Lines: the maker lists it as an effect that works as a processor, a distortion, a filter and a tone generator.

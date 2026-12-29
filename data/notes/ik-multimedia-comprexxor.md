@@ -51,3 +51,4 @@ For data/listings/ik-multimedia-comprexxor.md. Never shown on the site.
 - 2026-12-28 peer check against Royal Compressor XT, PSP Impressor, PSP DRC: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.
+- 2026-12-29 peer check against MTurboComp, FirePresser: both include a Distressor-style model, so the claim that no other tool here models it was corrected (agent loop).

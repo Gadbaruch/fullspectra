@@ -23483,8 +23483,9 @@
     "https://www.soundonsound.com/reviews/ujam-symphonic-elements-drums"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-symphonic-elements-drums"
   },
   {
    "name": "IRON 2",
@@ -23495,8 +23496,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-guitarist-iron"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-virtual-guitarist-iron-2"
   },
   {
    "name": "PHAT 2",
@@ -23508,8 +23510,9 @@
     "https://www.soundonsound.com/reviews/ujam-solid-phat-heavy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-virtual-drummer-phat-2"
   },
   {
    "name": "SOLID 2",
@@ -23521,8 +23524,9 @@
     "https://www.soundonsound.com/reviews/ujam-solid-phat-heavy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-virtual-drummer-solid-2"
   },
   {
    "name": "HEAVY 2",
@@ -23534,8 +23538,9 @@
     "https://www.soundonsound.com/reviews/ujam-solid-phat-heavy"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-virtual-drummer-heavy-2"
   },
   {
    "name": "Blue3 Tonewheel Organ",
@@ -23547,8 +23552,9 @@
     "https://www.soundonsound.com/news/cherry-audio-release-blue3-tonewheel-organ"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "cherry-audio-blue3-tonewheel-organ"
   },
   {
    "name": "Virtual Pianist SCORE",
@@ -23559,8 +23565,9 @@
     "https://www.soundonsound.com/reviews/ujam-virtual-pianist-score"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-virtual-pianist-score"
   },
   {
    "name": "Wurly",
@@ -23572,8 +23579,9 @@
     "https://www.musicradar.com/news/audiothing-wurly-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-wurly"
   },
   {
    "name": "SUBCRAFT",
@@ -23585,8 +23593,9 @@
     "https://www.soundonsound.com/news/subcraft-ujam"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-subcraft"
   },
   {
    "name": "Arguments",
@@ -23598,8 +23607,9 @@
     "https://www.synthtopia.com/content/2024/11/20/audiothing-hainbach-intro-arguments-vintage-style-test-equipment-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-arguments"
   },
   {
    "name": "Invigorate",
@@ -23611,8 +23621,9 @@
     "https://www.musicradar.com/news/newfangled-audio-invigorate-compressor-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "newfangled-audio-invigorate"
   },
   {
    "name": "MTurboComp",
@@ -23624,8 +23635,9 @@
     "https://www.musicradar.com/reviews/meldaproduction-mturbocomp"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "meldaproduction-mturbocomp"
   },
   {
    "name": "FirePresser",
@@ -23637,8 +23649,9 @@
     "https://www.soundonsound.com/news/united-plugins-firepresser-currently-free"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-firepresser"
   },
   {
    "name": "FireChild",

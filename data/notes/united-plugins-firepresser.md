@@ -1,0 +1,15 @@
+# FirePresser: curator notes
+
+For data/listings/united-plugins-firepresser.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Older articles give €99 as the regular price; the maker’s page now shows €59.
+- The free version’s download page refused our reader (403); the free offer was read on the product page.
+- System requirements come from Plugin Boutique; Sound On Sound (2023) says macOS 10.10 to 12.
+- “Used by”: two shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker describes four analogue compressor emulations in one interface.

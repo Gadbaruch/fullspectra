@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021-04"
 last_update_note: "Launch (UJAM’s announcement, 29 April 2021); no dated later version found"
 added: 2026-12-24
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 instrument: [percussion]
 differentiators:
   - text: "Four sounds only: shaker, claps, tambourine and one-shot shaker, played as 30 ready-made pop patterns instead of a percussion collection."

@@ -1,0 +1,14 @@
+# Invigorate: curator notes
+
+For data/listings/newfangled-audio-invigorate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Count, quoted on the maker’s page, helped develop it, so is not listed under used by.
+- Trial length: MusicRadar said 30 days in 2022; not confirmed on the current page.
+- “Used by”: two shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker’s page title calls it a bus compressor plugin.
