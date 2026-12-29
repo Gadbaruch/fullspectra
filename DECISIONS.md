@@ -2,6 +2,14 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-29 — Landing cut back: one promise, one button (Gad: "super clear and to the point")
+- **Copy settled:** "Find your next obsession." for everyone (Gad's line; "…one you’ve never heard of" sounded a bit AI). The line under it says it's about plugins, apps and instruments, because the headline doesn't. The "Find my next tool" button stays. The `home-promise` test ends as Gad's pick, not as a result: about 15 home page visitors a week could never have named a winner.
+- **Removed the four reasons to stay** (discover, hear, compare, wish list). They repeated what the page shows and pushed the library down; it now follows the opening directly.
+- **Roulette trimmed** to picture, kind, name, price and a small "Spin again". The description and Save button live on the tool's own page.
+- **No "Find my next tool" popup on the landing.** It covered the opening after about five seconds to offer what the button already offers. Other pages keep it, so the `kit-popup` test goes on there.
+- **Side-by-side compare page: built, not published** (Gad: "not sure we need this"). It waits on branch `claude/priceless-chatelet-0da0f3`.
+- *Undo:* revert this commit.
+
 ## 2026-12-27 — Dynamics split into four subcategories; new Notation category (by the agent loop, Sunday categorisation)
 - **Dynamics** held 146 tools, and limiters, multiband tools and de-essers were hard to pick out among 76 compressors. New subcategories: `compressors` (76), `limiters-clippers` (23), `multiband` (17), `gates-de-essers-shapers` (30; also duckers and level riders). Filed from each listing's own summary; tools that do several jobs (SKYE Dynamics, Zip, eMo D5, C1, Solid Dynamics) stay with the compressors.
 - **Notation** (`workstations/notation`): Sibelius, Dorico, MuseScore Studio, Crescendo, Flat and ABC Music Maker sat in New & experimental ("young or unusual takes on what a DAW can be"), which doesn't describe them.

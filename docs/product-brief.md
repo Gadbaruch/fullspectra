@@ -37,7 +37,7 @@ See `docs/design-spec.md` for tokens and components. Summary:
 - **Colour:** each category has its own accent. Filter groups have colours (platform cyan, format violet; price slider teal → purple; level slider green → yellow → red; each feel keyword its own hue). **Primary buttons use the rainbow gradient**; secondary buttons are slate.
 
 ### Navigation layers (Thomann-style: each layer is its own grid; only the bottom is a list)
-- **Library** (home): a promise (wording in A/B test), a button into "Find my next tool", the tool roulette and four reasons to stay, then the grid of 6 category cards.
+- **Library** (home): one promise, one button into "Find my next tool" and the tool roulette, then straight to the grid of 6 category cards.
 - **Category** (e.g. Instruments): grid of its shelves.
 - **Shelf** (e.g. Synths): if it has sub-shelves, small text tiles for them, then the list of all tools on the shelf. Otherwise just the list.
 - **Sub-shelf** (e.g. Wavetable): the list.

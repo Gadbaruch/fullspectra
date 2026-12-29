@@ -20,10 +20,10 @@ export const EXPERIMENTS = {
     started: '2026-12-29',
     variants: {
       a: { title: 'Your next favourite music tool is one you’ve never heard of.', sub: 'Tell us how you make music. We’ll pick the ones that fit your sound, level and budget, out of {n} plugins, apps and instruments.' },
-      b: { title: 'Find your next musical obsession.', sub: 'A synth, an effect, an odd little toy: somewhere in these {n} tools is the one that fits how you make music. Let’s find it.' },
+      b: { title: 'Find your next obsession.', sub: 'Tell us how you make music. We’ll pick the plugins, apps and instruments that fit you, out of {n}.' },
       c: { title: 'Find it. Hear it. Compare it. Keep it.', sub: '{n} music tools in one place, each with its price, what sets it apart and the alternatives. Free to use, no account.' },
     },
-    winner: undefined as string | undefined,
+    winner: 'b' as string | undefined, // Gad, 29 Dec 2026: his pick and wording, not a result (too few visitors to tell)
   },
 } as const;
 
