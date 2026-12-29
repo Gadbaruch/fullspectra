@@ -12,3 +12,4 @@ For data/listings/boom-library-liftfx.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/experimental: a transition generator, like RISE; the maker’s “riser and transition synth”.
+- 2026-12-29 peer check against RAIN: comparative claims searched, nothing to change (agent loop).

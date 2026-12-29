@@ -42,3 +42,4 @@ For data/listings/devious-machines-bass-focus.md. Never shown on the site.
 - 2026-12-29 peer check against Overdrive 5: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against WideFire, BLEASS Saturator, LAM16: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ENFORCER: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).

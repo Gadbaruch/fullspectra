@@ -74,3 +74,4 @@ For data/listings/waves-jjp-drums.md. Never shown on the site.
 - 2026-12-29 peer check against CHEat Code, Rocket Fuel: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Glitch Bitch, Finisher FLUXX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SYNTRA LAB: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-MBMFX3, ENRAGE: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,15 @@
+# ENRAGE: curator notes
+
+For data/listings/boom-library-enrage.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s pictures show version 1.4; 1.5 added a compressor, a limiter and a reverb.
+- The Attack Magazine article’s date could not be read.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: the maker calls it a modular multi-effect plugin.

@@ -13,3 +13,4 @@ For data/listings/boom-library-enforcer.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: a bass enhancer, filed with the category’s other sub generators.
+- 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).

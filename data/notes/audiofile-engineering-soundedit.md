@@ -13,3 +13,4 @@ For data/listings/audiofile-engineering-soundedit.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Audio editors: the maker calls it "an audio editor you can play".
+- 2026-12-29 peer check against DEBIRD: comparative claims searched, nothing to change (agent loop).

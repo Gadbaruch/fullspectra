@@ -26,3 +26,4 @@ For data/listings/twistedwave-audio-editor.md. Never shown on the site.
 - 2026-12-22 comparative claims checked against the new Restoration Suite 3: still hold (agent loop).
 - 2026-12-26 peers checked against Brusfri: comparative claims searched, none broken.
 - 2026-12-27 peer check against SoundEdit: "only Hokusai also has a native iPhone and iPad app" no longer held, reworded (agent loop).
+- 2026-12-29 peer check against DEBIRD: comparative claims searched, nothing to change (agent loop).

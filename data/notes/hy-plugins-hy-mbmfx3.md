@@ -1,0 +1,14 @@
+# HY-MBMFX3: curator notes
+
+For data/listings/hy-plugins-hy-mbmfx3.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release is version 3’s; the first MBMFX dates from 2017 (Gearnews).
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: the maker calls it a multiband multi-effects plugin.

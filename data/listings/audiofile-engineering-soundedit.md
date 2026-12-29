@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "1.5.1 on Mac, 24 Dec 2026 (Mac App Store version history)"
 added: 2026-12-27
+peers_checked: 2026-12-29
 keywords:
   - k: hands-on
     why: "Any open sound plays from a MIDI keyboard, pads or the computer keys."

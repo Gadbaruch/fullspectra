@@ -14,3 +14,4 @@ For data/listings/hy-plugins-hy-seqcollection2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: a sequencer that sends MIDI and makes no sound.
+- 2026-12-29 peer check against PEACH: comparative claims searched, nothing to change (agent loop).

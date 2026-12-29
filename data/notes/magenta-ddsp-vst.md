@@ -43,3 +43,4 @@ For data/listings/magenta-ddsp-vst.md. Never shown on the site.
 - 2026-12-27 peer check against Binary Synth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Amorph: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against liftFX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against RAIN: comparative claims searched, nothing to change (agent loop).

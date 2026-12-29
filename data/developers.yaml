@@ -9009,3 +9009,11 @@ hy-plugins:
   checked: false
   source: https://hy-plugins.com/hypoly/
   platforms_note: "Windows 10+ · macOS 11+ · Ubuntu 22.04+ · AUv3 on Mac only · the full version unlocks with a key file"
+
+510k:
+  name: 510k
+  site: https://510k.de/
+  kind: indie
+  about: "Makes sequencers and other MIDI plug-ins, designed by the producer Alexkid."
+  checked: false
+  source: https://510k.de/products/peach-arpeggiator-au-vst

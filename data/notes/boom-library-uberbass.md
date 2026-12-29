@@ -1,0 +1,15 @@
+# UBERBASS: curator notes
+
+For data/listings/boom-library-uberbass.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s changelog shows no version number we could read.
+- The only official picture of the interface is part of a pack shot, so it is small.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: a bass enhancer built on added harmonics, filed with ENFORCER and the category’s other low-end tools.

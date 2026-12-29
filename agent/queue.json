@@ -27941,9 +27941,10 @@
     "https://hy-plugins.com/hymbmfx3/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-mbmfx3"
   },
   {
    "name": "TDR Limiter 6 GE",
@@ -28155,9 +28156,10 @@
     "https://www.boomlibrary.com/sound-effects/rain/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-rain"
   },
   {
    "name": "UBERBASS",
@@ -28168,9 +28170,10 @@
     "https://www.boomlibrary.com/sound-effects/uberbass/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-uberbass"
   },
   {
    "name": "ENRAGE",
@@ -28181,9 +28184,10 @@
     "https://www.boomlibrary.com/sound-effects/enrage/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-enrage"
   },
   {
    "name": "DEBIRD",
@@ -28194,9 +28198,10 @@
     "https://www.boomlibrary.com/sound-effects/debird/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-debird"
   },
   {
    "name": "Wow Control",
@@ -28431,9 +28436,10 @@
     "https://510k.de/products/peach-arpeggiator-au-vst"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "510k-peach"
   },
   {
    "name": "POLYLLOP",

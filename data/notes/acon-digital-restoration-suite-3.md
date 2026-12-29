@@ -17,3 +17,4 @@ For data/listings/acon-digital-restoration-suite-3.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in the same category
 - 2026-12-26 peers checked against Brusfri: comparative claims searched, none broken.
 - 2026-12-27 peer check against SoundEdit: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against DEBIRD: comparative claims searched, nothing to change (agent loop).
