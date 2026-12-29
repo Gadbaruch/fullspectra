@@ -51,3 +51,4 @@ For data/listings/brainworx-bx-limiter-true-peak.md. Never shown on the site.
 - 2026-12-26 peers checked against Bus Processor 670: comparative claims searched, all still hold (agent loop).
 - 2026-12-27 filed under effects/dynamics/limiters-clippers when Dynamics was split into subcategories (agent loop).
 - 2026-12-28 peer check against Limit Pro: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Faraday Limiter, LimitOne, PSP Twin-L, pure:limit, Maximal 3: comparative claims searched, nothing to change (agent loop).

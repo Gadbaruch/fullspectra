@@ -1,0 +1,15 @@
+# API 2500 Bus Compressor: curator notes
+
+For data/listings/universal-audio-api-2500-bus-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The native version’s release date and exact OS versions (the page links to a separate requirements page).
+- Lukas Graham’s “7 Years” Inside Track also names an API 2500, but the plug-in’s maker was not checked, so it is left out.
+- “Used by”: shared searches over the main magazines and Equipboard; the video series and Reddit were not searched one by one.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: maker’s “Compressor & Limiter Plug-Ins” section.

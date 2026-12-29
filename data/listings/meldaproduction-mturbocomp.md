@@ -23,6 +23,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: vintage
     why: Models of 14 classic hardware compressors.

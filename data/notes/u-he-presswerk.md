@@ -57,3 +57,4 @@ For data/listings/u-he-presswerk.md. Never shown on the site.
 - 2026-12-28 peer check against Royal Compressor XT, PSP Impressor, PSP DRC: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against BLEASS Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (PSP Flare, PSP auralComp); no change.
+- 2026-12-29 peer check against ShapeShifter, OmniTec-436C, FET Compressor Mk II, FireChild, API 2500 Bus Compressor, Opal: comparative claims searched, nothing to change (agent loop).

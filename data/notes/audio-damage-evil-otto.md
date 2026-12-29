@@ -50,3 +50,4 @@ For data/listings/audio-damage-evil-otto.md. Never shown on the site.
 - 2026-12-28 peer check against Future MB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Fusion HF Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against BLEASS Multiband Compressor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Multiband X6: comparative claims searched, nothing to change (agent loop).
