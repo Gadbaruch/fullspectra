@@ -50,10 +50,6 @@ community:
     - {type: "Discord", status: "none-found"}
     - {type: "Forum", status: "none-found"}
     - {type: "Subreddit", status: "none-found"}
-  channels:
-    - {label: "YouTube", url: "https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA"}
-    - {label: "Facebook", url: "https://www.facebook.com/UnitedPlugins-254194175240210/"}
-    - {label: "X", url: "https://twitter.com/United_Plugins"}
 used_by:
   - {who: "Dan Veall", what: "Uses it on distorted bass, and at mild settings on drum kits (quote on the maker’s page).", source_url: "https://unitedplugins.com/UrbanPuncher/"}
   - {who: "Skyler Gibbons", what: "Uses it to give 808s more attitude (quote on the maker’s page).", source_url: "https://unitedplugins.com/UrbanPuncher/"}
@@ -67,7 +63,7 @@ approved_by: ["claude"]
 approved_on: 2026-12-28
 stores: []
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 ---
 
 ## Summary

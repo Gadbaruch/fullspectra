@@ -16,3 +16,4 @@ For data/listings/surreal-machines-impact.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers, where the other multi-band transient shapers are; its site calls it a multi-band transient designer.
 - 2026-12-28 peer check against PSP Levelizer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Weiss Deess: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,13 @@
+# Model 82 Sequencing Mono Synth: curator notes
+
+For data/listings/softube-model-82.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Softube does not name the original; Sound On Sound and Gearnews identify it as the Roland SH-101.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes a modelled 1980s analogue mono-synth.

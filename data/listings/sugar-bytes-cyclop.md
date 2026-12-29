@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "iPad app 1.4.13, 18 Dec 2026 (App Store); the desktop version is at 1.3.7, undated"
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: aggressive
     why: "Made for loud, moving basses such as dubstep wobbles."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "v1.2 on the legacy downloads page, undated; Sound On Sound’s April 2022 review covers v1.1, so the year is approximate"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: visual
     why: "Threshold and return are lines you drag over the moving waveform."

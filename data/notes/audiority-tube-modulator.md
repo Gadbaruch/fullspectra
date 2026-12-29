@@ -1,0 +1,13 @@
+# Tube Modulator: curator notes
+
+For data/listings/audiority-tube-modulator.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- USD price: the maker’s shop shows euros only.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it a vintage modulations plug-in.

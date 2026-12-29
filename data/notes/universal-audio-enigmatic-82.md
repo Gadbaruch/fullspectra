@@ -13,3 +13,4 @@ For data/listings/universal-audio-enigmatic-82.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: “native plug-in” amp model per the maker.
+- 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,15 @@
+# Weiss Deess: curator notes
+
+For data/listings/softube-weiss-deess.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Equipboard says mix engineer Kevin “Black Pearl” McCloskey named it for DaBaby’s “Intro” in a December 2019 Sound On Sound interview; we could not open that interview, so it is not claimed.
+- The demo video covers the parent DS1-MK3, including de-essing; Softube’s own “Weiss Deess Demo” does not allow embedding.
+- Tape Op says the lower band stops at 2 kHz, so it is not for bass.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers: the maker calls it a de-esser.

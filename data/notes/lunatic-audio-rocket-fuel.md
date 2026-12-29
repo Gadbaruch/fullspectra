@@ -13,3 +13,4 @@ For data/listings/lunatic-audio-rocket-fuel.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls it a multi-effect plug-in.
+- 2026-12-29 peer check against Glitch Bitch, Finisher FLUXX: comparative claims searched, nothing to change (agent loop).

@@ -93,14 +93,6 @@ mentions:
     url: https://www.gearnews.com/united-plugins-verbum-entropic-hall-lets-you-turn-up-the-legendarism/
     date: "2020-01"
     note: "Launch news."
-community:
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA
-    - label: Facebook
-      url: https://www.facebook.com/UnitedPlugins-254194175240210/
-    - label: X
-      url: https://twitter.com/United_Plugins
 used_by:
   - who: "Emre Ramazanoglu"
     what: "Uses it on drum room recordings (quote on the maker's page)."

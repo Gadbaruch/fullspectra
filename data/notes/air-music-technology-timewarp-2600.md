@@ -16,3 +16,4 @@ For data/listings/air-music-technology-timewarp-2600.md. Never shown on the site
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/synths/modular-synths, with the ARP 2600 models by Arturia and KORG.
 - 2026-12-25 comparative claims checked against the new ModulAir: still hold (agent loop).
 - 2026-12-26 peers checked against Model 15 and iVCS3: differentiators read, all still hold (agent loop).
+- 2026-12-29 peer check against Hyperion: comparative claims searched, nothing to change (agent loop).

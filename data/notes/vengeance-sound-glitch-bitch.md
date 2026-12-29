@@ -1,0 +1,15 @@
+# Glitch Bitch: curator notes
+
+For data/listings/vengeance-sound-glitch-bitch.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- USD price not seen on the maker’s site (Plugin Boutique lists $55 in search results).
+- Release and v1.0.3 dates come from KVR and Rekkerd search results, not opened.
+- KVR lists a version 1.1.0; the maker’s changelog stops at 1.0.6.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX, with the other stutter tools (Stutter Edit 2, Looperator): buffer repeats plus filter, pitch, volume and pan.

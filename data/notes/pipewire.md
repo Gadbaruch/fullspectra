@@ -27,3 +27,4 @@ For data/listings/pipewire.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) volumekeys: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-28 peer check against ZestBay: differentiators read, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
+- 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).

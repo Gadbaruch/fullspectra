@@ -1,0 +1,15 @@
+# Finisher FLUXX: curator notes
+
+For data/listings/ujam-finisher-fluxx.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- EUR price: we were shown dollars only.
+- No version number or changelog found; last update is the launch month.
+- The Bedroom Producers Blog post is cited from search results (it refuses our reader).
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX with the rest of the Finisher series.

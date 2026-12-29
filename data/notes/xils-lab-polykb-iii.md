@@ -62,3 +62,4 @@ For data/listings/xils-lab-polykb-iii.md. Never shown on the site.
 - 2026-12-28 peer check against Cubby: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 critic: the dollar price was our guess from euros, removed; €199 kept. The maker’s site refused us (403), so nothing was re-read there. The Sonicstate demo reviews the first PolyKB, not III (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (RetroMod 106); no change.
+- 2026-12-29 peer check against Model 72 Synthesizer System, Model 82 Sequencing Mono Synth: comparative claims searched, nothing to change (agent loop).

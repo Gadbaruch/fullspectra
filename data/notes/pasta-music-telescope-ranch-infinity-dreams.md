@@ -26,3 +26,4 @@ For data/listings/pasta-music-telescope-ranch-infinity-dreams.md. Never shown on
 - 2026-12-28 peer check against Vapor Dimension MK2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).

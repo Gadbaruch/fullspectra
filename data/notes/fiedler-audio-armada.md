@@ -12,3 +12,4 @@ For data/listings/fiedler-audio-armada.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Routing next to Waves Immersive Wrapper: the maker calls it an immersive plug-in wrapper. Plugin hosts was the other option.
+- 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).

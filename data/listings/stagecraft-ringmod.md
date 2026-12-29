@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026-08"
 last_update_note: "Made free by August 2026 (Bedroom Producers Blog); no changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: experimental
     why: "Metallic and robotic tones from ring modulation."

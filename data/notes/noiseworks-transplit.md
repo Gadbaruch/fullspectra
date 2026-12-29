@@ -15,3 +15,4 @@ For data/listings/noiseworks-transplit.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers: the maker calls it a transient shaper.
 - 2026-12-28 peer check against Enshape, GainAim, Impact: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PSP Levelizer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Weiss Deess: comparative claims searched, nothing to change (agent loop).

@@ -49,10 +49,6 @@ community:
     - {type: "Discord", status: "none-found"}
     - {type: "Forum", status: "none-found"}
     - {type: "Subreddit", status: "none-found"}
-  channels:
-    - {label: "YouTube", url: "https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA"}
-    - {label: "Facebook", url: "https://www.facebook.com/UnitedPlugins-254194175240210/"}
-    - {label: "X", url: "https://twitter.com/United_Plugins"}
 used_by:
   - {who: "Alberto Rizzo Schettino", what: "Keeps it in a scoring template, in effect chains that feed into each other (quote on the maker’s page).", source_url: "https://unitedplugins.com/Transmutator/"}
 tags: []

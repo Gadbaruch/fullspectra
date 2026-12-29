@@ -21,3 +21,4 @@ For data/listings/rapid-flow-omniclock.md. Never shown on the site.
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under utilities/routing: it connects the DAW to outside devices, and Sound On Sound calls it a clock plug-in, not a MIDI plug-in.
 - 2026-12-28 peer check against ZestBay: differentiators read, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
+- 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).

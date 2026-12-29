@@ -17,3 +17,4 @@ For data/listings/js-rocks.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under effects/amp-sims: “electric guitar effects and cabinets” (README).
 - 2026-12-28 peer check against Chameleon: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UAD Enigmatic ’82 Overdrive Special Amp: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).

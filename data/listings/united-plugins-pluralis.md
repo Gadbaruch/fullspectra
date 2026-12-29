@@ -90,14 +90,6 @@ mentions:
     url: https://www.soundonsound.com/news/united-plugins-announce-pluralis-delay-plug
     date: "2023-04"
     note: "Launch news with system requirements."
-community:
-  channels:
-    - label: YouTube
-      url: https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA
-    - label: Facebook
-      url: https://www.facebook.com/UnitedPlugins-254194175240210/
-    - label: X
-      url: https://twitter.com/United_Plugins
 used_by:
   - who: "Marius de Vries"
     what: "Says Pluralis is what led him to the maker's plug-ins, now among his go-to tools (quote on the maker's page)."

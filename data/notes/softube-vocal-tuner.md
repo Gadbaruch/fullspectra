@@ -14,3 +14,4 @@ For data/listings/softube-vocal-tuner.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Pitch & vocal: Softube calls it a real-time automatic pitch-correction processor.
 - 2026-12-28 peer check against snaptune: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Harrison DeNoiser: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Vocal Flow: comparative claims searched, nothing to change (agent loop).

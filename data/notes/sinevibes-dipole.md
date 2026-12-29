@@ -14,3 +14,4 @@ For data/listings/sinevibes-dipole.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Modulation: the maker calls it a through-zero flanger. Not the KORG hardware version of the same name.
 - 2026-12-28 peer check against morphoice-wingmen: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).

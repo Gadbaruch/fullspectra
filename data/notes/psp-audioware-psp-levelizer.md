@@ -11,3 +11,4 @@ For data/listings/psp-audioware-psp-levelizer.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers from the maker’s product page.
+- 2026-12-29 peer check against Weiss Deess: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/harrison-denoiser.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: the maker describes clean-up of dialogue, voice and vocals.
+- 2026-12-29 peer check against Vocal Flow: comparative claims searched, nothing to change (agent loop).

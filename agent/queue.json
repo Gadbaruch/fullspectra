@@ -23143,8 +23143,9 @@
     "https://www.gearnews.com/united-plugins-electrum-grab-a-guitar-plug-in-suite-for-a-great-introductory-price/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-electrum"
   },
   {
    "name": "Tube Modulator",
@@ -23157,8 +23158,9 @@
     "https://www.musicradar.com/news/audiority-tube-modulator-packs-vintage-modulation-processors-into-a-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiority-tube-modulator"
   },
   {
    "name": "Glitch Bitch",
@@ -23171,8 +23173,9 @@
     "https://www.musicradar.com/how-to/how-create-fills-automatically-with-vengeance-sound-vps-glitch-bitch"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "vengeance-sound-glitch-bitch"
   },
   {
    "name": "Finisher FLUXX",
@@ -23184,8 +23187,9 @@
     "https://www.gearnews.com/ujam-finisher-fluxx-turns-you-into-a-mad-sound-design-scientist/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ujam-finisher-fluxx"
   },
   {
    "name": "Vocal Flow",
@@ -23198,8 +23202,9 @@
     "https://www.gearnews.com/harrison-consoles-ava-vocal-flow-a-one-stop-shop-for-vocal-processing/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "harrison-vocal-flow"
   },
   {
    "name": "Weiss Deess",
@@ -23212,8 +23217,9 @@
     "https://www.gearnews.com/softube-announces-best-de-esser-ever-weiss-deess/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-weiss-deess"
   },
   {
    "name": "SigMod",
@@ -23226,8 +23232,9 @@
     "https://www.soundonsound.com/reviews/nugen-audio-sigmod"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "nugen-audio-sigmod"
   },
   {
    "name": "Circle2",
@@ -23239,8 +23246,9 @@
     "https://www.attackmagazine.com/news/win-future-audio-workshop-circle2-soft-synth-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "future-audio-workshop-circle-2"
   },
   {
    "name": "Curve 2",
@@ -23252,8 +23260,9 @@
     "https://www.synthtopia.com/content/2010/11/20/cableguys-intro-curve-synthesizer-want-your-mind-blowing-presets/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "cableguys-curve-2"
   },
   {
    "name": "Hyperion",
@@ -23265,8 +23274,9 @@
     "https://www.gearnews.com/hyperion-multi-layer-modular-engine-from-tracktion/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "tracktion-hyperion"
   },
   {
    "name": "Model 72 Synthesizer System",
@@ -23278,8 +23288,9 @@
     "https://www.synthtopia.com/content/2020/09/30/softube-model-72-synthesizer-system-expands-on-classic-minimoog-design/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-model-72"
   },
   {
    "name": "Model 82 Sequencing Mono Synth",
@@ -23291,8 +23302,9 @@
     "https://www.soundonsound.com/news/softube-model-82-sequencing-mono-synth"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-model-82"
   },
   {
    "name": "BLEASS Monolit",

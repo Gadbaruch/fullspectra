@@ -17,3 +17,4 @@ For data/listings/volumekeys.md. Never shown on the site.
 - 2026-12-19 created and published by agent from site suggestion form; filed under Routing: developer describes it as restoring volume keys and switching outputs for Core Audio interfaces (developer page), next to SoundSource.
 - 2026-12-28 peer check against ZestBay: differentiators read, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
+- 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).

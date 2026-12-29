@@ -98,13 +98,6 @@ community:
     status: none-found
   - type: Subreddit
     status: none-found
-  channels:
-  - label: YouTube
-    url: https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA
-  - label: Facebook
-    url: https://www.facebook.com/UnitedPlugins-254194175240210/
-  - label: X
-    url: https://twitter.com/United_Plugins
 used_by:
 - who: 'Emre Ramazanoglu (producer and mixer: Noel Gallagher, Sia, Lily Allen)'
   what: Uses it to create space quickly, and likes the randomiser (quote on the maker's page).

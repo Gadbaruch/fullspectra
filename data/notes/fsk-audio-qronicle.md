@@ -12,3 +12,4 @@ For data/listings/fsk-audio-qronicle.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Routing: the maker calls it a utility that bridges the DAW session and what lives outside it.
+- 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).

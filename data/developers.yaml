@@ -3892,6 +3892,12 @@ future-audio-workshop:
   about: Plugin maker behind SubLab, SubLab XL and Circle².
   checked: false
   source: https://www.futureaudioworkshop.com/sublab
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/user/FutureAudioWorkshop
+      - label: Instagram
+        url: https://www.instagram.com/future_audio_workshop/
 
 dj-studio:
   name: DJ.Studio
@@ -6514,6 +6520,14 @@ united-plugins:
   about: "A federation of small plug-in teams, among them JMG Sound, SounDevice Digital and FireSonic."
   checked: false
   source: https://unitedplugins.com/about
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA
+      - label: Facebook
+        url: https://www.facebook.com/UnitedPlugins-254194175240210/
+      - label: X
+        url: https://twitter.com/United_Plugins
 
 damien-ronssin:
   name: Damien Ronssin
@@ -8365,6 +8379,12 @@ vengeance-sound:
   about: "Manuel Schleis’s sample packs, with plug-ins made together with Rene Keilwerth (Keilwerth Audio)."
   checked: false
   source: https://www.vengeance-sound.com/about
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@VengeanceSound
+      - label: Facebook
+        url: https://www.facebook.com/VengeanceSound
 
 djw-audio:
   name: DJW Audio

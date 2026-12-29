@@ -61,10 +61,6 @@ community:
     - {type: "Discord", status: "none-found"}
     - {type: "Forum", status: "none-found"}
     - {type: "Subreddit", status: "none-found"}
-  channels:
-    - {label: "YouTube", url: "https://www.youtube.com/channel/UCwOZXXU3RR2jNn44uTitfGA"}
-    - {label: "Facebook", url: "https://www.facebook.com/UnitedPlugins-254194175240210/"}
-    - {label: "X", url: "https://twitter.com/United_Plugins"}
 used_by:
   - {who: "Brad Boatright", what: "Puts it before or after cleaner plug-ins (quote on the maker’s page).", source_url: "https://unitedplugins.com/FrontDAW/"}
   - {who: "Russ Russell", what: "Suggests it for people who miss running tracks through an analogue console (quote on the maker’s page).", source_url: "https://unitedplugins.com/FrontDAW/"}

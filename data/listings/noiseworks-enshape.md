@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2023"
 last_update_note: "Launch date; no later version date found"
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: visual
     why: "Both envelopes are drawn over the sound as it plays."
