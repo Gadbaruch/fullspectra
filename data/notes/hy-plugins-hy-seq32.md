@@ -1,0 +1,14 @@
+# HY-SEQ32: curator notes
+
+For data/listings/hy-plugins-hy-seq32.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release notes stop at 1.1.8 (July 2022); the screenshots show a later version number.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: a 32-step MIDI sequencer; it makes no sound.

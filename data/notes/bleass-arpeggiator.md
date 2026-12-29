@@ -18,3 +18,4 @@ For data/listings/bleass-arpeggiator.md. Never shown on the site.
 - 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-SeqCollection2, HY-RPE2, HY-MPS3, HY-SEQ32: comparative claims searched, nothing to change (agent loop).

@@ -50,3 +50,4 @@ For data/listings/wavesfactory-trackspacer.md. Never shown on the site.
 - 2026-12-29 peer check against Rezonator, PSP ConsoleQ, 4U+ DynamicTiltEQ, EQuivocate, FireEQ, thEQorange, thEQblue: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against LFO-EQ, DeBoom, Sheen Machine, pure:EQ, KH-EQ1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Mutronics Mutator, Philta XL, Dub Filter, Frohmager, PSP stompFilter: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-Filter4: comparative claims searched, nothing to change (agent loop).

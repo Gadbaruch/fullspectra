@@ -1,0 +1,15 @@
+# HY-Delay4: curator notes
+
+For data/listings/hy-plugins-hy-delay4.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s release notes stop at 1.1.3 (October 2019) but its screenshots show 1.2.43; the date of the current build is unknown.
+- No press found.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker’s page lists five delay modes as its core.

@@ -16,3 +16,4 @@ For data/listings/midish.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: the maker calls it a “MIDI sequencer/filter”.
 - 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-SeqCollection2, HY-RPE2, HY-MPS3, HY-SEQ32: comparative claims searched, nothing to change (agent loop).

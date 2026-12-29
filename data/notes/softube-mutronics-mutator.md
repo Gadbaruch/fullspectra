@@ -13,3 +13,4 @@ For data/listings/softube-mutronics-mutator.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker calls it a stereo filter and envelope follower.
+- 2026-12-29 peer check against HY-Filter4: comparative claims searched, nothing to change (agent loop).

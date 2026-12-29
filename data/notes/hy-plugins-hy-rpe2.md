@@ -1,0 +1,14 @@
+# HY-RPE2: curator notes
+
+For data/listings/hy-plugins-hy-rpe2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No press we could read.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: the maker calls it a MIDI sequencer plugin; it makes no sound.

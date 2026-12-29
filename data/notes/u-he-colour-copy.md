@@ -51,3 +51,4 @@ For data/listings/u-he-colour-copy.md. Never shown on the site.
 - 2026-12-29 audit: developer link moved to the address u-he now redirects to; platforms and formats confirmed there, price not shown in the page text (agent loop).
 - 2026-12-29 peer check against Mantis, Lexicon PSP 42, PSP stepDelay, Hysteresis: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-Delay4: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,14 @@
+# HY-Filter4: curator notes
+
+For data/listings/hy-plugins-hy-filter4.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Multi-FX is the alternative category: it has 38 effect units, but the filter is the one fixed module.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker names it a filter and the main filter cannot be removed from the chain.

@@ -15,3 +15,4 @@ For data/listings/node-audio-entonal-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: a tuning tool that runs as a MIDI effect.
+- 2026-12-29 peer check against HY-SeqCollection2, HY-RPE2, HY-MPS3, HY-SEQ32: comparative claims searched, nothing to change (agent loop).

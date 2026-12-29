@@ -27857,9 +27857,10 @@
     "https://hy-plugins.com/hydelay4/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-delay4"
   },
   {
    "name": "HY-Filter4",
@@ -27870,9 +27871,10 @@
     "https://hy-plugins.com/hyfilter4/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-filter4"
   },
   {
    "name": "HY-SeqCollection2",
@@ -27883,9 +27885,10 @@
     "https://hy-plugins.com/hyseqcol2/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-seqcollection2"
   },
   {
    "name": "HY-RPE2",
@@ -27896,9 +27899,10 @@
     "https://hy-plugins.com/hyrpe2/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-rpe2"
   },
   {
    "name": "HY-MPS3",
@@ -27909,9 +27913,10 @@
     "https://hy-plugins.com/hymps3/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-mps3"
   },
   {
    "name": "HY-SEQ32",
@@ -27922,9 +27927,10 @@
     "https://hy-plugins.com/hyseq32/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-seq32"
   },
   {
    "name": "HY-MBMFX3",
