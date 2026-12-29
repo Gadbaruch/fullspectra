@@ -8,7 +8,7 @@ import CategoryIcon from '../../components/CategoryIcon.astro';
 import { categories, href, FEELS } from '../../lib/taxonomy';
 import { keywordColor, tint } from '../../lib/colors';
 import { TAGS, TAG_LABEL, TAG_COLOR, RELEASE_STOPS, THIS_YEAR } from '../../lib/filter-core';
-import { getListings, keywordIndex, under, tagsOf, topThree, type Listing } from '../../lib/listings';
+import { getListings, keywordIndex, under, tagsOf, topThree, hasFreeVersion, type Listing } from '../../lib/listings';
 
 const all = await getListings();
 const idx = keywordIndex(all);
@@ -28,7 +28,7 @@ const TAG_DESC: Record<string, string> = {
 };
 const broad = [
   ...TAGS.map((t) => ({ name: TAG_LABEL[t], desc: TAG_DESC[t], col: TAG_COLOR[t], url: `/?tag=${t}`, test: (e: Listing) => tagsOf(e.data).includes(t) })),
-  { name: 'Free', desc: 'Costs nothing to get started.', col: '#8EEBCB', url: '/?price=0-0', test: (e: Listing) => e.data.price_usd === 0 },
+  { name: 'Free', desc: 'Costs nothing to get started.', col: '#8EEBCB', url: '/free/', test: (e: Listing) => hasFreeVersion(e.data) },
   { name: 'For beginners', desc: 'Easy to pick up with no experience.', col: '#F2E28A', url: '/?level=0-0', test: (e: Listing) => e.data.difficulty === 'beginner' },
   { name: `New since 2023`, desc: `First released in the last ${THIS_YEAR - 2023 + 1} years.`, col: '#9FB6FF', url: `/?released=${sinceIdx}-${RELEASE_STOPS.length - 1}`, test: (e: Listing) => Number(e.data.first_release.slice(0, 4)) >= 2023 },
 ].map((b) => { const items = all.filter(b.test); return { ...b, items, tops: topThree(items) }; }).filter((b) => b.items.length);

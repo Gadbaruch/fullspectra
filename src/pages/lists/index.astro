@@ -3,15 +3,33 @@
 import Base from '../../layouts/Base.astro';
 import Peek from '../../components/Peek.astro';
 import PageHead from '../../components/PageHead.astro';
-import { getLists, listHref, LIST_GROUP_LABEL } from '../../lib/lists';
+import { getListings, topThree } from '../../lib/listings';
+import { getLists, listHref, LIST_GROUP_LABEL, COLLECTIONS } from '../../lib/lists';
 import { LIST_GROUPS } from '../../content.config';
 const lists = await getLists();
+const all = await getListings();
+const whole = COLLECTIONS.map((c) => { const items = all.filter(c.test); return { ...c, n: items.length, tops: topThree(items, 6) }; });
 const groups = LIST_GROUPS.map((g) => ({ g, label: LIST_GROUP_LABEL[g], lists: lists.filter((l) => l.data.group === g) })).filter((x) => x.lists.length);
 const intro = 'Short, curated lists of tools for a use, a sound or a way of working. Each pick comes with the reason it’s there.';
 ---
 <Base title="Lists" description={intro} showTree={false}>
   <PageHead title="Lists" intro={intro} />
   <nav class="jump" aria-label="Themes">{groups.map((x) => <a href={`#${x.g}`}>{x.label} <span class="mono">{x.lists.length}</span></a>)}</nav>
+  <section class="grp" aria-labelledby="h-whole">
+  <h2 class="sec" id="h-whole">Everything that’s…</h2>
+  <ul class="lists">
+    {whole.map((c) => (
+      <li class="li">
+        <a class="li-title card-go" href={c.url}>{c.name}</a>
+        <p class="li-premise">{c.premise}</p>
+        <div class="li-thumbs">
+          {c.tops.map((e) => <Peek t={e} tip />)}
+        </div>
+        <p class="li-meta">{c.n} tools</p>
+      </li>
+    ))}
+  </ul>
+  </section>
   {groups.map((x) => (
   <section class="grp" id={x.g} aria-labelledby={`h-${x.g}`}>
   <h2 class="sec" id={`h-${x.g}`}>{x.label}</h2>

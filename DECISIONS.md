@@ -405,3 +405,10 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - **A/B test `home-promise`** (Gad): three openings: a) discovery, b) obsession and fit, c) the whole service (find, hear, compare, save). Results: `npm run usage` → `home_test`. About 15 people a week reach the home page, so read it in months, not days.
 - **Four reasons to stay** under the opening: discover, hear, compare, keep a wish list. Only things the site does today; there is no side-by-side compare page yet, so the line speaks of facts and alternatives on one page.
 - The privacy page says the home page headline is tested and that spins are counted.
+
+## 29 Dec 2026: Free and Browser move from the top bar into Lists (Gad)
+- They were filters sitting beside categories, and both already existed as a filter and a curated list. The bar is now the categories, then Feels and Lists.
+- **Lists page** opens with "Everything that's…": **Free** and **Browser based** (Gad's name). They're whole-library lists, defined once in `src/lib/lists.ts` (`COLLECTIONS`); Lists is lit in the bar on both pages.
+- "A complete studio for €0" and "Music in the browser" link to their full page. The Free tile on Feels opens `/free/` instead of a filtered home page.
+- `/free/` and `/browser/` keep their addresses and search titles, because people arrive on them from Google and ChatGPT. The "Free only" switch on browse pages is unchanged.
+- Supersedes the Free link of 8 Dec and the Browser link of 11 Dec.

@@ -2,9 +2,12 @@
 import { categories, href, type Category } from '../lib/taxonomy';
 import CategoryIcon from './CategoryIcon.astro';
 import { getListings, under } from '../lib/listings';
+import { COLLECTIONS } from '../lib/lists';
 interface Props { current?: Category }
 const { current } = Astro.props;
 const all = await getListings();
+// Free and Browser based are whole-library lists: they're reached from Lists, so Lists is lit on them.
+const onLists = ['/lists/', ...COLLECTIONS.map((x) => x.url)].some((u) => Astro.url.pathname.startsWith(u));
 ---
 <nav aria-label="Categories" class="catbar">
   <div class="wrap catbar-inner">
@@ -17,41 +20,22 @@ const all = await getListings();
         </a>
       );
     })}
-    <a href="/free/?price=0-0" class="catlink catlink--free" data-free-link aria-current={Astro.url.pathname.startsWith('/free') ? 'page' : undefined} title="Everything that's free, across the library">
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M10.6 2.8 H16.4 A0.8 0.8 0 0 1 17.2 3.6 V9.4 L9.6 17 A1 1 0 0 1 8.2 17 L3 11.8 A1 1 0 0 1 3 10.4 Z" /><circle cx="13.6" cy="6.4" r="1.2" /></svg>Free
-    </a>
-    <a href="/browser/" class="catlink catlink--browser" aria-current={Astro.url.pathname.startsWith('/browser') ? 'page' : undefined} title="Tools that run in your web browser">
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="1.5" /><path d="M2.5 7.6 H17.5 M5 5.8 H5.1 M7.2 5.8 H7.3" stroke-linecap="round" /></svg>Browser
-    </a>
     <a href="/feels/" class:list={['catlink', 'catlink--feels']} aria-current={Astro.url.pathname.startsWith('/feels/') ? 'page' : undefined}>
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7 C5 4.5, 7 4.5, 8.5 7 S12 9.5, 13.5 7 S16 4.5, 17 6" /><path d="M3.5 13 C5 10.5, 7 10.5, 8.5 13 S12 15.5, 13.5 13 S16 10.5, 17 12" opacity=".55" /></svg>Feels
     </a>
-    <a href="/lists/" class:list={['catlink', 'catlink--lists']} aria-current={Astro.url.pathname.startsWith('/lists/') ? 'page' : undefined}>
+    <a href="/lists/" class:list={['catlink', 'catlink--lists']} aria-current={onLists ? 'page' : undefined}>
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7.5 5.5 H16.5 M7.5 10 H16.5 M7.5 14.5 H16.5" /><circle cx="4" cy="5.5" r=".9" fill="currentColor" stroke="none" /><circle cx="4" cy="10" r=".9" fill="currentColor" stroke="none" /><circle cx="4" cy="14.5" r=".9" fill="currentColor" stroke="none" /></svg>Lists
     </a>
   </div>
 </nav>
-<script>
-  // "Free" lights up while the Free filter is on (filters persist while browsing; see scripts/shelf.ts).
-  const link = document.querySelector<HTMLAnchorElement>('[data-free-link]');
-  const show = () => {
-    let q = '';
-    try { q = sessionStorage.getItem('fs-filters') ?? ''; } catch {}
-    link?.toggleAttribute('data-on', (new URLSearchParams(q).get('price') === '0-0'));
-  };
-  show();
-  addEventListener('fs:filters', show);
-  addEventListener('pageshow', show);
-</script>
 <style>
   .catbar { border-bottom: 1px solid var(--border-1); background: var(--bar-1); position: relative; z-index: 20; }
   .catbar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
   .catlink { padding: 13px 14px; display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 400; letter-spacing: .2px; color: var(--text-nav); text-decoration: none; white-space: nowrap; transition: color var(--ease); }
   .catlink:hover { color: var(--text-hi); }
   .catlink.is-empty { color: var(--text-3); }
-  .catlink--free { margin-left: auto; }
-  .catlink--free[data-on], .catlink--free[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 #4FD8C8; }
-  .catlink--browser[aria-current='page'], .catlink--feels[aria-current='page'], .catlink--lists[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 var(--text-2); }
+  .catlink--feels { margin-left: auto; }
+  .catlink--feels[aria-current='page'], .catlink--lists[aria-current='page'] { color: var(--text-hi); box-shadow: inset 0 -2px 0 var(--text-2); }
   .catlink.is-empty :global(svg) { opacity: .55; }
   @media (max-width: 1240px) { .catlink { padding: 13px 8px; gap: 7px; } }
   /* Narrow screens: one scrolling row; Lists comes first so it's visible without scrolling. */
@@ -59,7 +43,7 @@ const all = await getListings();
     .catbar-inner { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-left: 4px; padding-right: 24px; -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
     .catbar-inner::-webkit-scrollbar { display: none; }
     .catlink { padding: 12px 10px; font-size: 13px; }
-    .catlink--feels, .catlink--free, .catlink--browser, .catlink--lists { margin-left: 0; }
+    .catlink--feels { margin-left: 0; }
     .catlink--lists { order: -1; }
   }
 </style>

@@ -103,7 +103,6 @@ export function initShelf(root: HTMLElement) {
     // A tag shown here as its Feel is still a tag on pages without that Feel.
     for (const t of asFeel) if (s.feels.includes(TAG_FEEL[t]) && !carried.tags.includes(t)) carried.tags = [...carried.tags, t];
     try { sessionStorage.setItem(KEY, serializeState(carried)); } catch {}
-    dispatchEvent(new Event('fs:filters'));
   };
   const set = (next: Partial<FilterState>, forget = false) => {
     s = { ...s, ...next };

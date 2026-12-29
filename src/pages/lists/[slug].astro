@@ -4,8 +4,8 @@
 import Base from '../../layouts/Base.astro';
 import ListPick from '../../components/ListPick.astro';
 import ShelfList from '../../components/ShelfList.astro';
-import { getLists, listHref } from '../../lib/lists';
-import { fmtDate } from '../../lib/listings';
+import { getLists, listHref, COLLECTIONS } from '../../lib/lists';
+import { fmtDate, getListings } from '../../lib/listings';
 import { href } from '../../lib/taxonomy';
 
 export async function getStaticPaths() {
@@ -25,6 +25,9 @@ export async function getStaticPaths() {
 const { list, others } = Astro.props;
 const d = list.data;
 let n = 0;
+// The whole-library list this one picks from, if there is one (Free, Browser based).
+const whole = COLLECTIONS.find((c) => c.lists.includes(list.slug));
+const wholeN = whole ? (await getListings()).filter(whole.test).length : 0;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -40,6 +43,7 @@ const jsonLd = {
     <p class="premise">{d.premise}</p>
     <p class="how"><span class="sec">How we picked</span>{d.how_picked}</p>
     <p class="lmeta">{list.items.length} tools, updated {fmtDate(d.updated)}{d.status === 'draft' && ' (draft)'}</p>
+    {whole && <a class="whole" href={whole.url}>See all {wholeN} {whole.all} →</a>}
   </header>
 
   <ShelfList items={list.items} mode="list">
@@ -72,6 +76,8 @@ const jsonLd = {
   .how { margin: 16px 0 0; font-size: 15px; font-weight: 400; line-height: 1.6; color: var(--text-2b); }
   .how .sec { display: block; margin-bottom: 4px; }
   .lmeta { margin: 14px 0 0; font-size: 14px; font-weight: 400; color: var(--text-3b); }
+  .whole { display: inline-block; margin-top: 12px; font-size: 15px; font-weight: 400; color: var(--text); text-decoration: none; }
+  .whole:hover { color: var(--text-hi); }
   .lsec { margin-top: 18px; }
   .lsec[hidden] { display: none; }
   .lsec h2 { margin: 0 0 8px; font-size: 22px; }

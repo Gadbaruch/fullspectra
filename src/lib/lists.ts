@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { getListings, type Listing } from './listings';
+import { getListings, hasFreeVersion, type Listing } from './listings';
 
 export type List = CollectionEntry<'lists'>;
 export type ResolvedList = { slug: string; data: List['data']; sections: { heading: string; picks: { item: Listing; why: string }[] }[]; items: Listing[] };
@@ -16,6 +16,13 @@ export const LIST_GROUP_LABEL = {
 
 /** The few lists shown on the home page, in this order; the rest are one tap away on /lists/. */
 export const HOME_LISTS = ['never-made-music', 'struggling-to-mix', 'creative-slump', 'learn-sound-design'];
+
+/** Whole-library lists: every tool that matches, not a hand-picked few. Each has its own page, opens
+ *  the Lists page, and is linked from the curated lists that pick from it. */
+export const COLLECTIONS = [
+  { url: '/free/', name: 'Free', premise: 'Everything that costs nothing, or has a free version you can keep using.', all: 'free tools', test: (e: Listing) => hasFreeVersion(e.data), lists: ['free-studio'] },
+  { url: '/browser/', name: 'Browser based', premise: 'Everything that runs in a web browser, with nothing to install.', all: 'browser based tools', test: (e: Listing) => e.data.platforms.includes('Web'), lists: ['music-in-the-browser'] },
+];
 
 export const listHref = (slug: string) => `/lists/${slug}/`;
 

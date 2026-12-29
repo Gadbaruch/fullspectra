@@ -1,5 +1,5 @@
 ---
-// A page that cuts across the library (Free, In your browser): every matching tool, grouped by what
+// A page that cuts across the library (Free, Browser based): every matching tool, grouped by what
 // it is, with the shelf filter column. Static and at its own clean URL, so search engines can find it.
 // Each tool appears once, under its home category.
 import Base from '../layouts/Base.astro';
@@ -32,7 +32,7 @@ const jsonLd = {
 };
 ---
 <Base title={title} description={description} jsonLd={jsonLd}>
-  <nav aria-label="Path" class="path"><a class="crumb" href="/">Library</a></nav>
+  <nav aria-label="Path" class="path"><a class="crumb" href="/lists/">Lists</a></nav>
   <header class="head">
     <h1>{h1}</h1>
     <p>{intro}</p>

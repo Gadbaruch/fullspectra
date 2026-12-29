@@ -89,10 +89,10 @@ export function under(list: Listing[], c: Category, s?: Shelf, x?: SubShelf) {
 }
 
 /** Top 3 for card image strips: ones with a product image first (a placeholder never leads), then featured, then most known. */
-export function topThree(list: Listing[]) {
+export function topThree(list: Listing[], n = 3) {
   return [...list]
     .sort((a, b) => Number(a.data.fixture) - Number(b.data.fixture) || Number(b.data.images.length > 0) - Number(a.data.images.length > 0) || Number(b.data.featured) - Number(a.data.featured) || byKnown(a, b))
-    .slice(0, 3);
+    .slice(0, n);
 }
 
 /** Cross-category tags: the listing's own `tags`, plus ones that follow from other fields. */
