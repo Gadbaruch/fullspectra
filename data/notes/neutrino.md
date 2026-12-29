@@ -20,3 +20,4 @@ For data/listings/neutrino.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Atavachron: curator notes
+
+For data/listings/atavachron.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker has no Mac and tried the Linux version only in REAPER, at an earlier version.
+- No press or video found.
+- The maker compared the engine with a Yamaha MagicStomp, a related unit, not a UD-Stomp.
+- “Used by” got a light search only (new or small tool); Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker calls it an eight-line modulation delay.

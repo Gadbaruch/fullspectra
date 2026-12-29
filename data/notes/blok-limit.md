@@ -35,3 +35,4 @@ For data/listings/blok-limit.md. Never shown on the site.
 - 2026-12-28 peer check against Limit Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Faraday Limiter, LimitOne, PSP Twin-L, pure:limit, Maximal 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against UBERLOUD: comparative claims searched, nothing to change (agent loop).

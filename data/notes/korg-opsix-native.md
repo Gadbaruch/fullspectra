@@ -38,3 +38,4 @@ For data/listings/korg-opsix-native.md. Never shown on the site.
 - 2026-12-27 peer check against Overtonium: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Six Sines: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peers checked against virsyn-addstation: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against The Infinity, asd.4op: comparative claims searched, nothing to change (agent loop).

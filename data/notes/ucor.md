@@ -16,3 +16,4 @@ For data/listings/ucor.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhZFmeKJuC8/). Filed under workstations/modular-patching: maker calls it a modular synth.
+- 2026-12-29 peer check against Verdandi: comparative claims searched, nothing to change (agent loop).

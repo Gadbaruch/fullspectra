@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Console and tape emulations built in, integrated with UA's Apollo and Volt interfaces."
   - text: "LUNA Play sets levels and presets for you."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: [ai]
 industry_use: none found
 risk_label: none

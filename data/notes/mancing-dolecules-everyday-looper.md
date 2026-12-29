@@ -26,3 +26,4 @@ For data/listings/mancing-dolecules-everyday-looper.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tools in this category (`groovepad`): no claim broken (agent loop).
 - 2026-12-22 differentiators re-checked against new shelf peer(s) loudly-music-maker-jam: still hold; `peers_checked` updated (agent loop).
 - 2026-12-22 comparative claims checked against the new Vortex DJ: still hold (agent loop).
+- 2026-12-29 peer check against Guitar Vocals Pro, Band Amigo: comparative claims searched, nothing to change (agent loop).

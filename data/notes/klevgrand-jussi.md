@@ -14,3 +14,4 @@ For data/listings/klevgrand-jussi.md. Never shown on the site.
 ## History
 - 2026-12-24 created and published by the agent loop from the queue; filed under instruments/real-instruments/voices: Klevgrand describes a vocal synthesizer that emulates a male voice.
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

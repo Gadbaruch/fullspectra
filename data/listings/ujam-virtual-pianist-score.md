@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: 2023-08
 last_update_note: Launched 23 August 2023 (UJAM); no later version date found
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: cinematic
     why: Presets and playing styles aimed at film and game music.

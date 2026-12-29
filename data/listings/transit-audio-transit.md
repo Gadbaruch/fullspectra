@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Version 0.8.0, 20 Dec 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k": "live", "why": "Low-latency recording and monitoring lead the design."}
   - {"k": "hands-on", "why": "Hardware inserts, external instruments and MIDI clock in both directions."}

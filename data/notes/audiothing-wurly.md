@@ -12,3 +12,4 @@ For data/listings/audiothing-wurly.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Keys: the maker calls it an emulation of the Wurlitzer 200 and 200A.
+- 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).

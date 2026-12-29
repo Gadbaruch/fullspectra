@@ -1,0 +1,16 @@
+# Twenty47: curator notes
+
+For data/listings/klangbureau-twenty47.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Whether the installers are signed.
+- No video demo of the software found.
+- Could also sit in Instruments › Experimental.
+- “Used by” got a light search only (new or small tool); Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style: the maker calls it a software recreation of a hardware synth prototype.

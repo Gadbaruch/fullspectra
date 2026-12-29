@@ -14,3 +14,4 @@ For data/listings/audiothing-mantis.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: maker calls it a BBD delay/echo.
+- 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).

@@ -74,3 +74,4 @@ For data/listings/gforce-oberheim-ob-1.md. Never shown on the site.
 - 2026-12-29 differentiators checked against new shelf peers (RetroMod 106); no change.
 - 2026-12-29 peer check against Model 72 Synthesizer System, Model 82 Sequencing Mono Synth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against BLEASS Monolit, Model 80: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).

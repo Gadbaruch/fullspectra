@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 1.0.0 (download file name); no dated changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: aggressive
     why: "A Crunch mode and up to hard clipping."

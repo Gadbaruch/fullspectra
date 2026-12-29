@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.14.0, 20 December 2026 (GitHub)
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: linear
   why: Songs, stems and samples are arranged on one timeline.

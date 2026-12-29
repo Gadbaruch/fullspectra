@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021"
 last_update_note: "Date of the latest version not found; the 2021 launch is the only dated release read"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: aggressive
     why: "Tracktion points it at savage basses and ripping leads."

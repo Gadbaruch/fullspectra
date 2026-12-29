@@ -20,3 +20,4 @@ For data/listings/dreamtonics-synthesizer-v-studio-2-pro.md. Never shown on the 
 - 2026-12-19 audit: added interface image from Plugin Boutique (third-party; Dreamtonics' own site unreachable, HTTP 403).
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

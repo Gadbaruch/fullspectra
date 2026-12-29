@@ -23,3 +23,4 @@ For data/listings/neon-patcher.md. Never shown on the site.
 - 2026-12-18 differentiators re-checked against new peer Mela; all still hold (agent loop)
 - 2026-12-24 differentiators checked against Nallely; no change
 - 2026-12-29 peer check against μcor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Verdandi: comparative claims searched, nothing to change (agent loop).

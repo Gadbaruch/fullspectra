@@ -13,3 +13,4 @@ For data/listings/ssl-x-delay.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Delay: SSL calls it a 4-tap digital delay.
 - 2026-12-28 peer check against BLEASS Delay, UFX DELAY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Mantis, Lexicon PSP 42, PSP stepDelay, Hysteresis: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).

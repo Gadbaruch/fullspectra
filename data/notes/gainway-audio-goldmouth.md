@@ -18,3 +18,4 @@ For data/listings/gainway-audio-goldmouth.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
 - 2026-12-26 flag (wrong-info, via the report page: the developer name is Gainway, without "Audio"): the request gives an address at the developer's domain, and the launch post cited in the Love Vox listing uses "GAINWAY". Developer renamed here and in developers.yaml; the listing address stays the same.
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

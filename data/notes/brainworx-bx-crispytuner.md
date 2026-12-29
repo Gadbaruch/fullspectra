@@ -53,3 +53,4 @@ For data/listings/brainworx-bx-crispytuner.md. Never shown on the site.
 - 2026-12-29 peer check against Harrison DeNoiser: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Vocal Flow: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Chroma: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against SyncTune: comparative claims searched, nothing to change (agent loop).

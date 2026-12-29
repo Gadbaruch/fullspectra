@@ -18,3 +18,4 @@ For data/listings/blacksails-vortex-dj.md. Never shown on the site.
 - 2026-12-22 filed under Live & looping, with the other DJ apps
 - 2026-12-22 risk label set: new app from a general software studio, code made with AI assistance, no user reviews yet
 - 2026-12-22 differentiators compared with the live listings in the same category
+- 2026-12-29 peer check against Guitar Vocals Pro, Band Amigo: comparative claims searched, nothing to change (agent loop).

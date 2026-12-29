@@ -16,3 +16,4 @@ For data/listings/numerical-audio-konstrukt.md. Never shown on the site.
 - 2026-12-23 critic: price note had only the $14.99 list price; the app and its editor unlock are both $7.99 at the moment (agent loop, audit).
 - 2026-12-24 differentiators checked against Nallely; no change
 - 2026-12-29 peer check against μcor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Verdandi: comparative claims searched, nothing to change (agent loop).

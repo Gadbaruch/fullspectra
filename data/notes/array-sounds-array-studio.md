@@ -22,3 +22,4 @@ For data/listings/array-sounds-array-studio.md. Never shown on the site.
 - 2026-12-24 audit: re-read arraysounds.com: 24 video templates (was 14); prices, platforms and trial unchanged, intro prices still on.
 - 2026-12-27 peer check against transit: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against silverdaw: differentiators read, nothing to change (agent loop).
+- 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).

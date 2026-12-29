@@ -15,3 +15,4 @@ For data/listings/softube-limit-pro.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers from the maker’s product page.
 - 2026-12-29 peer check against Faraday Limiter, LimitOne, PSP Twin-L, pure:limit, Maximal 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against UBERLOUD: comparative claims searched, nothing to change (agent loop).

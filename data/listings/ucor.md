@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "μcor 1.0 (maker’s About page); no dated changelog read"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: modular
     why: "You patch modules together with cables."

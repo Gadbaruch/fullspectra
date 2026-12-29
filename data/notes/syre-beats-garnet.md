@@ -15,3 +15,4 @@ For data/listings/syre-beats-garnet.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/DhVXrhkzKdP/). Filed under effects/dynamics/limiters-clippers: maker calls it a clipper.
+- 2026-12-29 peer check against UBERLOUD: comparative claims searched, nothing to change (agent loop).

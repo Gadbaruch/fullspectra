@@ -8870,3 +8870,92 @@ ucor:
   about: "Makes the browser modular synth μcor and the toy Fart FX."
   checked: false
   source: https://ucor.net/about.html
+
+atum-plugins:
+  name: ATUM Plugins
+  site: https://www.atumplugins.com/
+  kind: indie
+  about: "Makes analogue-inspired mixing plug-ins and the recording app ATUM Studio, all for Mac."
+  checked: false
+  source: https://www.atumplugins.com/plugins.html
+
+home-records-label:
+  name: Home Records Label
+  site: https://homerecordslabel.com/
+  kind: indie
+  based: "Wrocław, Poland"
+  about: "A label and sound lab run by Peter Jaczewski and Kasia Kres; makes instruments, presets and music."
+  checked: false
+  source: https://homerecordslabel.com/about/
+
+klangbureau:
+  name: Klangbureau
+  site: https://www.klangbureau.de/
+  kind: indie
+  about: "Joker Nies’s studio; makes Twenty47, a free recreation of a Rob Hordijk synth."
+  checked: false
+  source: https://www.klangbureau.de/2047/
+
+hens-hensen:
+  name: Hens Hensen
+  site: https://www.henshensen.de/en/
+  kind: indie
+  about: "The name Jens Lücking works under; has made stage software since 2007, and now vocal plug-ins and an iPad app."
+  checked: false
+  source: https://www.henshensen.de/bandamigo/en/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@HENSEN123
+
+eugen-schott:
+  name: Eugen Schott
+  site: https://eugenschott.de/
+  kind: indie
+  about: "Musician and sound designer who runs the label haid.creative and builds music tools."
+  checked: false
+  source: https://eugenschott.de/about/
+  community:
+    channels:
+      - label: YouTube (haid.creative)
+        url: https://www.youtube.com/@haid.creative
+
+arcane-harmonics:
+  name: Arcane Harmonics
+  site: https://github.com/neea410-cell
+  kind: indie
+  about: "Peter N Kabanov’s plug-in name; makes the free delay Atavachron."
+  checked: false
+  source: https://github.com/neea410-cell/atavachron
+
+asd-303:
+  name: ASD.303
+  site: https://asd303.dev/
+  kind: indie
+  about: "Makes the free synth asd.4op, written in Rust without a plug-in framework."
+  checked: false
+  source: https://asd303.dev/
+
+leonardo-mirabal:
+  name: Leonardo Mirabal
+  site: https://github.com/leonardoMirabal
+  kind: indie
+  about: "Makes Frodhes, a modelled electric piano for small keyboards, computers, iPhone and iPad."
+  checked: false
+  source: https://github.com/leonardoMirabal/frodhes
+
+jameson-hodge:
+  name: Jameson Hodge
+  site: https://github.com/jamesondh
+  kind: indie
+  about: "Makes CHIMERA, an open-source voice synthesizer."
+  checked: false
+  source: https://github.com/jamesondh/chimera-vocal-synth
+
+boom-library:
+  name: BOOM Library
+  site: https://www.boomlibrary.com/
+  kind: company
+  about: "Sells sound-effect libraries and plug-ins for sound designers, games and film."
+  checked: false
+  source: https://www.boomlibrary.com/

@@ -13,3 +13,4 @@ For data/listings/softube-model-80.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes a modelled 1980 five-voice analogue polysynth.
+- 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).

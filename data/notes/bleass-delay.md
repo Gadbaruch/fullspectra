@@ -15,3 +15,4 @@ For data/listings/bleass-delay.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay from the maker’s product page.
 - 2026-12-29 peer check against Mantis, Lexicon PSP 42, PSP stepDelay, Hysteresis: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).

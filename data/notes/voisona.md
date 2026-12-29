@@ -19,3 +19,4 @@ For data/listings/voisona.md. Never shown on the site.
 - 2026-12-15 checked against new shelf peers (gainway-audio-goldmouth): differentiators still hold, no change.
 - 2026-12-24 the new Jussi also runs on iPhone and iPad, so the platform differentiator now says “only lyric-singing editor” (agent loop).
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

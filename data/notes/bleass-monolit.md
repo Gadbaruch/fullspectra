@@ -12,3 +12,4 @@ For data/listings/bleass-monolit.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes “rich analogue sound” in a compact mono-synth.
+- 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).

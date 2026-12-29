@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2022-06"
 last_update_note: "Version 1.3 (Rekkerd, 30 Jun 2022); the current user guide is for 1.4.0, date not found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: glitchy
     why: "Built to make robotic artefacts and malfunctions."

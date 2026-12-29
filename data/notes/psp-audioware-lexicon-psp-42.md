@@ -14,3 +14,4 @@ For data/listings/psp-audioware-lexicon-psp-42.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: maker calls it a stereo delay and phrase sampler.
+- 2026-12-29 peer check against Atavachron: comparative claims searched, nothing to change (agent loop).

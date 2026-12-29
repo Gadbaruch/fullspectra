@@ -27611,9 +27611,10 @@
     "https://www.synthtopia.com/content/2026/12/29/atum-studio-brings-analogue-inspired-recording-and-mixing-to-macos/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "atum-studio"
   },
   {
    "name": "The Infinity",
@@ -27624,10 +27625,11 @@
     "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "intro price $149 until 31 Dec 2026, then $199: use the regular price"
+   "note": "intro price $149 until 31 Dec 2026, then $199: use the regular price",
+   "slug": "home-records-label-the-infinity"
   },
   {
    "name": "Twenty47",
@@ -27638,9 +27640,10 @@
     "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "klangbureau-twenty47"
   },
   {
    "name": "AX-H2 Vintage Program EQ",
@@ -27654,7 +27657,8 @@
    "status": "queued",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "intro price £34.99 until 31 Dec 2026, regular £49.99 (Sound on Sound); its other modelling packs load inside Genesis"
+   "note": "intro price £34.99 until 31 Dec 2026, regular £49.99 (Sound on Sound); its other modelling packs load inside Genesis",
+   "reason": "checked 29 Dec 2026: the maker sells only in pounds (£49.99 regular, v1.0.12 beta) and listings store dollars or euros; list it when a dollar or euro list price turns up"
   },
   {
    "name": "SyncTune",
@@ -27665,10 +27669,11 @@
     "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/"
    ],
    "score": 6,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "sold as a bundle with FastTune and ChoirTune: one listing. Synthtopia says coming soon, the maker’s site says available now for Logic: check it can be bought"
+   "note": "sold as a bundle with FastTune and ChoirTune: one listing. Synthtopia says coming soon, the maker’s site says available now for Logic: check it can be bought",
+   "slug": "hens-hensen-synctune"
   },
   {
    "name": "Guitar Vocals Pro",
@@ -27679,10 +27684,11 @@
     "https://www.henshensen.de/software/en/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "iPad app"
+   "note": "iPad app",
+   "slug": "hens-hensen-guitar-vocals-pro"
   },
   {
    "name": "Band Amigo",
@@ -27693,10 +27699,11 @@
     "https://www.henshensen.de/software/en/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "playback and show software for the stage: check it fits a shelf"
+   "note": "playback and show software for the stage: check it fits a shelf",
+   "slug": "hens-hensen-band-amigo"
   },
   {
    "name": "Verdandi",
@@ -27707,10 +27714,11 @@
     "https://github.com/ha1dcre/verdandi"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "unofficial macOS port of monome norns, standalone and AUv3"
+   "note": "unofficial macOS port of monome norns, standalone and AUv3",
+   "slug": "verdandi"
   },
   {
    "name": "Atavachron",
@@ -27721,10 +27729,11 @@
     "https://github.com/neea410-cell/atavachron"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "macOS and Linux builds are alpha"
+   "note": "macOS and Linux builds are alpha",
+   "slug": "atavachron"
   },
   {
    "name": "asd.4op",
@@ -27735,10 +27744,11 @@
     "https://github.com/asd-303/asd.4op"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "first release 23 Dec 2026"
+   "note": "first release 23 Dec 2026",
+   "slug": "asd-4op"
   },
   {
    "name": "Frodhes",
@@ -27749,10 +27759,11 @@
     "https://github.com/leonardoMirabal/frodhes"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "free on desktop, paid iPhone/iPad app; also firmware for small keyboards"
+   "note": "free on desktop, paid iPhone/iPad app; also firmware for small keyboards",
+   "slug": "frodhes"
   },
   {
    "name": "MCP Music Studio",
@@ -27792,7 +27803,8 @@
    "status": "queued",
    "added": "2026-12-29",
    "new_maker": true,
-   "note": "the repo was made in 2021, so its stars may be from an earlier project; includes voice cloning: check consent wording, licence and that it is a music tool"
+   "note": "the repo was made in 2021, so its stars may be from an earlier project; includes voice cloning: check consent wording, licence and that it is a music tool",
+   "reason": "checked 29 Dec 2026: mainly text-to-speech and voice cloning, with no word on consent in its readme, and built on CHIMERA by Jameson Hodge, which is now listed instead (/tools/chimera/)"
   },
   {
    "name": "TAL-U-NO-LX",
@@ -28044,9 +28056,10 @@
     "https://www.gearnews.com/boom-library-uberloud-insanely-loud-maximizer-plug-in/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-uberloud"
   },
   {
    "name": "TURBINE",
@@ -29168,6 +29181,20 @@
    "score": 0,
    "status": "queued",
    "added": "2026-12-29"
+  },
+  {
+   "name": "CHIMERA",
+   "developer": "Jameson Hodge",
+   "url": "https://chimera.audio/",
+   "why": "the original project UniversalThroat is built on, found while checking it 2026-12-29",
+   "sources": [
+    "https://github.com/jamesondh/chimera-vocal-synth"
+   ],
+   "score": 5,
+   "status": "listed",
+   "slug": "chimera",
+   "added": "2026-12-29",
+   "new_maker": true
   }
  ]
 }

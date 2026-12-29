@@ -21,3 +21,4 @@ For data/listings/orchestral-tools-tallinn.md. Never shown on the site.
 - 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
 - 2026-12-24 comparative claims checked against the new Jussi: still hold (agent loop).
 - 2026-12-28 peer check against CHOOIR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHIMERA: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/sampleson-electrix.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Real instruments › Keys: the maker calls it “the recreation of a rare suitcase model electric piano”.
+- 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
