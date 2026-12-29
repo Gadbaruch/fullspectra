@@ -43,7 +43,7 @@ url: https://u-he.com/products/colourcopy/
 stores: []
 links:
   - label: Developer
-    url: https://u-he.com/products/plug-ins/colourcopy/
+    url: https://u-he.com/products/colourcopy/
   - label: u-he forum (KVR)
     url: https://www.kvraudio.com/forum/viewforum.php?f=31
 images:
