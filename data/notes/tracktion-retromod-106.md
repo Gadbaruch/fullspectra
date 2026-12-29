@@ -9,6 +9,7 @@ For data/listings/tracktion-retromod-106.md. Never shown on the site.
 - Sampled rather than modelled, so Samplers or Hybrid were options; filed with synth emulations, as the rule for Real instruments says.
 - The other RetroMod instruments (Fat, Lead, Digital1, LoFreq) aren’t listed; they could join this one as a series.
 - The Rekkerd article’s month is taken from the launch; it was cited from search results, as its robots rules refuse our reader.
+- Equipboard’s page names users (Andrew Huang, James Newton Howard and others, seen in search results), but its robots rules refuse our reader, so no source was read and none is claimed. Check them by hand.
 - “Used by”: no sourced use found in shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; The video series and Reddit were not searched one by one.
 
 ## History
