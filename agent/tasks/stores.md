@@ -25,6 +25,8 @@ It never writes prices itself.
    dry-run readings against what the store page shows today.
 6. Publish `stores: +N readers (…)`; one dated line in `DECISIONS.md` if a new store platform was
    added. Clear handled entries from `sale-signals.json`.
+7. **Affiliate links:** run `npm run affiliates` and add its "Programmes" lines to the report. Never
+   edit `data/affiliates.json`: Gad signs agreements and fills in IDs (`docs/affiliates.md`).
 
 ## Report
 `## <time> stores — +N developers covered (X of Y paid listings now have a reader)`, plus any

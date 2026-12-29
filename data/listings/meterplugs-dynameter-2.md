@@ -30,7 +30,7 @@ differentiators:
   - text: "Keeps a zoomable history of up to 90 minutes, enough for a whole album or a live set."
   - text: "Shows dynamics per side, for mid and side, or split into frequency bands, as well as for the whole mix."
   - text: "A Peak Aware display shows whether peaks are being held back by clipping or the material simply has less range."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 tags: []
 industry_use: none found
 risk_label: none

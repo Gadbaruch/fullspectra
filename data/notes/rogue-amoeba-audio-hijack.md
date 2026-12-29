@@ -27,3 +27,4 @@ For data/listings/rogue-amoeba-audio-hijack.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new shelf peer `arvital-audio-audioroute`: still hold; `peers_checked` updated (agent loop).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) volumekeys: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-28 peer check against ZestBay: differentiators read, nothing to change (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.

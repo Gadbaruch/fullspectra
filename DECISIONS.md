@@ -380,7 +380,16 @@ Pages that mix kinds of tools (lists, Feels, Free, In your browser, category pag
 - Visits tagged `utm_source=chatgpt.com` count as from ChatGPT even when it hides the referrer.
 - Not visible: AI assistants' page readers that don't run JavaScript. GitHub Pages gives no server logs; seeing them would need the site behind a proxy such as Cloudflare.
 
+## 29 Dec 2026: Affiliate links ready, and shop links that find themselves (Gad: "start phase 1")
+- **Affiliate links** (built 11 Dec, merged now) are still off: `data/affiliates.json` lists the programmes, and links change only once Gad's ID is in it. The label by the buttons, the footer line and the privacy section appear by themselves then. Never affects order or ranking; feeds, the AI connector and schema.org data keep plain links. How-to: `docs/affiliates.md`.
+- **Plugin Boutique links:** `npm run stores` adds an "also sold at" button to paid tools it finds there, nightly, checking maker, name and that it's for sale. Kept in `data/stores/`, never in the listings. Useful to visitors whether or not the shop pays us.
+- **Never a dearer shop:** the button hides when the shop asks clearly more than the best price we know. Waves is left out for that reason.
+- **App Store dropped** from the affiliate plan: Apple's programme lists music, TV, books and podcasts, not apps.
+- **Hosting has to move soon:** the site is 696 MB of GitHub Pages' 1 GB, and 16,942 files of the 20,000 on Cloudflare's free plan. Prepared for Cloudflare Workers Paid ($5 a month); the steps and the switch are in `workers/site/README.md`. Off until Gad does his part.
+
 ## 29 Dec 2026: the home page leads with a promise (Gad: "why should you care about this website?")
 - **Headline:** "Your next favourite music tool is one you’ve never heard of." replaces the tagline, which said what the site is and not what a visitor gets. The tagline stays beside the logo, now on the home page too.
-- **The promise is kept on the spot:** the turning line figure is gone. In its place, six sounds; picking one shows a lesser-known tool with its picture, one line and the price, and "Show me another" brings the next.
-- **Picks are chosen by hand** (`src/lib/hero-picks.ts`, three per sound, no famous tools). A pick that is unpublished or loses its Feel drops out by itself. No new visitor data is collected.
+- **Tool roulette** in place of the line figure (Gad): a reel of 60 lesser-known tools spins fast, slows down and stops on one. It spins once on arrival, then on "Spin again". A new mix every day, picked by rule (`src/lib/roulette.ts`): one per shelf in turn, one per developer, no big makers (over 10 listings, or a household name), never tools with a rank, notable use or "used by" on record. Off for people who ask for reduced motion.
+- **A/B test `home-promise`** (Gad): three openings: a) discovery, b) obsession and fit, c) the whole service (find, hear, compare, save). Results: `npm run usage` → `home_test`. About 15 people a week reach the home page, so read it in months, not days.
+- **Four reasons to stay** under the opening: discover, hear, compare, keep a wish list. Only things the site does today; there is no side-by-side compare page yet, so the line speaks of facts and alternatives on one page.
+- The privacy page says the home page headline is tested and that spins are counted.

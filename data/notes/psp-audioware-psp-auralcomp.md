@@ -1,0 +1,14 @@
+# PSP auralComp: curator notes
+
+For data/listings/psp-audioware-psp-auralcomp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page still shows version 1 screenshots; no clean picture of version 2 found there. Swap when one appears.
+- Rekkerd was cited from search results: its robots rules refuse our reader.
+- “Used by”: only testimonials on the maker’s own page. The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker calls it a multi-channel compressor and limiter.

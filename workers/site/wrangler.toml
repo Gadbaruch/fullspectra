@@ -1,0 +1,13 @@
+# The website itself on Cloudflare (static files only, no code). Steps to move: README.md here.
+name = "fullspectra-site"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+[assets]
+directory = "../../dist"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+# Uncomment when fullspectra.org is on Cloudflare (step 4 in README.md):
+# [[routes]]
+# pattern = "fullspectra.org"
+# custom_domain = true

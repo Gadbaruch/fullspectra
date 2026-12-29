@@ -14,6 +14,8 @@ import { devSlug } from '../../lib/filter-core';
 import Scene from '../../components/Scene.astro';
 import { priceIn } from '../../lib/currency';
 import { salesOf, saleUntil } from '../../lib/sales';
+import { outAttrs, isAffiliate } from '../../lib/out';
+import { shopLinks } from '../../lib/shops';
 import {
   sceneOf, sceneWhy,
   getListings, summaryOf, splitSummary, clipText, toolTitle, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
@@ -65,6 +67,8 @@ const OS: Record<string, string> = { Web: 'Web browser' };
 const free = d.price_model === 'free' || d.price_model === 'open-source';
 const eurPrice = priceIn(d, 'EUR');
 const sales = salesOf(d.slug);
+const shops = shopLinks(d);
+const hasAffiliate = [d.url, ...shops.map((s) => s.url), ...linkRows.map((l) => l.url), ...Object.values(sales).map((s) => s.url)].some(isAffiliate);
 const pageUrl = new URL(href.tool(d.slug), Astro.site).toString();
 const crumbs = [
   { name: ctx.category.name, url: href.category(ctx.category) },
@@ -202,10 +206,11 @@ const MENTIONS_SHOWN = 2;
           </div>
           <Sale slug={d.slug} />
           <div class="actions">
-            <a class="rainbow act" href={d.url} {...ext} data-out="developer" data-slug={d.slug}>Visit developer ↗</a>
+            <a class="rainbow act" {...outAttrs(d.url)} data-out="developer" data-slug={d.slug}>Visit developer ↗</a>
             {d.status === 'approved' && <SaveButton slug={d.slug} name={d.name} text />}
-            {d.stores.map((s) => <a class="btn2 act" href={s.url} {...ext} data-out="store" data-slug={d.slug}>{s.label} ↗</a>)}
+            {[...d.stores, ...shops].map((s) => <a class="btn2 act" {...outAttrs(s.url)} data-out="store" data-slug={d.slug}>{s.label} ↗</a>)}
           </div>
+          {hasAffiliate && <p class="aff-note">We may earn a commission if you buy through links on this page, at no extra cost to you. It never affects what we list or how we rank it.</p>}
         </div>
         {d.differentiators.length > 0 && (
           <section class="block diffs" aria-labelledby="diffs-h">
@@ -258,7 +263,7 @@ const MENTIONS_SHOWN = 2;
       <aside class="g-aside" data-pagefind-ignore>
         <section class="block">
           <h2 class="h2">Links</h2>
-          {linkRows.map((l) => <a class="linkrow" href={l.url} {...ext}><span>{l.label}</span><span class="arr" aria-hidden="true">↗</span></a>)}
+          {linkRows.map((l) => <a class="linkrow" {...outAttrs(l.url)} data-out="link" data-slug={d.slug}><span>{l.label}</span><span class="arr" aria-hidden="true">↗</span></a>)}
         </section>
         <section class="block">
           <h2 class="h2">Curation</h2>
@@ -353,6 +358,7 @@ const MENTIONS_SHOWN = 2;
 
   /* Price and where to get it */
   .buy { margin-top: 26px; padding: 18px 20px 16px; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); }
+  .aff-note { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-2b); }
   .buy-top { display: flex; align-items: center; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; }
   .act-price { font-size: 28px; font-weight: 500; letter-spacing: -.4px; color: var(--text-hi); }
   .buy-sum { font-size: 14px; line-height: 1.5; color: var(--text-2b); text-align: right; }

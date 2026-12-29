@@ -18,7 +18,7 @@ const ev = (name: string, d = days) => `event = '${name}' AND ${since(d)} AND ${
 const num = (x: unknown) => Number(x ?? 0);
 const str = (x: unknown) => String(x ?? '');
 
-const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, kitAnswers, saves, savedPage, bots] = await Promise.all([
+const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, kitAnswers, saves, savedPage, bots, homeTest, homeAny] = await Promise.all([
   sql(`SELECT count(), count(DISTINCT distinct_id) FROM events WHERE ${ev('$pageview')}`),
   sql(`SELECT properties.$pathname AS page, count(DISTINCT distinct_id), count() AS n FROM events WHERE ${ev('$pageview')} GROUP BY page ORDER BY n DESC LIMIT 500`),
   sql(`SELECT ${SOURCE} AS src, count(DISTINCT distinct_id) AS v FROM events WHERE ${ev('$pageview')} GROUP BY src ORDER BY v DESC LIMIT 25`),
@@ -34,6 +34,9 @@ const [totals, pages, sources, searches, outbound, demos, pages28, kitEvents, ki
   sql(`SELECT event, count(DISTINCT distinct_id), count() FROM events WHERE event IN ('Save', 'Save all', 'Saved view', 'Saved share', 'Alert signup', 'Alert confirm', 'Alert stop') AND ${since(days)} AND ${PEOPLE} GROUP BY event`),
   // Likely bots, apart from the people above: what kind, how many, how many pages.
   sql(`SELECT b.kind AS kind, count(DISTINCT e.distinct_id), count() FROM events e JOIN (${BOTS}) b ON e.distinct_id = b.distinct_id WHERE e.event = '$pageview' AND e.timestamp > now() - INTERVAL ${days} DAY GROUP BY kind`),
+  // Home page opening: visitors per version, and how many of them did each thing.
+  sql(`SELECT properties.v AS v, if(event = 'Home view', 'view', properties.act) AS act, count(DISTINCT distinct_id) FROM events WHERE event IN ('Home view', 'Home act') AND ${since(days)} AND ${PEOPLE} GROUP BY v, act`),
+  sql(`SELECT properties.v AS v, count(DISTINCT distinct_id) FROM events WHERE event = 'Home act' AND ${since(days)} AND ${PEOPLE} GROUP BY v`),
 ]);
 // Published listings, to find the ones nobody opened in 28 days.
 const dir = new URL('data/listings/', ROOT);
@@ -77,6 +80,11 @@ const report = {
     return m;
   }, {} as Record<string, Record<string, number>>)).map(([version, steps]) => ({ version, ...steps,
     finish_rate: steps.popup ? `${Math.round(100 * (steps.view ?? 0) / steps.popup)}% of those invited got a kit` : undefined })),
+  // A/B test "home-promise": visitors per version, how many did anything on the page, and what.
+  home_test: Object.entries(homeTest.reduce((m, r) => {
+    (m[str(r[0])] ??= {})[str(r[1])] = num(r[2]);
+    return m;
+  }, {} as Record<string, Record<string, number>>)).map(([version, acts]) => ({ version, ...acts, did_something: num(homeAny.find((r) => str(r[0]) === version)?.[1]) })),
   kit_answers: kitAnswers.map((r) => ({ makes: str(r[0]), level: str(r[1]), after: str(r[2]), budget: str(r[3]), on: str(r[4]), kits: num(r[5]) })),
 };
 await mkdir(OUT, { recursive: true });

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2023-07"
 last_update_note: "v1.1.1 is current but undated; the date shown is that of the manual file on Sugar Bytes' site (4 Jul 2023)"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: hands-on
     why: "Strums, strings and finger moves are set step by step."

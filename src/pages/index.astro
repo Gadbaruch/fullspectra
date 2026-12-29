@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import HomeHero from '../components/HomeHero.astro';
+import WhyStay from '../components/WhyStay.astro';
 import CategoryPanel from '../components/CategoryPanel.astro';
 import ShelfList from '../components/ShelfList.astro';
 import Peek from '../components/Peek.astro';
@@ -20,6 +21,7 @@ const thumbs = (l: (typeof lists)[number]) => l.items.filter((i) => i.data.image
   <HomeHero all={all}>
     <a class="kit-cta" href="/kit/">Find my next tool <span aria-hidden="true">→</span></a>
   </HomeHero>
+  <WhyStay all={all} />
   <h2 class="sr-only" id="library">The whole library</h2>
   <ShelfList items={all} mode="cards">
     <div class="sheet home-cats">{full.map((c) => <CategoryPanel c={c} items={under(all, c)} />)}</div>

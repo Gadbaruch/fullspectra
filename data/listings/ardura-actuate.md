@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-04"
 last_update_note: "Version 1.4.5, 15 Apr 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k": "gritty", "why": "Rough and uneven saw shapes, plus samples cut into grains."}
   - {"k": "experimental", "why": "Several filters and resonance curves are the maker’s own inventions."}

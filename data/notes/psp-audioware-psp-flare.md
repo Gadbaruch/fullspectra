@@ -1,0 +1,13 @@
+# PSP Flare: curator notes
+
+For data/listings/psp-audioware-psp-flare.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The Tape Op review’s month wasn’t found (issue 163).
+- “Used by”: only testimonials on the maker’s own page. The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: the maker calls it a psycho-acoustic compressor.

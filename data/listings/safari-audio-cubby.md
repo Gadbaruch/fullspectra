@@ -80,6 +80,7 @@ community:
     - label: Facebook
       url: https://www.facebook.com/safaripedals
 used_by: []
+peers_checked: 2026-12-29
 ---
 
 ## Summary

@@ -1,5 +1,6 @@
 ---
 import { KIT_FORM_ID } from '../config';
+import { affiliatesOn } from '../lib/out';
 const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions` : undefined;
 ---
 <footer class="foot">
@@ -23,7 +24,7 @@ const kitAction = KIT_FORM_ID ? `https://app.kit.com/forms/${KIT_FORM_ID}/subscr
     </div>
   </div>
   <div class="wrap foot-line">
-    <span>Fullspectra: all the music software, organised for humans.</span><a href="/free/" class="foot-link">Free</a><a href="/browser/" class="foot-link">In your browser</a><a href="/lists/" class="foot-link">Lists</a><a href="/developers/" class="foot-link">All developers</a><a href="/kit/" class="foot-link">Find my next tool</a><a href="/interview/" class="foot-link">Help shape Fullspectra</a><a href="/report/" class="foot-link">Report a problem</a><a href="/ai/" class="foot-link">Use with AI</a><a href="/privacy/" class="foot-link">Privacy policy</a><a href="/terms/" class="foot-link">User agreement</a><span>We never host downloads. Links go to the developer and official stores.</span>
+    <span>Fullspectra: all the music software, organised for humans.</span><a href="/free/" class="foot-link">Free</a><a href="/browser/" class="foot-link">In your browser</a><a href="/lists/" class="foot-link">Lists</a><a href="/developers/" class="foot-link">All developers</a><a href="/kit/" class="foot-link">Find my next tool</a><a href="/interview/" class="foot-link">Help shape Fullspectra</a><a href="/report/" class="foot-link">Report a problem</a><a href="/ai/" class="foot-link">Use with AI</a><a href="/privacy/" class="foot-link">Privacy policy</a><a href="/terms/" class="foot-link">User agreement</a><span>We never host downloads. Links go to the developer and official stores.</span>{affiliatesOn && <span>Some links earn us a commission, at no cost to you.</span>}
   </div>
 </footer>
 <script>

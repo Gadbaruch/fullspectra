@@ -1,113 +1,65 @@
 ---
-// The home page opening: the promise (a tool that fits you, that you wouldn't have found), one button
-// into the find-your-tool flow (the slot), and beside it the promise kept: pick a sound, meet a
-// lesser-known tool. Picks and their lines: src/lib/hero-picks.ts. The categories follow below.
-import Price from './Price.astro';
-import { FEELS, href } from '../lib/taxonomy';
-import { keywordColor, tint } from '../lib/colors';
-import { kindOf, kindColor } from '../lib/kind';
-import { keywordIndex, type Listing } from '../lib/listings';
-import { HERO_PICKS } from '../lib/hero-picks';
+// The home page opening: a promise in words (A/B test `home-promise`, src/lib/experiments.ts), one
+// button into the find-your-tool flow (the slot), and beside it the promise kept: the tool roulette.
+import Roulette from './Roulette.astro';
+import { EXPERIMENTS } from '../lib/experiments';
+import type { Listing } from '../lib/listings';
 interface Props { all: Listing[] }
-const { all } = Astro.props;
-const idx = keywordIndex(all);
-const sounds = HERO_PICKS.map(({ feel, tools }) => ({
-  feel,
-  n: idx.get(feel)?.length ?? 0,
-  picks: tools.flatMap(({ slug, line }) => {
-    const t = idx.get(feel)?.find((e) => e.data.slug === slug);
-    return t?.data.images[0] ? [{ t, line }] : [];
-  }),
-})).filter((s) => s.picks.length);
+const n = Astro.props.all.length.toLocaleString('en');
+const exp = EXPERIMENTS['home-promise'];
+const variants = Object.fromEntries(Object.entries(exp.variants).map(([k, x]) => [k, { title: x.title, sub: x.sub.replace('{n}', n) }]));
+const first = variants[exp.winner ?? 'a'];
 ---
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero-words">
-    <h1 id="hero-h">Your next favourite music tool is one you’ve never heard of.</h1>
-    <p>Tell us how you make music. We’ll pick the ones that fit your sound, level and budget, out of {all.length.toLocaleString('en')} plugins, apps and instruments.</p>
+    <h1 id="hero-h">{first.title}</h1>
+    <p id="hero-sub">{first.sub}</p>
+    {!exp.winner && <script is:inline define:vars={{ variants }}>
+      // Before first paint, so the words don't change in front of anyone.
+      (function () {
+        var ks = Object.keys(variants), q = new URLSearchParams(location.search).get('v'), v = ks.indexOf(q) >= 0 ? q : null, el = document.documentElement;
+        if (v) el.dataset.homePreview = '1';
+        try { v = v || sessionStorage.getItem('fs-home-v'); } catch (e) {}
+        if (ks.indexOf(v) < 0) v = ks[Math.floor(Math.random() * ks.length)];
+        if (!el.dataset.homePreview) try { sessionStorage.setItem('fs-home-v', v); } catch (e) {}
+        el.dataset.homeV = v;
+        document.getElementById('hero-h').textContent = variants[v].title;
+        document.getElementById('hero-sub').textContent = variants[v].sub;
+      })();
+    </script>}
     <slot />
     <p class="hero-fine">4 quick taps. No sign-up. Nobody pays to be picked.</p>
   </div>
-  {sounds.length > 0 && (
-    <div class="meet" data-meet>
-      <div class="meet-feels" role="group" aria-label="Pick a sound">
-        <span class="meet-lab"><span aria-hidden="true">Or pick a sound</span><a href="/feels/">All {FEELS.length} sounds →</a></span>
-        {sounds.map((s, i) => <button type="button" class="kw meet-feel" style={tint(keywordColor(s.feel))} data-feel={s.feel} aria-pressed={i === 0 ? 'true' : 'false'}>{s.feel}</button>)}
-      </div>
-      <div class="meet-cards" aria-live="polite">
-        {sounds.map((s, i) => s.picks.map(({ t, line }, j) => (
-          <a class="meet-card" href={href.tool(t.data.slug)} data-card={s.feel} hidden={i + j > 0}>
-            <span class="meet-pic"><img src={t.data.images[0].src} alt="" loading={i + j > 0 ? 'lazy' : 'eager'} /></span>
-            <span class="meet-body">
-              <span class="meet-kind" style={`--k:${kindColor(t.data.category)}`}>{kindOf(t.data)}</span>
-              <span class="meet-name">{t.data.name}</span>
-              <span class="meet-line">{line}</span>
-              <span class="meet-price"><Price d={t.data} /></span>
-            </span>
-          </a>
-        )))}
-      </div>
-      <div class="meet-foot">
-        <button type="button" class="meet-next" data-next>Show me another</button>
-        {sounds.map((s, i) => <a href={`/feels/${s.feel}/`} data-all={s.feel} hidden={i > 0}>All {s.n} {s.feel} tools →</a>)}
-      </div>
-    </div>
-  )}
+  <Roulette />
 </section>
 <script>
-  const box = document.querySelector<HTMLElement>('[data-meet]');
-  if (box) {
-    const feels = [...box.querySelectorAll<HTMLButtonElement>('[data-feel]')];
-    const cards = [...box.querySelectorAll<HTMLElement>('[data-card]')];
-    const alls = [...box.querySelectorAll<HTMLElement>('[data-all]')];
-    const at: Record<string, number> = {}; // where each sound's round has got to
-    let feel = feels[0].dataset.feel!;
-    const show = () => {
-      const mine = cards.filter((c) => c.dataset.card === feel);
-      const now = mine[(at[feel] ?? 0) % mine.length];
-      cards.forEach((c) => (c.hidden = c !== now));
-      alls.forEach((a) => (a.hidden = a.dataset.all !== feel));
-      feels.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.feel === feel)));
-    };
-    const next = () => { at[feel] = (at[feel] ?? 0) + 1; show(); };
-    feels.forEach((b) => b.addEventListener('click', () => { if (b.dataset.feel === feel) return next(); feel = b.dataset.feel!; show(); }));
-    box.querySelector('[data-next]')!.addEventListener('click', next);
+  // What people do with each opening. Counted once per kind of action, per page view.
+  import { track } from '../scripts/saved';
+  const el = document.documentElement, v = el.dataset.homeV;
+  if (v && !el.dataset.homePreview) {
+    const ctx = { exp: 'home-promise', v };
+    track('Home view', ctx);
+    const done = new Set<string>();
+    const act = (a: string) => { if (!done.has(a)) { done.add(a); track('Home act', { ...ctx, act: a }); } };
+    window.addEventListener('fs:home-act', (e) => act((e as CustomEvent<string>).detail));
+    document.querySelector('main')!.addEventListener('click', (e) => {
+      const t = (e.target as Element).closest('a, button');
+      if (!t) return;
+      if (t.matches('.kit-cta')) act('kit');
+      else if (t.closest('[data-rl]')) { if (t.matches('[data-save]')) act('save'); else if (t.matches('a')) act('roulette tool'); }
+      else if (t.closest('[data-why]')) act('reason');
+      else if (t.matches('a')) act('library');
+    });
   }
 </script>
 <style>
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); align-items: center; gap: 48px; padding: 14px 0 0; margin-bottom: 44px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); align-items: center; gap: 48px; padding: 6px 0 0; margin-bottom: 40px; }
   .hero-words { min-width: 0; }
   h1 { margin: 0; max-width: 680px; font-size: clamp(34px, 4.6vw, 58px); font-weight: 500; letter-spacing: -.025em; line-height: 1.08; color: var(--text-hi); text-wrap: balance; }
   .hero-words p { margin: 16px 0 22px; max-width: 560px; font-size: 18px; font-weight: 400; line-height: 1.5; color: var(--text-2); text-wrap: pretty; }
   .hero-words .hero-fine { margin: 12px 0 0; font-size: 14px; color: var(--text-2b); }
-  .meet { min-width: 0; }
-  .meet-feels { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
-  .meet-lab { flex-basis: 100%; display: flex; justify-content: space-between; font-size: 14px; font-weight: 400; color: var(--text-2b); }
-  .meet-feel { height: 30px; padding: 0 11px; border: 0; font-family: var(--font); font-size: 13px; cursor: pointer; }
-  .meet-feel:hover { filter: brightness(1.25); }
-  .meet-feel[aria-pressed='true'] { outline: 1.5px solid currentColor; outline-offset: 1px; }
-  .meet-feel:focus-visible { outline: 2px solid var(--text-hi); outline-offset: 2px; }
-  .meet-card { display: block; color: inherit; text-decoration: none; background: var(--p2); box-shadow: 0 0 0 1px var(--border-2); transition: background var(--ease); }
-  .meet-card[hidden], .meet-foot a[hidden] { display: none; }
-  .meet-card:hover { background: var(--p0); }
-  .meet-pic { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--p0); }
-  .meet-pic img { width: 100%; height: 100%; object-fit: cover; }
-  .meet-body { position: relative; display: flex; flex-direction: column; padding: 14px 16px 16px; }
-  .meet-kind { padding-right: 90px; font-size: 13px; color: var(--k); }
-  .meet-name { margin-top: 2px; font-size: 20px; font-weight: 500; color: var(--text-hi); }
-  .meet-line { min-height: 3em; margin-top: 4px; font-size: 15px; line-height: 1.5; color: var(--text-2); text-wrap: pretty; }
-  .meet-price { position: absolute; top: 14px; right: 16px; font-size: 14px; color: var(--text); }
-  .meet-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 12px; font-size: 14px; }
-  .meet-foot a, .meet-lab a { color: var(--text-2b); text-decoration: none; }
-  .meet-foot a:hover, .meet-lab a:hover { color: var(--text-hi); }
-  .meet-next { height: 34px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--hover); color: var(--text-hi); font: 500 14px var(--font); cursor: pointer; }
-  .meet-next:hover { filter: brightness(1.2); }
   @media (max-width: 860px) {
-    .hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 4px; margin-bottom: 32px; }
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 4px; margin-bottom: 32px; }
     .hero-words p { font-size: 16px; margin: 12px 0 18px; }
-  }
-  @media (max-width: 560px) {
-    .meet-feels { gap: 6px; }
-    .meet-feel { height: 34px; }
-    .meet-next { height: 40px; }
   }
 </style>

@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026"
 last_update_note: "Version 2.5.4 in the maker’s changelog, which gives no dates; the 2.5 beta opened in October 2026"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - {"k":"aggressive","why":"Supersaw stacks, 17 distortion models and a library that leans to dance music."}
   - {"k":"evolving","why":"Granular, spectral and wavetable movement under dozens of modulators."}

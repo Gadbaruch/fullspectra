@@ -17,3 +17,4 @@ For data/listings/sky-studios-sky-bass.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by agent from link sent by Gad. Filed under Instruments › Hybrid: the developer describes sampled 808s, synth basses and electric basses reshaped by an 808 engine that rebuilds the body cycle by cycle; nearest peer SubLab is on the same shelf. Not Real instruments: no realism goal stated, and two of its three sound families are synth and 808 sounds.
 - 2026-12-28 peer check against Usynth BOUNCE and CINEDREAM: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (Statement Lead); no change.

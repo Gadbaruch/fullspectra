@@ -14,3 +14,4 @@ For data/listings/ujam-ufx-filter.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: UJAM calls it a filter plug-in.
+- 2026-12-29 differentiators checked against new shelf peers (MMicSim, MIXVAULT, LANG PEQ-2); no change.

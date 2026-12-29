@@ -47,7 +47,7 @@ demos: []
 mentions:
   - {"outlet": "Synthtopia", "title": "DJW Audio Intros DW-303, a Free Open-Source TB-303-Style Synthesizer", "url": "https://www.synthtopia.com/content/2026/11/13/djw-audio-intros-dw-303-a-free-open-source-tb-303-style-synthesizer/", "date": "2026-11", "note": "Launch news with the full feature list."}
 used_by: []
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 ---
 
 ## Summary

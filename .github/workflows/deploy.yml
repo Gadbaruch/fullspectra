@@ -1,6 +1,6 @@
 # Builds the site and publishes it to GitHub Pages on every push to main, and nightly.
 # Nightly (and manual) runs first refresh sale prices from official stores (`npm run prices`,
-# see PLAN.md "Sale prices") and commit data/prices/ when it changed. A push made with the
+# see PLAN.md "Sale prices") and shop links (`npm run stores`, docs/affiliates.md), and commit data/prices/ and data/stores/ when they changed. A push made with the
 # workflow's own token doesn't start another run, so there's no loop.
 # Setup: repo Settings → Pages → Source: "GitHub Actions"; custom domain fullspectra.org.
 # Form keys: Settings → Secrets and variables → Actions → Variables:
@@ -16,6 +16,10 @@ on:
   schedule:
     - cron: '17 3 * * *' # 03:17 UTC
   workflow_dispatch:
+    inputs:
+      store_pages:
+        description: 'Shop pages to check this run (npm run stores)'
+        default: '100'
 
 permissions:
   contents: write # only used to commit data/prices/ on nightly runs
@@ -43,11 +47,17 @@ jobs:
         run: |
           npx playwright install --with-deps chromium-headless-shell
           npm run prices
+      - name: Find shop links
+        if: github.event_name != 'push'
+        continue-on-error: true # writes nothing when something looks wrong; links hide after 45 days unseen
+        env:
+          PAGES: ${{ inputs.store_pages || '100' }}
+        run: npm run stores -- --max="$PAGES"
       - name: Commit prices
         if: github.event_name != 'push'
         continue-on-error: true
         run: |
-          git add data/prices
+          git add data/prices data/stores
           if git diff --cached --quiet; then echo "Prices unchanged"; exit 0; fi
           git -c user.name="fullspectra-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "Nightly prices $(date -u +%F)"
@@ -66,6 +76,14 @@ jobs:
           PUBLIC_SALE_ALERTS_ENDPOINT: ${{ vars.PUBLIC_SALE_ALERTS_ENDPOINT }}
           PUBLIC_POSTHOG_KEY: ${{ vars.PUBLIC_POSTHOG_KEY }}
           PUBLIC_TURNSTILE_SITEKEY: ${{ vars.PUBLIC_TURNSTILE_SITEKEY }}
+      - name: Publish to Cloudflare # off until the variable is set (workers/site/README.md)
+        if: vars.CLOUDFLARE_ACCOUNT_ID != ''
+        continue-on-error: true
+        working-directory: workers/site
+        run: npx --yes wrangler@4 deploy
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

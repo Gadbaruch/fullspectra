@@ -16,3 +16,4 @@ For data/listings/meterplugs-dynameter-2.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Metering & analysis: the maker calls it a dynamics meter.
 - 2026-12-28 peer check against SSL Meter Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Spiral: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 differentiators checked against new shelf peers (CHECK); no change.

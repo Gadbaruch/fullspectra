@@ -1,0 +1,118 @@
+---
+// Tool roulette on the home page: a reel of lesser-known tools that spins fast, slows down and stops on
+// one. Spins once by itself when the page opens (not with reduced motion), then on the button.
+// Tools: src/lib/roulette.ts. The whole reel is drawn from the JSON below; without JavaScript, the first tool shows.
+import SaveButton from './SaveButton.astro';
+import { rouletteTools, rouletteCard, rouletteImg } from '../lib/roulette';
+const cards = (await rouletteTools()).map(rouletteCard);
+const [a, b] = cards;
+const z = cards.at(-1)!;
+---
+{cards.length > 5 && (
+  <section class="rl" data-rl aria-label="Tool roulette">
+    <a class="rl-win" href={`/tools/${a.s}/`} data-rl-link tabindex="-1" aria-hidden="true">
+      <span class="rl-strip" data-rl-strip>{[z, a, b].map((c) => <img src={rouletteImg(c.s)} alt="" width="640" height="400" />)}</span>
+    </a>
+    <div class="rl-info" data-rl-info>
+      <p class="rl-top"><span class="rl-kind" data-rl-kind style={`--k:${a.c}`}>{a.k}</span><span class="rl-price"><span class="price-usd" data-rl-usd>{a.u}</span><span class="price-eur" data-rl-eur>{a.e}</span></span></p>
+      <a class="rl-name" href={`/tools/${a.s}/`} data-rl-name>{a.n}</a>
+      <p class="rl-line" data-rl-line>{a.l}</p>
+    </div>
+    <div class="rl-foot">
+      <button type="button" class="rl-spin" data-rl-spin>Spin again</button>
+      <SaveButton slug={a.s} name={a.n} text />
+    </div>
+    <p class="sr-only" role="status" data-rl-say></p>
+    <script type="application/json" data-rl-data set:html={JSON.stringify(cards).replace(/</g, '\\u003c')} />
+  </section>
+)}
+<script>
+  import { paintSaves } from '../scripts/saved';
+  import type { RouletteCard } from '../lib/roulette';
+  const box = document.querySelector<HTMLElement>('[data-rl]');
+  if (box) {
+    const $ = <T extends HTMLElement>(k: string) => box.querySelector<T>(`[data-rl-${k}]`)!;
+    const cards = JSON.parse($('data').textContent!) as RouletteCard[];
+    const strip = $('strip'), info = $('info'), save = box.querySelector<HTMLElement>('[data-save]')!;
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const src = (c: RouletteCard) => `/roulette/${c.s}.webp`;
+    const at = (i: number) => cards[((i % cards.length) + cards.length) % cards.length];
+    let pos = 0, spinning = false; // pos = the card in the middle; the reel goes round the whole list
+    const words = (c: RouletteCard) => {
+      $('kind').textContent = c.k; $('kind').style.setProperty('--k', c.c);
+      $('usd').textContent = c.u; $('eur').textContent = c.e;
+      $('name').textContent = c.n; $('line').textContent = c.l;
+    };
+    const land = (say: boolean) => {
+      const c = at(pos);
+      words(c);
+      for (const k of ['link', 'name']) $<HTMLAnchorElement>(k).href = `/tools/${c.s}/`;
+      save.dataset.save = c.s; save.dataset.name = c.n;
+      paintSaves();
+      if (say) $('say').textContent = `${c.n}. ${c.k}. ${c.l}`;
+    };
+    const tiles = (from: number, to: number) => strip.replaceChildren(...Array.from({ length: to - from + 1 }, (_, i) => {
+      const im = new Image(640, 400); im.alt = ''; im.src = src(at(from + i)); return im;
+    }));
+    const spin = async (steps: number, ms: number, say: boolean) => {
+      if (spinning) return;
+      spinning = true;
+      const from = pos;
+      pos += steps;
+      if (still.matches) { tiles(pos - 1, pos + 1); land(say); spinning = false; return; }
+      box.classList.add('on');
+      tiles(from - 1, pos + 1);
+      // Wait for the pictures, but not long: a slow connection still gets its spin.
+      await Promise.race([Promise.all([...strip.children].map((i) => (i as HTMLImageElement).decode().catch(() => {}))), new Promise((r) => setTimeout(r, 1200))]);
+      const step = (strip.children[1] as HTMLElement).offsetTop - (strip.children[0] as HTMLElement).offsetTop;
+      let shown = from, t0 = 0;
+      const frame = (t: number) => {
+        t0 ||= t;
+        const p = Math.min(1, (t - t0) / ms), y = steps * (1 - (1 - p) ** 3.4); // fast, then slower and slower
+        strip.style.setProperty('--y', `${-y * step}px`);
+        const now = from + Math.round(y);
+        if (now !== shown) { shown = now; words(at(now)); }
+        if (p < 1) return void requestAnimationFrame(frame);
+        tiles(pos - 1, pos + 1);
+        strip.style.removeProperty('--y');
+        box.classList.remove('on');
+        land(say);
+        spinning = false;
+      };
+      requestAnimationFrame(frame);
+    };
+    $('spin').addEventListener('click', () => {
+      window.dispatchEvent(new CustomEvent('fs:home-act', { detail: 'spin' }));
+      void spin(20 + Math.floor(Math.random() * 12), 3200, true);
+    });
+    // Everyone starts somewhere else in the mix, then one spin to show what it does.
+    pos = Math.floor(Math.random() * cards.length);
+    tiles(pos - 1, pos + 1); land(false);
+    if (!still.matches) {
+      const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.disconnect(); setTimeout(() => void spin(16, 2800, false), 500); } }, { threshold: .4 });
+      seen.observe(box);
+    }
+  }
+</script>
+<style>
+  .rl { --gap: 10px; min-width: 0; }
+  /* The window is one picture tall plus a sliver of the ones before and after. */
+  .rl-win { position: relative; display: block; overflow: hidden; container-type: inline-size; aspect-ratio: 16 / 13.4; -webkit-mask-image: linear-gradient(180deg, transparent, #000 13%, #000 87%, transparent); mask-image: linear-gradient(180deg, transparent, #000 13%, #000 87%, transparent); }
+  .rl-strip { position: absolute; left: 0; right: 0; top: 50%; display: flex; flex-direction: column; gap: var(--gap); transform: translateY(calc(var(--y, 0px) - 62.5cqw - 31.25cqw - var(--gap))); will-change: transform; }
+  .rl-strip :global(img) { display: block; flex: none; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: var(--p0); border-radius: 6px; }
+  .rl-info { margin-top: 10px; }
+  .rl-top { display: flex; justify-content: space-between; gap: 12px; margin: 0; font-size: 14px; }
+  .rl-kind { overflow: hidden; color: var(--k); text-overflow: ellipsis; white-space: nowrap; }
+  .rl-price { flex: none; color: var(--text); }
+  .rl-name { display: block; margin-top: 2px; overflow: hidden; font-size: 22px; font-weight: 500; line-height: 1.35; color: var(--text-hi); text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+  .rl-name:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  /* Fixed height: the words change on every tick and must not push the page about. */
+  .rl-line { height: 3em; margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: var(--text-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; transition: opacity .3s; }
+  @media (max-width: 480px) { .rl-line { height: 4.5em; -webkit-line-clamp: 3; } }
+  .rl.on .rl-line { opacity: 0; }
+  .rl-foot { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+  .rl-spin { height: 42px; padding: 0 20px; border: 0; border-radius: 10px; background: var(--hover); color: var(--text-hi); font: 500 15px var(--font); cursor: pointer; }
+  .rl-spin:hover { filter: brightness(1.2); }
+  .rl.on .rl-spin { opacity: .55; }
+  .rl.on .rl-foot :global(.save) { visibility: hidden; }
+</style>

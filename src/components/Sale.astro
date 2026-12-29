@@ -5,6 +5,7 @@
 // hidden by the script in Base.astro, so a page that wasn't rebuilt can't keep a dead sale.
 import { salesOf, saleUntil } from '../lib/sales';
 import { money } from '../lib/currency';
+import { outAttrs } from '../lib/out';
 import type { Cur, Sale } from '../lib/prices';
 interface Props { slug: string; chip?: boolean }
 const { slug, chip } = Astro.props;
@@ -18,7 +19,7 @@ const entries = (['USD', 'EUR'] as Cur[]).map((cur) => [cur, sales[cur]] as [Cur
   : entries.map(([cur, s]) => s && (
       <span class={`sale ${cls(cur)}`} data-sale-until={saleUntil(s.checked)}>
         On sale{s.platform && ` for ${s.platform}`}: <strong>{money(cur, s.current)}</strong>{' '}<s>{money(cur, s.regular)}</s>{' '}<span class="sale-pct">−{Math.round(s.pct * 100)}%</span>{' '}
-        at <a href={s.url} rel="nofollow noopener" target="_blank">{s.store} ↗</a>{' '}
+        at <a {...outAttrs(s.url)} data-out="sale" data-slug={slug}>{s.store} ↗</a>{' '}
         <span class="sale-when mono">checked {fmtDay(s.checked)}</span>
       </span>
     )))}

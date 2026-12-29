@@ -1,0 +1,14 @@
+# CHECK: curator notes
+
+For data/listings/kern-audio-check.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The Rekkerd article’s month is inferred from the product launch.
+- Bedroom Producers Blog and Rekkerd were cited from search results: both refuse our reader.
+- “Used by”: no sourced use found in shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; The video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis: the maker calls it a mono compatibility analyzer.

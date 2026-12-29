@@ -15,3 +15,4 @@ For data/listings/ujam-virtual-guitarist-sparkle-2.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Real instruments › Strings with instrument guitar: UJAM calls it "a great-sounding electric rhythm guitar", newly recorded from a real guitar; same shelf as ROYAL 2.
+- 2026-12-29 differentiators checked against new shelf peers (Virtual Bassist MELLOW 2, Virtual Bassist ROWDY 2); no change.

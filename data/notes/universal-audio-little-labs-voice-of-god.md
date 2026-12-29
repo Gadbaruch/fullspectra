@@ -12,3 +12,4 @@ For data/listings/universal-audio-little-labs-voice-of-god.md. Never shown on th
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: an EQ tool per MusicRadar, “resonant filtering” per the maker; Plugin Boutique files it under Enhancer.
+- 2026-12-29 differentiators checked against new shelf peers (MMicSim, MIXVAULT, LANG PEQ-2); no change.
