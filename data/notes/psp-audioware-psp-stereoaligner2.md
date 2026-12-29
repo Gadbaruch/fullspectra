@@ -11,3 +11,4 @@ For data/listings/psp-audioware-psp-stereoaligner2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Stereo imaging: the maker sells it as part of its stereo tools series.
+- 2026-12-29 peer check against ReCenter, STEREOLAB: comparative claims searched, nothing to change (agent loop).

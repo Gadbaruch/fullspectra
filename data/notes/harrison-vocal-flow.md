@@ -16,3 +16,4 @@ For data/listings/harrison-vocal-flow.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: the maker calls it a complete vocal processing solution. Once called AVA Vocal Flow. Channel strips would be the other candidate.
 - 2026-12-29 peer check against Chroma: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SyncTune: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).

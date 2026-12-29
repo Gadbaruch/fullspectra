@@ -13,3 +13,4 @@ For data/listings/softube-model-82.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes a modelled 1980s analogue mono-synth.
 - 2026-12-29 peer check against BLEASS Monolit, Model 80: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-POLY: comparative claims searched, nothing to change (agent loop).

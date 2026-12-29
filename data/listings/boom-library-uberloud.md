@@ -5,7 +5,6 @@ slug: boom-library-uberloud
 developer: "BOOM Library"
 category: effects/dynamics/limiters-clippers
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.13+ (Apple Silicon and Intel) · Windows 8+ 64-bit · AU on Mac only · free iLok account needed, computer or USB key"
 formats: [VST3, AU, AAX]
 price_usd: 85
 price_eur: 79

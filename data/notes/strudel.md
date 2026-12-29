@@ -30,3 +30,4 @@ For data/listings/strudel.md. Never shown on the site.
 - 2026-12-28 peer check against Tulip Creative Computer: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against 8f4e: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against Negasonic: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Music Studio, DJ Claude: comparative claims searched, nothing to change (agent loop).

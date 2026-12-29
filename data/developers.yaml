@@ -8959,3 +8959,53 @@ boom-library:
   about: "Sells sound-effect libraries and plug-ins for sound designers, games and film."
   checked: false
   source: https://www.boomlibrary.com/
+  platforms_note: "macOS 10.13+ (Apple Silicon and Intel) · Windows 8+ 64-bit · AU on Mac only · free iLok account needed, computer or USB key"
+
+node-audio:
+  name: Node Audio
+  site: https://node.audio/
+  kind: company
+  about: "A small UK company that makes tuning tools, including Entonal Studio."
+  checked: false
+  source: https://node.audio/products/entonal-studio
+
+dopesonix:
+  name: DopeSONIX
+  site: https://www.dopesonix.com/
+  kind: indie
+  about: "Makes hip-hop drum, bass and sample plug-ins."
+  checked: false
+  source: https://www.dopesonix.com/software/
+
+sixth-sample:
+  name: Sixth Sample
+  site: https://sixthsample.com/
+  kind: indie
+  about: "Makes small effect plug-ins, some of them free."
+  checked: false
+  source: https://sixthsample.com/spoton/
+
+xule-lin:
+  name: Xule Lin
+  site: https://linxule.com/
+  kind: indie
+  about: "Researcher who makes Music Studio, an open-source music player for AI chats."
+  checked: false
+  source: https://github.com/linxule
+
+patrick-poss:
+  name: Patrick Poss
+  site: https://www.patrickposs.com/
+  kind: indie
+  about: "Creative technologist who makes DJ Claude."
+  checked: false
+  source: https://github.com/p-poss
+
+hy-plugins:
+  name: HY-Plugins
+  site: https://hy-plugins.com/
+  kind: indie
+  about: "Makes synths, sequencers and effects."
+  checked: false
+  source: https://hy-plugins.com/hypoly/
+  platforms_note: "Windows 10+ · macOS 11+ · Ubuntu 22.04+ · AUv3 on Mac only · the full version unlocks with a key file"

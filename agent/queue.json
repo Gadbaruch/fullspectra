@@ -27774,9 +27774,10 @@
     "https://github.com/linxule/mcp-music-studio"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mcp-music-studio"
   },
   {
    "name": "DJ Claude",
@@ -27787,9 +27788,10 @@
     "https://github.com/p-poss/dj-claude"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dj-claude"
   },
   {
    "name": "UniversalThroat",
@@ -27827,9 +27829,10 @@
     "https://hy-plugins.com/hypoly/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-poly"
   },
   {
    "name": "HY-Slicer 2",
@@ -27840,9 +27843,10 @@
     "https://hy-plugins.com/hyslicer2/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hy-plugins-hy-slicer-2"
   },
   {
    "name": "HY-Delay4",
@@ -28071,9 +28075,10 @@
     "https://www.musicradar.com/news/boom-librarys-turbine-sound-design-plugin-could-make-your-music-go-with-a-bang-and-a-whoosh-or-squeal"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-turbine"
   },
   {
    "name": "RECENTER",
@@ -28085,9 +28090,10 @@
     "https://www.musicradar.com/reviews/boom-library-recenter"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-recenter"
   },
   {
    "name": "STEREOLAB",
@@ -28099,9 +28105,10 @@
     "https://www.gearnews.com/stereolab-boom-library-studio-freeware/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-stereolab"
   },
   {
    "name": "LIFTFX",
@@ -28113,9 +28120,10 @@
     "https://www.gearnews.com/boom-library-liftfx-creates-playable-build-ups-and-risers-on-the-fly/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-liftfx"
   },
   {
    "name": "ENFORCER",
@@ -28127,9 +28135,10 @@
     "https://www.gearnews.com/boom-library-deploys-enforcer-kick-drum-enhancer-bass-synth-plug/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boom-library-enforcer"
   },
   {
    "name": "RAIN",
@@ -28457,9 +28466,10 @@
     "https://www.soundonsound.com/news/node-audio-release-entonal-studio"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "node-audio-entonal-studio"
   },
   {
    "name": "Tonebank",
@@ -28666,9 +28676,10 @@
     "https://www.gearnews.com/check-out-dopesonix-beat-machine-3-an-affordable-drum-rompler-for-nearly-all-genres/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dopesonix-beat-machine-3"
   },
   {
    "name": "Bass Engine 2",
@@ -28852,9 +28863,10 @@
     "https://bedroomproducersblog.com/2024/04/28/sixth-sample-spoton/"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sixth-sample-spoton"
   },
   {
    "name": "Deelay",

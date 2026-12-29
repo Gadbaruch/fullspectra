@@ -34,3 +34,4 @@ For data/listings/dystopian-waves-krusis.md. Never shown on the site.
 - 2026-12-26 peers checked against LK: comparative claims searched, all still hold (agent loop).
 - 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).

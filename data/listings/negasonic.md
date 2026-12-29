@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Rewritten in December 2026, with commits up to 28 December (GitHub)"
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: live
     why: "Change the code while the song plays."

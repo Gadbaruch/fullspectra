@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v0.1.9, 18 Dec 2026 (GitHub releases)"
 added: 2026-12-26
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: real-time
     why: "Save the code and the sound changes while it plays."

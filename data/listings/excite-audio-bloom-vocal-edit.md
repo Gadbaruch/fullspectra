@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2024-07"
 last_update_note: "Launch month (Sound On Sound, 30 Jul 2024); sample import was added later, date not found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: bright
     why: "Bold vocal hooks meant to sit at the front of a track."

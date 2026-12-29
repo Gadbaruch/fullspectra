@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "Last code change 8 May 2026 (GitHub)"
 added: 2026-12-25
+peers_checked: 2026-12-29
 keywords:
   - k: "minimal"
     why: "Three controls on one small panel."

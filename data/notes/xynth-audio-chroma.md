@@ -14,3 +14,4 @@ For data/listings/xynth-audio-chroma.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under Pitch & vocal: the manual says it shifts frequencies to the notes of a scale.
 - 2026-12-29 peer check against SyncTune: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).

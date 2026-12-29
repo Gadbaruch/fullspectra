@@ -19,3 +19,4 @@ For data/listings/gary4juce.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Experimental: an AI instrument that generates audio from what you play.
 - 2026-12-27 peer check against Binary Synth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 peer check against Amorph: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against liftFX: comparative claims searched, nothing to change (agent loop).

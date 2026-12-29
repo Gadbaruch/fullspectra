@@ -18,3 +18,4 @@ For data/listings/ujam-usynth-suave.md. Never shown on the site.
 - 2026-12-29 peer check against Model 72 Synthesizer System, Model 82 Sequencing Mono Synth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against BLEASS Monolit, Model 80: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against HY-POLY: comparative claims searched, nothing to change (agent loop).

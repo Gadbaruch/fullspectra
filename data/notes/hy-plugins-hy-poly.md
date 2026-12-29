@@ -1,0 +1,15 @@
+# HY-POLY: curator notes
+
+For data/listings/hy-plugins-hy-poly.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The page counts nine MIDI effects in one place and eight in another, so no number is given.
+- No press article was read; KVR refused our reader.
+- “Used by” got a light search only; Equipboard, Reddit and Discord were not searched.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style: the maker calls it a subtractive polyphonic synthesizer.

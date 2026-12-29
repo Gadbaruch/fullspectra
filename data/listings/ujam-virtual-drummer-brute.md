@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2024-05"
 last_update_note: "Virtual Drummer 2.4.1, with Apple silicon, VST3 and MIDI output (Rekkerd, from search results)"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: aggressive
     why: "Loud, hard-hit drumming made to stand up to distorted guitars."

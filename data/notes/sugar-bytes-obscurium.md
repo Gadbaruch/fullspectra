@@ -11,3 +11,4 @@ For data/listings/sugar-bytes-obscurium.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Experimental: the maker calls it a generative synthesizer and an avantgarde sound design tool.
+- 2026-12-29 peer check against liftFX: comparative claims searched, nothing to change (agent loop).

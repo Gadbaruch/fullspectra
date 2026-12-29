@@ -13,3 +13,4 @@ For data/listings/hens-hensen-synctune.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/pitch-vocal: the maker calls it a plugin for pitch correction, vocal alignment and comping.
+- 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).

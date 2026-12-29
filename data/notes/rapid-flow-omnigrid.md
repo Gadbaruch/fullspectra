@@ -22,3 +22,4 @@ For data/listings/rapid-flow-omnigrid.md. Never shown on the site.
 - 2026-12-27 critic: manual version 1.1.8 noted from the help centre; the product page returned 429, so the price was not re-read.
 - 2026-12-28 peer check against midish: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Twinkle: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Entonal Studio: comparative claims searched, nothing to change (agent loop).

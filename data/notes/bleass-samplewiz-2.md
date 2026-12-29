@@ -13,3 +13,4 @@ For data/listings/bleass-samplewiz-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Samplers: the maker calls it a sample and synthesis instrument with the workflow of hardware samplers.
+- 2026-12-29 peer check against HY-Slicer2: comparative claims searched, nothing to change (agent loop).

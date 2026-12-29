@@ -15,3 +15,4 @@ For data/listings/artists-in-dsp-amorph.md. Never shown on the site.
 
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed by the maker’s description, "describe an instrument, an effect, or a MIDI tool, and play it in your DAW".
+- 2026-12-29 peer check against liftFX: comparative claims searched, nothing to change (agent loop).

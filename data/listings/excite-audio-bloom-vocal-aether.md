@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "Version 1.1.0 came out in 2024 (KVR and Rekkerd news); no later dated version found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: spacey
     why: "Breathy, distant voices with an Ethereal delay and reverb control."

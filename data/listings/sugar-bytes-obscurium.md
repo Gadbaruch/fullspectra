@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: 2015-07
 last_update_note: Launch month (Synthtopia, 14 Jul 2015); version 1.1.4 is current, with no date on the maker’s page
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: generative
     why: Builds melodies and chords from the scale you give it.

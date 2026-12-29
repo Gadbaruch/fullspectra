@@ -16,3 +16,4 @@ For data/listings/virtualrobot-chime.md. Never shown on the site.
 
 ## History
 - 2026-12-25 created and published by the agent loop (listings task), from the queue; filed under instruments/synths/physical-modelling from the developer’s own description.
+- 2026-12-29 peer check against TURBINE: comparative claims searched, nothing to change (agent loop).

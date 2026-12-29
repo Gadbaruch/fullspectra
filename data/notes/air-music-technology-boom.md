@@ -17,3 +17,4 @@ For data/listings/air-music-technology-boom.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by Claude (agent loop) from the queue; filed under Drums & percussion › Drum kits: AIR describes "10 different classic electronic drum kits" and Gearnews calls it sample-based. AIR’s sitemap gave the page address.
 - 2026-12-29 peer check against Beatmaker CIRCUITS, Virtual Drummer BRUTE: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Beat Machine 3: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/ujam-beatmaker-circuits.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Drum kits, next to the other Beatmaker title: sampled kits with ready-made patterns.
+- 2026-12-29 peer check against Beat Machine 3: comparative claims searched, nothing to change (agent loop).
