@@ -15,8 +15,8 @@ difficulty: beginner
 difficulty_reason: "Upload a song and get stems, chords and tempo controls in a few taps; aimed at musicians practising, not engineers."
 first_release: "2020"
 first_release_confidence: medium
-last_update: "2026-11"
-last_update_note: "iOS app v2.158.0 on 30 Nov 2026 (App Store); Moises Studio launched in 2026 (moises.ai/about); stem separation built into Fender Studio Pro 8.1 (June 2026)"
+last_update: "2026-12"
+last_update_note: "iOS app v2.160.0 on 22 Dec 2026 (App Store); Moises Studio launched in 2026 (moises.ai/about); stem separation built into Fender Studio Pro 8.1 (June 2026)"
 added: 2026-12-07
 differentiators:
   - text: "Built for practising songs: next to the stems it shows chords, changes speed and key, and adds a metronome to play along with."

@@ -8,9 +8,9 @@ category: instruments/synths/analog-style
 platforms: [macOS, Windows]
 platforms_note: "macOS 10.13+ Intel and Apple Silicon (VST, VST3, AU, AAX) · Windows 7-11 64-bit (VST2.4, VST3, AAX) · MPE · iLok licence"
 formats: [VST3, AU, AAX]
-price_usd: 199
+price_eur: 199
 price_model: paid
-price_note: "€199 list on XILS-lab's store (€39 in the current sale) · includes PolyKB II · 15-day full demo licence · USD assumed from €"
+price_note: "€199 list on XILS-lab's store (€39 in the current sale) · includes PolyKB II · 15-day full demo licence"
 difficulty: advanced
 difficulty_reason: "Morphing oscillators, two mod matrices and a 128-step sequencer."
 first_release: "2017-01"

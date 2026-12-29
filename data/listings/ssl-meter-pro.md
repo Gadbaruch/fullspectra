@@ -44,7 +44,7 @@ curator: Gad
 approved_by:
 - claude
 approved_on: 2026-12-28
-url: https://solidstatelogic.com/products/meter-pro
+url: https://store.solidstatelogic.com/plug-ins/meter-pro
 stores:
 - label: SSL store
   url: https://store.solidstatelogic.com/plug-ins/meter-pro
@@ -52,7 +52,7 @@ stores:
   url: https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/14914-SSL-Meter-Pro
 links:
 - label: Developer
-  url: https://solidstatelogic.com/products/meter-pro
+  url: https://store.solidstatelogic.com/plug-ins/meter-pro
 images:
 - src: /images/tools/ssl-meter-pro/ui.webp
   alt: 'Meter Pro: a loudness graph at the top, yellow level bars and two VU needles in the middle, and a blue spectrum below'

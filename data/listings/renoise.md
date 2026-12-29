@@ -27,10 +27,10 @@ keywords:
   - k: glitchy
     why: "A go-to for breakcore, jungle and glitch, with per-note commands for stutters, retriggers and slices."
   - k: experimental
-    why: "A favourite for breakcore, jungle and glitch, with deep sample slicing and per-note effect commands."
-  - k: modular
-    why: "Phrase scripting, Lua tools and a modular instrument and effect chain let you build your own workflow."
-industry_use: none found
+    why: "Phrases can be scripted in Lua, and instruments can use other tunings."
+  - k: low-level
+    why: "Notes, slices and effects are typed as commands, line by line."
+industry_use: "used by notable artists"
 risk_label: none
 reality_confidence: high
 status: approved
@@ -47,7 +47,7 @@ links:
     url: https://www.renoise.com/products/renoise
 images:
   - src: /images/tools/renoise/ui-1.webp
-    alt: "Renoise pattern editor and mixer"
+    alt: "Renoise pattern editor: coloured tracks of note and effect columns, with a scope above each track"
     source: "Image: Renoise"
     permission: "official site, https://www.renoise.com/products/renoise (images/products/renoise.png), downloaded 2026-12-07"
 demos:
@@ -77,7 +77,19 @@ community:
       url: https://x.com/renoise
     - label: Facebook
       url: https://www.facebook.com/renoise.tracker
-used_by: []
+used_by:
+  - who: "Blue Stahli (electronic rock artist)"
+    what: "His main tool for producing, including the score for The Crew: Motorfest (Renoise artists page)."
+    source_url: https://www.renoise.com/artists
+  - who: "Sinistarr (drum and bass producer)"
+    what: "Says he chose it because he can write down what’s in his head by mapping it out (Renoise artists page)."
+    source_url: https://www.renoise.com/artists
+  - who: "Danny Barnes (banjo player)"
+    what: "Made the whole of his album Junior Sampled in it (Renoise artists page)."
+    source_url: https://www.renoise.com/artists
+  - who: "WÆLDER (electronica duo)"
+    what: "Made their debut album Anachronie entirely in it (Renoise artists page)."
+    source_url: https://www.renoise.com/artists
 ---
 
 ## Summary

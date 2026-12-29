@@ -29,7 +29,7 @@ keywords:
 - k: warm
   why: Pads through the modelled chorus, hiss included.
 - k: hands-on
-  why: Every setting has its own slider on one page.
+  why: The synth’s sliders and buttons are all in view on one page.
 differentiators:
 - text: Measured on the maker’s own restored Juno-6, section by section, down to the noise of its chorus.
 - text: The chorus also comes as a separate effect plug-in for any track, on Mac and PC.
@@ -98,4 +98,4 @@ used_by: []
 ---
 
 ## Summary
-A model of the Roland Juno-6: saw, pulse and sub oscillator, low-pass and high-pass filters, one envelope and the two-mode chorus. Velocity, aftertouch and MIDI learn are added. For synthwave pads, basses and plucks.
+A model of the Roland Juno-6: saw, pulse and sub oscillator, low-pass and high-pass filters, one envelope and the two-mode chorus. An arpeggiator, velocity, aftertouch and MIDI learn are added. For synthwave pads, basses and plucks.

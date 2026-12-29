@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Discover and Core are preset-ready ensembles; Professional adds mic mixing and many articulations to learn."
 first_release: "2019-08"
 first_release_confidence: high
-last_update: "2019-08"
-last_update_note: "Core page lists a later update (muted brass, extended legatos) without a date; changelog linked under Links"
+last_update: "2026-11"
+last_update_note: "Plug-in v1.15.0, 16 November 2026 (Spitfire changelog)"
 added: 2026-12-07
 differentiators:
   - text: "A full symphony orchestra with a free Discover edition."
@@ -47,7 +47,7 @@ links:
   - label: "Core edition"
     url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-core
   - label: "Changelog"
-    url: https://support.spitfireaudio.com/en/articles/13169200-bbc-symphony-orchestra-plugin-changelogs-v1-1
+    url: https://support.spitfireaudio.com/en/articles/13169200-bbc-symphony-orchestra-plugin-changelogs-v1-15-0-16-november-2026
   - label: "Professional edition"
     url: https://www.spitfireaudio.com/products/bbc-symphony-orchestra-professional
   - label: Support

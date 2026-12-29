@@ -39,7 +39,7 @@ backfill_review: none
 curator: Gad
 approved_by: [Gad]
 approved_on: 2026-12-07
-url: https://u-he.com/products/plug-ins/colourcopy/
+url: https://u-he.com/products/colourcopy/
 stores: []
 links:
   - label: Developer
