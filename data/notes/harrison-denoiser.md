@@ -1,0 +1,14 @@
+# Harrison DeNoiser: curator notes
+
+For data/listings/harrison-denoiser.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s text says five denoise ranges, but the interface shows six choices (Full Range plus five), so the listing gives no number.
+- Could also sit in Audio editors beside the other repair tools; filed with the voice noise reducers (Clarity Vx, NS1, WNS).
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: the maker describes clean-up of dialogue, voice and vocals.

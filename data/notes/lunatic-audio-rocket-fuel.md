@@ -1,0 +1,15 @@
+# Rocket Fuel: curator notes
+
+For data/listings/lunatic-audio-rocket-fuel.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Release month comes from search results for KVR’s launch news (KVR refuses our requests).
+- The maker’s page also quotes composers Jeff Rona, John Debney and David Lawrence praising it. All quotes come from the maker’s page, so it is not marked as a staple.
+- Sound On Sound says most effects can be used once per chain, with two filters and two utilities.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use beyond the maker’s own page; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls it a multi-effect plug-in.

@@ -1,0 +1,14 @@
+# CHEat Code: curator notes
+
+For data/listings/beatsurfing-cheat-code.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Che Pope worked on the plug-in with the maker, so he is not listed as “used by”.
+- System requirements: the maker and Plugin Boutique say macOS 10.13, Gearnews says 13.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls it a multi-effects processor.

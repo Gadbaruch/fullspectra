@@ -16,3 +16,4 @@ For data/listings/guitarml-ts-m1n3.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: the maker calls it a clone of an overdrive pedal.
 - 2026-12-28 peer check against rePEDAL, ReContour: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Overdrive 5: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against WideFire, BLEASS Saturator, LAM16: comparative claims searched, nothing to change (agent loop).

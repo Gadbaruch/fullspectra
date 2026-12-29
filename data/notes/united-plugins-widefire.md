@@ -1,0 +1,17 @@
+# WideFire: curator notes
+
+For data/listings/united-plugins-widefire.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Made by JMG Sound, one of the teams in United Plugins; filed under the brand that sells it.
+- Also a stereo widener: Stereo imaging is the other possible category.
+- The maker’s page has a dollar view that was not read, so only the euro price is given.
+- Windows version: Plugin Boutique says 8 or later, Sound On Sound says 10 or later.
+- Two artists (Sonikem, Matthew Sim) are quoted as users on the maker’s page; not listed as “used by” because who they are was not checked.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation: the maker’s page calls it “an analogue-style saturator plugin”.

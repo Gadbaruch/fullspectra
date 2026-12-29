@@ -22731,7 +22731,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 29 Dec 2026: uaudio.com answered 429 to our requests; try again later"
   },
   {
    "name": "WideFire",
@@ -22743,8 +22744,9 @@
     "https://bedroomproducersblog.com/2025/12/02/united-plugins-widefire-audiodeluxe/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-widefire"
   },
   {
    "name": "BLEASS Saturator",
@@ -22756,8 +22758,9 @@
     "https://www.gearnews.com/bleass-saturator-general-purpose-audio-mangling-for-desktop-and-ios/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "bleass-saturator"
   },
   {
    "name": "Motion: Fractal",
@@ -22769,8 +22772,9 @@
     "https://www.musicradar.com/music-tech/no-menu-diving-no-friction-just-expressive-control-at-your-fingertips-excite-audios-motion-fractal-plugin-is-a-granular-powerhouse-for-twisting-stretching-and-scattering-sounds"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "excite-audio-motion-fractal"
   },
   {
    "name": "Mastering Console V2",
@@ -22782,7 +22786,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 29 Dec 2026: safariaudio.com answered 429 to our requests; try again later"
   },
   {
    "name": "Matra",
@@ -22795,7 +22800,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 29 Dec 2026: karanyisounds.com answered 429 to our requests; try again later"
   },
   {
    "name": "CHEat Code",
@@ -22807,8 +22813,9 @@
     "https://www.gearnews.com/cheat-code-beatsurfing-effect-studio/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatsurfing-cheat-code"
   },
   {
    "name": "MicroFX Refiner",
@@ -22821,7 +22828,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 29 Dec 2026: heavyocity.com answered 429 to our requests; try again later"
   },
   {
    "name": "Rocket Fuel",
@@ -22833,8 +22841,9 @@
     "https://www.soundonsound.com/reviews/lunatic-audio-rocket-fuel"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lunatic-audio-rocket-fuel"
   },
   {
    "name": "VWB-1X",
@@ -22846,8 +22855,9 @@
     "https://www.soundonsound.com/news/black-rooster-audio-release-vwb-1x"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "black-rooster-audio-vwb-1x"
   },
   {
    "name": "Fractiv",
@@ -22859,8 +22869,9 @@
     "https://bedroomproducersblog.com/2026/01/20/sync-audio-fractiv/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sync-audio-fractiv"
   },
   {
    "name": "Manley Tube Preamp",
@@ -22873,7 +22884,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 29 Dec 2026: uaudio.com answered 429 to our requests; try again later"
   },
   {
    "name": "LAM16",
@@ -22885,8 +22897,9 @@
     "https://bedroomproducersblog.com/2025/11/14/tone-empire-lam16/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "tone-empire-lam16"
   },
   {
    "name": "DeNoiser",
@@ -22898,8 +22911,9 @@
     "https://www.soundonsound.com/news/denoiser-plug-harrison"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "harrison-denoiser"
   },
   {
    "name": "armada",

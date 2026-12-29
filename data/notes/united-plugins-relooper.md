@@ -13,3 +13,4 @@ For data/listings/united-plugins-relooper.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Multi-FX: slicing, 64 effects and level movement in one plug-in; Plugin Boutique also sells it as a multi-effect.
 - 2026-12-28 peer check against lemus-lx-fx-v: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against ev-fx-3000: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against CHEat Code, Rocket Fuel: comparative claims searched, nothing to change (agent loop).

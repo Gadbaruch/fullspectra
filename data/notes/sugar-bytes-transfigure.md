@@ -11,3 +11,4 @@ For data/listings/sugar-bytes-transfigure.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Spectral & granular: its two main engines are spectral and resynthesis, and the developer says it “isn’t just another multi-effect”. Multi-FX is the alternative.
+- 2026-12-29 peer check against Motion: Fractal, Fractiv: comparative claims searched, nothing to change (agent loop).

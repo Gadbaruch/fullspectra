@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2024-06"
 last_update_note: "Version 1.2.1, 19 Jun 2024 (Leapwing release notes)"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
   - k: "high-level"
     why: "A whole recording chain per instrument, cut down to a few controls."

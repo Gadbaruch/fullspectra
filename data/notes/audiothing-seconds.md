@@ -12,3 +12,4 @@ For data/listings/audiothing-seconds.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Spectral & granular: “spectral sound design effect” per the developer. A filter bank could also sit under EQ & filter.
+- 2026-12-29 peer check against Motion: Fractal, Fractiv: comparative claims searched, nothing to change (agent loop).

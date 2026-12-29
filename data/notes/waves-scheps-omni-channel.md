@@ -46,3 +46,4 @@ For data/listings/waves-scheps-omni-channel.md. Never shown on the site.
 - 2026-12-27 peer check against UltraChannel and SSL 4K E: differentiators read, nothing to change (agent loop).
 - 2026-12-28 peer check against SSL Native Vocalstrip 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Chandler Limited Zener-Bender, Slam2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against VWB-1X: comparative claims searched, nothing to change (agent loop).

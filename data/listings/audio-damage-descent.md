@@ -40,6 +40,7 @@ first_release_confidence: high
 last_update: 2026-09
 last_update_note: Version 1.0.9 (App Store, 2 Sep 2026)
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: evolving
   why: Grains keep arriving after the source stops.

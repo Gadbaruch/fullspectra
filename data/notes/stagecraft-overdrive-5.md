@@ -17,3 +17,4 @@ For data/listings/stagecraft-overdrive-5.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: “5 high quality distortions” per the maker.
 - 2026-12-29 Bedroom Producers Blog mention corrected to the article’s real title (agent loop).
+- 2026-12-29 peer check against WideFire, BLEASS Saturator, LAM16: comparative claims searched, nothing to change (agent loop).

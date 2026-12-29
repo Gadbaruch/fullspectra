@@ -1,0 +1,15 @@
+# BLEASS Saturator: curator notes
+
+For data/listings/bleass-saturator.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture shows desktop version 1.0.1.
+- First release is the iOS app’s (App Store, 28 Nov 2020); the desktop version was covered in September 2021.
+- Equipboard’s page names well-known users in search results; the page and its sources were not read, so none is listed.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation from the maker’s product page.

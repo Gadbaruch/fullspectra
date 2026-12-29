@@ -1,0 +1,14 @@
+# VWB-1X: curator notes
+
+For data/listings/black-rooster-audio-vwb-1x.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- System versions differ: the maker’s page says macOS 10.13, the launch news 10.10, and Plugin Boutique 10.9. Windows 7 comes from the launch news.
+- Only one demo video found: the maker’s own.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: the maker calls it a “vintage workbench channel strip”.

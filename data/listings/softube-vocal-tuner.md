@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2025-04
 last_update_note: Launch month (MusicRadar, 3 Apr 2025); no later version date found
 added: 2026-12-28
-peers_checked: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: real-time
   why: Corrects pitch as you sing, with a low-latency mode.

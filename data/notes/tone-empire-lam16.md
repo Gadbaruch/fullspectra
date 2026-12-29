@@ -1,0 +1,14 @@
+# LAM16: curator notes
+
+For data/listings/tone-empire-lam16.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The maker’s page shows $19 with no regular price beside it, while its store shows a 61% discount badge (search result); $49 taken as the list price.
+- Bedroom Producers Blog refuses our requests (403); its article is cited from search results.
+- “Used by”: one shared search over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard found no sourced use; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation, beside the other preamp models: the maker describes a preamp used for drive and harmonics.

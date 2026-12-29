@@ -36,6 +36,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: iPad app 1.0.5, 18 Dec 2026 (App Store); desktop 1.0.1, date not found
 added: 2026-12-28
+peers_checked: 2026-12-29
 keywords:
 - k: experimental
   why: Built to turn a sound into something unrelated to it.
