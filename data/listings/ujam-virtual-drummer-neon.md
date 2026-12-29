@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Launched 12 Aug 2026 (UJAM announcement in Mix); no later version found"
 added: 2026-12-26
-peers_checked: 2026-12-27
+peers_checked: 2026-12-29
 keywords:
   - k: funky
     why: "Grooves for nu disco, house and dance-pop, after 1970s disco."

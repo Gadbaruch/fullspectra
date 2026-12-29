@@ -26,3 +26,4 @@ For data/listings/spitfire-audio-hammers.md. Never shown on the site.
 - 2026-12-26 peers checked against Virtual Drummer NEON: all differentiators read, none broken.
 - 2026-12-26 peers checked against Beatmaker COZY: comparative claims searched, none broken (agent loop).
 - 2026-12-27 comparative claims checked against the new Boom: still hold (agent loop).
+- 2026-12-29 peer check against Beatmaker CIRCUITS, Virtual Drummer BRUTE: comparative claims searched, nothing to change (agent loop).

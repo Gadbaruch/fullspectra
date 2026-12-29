@@ -1,0 +1,15 @@
+# Model 80 Five Voice Synthesizer: curator notes
+
+For data/listings/softube-model-80.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Softube doesn’t name the original; MusicRadar, Sound On Sound and Gearnews identify it as the Prophet-5.
+- The MusicTech review is cited from search results (its robots rules refuse us), so its month is unknown.
+- Softube also quotes Suzanne Ciani, but about the hardware, so that isn’t listed as use.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Analog-style: the maker describes a modelled 1980 five-voice analogue polysynth.

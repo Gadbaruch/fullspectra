@@ -1,0 +1,14 @@
+# Polygon 2: curator notes
+
+For data/listings/glitchmachines-polygon-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- EUR price not found.
+- Equipboard is said to mention deadmau5 having Polygon in a plug-in folder; not checked at a primary source, so not claimed.
+- “Used by”: shared searches over Sound On Sound, MusicRadar, MusicTech, Mix, Tape Op, Attack and Equipboard; the video series and Reddit were not searched one by one.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Samplers: the maker calls it a hybrid sampler plugin.

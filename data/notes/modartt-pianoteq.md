@@ -38,3 +38,4 @@ For data/listings/modartt-pianoteq.md. Never shown on the site.
 - 2026-12-26 peers checked against SGX-2: all differentiators read, none broken.
 - 2026-12-27 peer check against iKeys: comparative claims searched, nothing to change
 - 2026-12-28 “the only keys listing on Linux, iPhone and iPad” reworded: the new Numa Player 3 runs there too (agent loop).
+- 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).

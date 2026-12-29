@@ -13,3 +13,4 @@ For data/listings/ujam-usynth-bounce.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/hybrid from the maker’s product page.
 - 2026-12-29 differentiators checked against new shelf peers (Statement Lead); no change.
+- 2026-12-29 peer check against Vapor Keys MK2: comparative claims searched, nothing to change (agent loop).

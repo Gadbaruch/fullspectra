@@ -13,3 +13,4 @@ For data/listings/ujam-rowdy-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Real instruments › Strings next to its sister ROYAL 2: a sampled vintage bass guitar with a virtual player.
+- 2026-12-29 peer check against Virtual Guitarist CARBON: comparative claims searched, nothing to change (agent loop).
