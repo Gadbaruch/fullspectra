@@ -3,8 +3,8 @@ title: "Dub: delays, springs and sirens"
 status: approved
 group: genres
 premise: "The mixing desk is the instrument: echoes that run away, springs you can shake and sirens that sweep."
-how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and filters and a synth for sweeps and sirens. One is free."
-updated: 2026-12-28
+how_picked: "Tape and analogue-style echoes you can push into feedback, spring reverbs, and a filter and synths for sweeps and sirens. One is free."
+updated: 2026-12-29
 sections:
   - heading: Echoes
     picks:
@@ -34,8 +34,8 @@ sections:
         why: "Six spring tanks, a 1960s dub tube spring among them, with a dry mute so it can sit on a send and take throws."
   - heading: Sweeps and sirens
     picks:
-      - tool: soundtoys-filterfreak
-        why: "Resonant analog-style filters with LFO, envelope follower and a rhythm editor, and saturation so they break up like hardware. For sweeps across the whole mix."
+      - tool: audiothing-dub-filter
+        why: "The high-pass filter from King Tubby's own desk: one big stepped knob to thin out the whole mix or the echoes, with an LFO or envelope to turn it for you."
       - tool: arturia-korg-ms-20-v
         why: "The MS-20 with its aggressive filters and patch bay: route an LFO to pitch and you have a siren to play into the echoes."
       - tool: tekit-audio-dubsiren

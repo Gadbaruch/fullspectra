@@ -22,3 +22,4 @@ For data/listings/ssl-native-channel-strip-2.md. Never shown on the site.
 - 2026-12-28 peer check against SSL Native Vocalstrip 2: reworded the 9000 K claim, as Vocalstrip 2 is not a 4000-series model (agent loop).
 - 2026-12-29 peer check against Chandler Limited Zener-Bender, Slam2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against VWB-1X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Avalon VT-737 Tube Channel Strip, Dials, UniChannel: comparative claims searched, nothing to change (agent loop).

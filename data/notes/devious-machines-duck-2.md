@@ -42,3 +42,4 @@ For data/listings/devious-machines-duck-2.md. Never shown on the site.
 - 2026-12-28 peer check against Enshape, GainAim, Impact: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against PSP Levelizer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Weiss Deess: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against smart:gate: comparative claims searched, nothing to change (agent loop).

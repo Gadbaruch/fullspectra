@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes); nothing specific to this one found"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: hands-on
     why: "A big knob lets you sweep the flanger by hand."

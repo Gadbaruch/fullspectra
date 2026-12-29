@@ -13,3 +13,4 @@ For data/listings/xynth-audio-rezonator.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop from the queue. Filed under EQ & filter: the manual describes tuned comb filters, like the same maker’s Ultracomb.
 - 2026-12-29 peer check against LFO-EQ, DeBoom, Sheen Machine, pure:EQ, KH-EQ1: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Mutronics Mutator, Philta XL, Dub Filter, Frohmager, PSP stompFilter: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Philta XL: curator notes
+
+For data/listings/vengeance-sound-philta-xl.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: the earliest dated page is MusicRadar’s March 2011 review; it may have come out a little earlier.
+- The latest version, 1.2.9, has no date in the maker’s changelog.
+- A cut-down Philta CM edition came with Computer Music magazine; not listed.
+- Main magazines searched for “used by”; the video series, Equipboard, Reddit and community places were not.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker describes it as a filter.

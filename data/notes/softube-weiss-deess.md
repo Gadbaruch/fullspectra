@@ -13,3 +13,4 @@ For data/listings/softube-weiss-deess.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Gates, de-essers & shapers: the maker calls it a de-esser.
+- 2026-12-29 peer check against smart:gate: comparative claims searched, nothing to change (agent loop).

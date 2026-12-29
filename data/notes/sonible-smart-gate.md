@@ -1,0 +1,14 @@
+# smart:gate: curator notes
+
+For data/listings/sonible-smart-gate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The picture is a small crop (sonible publishes only a mock-up).
+- Main magazines searched for “used by”; the video series, Equipboard, Reddit and community places were not.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers: the maker calls it a noise gate.

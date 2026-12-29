@@ -14,3 +14,4 @@ For data/listings/beatskillz-chorust.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: maker calls it a vintage lo-fi chorus.
+- 2026-12-29 peer check against Waterfall Rotary Speaker: comparative claims searched, nothing to change (agent loop).

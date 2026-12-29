@@ -12,3 +12,4 @@ For data/listings/igorski-delirion.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: maker calls it a multiband Doppler effect; its GitHub page says chorusing/detune effect.
+- 2026-12-29 peer check against Waterfall Rotary Speaker: comparative claims searched, nothing to change (agent loop).

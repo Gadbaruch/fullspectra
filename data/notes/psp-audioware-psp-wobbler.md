@@ -27,3 +27,4 @@ For data/listings/psp-audioware-psp-wobbler.md. Never shown on the site.
 - 2026-12-29 peer check against RingMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Waterfall Rotary Speaker: comparative claims searched, nothing to change (agent loop).

@@ -18,3 +18,4 @@ For data/listings/stagecraft-ringmod.md. Never shown on the site.
 - 2026-12-29 Bedroom Producers Blog mention corrected to the article’s real title (agent loop).
 - 2026-12-29 peer check against Tube Modulator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Waterfall Rotary Speaker: comparative claims searched, nothing to change (agent loop).

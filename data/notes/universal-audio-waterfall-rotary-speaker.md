@@ -1,0 +1,15 @@
+# Waterfall Rotary Speaker: curator notes
+
+For data/listings/universal-audio-waterfall-rotary-speaker.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The bass rotor can only be miked in mono, per Sound on Sound’s 2023 review.
+- Its category at Plugin Boutique is Amp Simulator; Universal Audio puts it under Delay & Modulation.
+- Main magazines searched for “used by”; the video series, Equipboard, Reddit and community places were not.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: Universal Audio’s own shop section is Delay & Modulation.

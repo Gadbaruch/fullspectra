@@ -1,0 +1,15 @@
+# PSP stompFilter: curator notes
+
+For data/listings/psp-audioware-psp-stompfilter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Last update: the maker’s download page needs a login, so no version date was read.
+- “Used by” rests on quotes on the maker’s page.
+- Main magazines searched for “used by”; the video series, Equipboard, Reddit and community places were not.
+- Demos checked by title and channel, not watched; nothing installed.
+
+## History
+- 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker describes modulated filter and gain sounds.

@@ -48,3 +48,4 @@ For data/listings/native-instruments-guitar-rig.md. Never shown on the site.
 - 2026-12-29 peer check against UAD Enigmatic ’82 Overdrive Special Amp: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Electrum: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).
+- 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).

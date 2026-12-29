@@ -12,3 +12,4 @@ For data/listings/eventide-sheen-machine.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker describes it as adding high end with specially made EQ curves.
+- 2026-12-29 peer check against Mutronics Mutator, Philta XL, Dub Filter, Frohmager, PSP stompFilter: comparative claims searched, nothing to change (agent loop).

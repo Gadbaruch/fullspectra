@@ -13,3 +13,4 @@ For data/listings/black-rooster-audio-kh-eq1.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: the maker calls it a semi-parametric EQ.
+- 2026-12-29 peer check against Mutronics Mutator, Philta XL, Dub Filter, Frohmager, PSP stompFilter: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/black-rooster-audio-vwb-1x.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: the maker calls it a “vintage workbench channel strip”.
+- 2026-12-29 peer check against Avalon VT-737 Tube Channel Strip, Dials, UniChannel: comparative claims searched, nothing to change (agent loop).

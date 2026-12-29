@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 1.1.0, 5 Feb 2026 (GitHub releases)"
 added: 2026-12-29
+peers_checked: 2026-12-29
 keywords:
   - k: experimental
     why: "Doppler shifts pushed into detuned, dream-like sounds."
