@@ -14,3 +14,4 @@ For data/listings/tdr-limiter-6-ge.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: limiting toolkit whose output stage is a true-peak limiter; Compressors was the other option.
+- 2026-12-30 peer check against LoudBody: comparative claims searched, nothing to change (agent loop).

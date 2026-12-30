@@ -16,3 +16,4 @@ For data/listings/softube-valley-people-dyna-mite.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: Softube calls it “a fireball compressor, expander, and de-esser too”, built around limiting.
 - 2026-12-30 peer check against Complexx, Pulsar VM-Comp, Rockruepel COMP.TWO: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).

@@ -26047,8 +26047,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/5-Sampler/11846-AK9X"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-ak9x"
   },
   {
    "name": "GR-X",
@@ -26059,8 +26060,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/14706-GR-X"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-gr-x"
   },
   {
    "name": "Sequel 2",
@@ -26071,8 +26073,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/7693-Sequel-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-sequel-2"
   },
   {
    "name": "BollyX",
@@ -26083,8 +26086,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10343-BollyX"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-bolly-x"
   },
   {
    "name": "Kick Ninja",
@@ -26121,8 +26125,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/17829-The-Hammer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "epica-audio-the-hammer"
   },
   {
    "name": "Enshape",
@@ -26160,8 +26165,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/13422-Dirty-Dyna"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-dirtydyna"
   },
   {
    "name": "LoudBody",
@@ -26172,8 +26178,9 @@
     "https://www.pluginboutique.com/product/2-Effects/9-Limiter/16639-LoudBody"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-loudbody"
   },
   {
    "name": "Recurse",
@@ -26197,8 +26204,9 @@
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/1242-Delay"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-delay"
   },
   {
    "name": "Strum",
@@ -31100,9 +31108,10 @@
     "https://github.com/generic-daw/generic-daw"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "generic-daw"
   },
   {
    "name": "OpenStudio",
@@ -31210,9 +31219,10 @@
     "https://github.com/fortunto2/superduper-dsp"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "superduper-dsp"
   },
   {
    "name": "MIDI Tape Recorder",
@@ -31349,9 +31359,10 @@
     "https://github.com/ltgcgo/octavia"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "octavia-midi"
   },
   {
    "name": "barelymusician",
@@ -31458,9 +31469,10 @@
     "https://github.com/triadwoozie/douri"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "dori-daw"
   },
   {
    "name": "web-audio-api-rs",

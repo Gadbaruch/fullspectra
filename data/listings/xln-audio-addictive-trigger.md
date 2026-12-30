@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-04"
 last_update_note: "Version 1.3.10, 28 April 2026: support for the Progressive Metal ADpak (XLN release notes)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Replaces hits with recorded studio drums, by stroke type."

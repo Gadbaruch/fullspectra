@@ -17,3 +17,4 @@ For data/listings/softube-oto-biscuit.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Lo-fi & degrade: Softube calls it “Lo-fi 8-bit magic” and bit-crushing comes first.
 - 2026-12-30 peer check against RX950 Classic AD/DA Converter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Wow Control: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against AK9X: comparative claims searched, nothing to change (agent loop).

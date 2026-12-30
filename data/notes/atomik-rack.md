@@ -15,3 +15,4 @@ For data/listings/atomik-rack.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under workstations/full-daws: the maker calls it a “rack-based digital audio workstation”.
+- 2026-12-30 peer check against Generic DAW, Dōri: comparative claims searched, nothing to change (agent loop).

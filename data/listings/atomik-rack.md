@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v0.5.0, 24 December 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: modular
     why: "Audio, control and note cables join the devices."

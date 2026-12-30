@@ -29,3 +29,4 @@ For data/listings/universal-audio-capitol-mastering-compressor.md. Never shown o
 - 2026-12-30 peer check against Weiss DS1-MK3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Valley People Dyna-mite: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Complexx, Pulsar VM-Comp, Rockruepel COMP.TWO: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).

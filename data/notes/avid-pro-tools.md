@@ -33,3 +33,4 @@ For data/listings/avid-pro-tools.md. Never shown on the site.
 - 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: dollar list prices added from avid.com (annual plans; 20–33% off when read); Intro still free, 2026.11 still the latest (agent loop).
 - 2026-12-30 peer check against openstudio, gsequencer, atomik-rack: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Generic DAW, Dōri: comparative claims searched, nothing to change (agent loop).

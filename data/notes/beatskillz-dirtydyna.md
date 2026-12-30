@@ -1,0 +1,14 @@
+# DirtyDyna: curator notes
+
+For data/listings/beatskillz-dirtydyna.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Also written Dirty Dyna. The gear in the chains is described by type on the page, not listed in full.
+- Used by: none found. Light search only; Reddit and Equipboard were not read.
+- Demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Compressors: the page describes compression chains, and Plugin Boutique files it there too.

@@ -16,3 +16,4 @@ For data/listings/process-audio-comp-two.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: the maker calls it a vari-mu tube compressor.
+- 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).

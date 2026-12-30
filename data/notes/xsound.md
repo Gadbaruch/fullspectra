@@ -15,3 +15,4 @@ For data/listings/xsound.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop (listings task), from the queue; filed under code/web-audio-libraries: a Web Audio library for web developers (README).
 - 2026-12-30 peer check against web-audio-api-rs: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Octavia: comparative claims searched, nothing to change (agent loop).

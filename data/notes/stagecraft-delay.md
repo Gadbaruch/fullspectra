@@ -1,0 +1,16 @@
+# Delay: curator notes
+
+For data/listings/stagecraft-delay.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First called DJ Delay. The maker’s page says to register at 15 days in one place and 30 in another.
+- Formats come from a KVR search result; the page itself names none, nor system requirements.
+- The two articles refused our reader, so their notes rest on search results.
+- Used by: none found. Light search only; Reddit and Equipboard were not read.
+- Demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a delay plug-in.

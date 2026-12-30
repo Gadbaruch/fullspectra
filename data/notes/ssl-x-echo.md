@@ -40,3 +40,4 @@ For data/listings/ssl-x-echo.md. Never shown on the site.
 - 2026-12-30 peer check against Things – Bubbles: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Recurse: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against 4WAY Delay: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Delay: comparative claims searched, nothing to change (agent loop).

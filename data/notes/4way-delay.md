@@ -15,3 +15,4 @@ For data/listings/4way-delay.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker’s FX section; “a versatile delay plugin, with a quadrant of effects attached”.
+- 2026-12-30 peer check against Delay: comparative claims searched, nothing to change (agent loop).

@@ -32,3 +32,4 @@ For data/listings/blok-wobl.md. Never shown on the site.
 - 2026-12-30 peer check against OTO Biscuit 8-bit Effects, Things – Crusher: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against RX950 Classic AD/DA Converter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Wow Control: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against AK9X: comparative claims searched, nothing to change (agent loop).

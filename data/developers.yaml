@@ -9347,3 +9347,35 @@ squarebow:
   about: "Makes Orfeo, a free piano-learning app."
   checked: false
   source: https://orfeo.cc/
+
+generic-daw-project:
+  name: "Generic DAW project"
+  site: https://github.com/generic-daw
+  kind: open-source
+  about: "Makes Generic DAW, an open-source DAW written in Rust."
+  checked: false
+  source: https://github.com/generic-daw/generic-daw
+
+triadwoozie:
+  name: "triadwoozie"
+  site: https://github.com/triadwoozie
+  kind: open-source
+  about: "Developer of the Dōri DAW."
+  checked: false
+  source: https://github.com/triadwoozie/douri
+
+superduperai:
+  name: "SuperDuperAI"
+  site: https://superduperai.co/
+  kind: open-source
+  about: "Makes the SuperDuper DSP plug-ins."
+  checked: false
+  source: https://github.com/fortunto2/superduper-dsp
+
+lightingale-community:
+  name: "Lightingale Community"
+  site: https://github.com/ltgcgo
+  kind: open-source
+  about: "Makes Octavia, a MIDI library, and related tools."
+  checked: false
+  source: https://github.com/ltgcgo/octavia
