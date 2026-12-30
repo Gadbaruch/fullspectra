@@ -1,0 +1,15 @@
+# Transfer: curator notes
+
+For data/listings/lese-transfer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The picture on the maker’s page may predate the 2026 updates.
+- Used by: outlets and Equipboard searched on 31 Dec 2026, none found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Stereo & imaging: the maker calls it an audio positioner and 3D panner; its reflections are an option.

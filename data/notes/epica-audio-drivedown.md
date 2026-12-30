@@ -1,0 +1,17 @@
+# Drivedown: curator notes
+
+For data/listings/epica-audio-drivedown.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Plugin Boutique lists it at $49.99, lower than the maker’s $69.99.
+- First release: the oldest version in the page data is 4 March 2024, which may be the date of the web shop.
+- The maker describes the sound both as unfiltered and as having a Depth filter; the listing follows the switch on the panel.
+- Used by: outlets and Equipboard searched on 31 Dec 2026; only the quote on the maker’s page found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a distortion plug-in.

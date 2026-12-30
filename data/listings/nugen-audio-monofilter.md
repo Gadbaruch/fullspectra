@@ -23,6 +23,7 @@ first_release_confidence: "low"
 last_update: "2010-08"
 last_update_note: "Version 4 was reviewed in August 2010 (MusicRadar); newer builds exist but no dated changelog was found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: "transparent"
   why: "Tightens the bass without changing the character of the mix."

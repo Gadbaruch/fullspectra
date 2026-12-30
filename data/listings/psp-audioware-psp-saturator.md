@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2021-10"
 last_update_note: "No dated changelog found; this is the launch month"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: warm
   why: "Tube and tape modes add soft harmonics."

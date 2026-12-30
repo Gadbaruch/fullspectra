@@ -16,3 +16,4 @@ For data/listings/psp-audioware-psp-stereocontroller2.md. Never shown on the sit
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Stereo & imaging: the maker calls it a correction tool for stereo signals.
 - 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Widener: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).

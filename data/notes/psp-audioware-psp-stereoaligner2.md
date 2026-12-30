@@ -15,3 +15,4 @@ For data/listings/psp-audioware-psp-stereoaligner2.md. Never shown on the site.
 - 2026-12-30 peer check against SSL Fusion Stereo Image, Halo Downmix, PSP stereoController2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Widener: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Volt: curator notes
+
+For data/listings/lunacy-volt.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- It began in January 2025 as an effect for BEAM; the separate plug-in was promised for April 2025 and its exact date was not found.
+- Shares its name with Numerical Audio’s Volt, a different product.
+- Used by: outlets and Equipboard searched on 31 Dec 2026, none found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a distortion plug-in. It works without BEAM, so it is not a single-host add-on.

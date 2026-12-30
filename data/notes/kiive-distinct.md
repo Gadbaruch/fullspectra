@@ -15,3 +15,4 @@ For data/listings/kiive-distinct.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: the maker calls it a distortion unit.
 - 2026-12-30 peer check against SADturator: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Drivedown, Redoptor 2, Volt: comparative claims searched, nothing to change (agent loop).

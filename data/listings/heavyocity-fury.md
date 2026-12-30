@@ -31,7 +31,7 @@ differentiators:
   - text: "A Movement knob sets how much the LFO, envelope follower and step sequencer do."
   - text: "Makes up the level by itself as you drive it harder, with a final clip or limit stage."
   - text: "EQs before and after the distortion, plus a gate and feedback, on a separate Shape page."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: used by notable artists
 risk_label: none

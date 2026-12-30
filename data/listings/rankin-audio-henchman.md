@@ -17,7 +17,7 @@ first_release_confidence: "low"
 last_update: "2026"
 last_update_note: "Version 1.1.1 added an EQ and oversampling (Plugin Boutique, no date given)"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - {"k": "aggressive", "why": "Made to push drums, bass and masters loud."}
   - {"k": "gritty", "why": "Fuzz, transistor and lo-fi modes among its 15 flavours."}

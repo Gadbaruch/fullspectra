@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Works on surround sources, and is the only plugin here that creates LFE tracks from stereo or 5.0."
   - text: "A subharmonic generator for post-production."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: dark
     why: "Ultra-low subharmonics."

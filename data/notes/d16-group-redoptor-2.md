@@ -1,0 +1,17 @@
+# Redoptor 2: curator notes
+
+For data/listings/d16-group-redoptor-2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Dusky’s and Evil Nine’s comments are about Redoptor, before version 2 for Dusky at least.
+- D16’s own Redoptor video shows the first version, so it is not listed.
+- Mix: a dry/wet knob is on the panel too.
+- Equipboard names more users but refused our reader; not claimed.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a tube distortion.

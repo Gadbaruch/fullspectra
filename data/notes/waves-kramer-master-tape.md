@@ -70,3 +70,4 @@ For data/listings/waves-kramer-master-tape.md. Never shown on the site.
 - 2026-12-30 peer check against VPRE-73 and Reelight Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Distinct!: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SADturator: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Drivedown, Redoptor 2, Volt: comparative claims searched, nothing to change (agent loop).

@@ -26506,8 +26506,9 @@
     "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/7594-Expanse-3D"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-expanse-3d"
   },
   {
    "name": "Transfer",
@@ -26518,8 +26519,9 @@
     "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/11956-Transfer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-transfer"
   },
   {
    "name": "Frahm",
@@ -26530,8 +26532,9 @@
     "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/11948-Frahm"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-frahm"
   },
   {
    "name": "Drivedown",
@@ -26542,8 +26545,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/17828-Drivedown"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "epica-audio-drivedown"
   },
   {
    "name": "Redoptor 2",
@@ -26554,8 +26558,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/4776-Redoptor-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "d16-group-redoptor-2"
   },
   {
    "name": "TS-M1N3",
@@ -26580,8 +26585,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/14307-Volt"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lunacy-volt"
   },
   {
    "name": "Cyberdrive",
