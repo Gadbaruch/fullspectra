@@ -56,3 +56,4 @@ For data/listings/spitfire-audio-eric-whitacre-eternity.md. Never shown on the s
 - 2026-12-29 peer check against Vapor Keys MK2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Bass Engine 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).

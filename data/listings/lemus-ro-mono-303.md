@@ -24,7 +24,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 0.5.2, 28 December 2026 (GitHub)
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
 - k: vintage
   why: Models the 1981 Roland TB-303 from its service notes.

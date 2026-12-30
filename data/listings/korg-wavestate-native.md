@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2025-12
 last_update_note: KORG’s page announces updates for the native series on 12 Dec 2025; version number not shown
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: evolving
     why: Separate lanes keep recombining, so a held note keeps changing.

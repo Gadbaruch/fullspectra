@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.1 (maker’s page, 29 Dec 2026)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: chaotic
     why: "Oscillators that modulate each other and a Rungler circuit keep it on the edge of order."

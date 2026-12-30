@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2025-10
 last_update_note: Version 1.6.1, 16 Oct 2025 (XILS-lab’s version list); a 1.6.2 beta followed on 7 Dec 2026
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
 - k: vintage
   why: Rebuilds a 1979 Roland keyboard.

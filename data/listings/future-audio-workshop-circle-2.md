@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2019-12"
 last_update_note: "v2.2.1 (date from the installer’s upload folder on the maker’s site)"
 added: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: "Envelopes and LFOs move on screen as you play."

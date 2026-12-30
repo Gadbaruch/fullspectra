@@ -21,3 +21,4 @@ For data/listings/soundmorph-dust.md. Never shown on the site.
 - 2026-12-19 created and published by agent loop from the discovery queue (queue note: instrument/synth). Filed under Instruments › Sample-based › Granular: developer calls it a "Binaural granular synth" whose emitters scatter grains from a sample; KVR files it as a binaural granular synthesizer. First release Dec 2016 from KVR launch thread (15 Dec 2016) and Resident Advisor news (19 Dec 2016).
 - 2026-12-19 differentiators written against all 17 live peers in instruments/sample-based/granular; none mentions binaural panning, so the "only" claim holds. No peer differentiator broken.
 - 2026-12-28 "only" claim on binaural panning reworded: GrainDust, new in Granular, also outputs binaurally (listings run).
+- 2026-12-30 peer check against SpaceCraft: comparative claims searched, nothing to change (agent loop).

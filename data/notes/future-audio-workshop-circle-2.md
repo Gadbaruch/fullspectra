@@ -15,3 +15,4 @@ For data/listings/future-audio-workshop-circle-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Wavetable: the maker lists analog, wavetable and VPS oscillators, with 110 wavetables.
+- 2026-12-30 peer check against Waverazor: comparative claims searched, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Manual updated 21 Dec 2026 (maker’s GitHub); screenshots show version 1.1.8"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - {"k":"aggressive","why":"Hard sync, filter FM and drive for hardcore and hard techno."}
   - {"k":"vintage","why":"Borrows from 1990s virtual analogs and the Alpha Juno."}

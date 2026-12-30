@@ -38,3 +38,4 @@ For data/listings/audio-modeling-camelot.md. Never shown on the site.
 - 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: iPad minimum is 13.0 per the App Store (the maker’s page still says 11); price, formats and version unchanged (agent loop).
 - 2026-12-30 peer check against SuperRack Performer, KSHMR Chain: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Luma: comparative claims searched, nothing to change (agent loop).

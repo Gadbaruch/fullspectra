@@ -14,3 +14,4 @@ For data/listings/waves-superrack-performer.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under workstations/plugin-hosts: Waves calls it a “native Waves plugin host for live performances”.
+- 2026-12-30 peer check against Luma: comparative claims searched, nothing to change (agent loop).

@@ -9115,3 +9115,51 @@ robotic-bean:
   about: "Makes Hand Clap Studio, the Portatron tape synthesizer and Rack Extensions for Reason."
   checked: false
   source: https://roboticbean.com/products/hand-clap-studio/
+
+tal-efronny:
+  name: "Tal Efronny"
+  site: https://agentsynth.app/
+  kind: indie
+  about: "Independent developer of Agent Synth, an open-source modular synth with an optional AI assistant."
+  checked: false
+  source: https://agentsynth.app/
+
+60cycle:
+  name: "60cycle"
+  site: https://github.com/60cycle
+  kind: open-source
+  about: "GitHub account of Patrick Demichiel, who makes Box4."
+  checked: false
+  source: https://github.com/60cycle/box4
+
+matthew-harvey:
+  name: "Matthew Harvey"
+  site: https://apps.apple.com/us/app/id6822092242
+  kind: indie
+  about: "Independent developer of Natal, a generative music app for iPhone, iPad and Mac."
+  checked: false
+  source: https://apps.apple.com/us/app/id6822092242
+
+mok:
+  name: "MOK"
+  site: https://www.tracktion.com/products/waverazor
+  kind: company
+  about: "Media Overkill, founded by synth designers Rob Rampley, Taiho Yamada and Chris Compton; Tracktion sells its Waverazor."
+  checked: false
+  source: https://www.tracktion.com/products/waverazor
+
+delta-v-audio:
+  name: "Delta-V Audio"
+  site: https://www.tracktion.com/products/spacecraft
+  kind: indie
+  about: "Mark Watt’s one-product label; makes the SpaceCraft granular synth, sold on desktop by Tracktion."
+  checked: false
+  source: https://www.tracktion.com/products/spacecraft
+
+sjoerd-van-kreel:
+  name: "Sjoerd van Kreel"
+  site: https://github.com/sjoerdvankreel
+  kind: open-source
+  about: "Developer of the open-source Firefly Synth plug-ins."
+  checked: false
+  source: https://github.com/sjoerdvankreel/firefly-synth-2

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "3.6.7 (1 Nov 2026): new toolbar and settings, resizable windows on iPadOS 27 and portrait mode on iPad (App Store)"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: "experimental"
     why: "The pin matrix, joystick, ring modulator and spring reverb suit drones, noises and effects as much as notes."

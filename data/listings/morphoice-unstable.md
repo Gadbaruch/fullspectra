@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.5.3, December 2026 (date of the maker’s installer and changelog)
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
 - k: vintage
   why: Models the 1977 Yamaha CS-80 from its schematics and measured voice cards.

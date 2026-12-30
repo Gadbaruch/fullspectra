@@ -42,3 +42,4 @@ For data/listings/baby-audio-tekno.md. Never shown on the site.
 - 2026-12-28 peer check against KR-55C Drum Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: iOS price $17.99/€19.99 → $29.99/€34.99, read from the US and Italian App Store (agent loop).
 - 2026-12-30 peer check against Kick Ninja: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Super 808: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# Box4: curator notes
+
+For data/listings/box4.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No demo video or article found.
+- New project (first release 6 December 2026) by one developer; the README says model names on the MM4 and FM4 were not compared with a real unit.
+- Independent project, not affiliated with Line 6.
+- “Used by” got a light search only; Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: three pedals (delay, modulation, filter) in one plug-in, so Multi-FX; Delay was the alternative.

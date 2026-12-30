@@ -14,3 +14,4 @@ For data/listings/the-him-kick-ninja.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/drums-percussion/drum-synths: a kick drum synthesizer, beside PunchBox 2 and Kick 3.
+- 2026-12-30 peer check against Super 808: comparative claims searched, nothing to change (agent loop).

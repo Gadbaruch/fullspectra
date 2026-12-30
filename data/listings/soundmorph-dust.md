@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Version 1.2.7 for Windows and macOS, 22 Jan 2025 (KVR); KVR's product page now lists 1.2.9 for macOS and 1.2.8 for Windows, undated"
 added: 2026-12-19
-peers_checked: 2026-12-28
+peers_checked: 2026-12-30
 keywords:
   - k: immersive
     why: "Grains are panned binaurally around a listener's head."

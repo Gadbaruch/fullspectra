@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."
   - text: "Load two sources and morph between them."
-peers_checked: 2026-12-28
+peers_checked: 2026-12-30
 keywords:
   - k: evolving
     why: "Grain clouds and modulation keep sounds moving."

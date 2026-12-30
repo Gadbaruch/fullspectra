@@ -14,3 +14,4 @@ For data/listings/ujam-subcraft.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid, next to SubLab: processed bass tones plus sampled kicks.
 - 2026-12-29 peer check against Bass Engine 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).

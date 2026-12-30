@@ -28,7 +28,7 @@ keywords:
     why: "Four buttons and two sliders."
   - k: cold
     why: "Glassy, synthetic string-pad tone."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

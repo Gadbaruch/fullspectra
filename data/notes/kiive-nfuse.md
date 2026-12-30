@@ -15,3 +15,4 @@ For data/listings/kiive-nfuse.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: a chain of four different processors, like bx_masterdesk; Channel strips was the other option.
+- 2026-12-30 peer check against Box4: comparative claims searched, nothing to change (agent loop).

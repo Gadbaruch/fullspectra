@@ -15,3 +15,4 @@ For data/listings/sugar-bytes-effectrix-2.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Sugar Bytes describes a “32-step effect sequencer” with 14 effects.
 - 2026-12-30 peer check against Tape Suite: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against NFuse: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Box4: comparative claims searched, nothing to change (agent loop).

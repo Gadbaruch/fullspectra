@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-10"
 last_update_note: "Version 1.3.3 beta, 4 Oct 2023 (release notes)"
 added: 2026-12-25
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: "modular"
     why: "Every sound is built from modules you choose and connect."

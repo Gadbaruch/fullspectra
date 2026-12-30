@@ -20,3 +20,4 @@ For data/listings/rackliv-free.md. Never shown on the site.
 - 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 flag (wrong-info, via /report/): listing behind version 1.3 and missing the Gumroad link. Checked the maker's Gumroad and itch.io pages, Rekkerd and YouTube oEmbed; the claims hold. Updated version, platform detail, plug-in hosting, differentiators, summary and pictures (1.3 interface); added Gumroad as the main link (itch.io kept, its files look older) and the Rekkerd mention; demo marked official (maker's channel, embedded on the product page). KVR blocked the check, so it was not linked.
 - 2026-12-30 peer check against SuperRack Performer, KSHMR Chain: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Luma: comparative claims searched, nothing to change (agent loop).

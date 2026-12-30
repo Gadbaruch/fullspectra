@@ -23,3 +23,4 @@ For data/listings/imaginando-frms.md. Never shown on the site.
 - 2026-12-15 differentiators re-checked against Outside is a room when it snows: still true.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-mosaic: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against DUST (soundmorph-dust): no change
+- 2026-12-30 peer check against SpaceCraft: comparative claims searched, nothing to change (agent loop).

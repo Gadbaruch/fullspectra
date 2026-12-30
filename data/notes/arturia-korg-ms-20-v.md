@@ -38,3 +38,4 @@ For data/listings/arturia-korg-ms-20-v.md. Never shown on the site.
 - 2026-12-26 re-verified: price matches; the page gives no system requirements or formats. Version not re-read (agent loop).
 - 2026-12-26 peers checked against Model 15 and iVCS3: differentiators read, all still hold (agent loop).
 - 2026-12-29 peer check against Hyperion: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Agent Synth, COPRIMIA, Firefly Synth 2: comparative claims searched, nothing to change (agent loop).

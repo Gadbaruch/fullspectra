@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-07
 last_update_note: Released 13 Jul 2026; no later version found
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
 - k: warm
   why: Soft filter and a wide chorus.

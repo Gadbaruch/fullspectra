@@ -13,3 +13,4 @@ For data/listings/drift-focus-music.md. Never shown on the site.
 
 ## History
 - 2026-12-24 created and published by the agent loop from a site suggestion; filed under Generative pieces beside Endel and Brain.fm.
+- 2026-12-30 peer check against Natal: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/cherry-audio-kr-55c.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Drum synths, beside Cherry Audio’s CR-78: analogue modelling, not samples, per the developer.
 - 2026-12-30 peer check against Kick Ninja: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Super 808: comparative claims searched, nothing to change (agent loop).

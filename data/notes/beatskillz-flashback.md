@@ -14,3 +14,4 @@ For data/listings/beatskillz-flashback.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/hybrid: sampled synths shaped by a synth engine; Samplers and Analog-style were the other options.
+- 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).

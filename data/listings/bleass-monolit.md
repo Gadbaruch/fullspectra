@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "iOS 1.7.2, 27 Nov 2026 (App Store); no dated desktop version found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: lightweight
     why: "Made to use little processor power, so many copies can run at once."

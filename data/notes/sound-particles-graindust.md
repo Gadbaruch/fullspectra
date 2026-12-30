@@ -13,3 +13,4 @@ For data/listings/sound-particles-graindust.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Granular: the maker calls it a granular synthesizer.
+- 2026-12-30 peer check against SpaceCraft: comparative claims searched, nothing to change (agent loop).

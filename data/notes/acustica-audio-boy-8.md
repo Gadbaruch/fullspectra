@@ -43,3 +43,4 @@ For data/listings/acustica-audio-boy-8.md. Never shown on the site.
 - 2026-12-29 peer check against BLEASS Monolit, Model 80: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Twenty47: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-POLY: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against BlueGiant, Goldfinger: comparative claims searched, nothing to change (agent loop).

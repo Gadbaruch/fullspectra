@@ -80,7 +80,7 @@ mentions:
     date: "2026-05-11"
     note: "Launch write-up on the three sound knobs and the modulation section."
 used_by: []
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 ---
 
 ## Summary

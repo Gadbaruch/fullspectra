@@ -17,3 +17,4 @@ For data/listings/dopesonix-bass-engine-2.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid beside Sky Bass: a preset player of sampled synth and live basses.
 - 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).

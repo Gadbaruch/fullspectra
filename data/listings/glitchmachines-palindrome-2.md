@@ -21,6 +21,7 @@ first_release_confidence: high
 last_update: 2024-02
 last_update_note: Version 2.0 (Synthtopia, Feb 2024)
 added: 2026-12-28
+peers_checked: 2026-12-30
 keywords:
   - k: experimental
     why: Made for morphing sound effects and odd instruments.
