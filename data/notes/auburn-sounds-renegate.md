@@ -14,3 +14,4 @@ For data/listings/auburn-sounds-renegate.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Gates, de-essers & shapers: the maker calls it a full-band gate.
+- 2026-12-31 price now shown as two rows, Free and Full Edition: the single price hid the free edition (schema: freemium starts at 0) (agent loop).

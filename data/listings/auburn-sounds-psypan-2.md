@@ -7,7 +7,9 @@ category: effects/stereo-imaging
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15+ · Windows 7+ · Ubuntu 22.04+ · also VST2 and FL Studio’s own format"
 formats: [VST3, AU, AAX, CLAP, LV2]
-price_usd: 38.67
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 38.67 }
 price_model: freemium
 price_note: "Free Edition with 10 of the 17 modes, a direct download on the product page · Full Edition $38.67 list, shown at $29 on 28 Dec 2026 · no subscription"
 difficulty: beginner

@@ -7,7 +7,9 @@ category: effects/dynamics/gates-de-essers-shapers
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15+, Windows 7+, Ubuntu 22.04+ · also VST2 and an FL Studio version"
 formats: [VST3, AU, AAX, CLAP, LV2]
-price_usd: 38.67
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 38.67 }
 price_model: freemium
 price_note: "Free Edition on the same page, without the saturation section · Full Edition $38.67 list price (on sale at $29 until 28 Dec 2026)"
 difficulty: beginner

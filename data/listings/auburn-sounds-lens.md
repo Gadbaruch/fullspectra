@@ -15,7 +15,9 @@ formats:
 - AAX
 - CLAP
 - LV2
-price_usd: 65.34
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 65.34 }
 price_model: freemium
 price_note: Free Edition on the same page, without the expander · Full Edition $65.34 list price (on sale at $49 in Dec 2026)
 difficulty: intermediate

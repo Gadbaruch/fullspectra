@@ -8,7 +8,9 @@ category: effects/stereo-imaging
 platforms: [macOS, Windows, Linux]
 platforms_note: "Windows, macOS and Linux · VST, VST3, AAX, AU and LV2"
 formats: [VST3, AU, AAX, LV2]
-price_usd: 29
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 29 }
 price_model: freemium
 price_note: "Free edition (everything but the binaural delay and PGMT-400 mode) · Full edition $29 on Auburn Sounds' store"
 difficulty: intermediate

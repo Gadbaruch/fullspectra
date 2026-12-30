@@ -15,7 +15,9 @@ formats:
   - AAX
   - CLAP
   - LV2
-price_usd: 38.67
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 38.67 }
 price_model: freemium
 price_note: Free Edition on the same page · Full Edition $38.67 list price (on sale at $29, 28 Dec 2026) adds Pitch-Tracking Modulation, custom tunings and a vocal doubler
 difficulty: beginner

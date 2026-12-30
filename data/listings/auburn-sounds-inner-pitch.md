@@ -7,7 +7,9 @@ category: effects/pitch-vocal
 platforms: [macOS, Windows, Linux]
 platforms_note: "macOS 10.15 or later, Windows 7 or later, Ubuntu 22.04 or later · also VST2 (not on Linux) and FL Studio format (Windows)"
 formats: [VST3, AU, AAX, CLAP, LV2]
-price_usd: 38.67
+prices:
+  - { label: "Free Edition", usd: 0 }
+  - { label: "Full Edition", usd: 38.67 }
 price_model: freemium
 price_note: "Free Edition on the same page, with pitch, formant, delay, EQ and distortion · Full Edition $38.67 list price (on sale at $29, 26 Dec 2026) adds quality modes and pitch correction"
 difficulty: beginner
