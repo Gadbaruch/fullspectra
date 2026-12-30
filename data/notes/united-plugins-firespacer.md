@@ -13,3 +13,4 @@ For data/listings/united-plugins-firespacer.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: it filters one track’s frequencies by listening to another, like Trackspacer in the same category.
+- 2026-12-30 peer check against Pulsar MP-EQ: comparative claims searched, nothing to change (agent loop).

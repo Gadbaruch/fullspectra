@@ -1,0 +1,18 @@
+# Rockruepel COMP.TWO: curator notes
+
+For data/listings/process-audio-comp-two.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Rekkerd and KVR: seen in search results, not opened (one blocks AI crawlers, the other refused our request).
+- Puremix and Process.Audio are related companies, so the Puremix video isn’t independent.
+- Fab Dupont, who leads the company, is quoted on the page; not counted as “used by”.
+- Its other quotes are from mixing engineers with no credits given.
+- No dollar price on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: the maker calls it a vari-mu tube compressor.

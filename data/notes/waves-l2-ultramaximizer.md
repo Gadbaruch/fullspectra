@@ -58,3 +58,4 @@ For data/listings/waves-l2-ultramaximizer.md. Never shown on the site.
 - 2026-12-30 peer check against Saturate and FireMaximizer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Weiss MM-1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Clipper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against TDR Limiter 6 GE: comparative claims searched, nothing to change (agent loop).

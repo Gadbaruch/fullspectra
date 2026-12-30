@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A tonewheel organ and nothing else, played from drawbars with percussion and rotary speed."
   - text: "Arturia's extra modulation and effects on top of the model."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Models the classic tonewheel organ."

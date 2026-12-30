@@ -25,3 +25,4 @@ For data/listings/softube-bad-speaker.md. Never shown on the site.
 - 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Knorr and Harmonic Maximizer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against VPRE-73 and Reelight Pro: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Distinct!: comparative claims searched, nothing to change (agent loop).

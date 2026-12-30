@@ -1,0 +1,16 @@
+# Complexx: curator notes
+
+For data/listings/kiive-complexx.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The panel reads “Complexx 760 Limiter”; Kiive doesn’t name the hardware on the page.
+- No article we could read: Bedroom Producers Blog (20 Nov 2023) showed us a bot check.
+- The launch month comes from the shop’s publish date (15 Oct 2023).
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: compression leads the maker’s description, with expansion and limiting beside it.

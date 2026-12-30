@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2025-03
 last_update_note: Launch month (MusicRadar and Synthtopia, March 2025); no later version date found
 added: 2026-12-28
+peers_checked: 2026-12-30
 keywords:
 - k: vintage
   why: Recreates a Korg rhythm box from 1979 and its 1982 update.

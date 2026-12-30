@@ -26034,8 +26034,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/9694-Flashback"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-flashback"
   },
   {
    "name": "AK9X",
@@ -26094,8 +26095,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/139-Drum-Synth/13436-Kick-Ninja"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "the-him-kick-ninja"
   },
   {
    "name": "VM-COMP",
@@ -26106,8 +26108,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/5664-VM-COMP"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "pulsar-audio-vm-comp"
   },
   {
    "name": "The Hammer",
@@ -26144,8 +26147,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/10873-COMP-TWO"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "process-audio-comp-two"
   },
   {
    "name": "Dirty Dyna",
@@ -26180,8 +26184,9 @@
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/11954-Recurse"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-recurse"
   },
   {
    "name": "Delay",
@@ -26278,8 +26283,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/9101-MP-EQ"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "pulsar-audio-mp-eq"
   },
   {
    "name": "Hi-Fi",
@@ -28058,8 +28064,9 @@
     "https://www.gearnews.com/tokyo-dawn-records-releases-tdr-limiter-6-ge-toolkit-for-windows-and-macos/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-limiter-6-ge"
   },
   {
    "name": "TDR Molot GE",
@@ -28315,8 +28322,9 @@
     "https://www.synthtopia.com/content/2016/09/28/goodhertz-wow-control-brings-old-school-analog-recording-flaws-to-your-mac/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-wow-control"
   },
   {
    "name": "Vulf Compressor",
@@ -28508,8 +28516,9 @@
     "https://www.synthtopia.com/content/2023/01/18/rhodes-intros-v8-virtual-instrument-a-deeply-sampled-and-modeled-rhodes-mk8/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "rhodes-v8"
   },
   {
    "name": "Rhodes Chroma",
@@ -28841,8 +28850,9 @@
     "https://www.gearnews.com/kiive-audio-s-quick-strip-and-distinct-new-analog-channel-strip-and-saturation-plug-ins/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-distinct"
   },
   {
    "name": "NFuse",
@@ -28854,8 +28864,9 @@
     "https://bedroomproducersblog.com/2024/03/07/kiive-audio-nfuse/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-nfuse"
   },
   {
    "name": "Complexx",
@@ -28867,8 +28878,9 @@
     "https://bedroomproducersblog.com/2023/11/20/kiive-audio-complexx/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-complexx"
   },
   {
    "name": "XBus",

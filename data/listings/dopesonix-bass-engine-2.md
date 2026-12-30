@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2020-10"
 last_update_note: "Version 2.1; month of the maker’s 2.1 picture, no changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: warm
     why: "The sounds were run through a Drawmer tube equaliser."

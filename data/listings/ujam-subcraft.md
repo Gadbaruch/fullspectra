@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2024-10
 last_update_note: Launch month (Sound On Sound); 75 artist presets were added later, date not given
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: dark
     why: Low 808s and sub tones are all it makes.

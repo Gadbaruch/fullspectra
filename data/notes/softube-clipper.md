@@ -12,3 +12,4 @@ For data/listings/softube-clipper.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: Softube describes it as peak limiting, with a dual-stage clipper.
+- 2026-12-30 peer check against TDR Limiter 6 GE: comparative claims searched, nothing to change (agent loop).

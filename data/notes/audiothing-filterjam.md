@@ -38,3 +38,4 @@ For data/listings/audiothing-filterjam.md. Never shown on the site.
 - 2026-12-29 peer check against EQ1A: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against FUSER: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against FireSpacer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Pulsar MP-EQ: comparative claims searched, nothing to change (agent loop).

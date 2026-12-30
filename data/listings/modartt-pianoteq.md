@@ -34,7 +34,7 @@ differentiators:
   - text: "Runs on Linux, iPhone and iPad as well as macOS and Windows."
   - text: "One modelling engine plays more than 20 instrument packs, from grand pianos and electric pianos to harpsichords, harps, vibraphones and steelpans."
   - text: "A licence bought on the iOS App Store also unlocks the desktop versions."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 industry_use: used by notable artists
 risk_label: none
 reality_confidence: high

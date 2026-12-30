@@ -40,3 +40,4 @@ For data/listings/modartt-pianoteq.md. Never shown on the site.
 - 2026-12-28 “the only keys listing on Linux, iPhone and iPad” reworded: the new Numa Player 3 runs there too (agent loop).
 - 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).

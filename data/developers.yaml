@@ -896,10 +896,10 @@ katspaugh-and-contributors:
 
 kiive-audio:
   name: Kiive Audio
-  site: https://www.plugin-alliance.com/products/tape-face
+  site: https://www.kiiveaudio.com/
   kind: company
   size: small
-  about: Studio hardware and plugin maker; sold through Plugin Alliance.
+  about: Maker of plug-ins modelled on studio hardware, sold on its own site and partly through Plugin Alliance.
   checked: false
 
 kjetil-matheussen:

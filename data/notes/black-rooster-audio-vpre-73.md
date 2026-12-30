@@ -13,3 +13,4 @@ For data/listings/black-rooster-audio-vpre-73.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: the maker calls it a “vintage preamp plugin” and sells it for harmonic saturation.
+- 2026-12-30 peer check against Distinct!: comparative claims searched, nothing to change (agent loop).

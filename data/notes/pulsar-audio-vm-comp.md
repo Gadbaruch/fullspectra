@@ -1,0 +1,17 @@
+# Pulsar VM-Comp: curator notes
+
+For data/listings/pulsar-audio-vm-comp.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Rekkerd: Seen in search results, not opened (the site blocks AI crawlers).
+- 2019 comes from forum posts and picture dates in search results, not a dated announcement.
+- The Pulsar video is from before the rename.
+- No dollar price on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: variable-bias tube compressor, in the maker’s Compressors menu.

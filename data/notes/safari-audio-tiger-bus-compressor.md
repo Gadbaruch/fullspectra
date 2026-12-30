@@ -33,3 +33,4 @@ For data/listings/safari-audio-tiger-bus-compressor.md. Never shown on the site.
 - 2026-12-29 peer check against GRIP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Weiss DS1-MK3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Valley People Dyna-mite: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Complexx, Pulsar VM-Comp, Rockruepel COMP.TWO: comparative claims searched, nothing to change (agent loop).

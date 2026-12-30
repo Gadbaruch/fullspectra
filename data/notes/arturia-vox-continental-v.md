@@ -46,3 +46,4 @@ For data/listings/arturia-vox-continental-v.md. Never shown on the site.
 - 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: facts re-checked on the maker’s site, no change (€99, v2.13.4) (agent loop).
+- 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).

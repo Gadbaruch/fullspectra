@@ -13,3 +13,4 @@ For data/listings/morphoice-hexadrum.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Drum synths: the maker calls it a drum synthesizer emulation.
+- 2026-12-30 peer check against Kick Ninja: comparative claims searched, nothing to change (agent loop).

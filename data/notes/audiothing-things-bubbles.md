@@ -13,3 +13,4 @@ For data/listings/audiothing-things-bubbles.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Delay: the maker calls it a filterbank delay. Alternative: EQ & filter.
+- 2026-12-30 peer check against Recurse: comparative claims searched, nothing to change (agent loop).

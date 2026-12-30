@@ -13,3 +13,4 @@ For data/listings/softube-statement-lead.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Hybrid with its sister Monoment Bass: recorded synth sources with synthesis on top.
 - 2026-12-29 peer check against Vapor Keys MK2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Bass Engine 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).

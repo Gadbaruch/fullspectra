@@ -16,3 +16,4 @@ For data/listings/ujam-finisher-voodoo.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX, next to the other Finishers.
 - 2026-12-30 peer check against Effectrix 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Tape Suite: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against NFuse: comparative claims searched, nothing to change (agent loop).

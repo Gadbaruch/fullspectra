@@ -1,0 +1,15 @@
+# Recurse: curator notes
+
+For data/listings/lese-recurse.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Rekkerd and KVR: seen in search results, not opened (one blocks AI crawlers, the other refused our request).
+- No independent demo was picked; all four are Lese’s own.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker says it “is for unique delays” and tags it Delay, Distortion, Reverb.
