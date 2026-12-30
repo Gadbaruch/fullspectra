@@ -26,3 +26,4 @@ For data/listings/audio-modeling-swam-solo-brass.md. Never shown on the site.
 - 2026-12-07 approved by Gad (batch approval of the 12 empty-shelves drafts)
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 4 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-30 audit: last update is V 3.12.5 (15 Dec 2026); bundle price unchanged (agent loop).
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

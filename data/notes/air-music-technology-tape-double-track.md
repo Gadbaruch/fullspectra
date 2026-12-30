@@ -31,3 +31,4 @@ For data/listings/air-music-technology-tape-double-track.md. Never shown on the 
 - 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ReCenter, STEREOLAB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SSL Fusion Stereo Image, Halo Downmix, PSP stereoController2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).

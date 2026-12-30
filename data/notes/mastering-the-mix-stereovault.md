@@ -25,3 +25,4 @@ For data/listings/mastering-the-mix-stereovault.md. Never shown on the site.
 - 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ReCenter, STEREOLAB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Halo Downmix, PSP stereoController2, SSL Fusion Stereo Image: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).

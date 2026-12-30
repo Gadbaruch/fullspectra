@@ -94,6 +94,7 @@ used_by:
   - who: "Peter McCabe (Kiss, Paul McCartney, Ricky Martin)"
     what: "Calls it a time-saver for sorting out basic problems; quoted on NUGEN’s own page."
     source_url: https://nugenaudio.com/sigmod/
+peers_checked: 2026-12-30
 ---
 
 ## Summary

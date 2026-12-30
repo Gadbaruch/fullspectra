@@ -89,6 +89,7 @@ mentions:
     url: https://www.soundonsound.com/news/ancient-kingdom-eastwest
     note: "Launch news: Saulius Petreikis playing rare winds, four FX signal paths, $199 intro then $299."
 used_by: []
+peers_checked: 2026-12-30
 ---
 
 ## Summary

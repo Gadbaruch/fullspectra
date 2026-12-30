@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Mix up to 64 tracks from one plugin window."
   - text: "Channel strips modelled on Chris Lord-Alge's own SSL console."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

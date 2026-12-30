@@ -36,7 +36,7 @@ differentiators:
   - text: "Works as a note editor with MusicXML import, picking articulations and dynamics from the written part rather than from keyswitches or a breath controller."
   - text: "AI Performance Retakes re-roll a phrase's timbre, micro-pitch or intensity to give alternative takes."
   - text: "One platform covers woodwinds, brass, jazz saxophones and solo strings, sold one instrument at a time."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

@@ -22,7 +22,7 @@ differentiators:
   - text: A sampled brass section of individual players and ensembles; four horns, three trumpets, two tenor trombones, bass trombone and tuba.
   - text: Includes 'bells up' horn-ensemble patches played with the horns raised so the sound projects straight out.
   - text: The SINE edition adds a recorded fff dynamic layer, so the range runs from pp to fff.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Real players recorded in their orchestral seats at Teldex, with legato that adapts to playing speed."

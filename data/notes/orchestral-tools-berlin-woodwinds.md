@@ -22,3 +22,4 @@ For data/listings/orchestral-tools-berlin-woodwinds.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
 - 2026-12-16 audit: interface image added from the official walkthrough video (agent loop).
 - 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

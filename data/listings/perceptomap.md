@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-06"
 last_update_note: "Version 0.18.2, 13 Jun 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - {"k": "visual", "why": "Sound is drawn as scrolling colour maps."}
   - {"k": "detailed", "why": "Hover shows frequency, level and note at any point."}

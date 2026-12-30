@@ -56,3 +56,4 @@ For data/listings/baby-audio-comeback-kid.md. Never shown on the site.
 - 2026-12-30 peer check against Echobode: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: iOS price $9.99/€9.99 → $19.99/€22.99, read from the US and Italian App Store (agent loop).
 - 2026-12-30 peer check against PlexiTape, Outer Space 2 and TD-201: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Things – Bubbles: comparative claims searched, nothing to change (agent loop).

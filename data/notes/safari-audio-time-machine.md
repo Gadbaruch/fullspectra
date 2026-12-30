@@ -19,3 +19,4 @@ For data/listings/safari-audio-time-machine.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/lo-fi-degrade: the maker describes era filtering, noise and lo-fi textures.
 - 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against PCM2612: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Speakers: comparative claims searched, nothing to change (agent loop).

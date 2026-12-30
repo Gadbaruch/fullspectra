@@ -31,7 +31,7 @@ differentiators:
   - text: "Gives each section several individual players (three flutes, two each of oboes, clarinets, bassoons), so unisons and divisi use different performers."
   - text: "Includes recorded fast-transition 'playable runs' patches for scales and arpeggios."
   - text: "Recorded with the players in their orchestral seats at Teldex, matching the other Berlin Series libraries so they blend without extra placement."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

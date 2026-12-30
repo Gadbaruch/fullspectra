@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "Version 1.4.0, 29 Jan 2026 (zplane blog)"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: educational
     why: "Made for learning to play songs from recordings."

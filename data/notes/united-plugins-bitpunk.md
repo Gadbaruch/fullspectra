@@ -15,3 +15,4 @@ For data/listings/united-plugins-bitpunk.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Lo-fi & degrade: the maker calls it a digital degradation effect.
 - 2026-12-30 peer check against PCM2612: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Speakers: comparative claims searched, nothing to change (agent loop).

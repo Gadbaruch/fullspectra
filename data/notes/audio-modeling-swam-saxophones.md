@@ -20,3 +20,4 @@ For data/listings/audio-modeling-swam-saxophones.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

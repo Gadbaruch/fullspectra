@@ -18,3 +18,4 @@ For data/listings/leapwing-stageone-2.md. Never shown on the site.
 - 2026-12-29 peer check against PSP stereoAligner2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against ReCenter, STEREOLAB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SSL Fusion Stereo Image, Halo Downmix, PSP stereoController2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Launch; no changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Built from models of passive EQs and a tube compressor."

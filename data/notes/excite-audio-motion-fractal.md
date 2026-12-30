@@ -14,3 +14,4 @@ For data/listings/excite-audio-motion-fractal.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: the maker describes two granular engines at its centre.
 - 2026-12-30 peer check against UNCHIRP: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Cryostasis and Frostbite 2: comparative claims searched, nothing to change (agent loop).

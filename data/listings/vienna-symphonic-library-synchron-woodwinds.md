@@ -22,7 +22,7 @@ differentiators:
   - text: "Thirteen solo woodwinds from piccolo to contrabassoon, plus three-player sections, a 13-player tutti and FX ensembles."
   - text: "Standard Library (€595, five mic positions) or Full Library (€850), which adds High Stereo and High Surround 3D mics."
   - text: "Crossgrade prices for owners of VSL's Big Bang Orchestra and Prime."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Solo woodwinds and sections sampled on VSL's scoring stage, with true legato between notes."

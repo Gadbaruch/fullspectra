@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Take a sound apart into its frequencies, then hold, blur, shift or rebuild them."
 how_picked: "Everything here works on a sound's spectrum rather than its waveform: effects for any track, voice resynthesis, and synths with spectral oscillators. Three are free."
-updated: 2026-12-19
+updated: 2026-12-30
 sections:
   - heading: Freeze and smear
     picks:
@@ -16,6 +16,8 @@ sections:
         why: "Free. Rebuilds any sample as a spectrum you can stretch to extreme lengths, blur over time and stack into chord-like layers."
       - tool: zynaptiq-adaptiverb
         why: "Resynthesises your sound into a smooth tail that follows the notes; can freeze it into drones."
+      - tool: united-plugins-cryostasis
+        why: "Freeze is a knob, so a sound can smear, half freeze or stop completely, with pitch and frequency shift deepening on the way."
   - heading: Rebuild a voice
     picks:
       - tool: baby-audio-humanoid
@@ -32,8 +34,6 @@ sections:
         why: "Free. Spectral warping bends a sound's harmonics directly, and samples or typed text become wavetables."
       - tool: xfer-serum-2
         why: "Adds a spectral resynthesis oscillator (and a granular one) to Serum's visual wavetable editing, so a sample can be reshaped inside the synth."
-      - tool: spitfire-audio-phoenix
-        why: "BT's hybrid synth: six engines including spectral wavetables and subharmonics share one signal path. Built for cinematic sound design."
       - tool: sampleson-stretchable
         why: "A grand piano modelled from its spectrum, hammer noise included, so one slider can stretch a played note from natural decay to endless sustain."
       - tool: photosounder

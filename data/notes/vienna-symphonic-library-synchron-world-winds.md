@@ -16,3 +16,4 @@ For data/listings/vienna-symphonic-library-synchron-world-winds.md. Never shown 
 - 2026-12-09 differentiators re-checked against new shelf peer `eastwest-ancient-kingdom` (batch 13b): one claim no longer set it apart and was reworded minimally; the rest still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

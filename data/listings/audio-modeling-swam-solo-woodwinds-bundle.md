@@ -24,7 +24,7 @@ differentiators:
   - text: "14 physically modelled woodwinds in one bundle: flutes, clarinets, double reeds and the four SWAM saxophones."
   - text: "Vibrato, attacks and phrasing come from breath, expression or MPE control as you play, not from keyswitched articulations."
   - text: "About 52 MB of RAM per instance, with a 15-day trial for each instrument."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Audio Modeling models how each woodwind responds to breath, so an expressive line behaves like the acoustic instrument."

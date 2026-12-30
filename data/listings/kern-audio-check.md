@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v1.5.0, 27 Dec 2026, from the maker’s changelog"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: "A coloured curve shows where the mix survives in mono."

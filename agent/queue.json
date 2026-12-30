@@ -3241,9 +3241,10 @@
    "why": "fills instruments/real-instruments/winds (empty/thin on scorecard 2026-12-08); official page to find; interface screenshot found on the product page 30 Dec 2026 (hpb_vi-screenshot_4@2x.png)",
    "sources": [],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-08",
-   "shelf": "instruments/real-instruments/winds"
+   "shelf": "instruments/real-instruments/winds",
+   "slug": "eastwest-hollywood-pop-brass"
   },
   {
    "name": "Varazuvi Indian Flute",
@@ -25210,8 +25211,9 @@
     "https://www.musicradar.com/reviews/softube-weiss-ds1-mk3"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-weiss-ds1-mk3"
   },
   {
    "name": "Weiss MM-1",
@@ -25223,8 +25225,9 @@
     "https://www.gearnews.com/weiss-mm-1-ds1-mk3-mastering-processors-softube-serious-audio-polishing/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-weiss-mm-1"
   },
   {
    "name": "Monofilter",
@@ -25236,8 +25239,9 @@
     "https://www.synthtopia.com/content/2007/07/28/nugen-audio-updates-monofilter-plug-in-to-version-32/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "nugen-audio-monofilter"
   },
   {
    "name": "2BC multiCORR",
@@ -25249,8 +25253,9 @@
     "https://www.gearnews.com/maat-releases-the-2bc-multicorr-multiband-correlation-meter/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "maat-2bc-multicorr"
   },
   {
    "name": "Grand Finale",
@@ -25262,8 +25267,9 @@
     "https://www.gearnews.com/klevgrand-grand-finale-audio-mastering-plug-in-finalizer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "klevgrand-grand-finale-2"
   },
   {
    "name": "PSP auralControl",
@@ -25275,8 +25281,9 @@
     "https://www.soundonsound.com/news/psp-auralcontrol-surround-plug"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "psp-audioware-psp-auralcontrol"
   },
   {
    "name": "QuickBass",
@@ -25288,8 +25295,9 @@
     "https://www.soundonsound.com/reviews/united-plugins-quickbass"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-quickbass"
   },
   {
    "name": "Speakers",
@@ -25301,8 +25309,9 @@
     "https://www.gearnews.com/audiothing-speakers-get-creative-with-mic-and-speaker-simulations/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-speakers"
   },
   {
    "name": "Frostbite 2",
@@ -25314,8 +25323,9 @@
     "https://www.synthtopia.com/content/2015/03/28/audiothing-intros-frostbite-multi-effects-plugin/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-frostbite-2"
   },
   {
    "name": "Cryostasis",
@@ -25327,8 +25337,9 @@
     "https://www.soundonsound.com/news/united-plugins-release-cryostasis"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-cryostasis"
   },
   {
    "name": "Things – Bubbles",
@@ -25340,8 +25351,9 @@
     "https://www.musicradar.com/news/audiothing-things-bubbles-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-things-bubbles"
   },
   {
    "name": "POCKET DIMENSION",

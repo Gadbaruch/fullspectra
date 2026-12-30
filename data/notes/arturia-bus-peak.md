@@ -58,3 +58,4 @@ For data/listings/arturia-bus-peak.md. Never shown on the site.
 - 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UBERLOUD: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Saturate and FireMaximizer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Weiss MM-1: comparative claims searched, nothing to change (agent loop).

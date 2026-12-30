@@ -13,3 +13,4 @@ For data/listings/united-plugins-randomachine.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: Rekkerd calls it a multi-effect; the maker describes six effects randomised on each trigger.
+- 2026-12-30 peer check against Grand Finale 2: comparative claims searched, nothing to change (agent loop).

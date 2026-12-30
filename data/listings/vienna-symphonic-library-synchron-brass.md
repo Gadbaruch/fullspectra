@@ -22,7 +22,7 @@ differentiators:
   - text: Includes a 28-player tutti patch (6 trumpets, 12 horns, 9 trombones and bass tuba) and a 12-horn ensemble next to eight solo players.
   - text: Its Timbre Adjust filter changes loudness and tone within one velocity layer instead of crossfading between recorded layers.
   - text: A low brass ensemble of bass trombones and tubas has recorded six-player clusters, with a crossfade between regular notes and clusters.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Solo players and sections recorded in depth, with dynamics balanced for smooth velocity crossfades."

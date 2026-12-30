@@ -29,7 +29,7 @@ differentiators:
   - text: "Has two compressors: a standard one with de-essing, and the O-Pressor, taken from Eventide's Omnipressor."
   - text: "Gate, EQ and both compressors can be dragged into any order, and the delay and pitch signal can feed back into the other modules."
   - text: "Not a copy of a mixing desk: the one vintage model is an output transformer you can drive into saturation."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: used by notable artists
 risk_label: none

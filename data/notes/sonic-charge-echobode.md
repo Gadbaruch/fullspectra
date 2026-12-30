@@ -15,3 +15,4 @@ For data/listings/sonic-charge-echobode.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Delay: the maker calls it a delay effect with a frequency shifter in the feedback loop.
 - 2026-12-30 peer check against PlexiTape, Outer Space 2 and TD-201: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Things – Bubbles: comparative claims searched, nothing to change (agent loop).

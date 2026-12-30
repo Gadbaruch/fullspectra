@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "5.13.9, 12 Nov 2026 (maker’s release notes)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Aims for a neutral reference sound."

@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - {"k": "vintage", "why": "Models classic American console hardware."}
   - {"k": "aggressive", "why": "Aimed at drums and guitars that push forward."}

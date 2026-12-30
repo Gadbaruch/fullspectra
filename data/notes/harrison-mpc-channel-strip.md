@@ -15,3 +15,4 @@ For data/listings/harrison-mpc-channel-strip.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: name and maker’s description.
+- 2026-12-30 peer check against QuickBass: comparative claims searched, nothing to change (agent loop).

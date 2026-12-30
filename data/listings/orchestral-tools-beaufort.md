@@ -24,7 +24,7 @@ differentiators:
   - text: Recorded at AIR Studios' Lyndhurst Hall in London with British players, aiming at the raspy, accented attack of classic adventure-film brass.
   - text: Has dedicated maestoso, 'adventure' and repeated-note articulations, recorded inside musical phrases for writing fanfares.
   - text: Offers ten microphone positions, three recorded dynamic layers and modelled dynamics between them.
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: cinematic
     why: "Built for heroic movie themes, fanfares and reveilles."

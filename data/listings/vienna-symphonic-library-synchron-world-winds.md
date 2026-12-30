@@ -80,6 +80,7 @@ mentions:
     url: https://kvraudio.com/news/vienna-symphonic-library-releases-synchron-world-winds-collection-of-ethnic-woodwind-instruments-56028
     note: "Launch news listing the nine instruments and the launch prices."
 used_by: []
+peers_checked: 2026-12-30
 ---
 
 ## Summary

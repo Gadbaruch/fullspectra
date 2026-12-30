@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-05"
 last_update_note: "Released 16 May 2023 (Sound On Sound); later version dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: warm
     why: "Tube compression with an optional saturator."

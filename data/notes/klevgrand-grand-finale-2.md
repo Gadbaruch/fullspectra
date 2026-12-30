@@ -1,0 +1,16 @@
+# Grand Finale 2: curator notes
+
+For data/listings/klevgrand-grand-finale-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The $5.99 iPad price may be a sale; recheck after the holidays.
+- The maker’s own demo and the one article show the first version.
+- The product page is called Grand Finale; the App Store and the panel say version 2.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls it a multi effect plug-in. Alternative: Mastering assistants, but it makes no suggestions.

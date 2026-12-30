@@ -15,3 +15,4 @@ For data/listings/zestbay.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings task), from the queue; filed under Routing: the maker calls it a patchbay, not a DAW.
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
 - 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against PSP auralControl: comparative claims searched, nothing to change (agent loop).

@@ -17,3 +17,4 @@ For data/listings/eastwest-ancient-kingdom.md. Never shown on the site.
 - 2026-12-09 created and published by agent (batch 13b, thin shelves), requested by Gad. Chosen instead of Hollywood Fantasy Winds, which has no product page of its own (sold only inside Hollywood Fantasy Orchestra). Facts come from soundsonline.com (product page, read 9 Dec 2026), Sound On Sound (launch news and review) and YouTube oEmbed.
 - 2026-12-09 differentiators re-checked against new shelf peers (meldaproduction-powerbrass, meldaproduction-powerwoodwinds, ujam-beautyflute); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

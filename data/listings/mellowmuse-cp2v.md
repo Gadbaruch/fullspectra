@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2023-03"
 last_update_note: "v3.6, 22 March 2023 (maker’s changelog)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Styled and modelled after older analogue compressors."

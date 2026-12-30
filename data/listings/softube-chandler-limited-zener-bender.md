@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2020-04"
 last_update_note: "Launch month (Gearnews, 7 April 2020); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Both halves come from EMI console circuits."

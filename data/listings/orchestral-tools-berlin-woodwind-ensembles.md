@@ -29,7 +29,7 @@ differentiators:
   - text: "Sold as ready-made sections: a2 flutes, oboes, clarinets and bassoons, plus two mixed groups of flutes and piccolo, one with clarinets added."
   - text: "Shares most of its articulation list with Berlin Woodwinds, so parts can be copied between the soloists and the ensembles."
   - text: "Performance articulations morph between attack options inside legato and switch between vibrato and non-vibrato playing on the fly."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

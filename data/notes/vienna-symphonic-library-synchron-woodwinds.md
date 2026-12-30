@@ -18,3 +18,4 @@ For data/listings/vienna-symphonic-library-synchron-woodwinds.md. Never shown on
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 15 other live listings on the shelf. Facts from the listing's own summary and fields.
 - 2026-12-13 audit: image added (official product page, vsl.co.at) (Claude)
 - 2026-12-24 audit: price_usd removed: it was a guess (no US price ever read) and the rules forbid converting; the site now estimates it from the euro price and marks it ≈.
+- 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).

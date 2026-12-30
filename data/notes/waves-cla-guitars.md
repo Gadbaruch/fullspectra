@@ -76,3 +76,4 @@ For data/listings/waves-cla-guitars.md. Never shown on the site.
 - 2026-12-29 peer check against HY-MBMFX3, ENRAGE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Subvert 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Grand Finale 2: comparative claims searched, nothing to change (agent loop).

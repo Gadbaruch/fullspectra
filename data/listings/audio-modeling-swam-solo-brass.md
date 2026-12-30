@@ -25,7 +25,7 @@ differentiators:
   - text: "Valve and slide modes, half-valve, growl and mutes are played live from a breath, wind, MPE or expression controller."
   - text: "Each instrument is also sold as an iPhone and iPad app (standalone and AUv3), from $29.99."
   - text: "Sold as one bundle (€/$599) or as three products: Trumpets, Trombones, and Horns and Tubas."
-peers_checked: 2026-12-09
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Models how brass responds to breath, lip tension, valves and slides; no samples."

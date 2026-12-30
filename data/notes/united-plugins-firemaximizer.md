@@ -14,3 +14,4 @@ For data/listings/united-plugins-firemaximizer.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: United Plugins describes a clipper, saturator, limiter and multiband limiter in one.
+- 2026-12-30 peer check against Weiss MM-1: comparative claims searched, nothing to change (agent loop).

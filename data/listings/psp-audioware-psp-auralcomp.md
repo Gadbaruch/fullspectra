@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 2.0, April 2026: three more compressor types and formats up to 9.1.6 (Rekkerd, The Beat Community)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: immersive
     why: "Compresses surround and Dolby Atmos beds up to 9.1.6."

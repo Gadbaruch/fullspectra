@@ -4,14 +4,14 @@ status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
 how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, four dedicated bass synths and a kick designer."
-updated: 2026-12-29
+updated: 2026-12-30
 sections:
   - heading: Make room
     picks:
       - tool: xfer-lfo-tool
         why: "Ducks the bass under the kick with a curve you draw. Ian Kirkpatrick told Sound On Sound he prefers it to sidechain compression for control over recovery."
-      - tool: brainworx-bx-digital
-        why: "A mid/side EQ with a Mono Maker that collapses the low end to mono below a frequency you set, so the bass stays centred."
+      - tool: nugen-audio-monofilter
+        why: "Narrows the bass to mono below a point you draw, gradually rather than at one frequency, and can realign bass that is out of phase. John Cuniberti starts around 100 Hz (Tape Op)."
   - heading: Keep it steady
     picks:
       - tool: waves-bass-rider

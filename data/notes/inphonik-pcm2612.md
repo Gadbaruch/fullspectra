@@ -14,3 +14,4 @@ For data/listings/inphonik-pcm2612.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/lo-fi-degrade: Inphonik calls it a retro decimator that crushes any sound to 8 bits.
+- 2026-12-30 peer check against Speakers: comparative claims searched, nothing to change (agent loop).
