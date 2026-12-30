@@ -25699,8 +25699,9 @@
     "https://www.soundonsound.com/reviews/leapwing-audio-dynone-v3"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "leapwing-dynone"
   },
   {
    "name": "Clipper",
@@ -25712,8 +25713,9 @@
     "https://www.gearnews.com/softube-widener-and-clipper/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-clipper"
   },
   {
    "name": "Widener",
@@ -25725,8 +25727,9 @@
     "https://www.gearnews.com/softube-widener-and-clipper/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "softube-widener"
   },
   {
    "name": "Klirrton Grindstein",
@@ -25738,8 +25741,9 @@
     "https://www.gearnews.com/audiority-klirrton-grindstein-chainsaw-massacre-tones-for-death-metal/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiority-klirrton-grindstein"
   },
   {
    "name": "VPRE-73",
@@ -25751,8 +25755,9 @@
     "https://www.gearnews.com/black-rooster-audio-outs-vpre-73-affordable-neve-1073-preamp-emulation/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "black-rooster-audio-vpre-73"
   },
   {
    "name": "GA-GT2",
@@ -25764,8 +25769,9 @@
     "https://www.soundonsound.com/news/black-rooster-audio-release-ga-gt2"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "black-rooster-audio-ga-gt2"
   },
   {
    "name": "Reelight PRO",
@@ -25777,8 +25783,9 @@
     "https://www.gearnews.com/tone-empire-reelight-pro-aims-to-reinvent-the-reel/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "tone-empire-reelight-pro"
   },
   {
    "name": "Tape Suite",
@@ -25790,8 +25797,9 @@
     "https://www.musicradar.com/music-tech/plugins/uvi-tape-suite-review"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "uvi-tape-suite"
   },
   {
    "name": "Aligner",
@@ -25803,8 +25811,9 @@
     "https://www.synthtopia.com/content/2023/05/31/nugen-audio-releases-aligner-plug-in/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "nugen-audio-aligner"
   },
   {
    "name": "Loudness",
@@ -25816,8 +25825,9 @@
     "https://bedroomproducersblog.com/2023/11/12/goodhertz-loudness/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "goodhertz-loudness"
   },
   {
    "name": "FireSpacer",
@@ -25829,8 +25839,9 @@
     "https://www.soundonsound.com/news/united-plugins-firesonic-release-firespacer"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-firespacer"
   },
   {
    "name": "Transformer",
@@ -25842,8 +25853,9 @@
     "https://www.gearnews.com/digital-brain-instruments-transformer-is-a-sample-mangler-and-vst-host/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "digital-brain-instruments-transformer"
   },
   {
    "name": "RX950 Classic AD/DA Converter",

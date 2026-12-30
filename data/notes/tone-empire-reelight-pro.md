@@ -1,0 +1,16 @@
+# Reelight Pro: curator notes
+
+For data/listings/tone-empire-reelight-pro.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Version 3 is current, but no release date for it was found, so the launch month stands in.
+- Rekkerd names the machines (Ampex ATR 700, Studer A812 and A80, TEAC A-2300 SD, Telefunken M20, Revox B77 mk2); Gearnews says the makers didn’t reveal them and the product page doesn’t either.
+- Tone Empire’s newer page art may show version 3; the older videos show earlier versions.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: the maker files it as “tape saturation and compression”.

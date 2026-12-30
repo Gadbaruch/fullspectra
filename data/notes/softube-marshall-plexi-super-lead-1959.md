@@ -15,3 +15,4 @@ For data/listings/softube-marshall-plexi-super-lead-1959.md. Never shown on the 
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the maker calls it a guitar amp emulation.
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: comparative claims searched, nothing to change (agent loop).

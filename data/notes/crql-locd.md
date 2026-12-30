@@ -34,3 +34,4 @@ For data/listings/crql-locd.md. Never shown on the site.
 - 2026-12-30 peer check against Cryostasis and Frostbite 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Transformer: comparative claims searched, nothing to change (agent loop).

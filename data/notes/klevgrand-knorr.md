@@ -12,3 +12,4 @@ For data/listings/klevgrand-knorr.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: Klevgrand says it “adds overtones” in a way ordinary distortion can’t.
+- 2026-12-30 peer check against VPRE-73 and Reelight Pro: comparative claims searched, nothing to change (agent loop).

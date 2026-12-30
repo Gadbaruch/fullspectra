@@ -1,0 +1,15 @@
+# Loudness: curator notes
+
+For data/listings/goodhertz-loudness.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Bedroom Producers Blog’s launch article (12 Nov 2023) refused our request (403), so it isn’t in the mentions.
+- Goodhertz has no video for it that we found.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: it is a gain tool with full loudness metering; Goodhertz’s page title leads with LUFS and true peak metering.

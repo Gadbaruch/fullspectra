@@ -1,0 +1,15 @@
+# VPRE-73: curator notes
+
+For data/listings/black-rooster-audio-vpre-73.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price not shown to us ($29 regular at launch in 2017).
+- A separate Halloween Edition exists, with a crank control and a sweepable low cut.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: the maker calls it a “vintage preamp plugin” and sells it for harmonic saturation.

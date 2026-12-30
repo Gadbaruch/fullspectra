@@ -14,3 +14,4 @@ For data/listings/kilohearts-snap-heap.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Kilohearts calls it an “effects playground” and a modular host for its effects.
 - 2026-12-30 peer check against Effectrix 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Tape Suite: comparative claims searched, nothing to change (agent loop).

@@ -15,3 +15,4 @@ For data/listings/bogren-digital-ampknob-revc.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the maker calls it a guitar amp plug-in.
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: comparative claims searched, nothing to change (agent loop).

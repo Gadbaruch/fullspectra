@@ -1,0 +1,16 @@
+# Aligner: curator notes
+
+For data/listings/nugen-audio-aligner.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Two demo titles call it free: it was given away for a limited time, and now costs $49.
+- An earlier version went to NUGEN subscribers before the public release.
+- Other shelves: Routing (beside SigMod) or Stereo imaging (beside PSP stereoAligner2); filed beside Waves Sub Align.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: the maker calls it a “phase alignment tool”, and this category holds phase tools such as Sub Align.

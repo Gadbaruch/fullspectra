@@ -16,3 +16,4 @@ For data/listings/audiority-solidus-vs8100.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the maker calls it a solid state amplifier plug-in.
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: comparative claims searched, nothing to change (agent loop).

@@ -23,6 +23,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "No dated changelog found; this is the launch month"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: aggressive
   why: "Clip and Saturate push hard."

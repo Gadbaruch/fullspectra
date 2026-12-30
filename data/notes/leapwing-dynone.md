@@ -1,0 +1,15 @@
+# DynOne: curator notes
+
+For data/listings/leapwing-dynone.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: MusicTech (August 2018) says the original came out “last year”; no month found.
+- Industry use rests on endorsements (two on the maker’s page), so not marked staple.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/multiband: the maker calls it a “parallel multi-band dynamics processor”.

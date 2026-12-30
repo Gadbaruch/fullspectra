@@ -1,0 +1,15 @@
+# Tape Suite: curator notes
+
+For data/listings/uvi-tape-suite.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dated update found, so the launch month stands in.
+- Other shelves: Delay, Modulation or Saturation & distortion for the single plug-ins.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: UVI sells it as a suite of four different effect plug-ins.

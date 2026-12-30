@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2021-11"
 last_update_note: "Launch month; no changelog for this plug-in found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Models eleven real Celestion speakers."

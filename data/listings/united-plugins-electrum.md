@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021-06"
 last_update_note: "Launch month; the maker’s page gives no version or date"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: high-level
     why: "Input level and tone matching can be set by listening to you play."

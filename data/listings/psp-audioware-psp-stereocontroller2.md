@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-06"
 last_update_note: "Launch; no dated changelog found"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Corrects balance, width and timing instead of adding colour."

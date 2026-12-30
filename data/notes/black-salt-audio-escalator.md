@@ -16,3 +16,4 @@ For data/listings/black-salt-audio-escalator.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Black Salt’s page title is “Saturation Plugin”.
 - 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Knorr and Harmonic Maximizer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against VPRE-73 and Reelight Pro: comparative claims searched, nothing to change (agent loop).

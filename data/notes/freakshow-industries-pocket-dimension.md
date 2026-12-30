@@ -15,3 +15,4 @@ For data/listings/freakshow-industries-pocket-dimension.md. Never shown on the s
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: MusicRadar quotes the maker’s “XY-style granular time portal”.
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Transformer: comparative claims searched, nothing to change (agent loop).

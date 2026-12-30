@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-07"
 last_update_note: "Version 1.3.1, July 2025 (changelog on the product page)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: bright
     why: "Lifts presence and air with added harmonics."

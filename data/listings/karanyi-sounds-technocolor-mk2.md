@@ -22,6 +22,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "MK2 went on sale in the maker’s shop on 25 Nov 2026"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: lo-fi
   why: "Sampler, tape and radio colours."

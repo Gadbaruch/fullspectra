@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2020-05"
 last_update_note: "Launch month; the maker’s page gives no version or date"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: high-level
     why: "Whole effect chains sit behind one Finisher knob."

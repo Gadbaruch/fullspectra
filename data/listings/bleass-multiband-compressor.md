@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Version 1.3.1 on the App Store, 25 June 2026; no date found for the desktop build"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: "Three coloured bands show level and thresholds side by side."

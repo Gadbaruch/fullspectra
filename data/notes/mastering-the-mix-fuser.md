@@ -13,3 +13,4 @@ For data/listings/mastering-the-mix-fuser.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under EQ & filter, beside Trackspacer and Curves Resolve: Mastering The Mix describes dynamic turning-down of clashing frequencies.
+- 2026-12-30 peer check against FireSpacer: comparative claims searched, nothing to change (agent loop).
