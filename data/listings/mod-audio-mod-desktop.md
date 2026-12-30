@@ -28,7 +28,7 @@ differentiators:
   - {"text": "Comes with over 200 plug-ins: amps, drives, delays, reverbs, synths, loopers, and MIDI and control-voltage tools."}
   - {"text": "Finds amp captures on Tone3000 from inside the app and loads them into its Neural Amp Modeler pedal."}
   - {"text": "Hosts LV2 plug-ins only, but itself runs in a DAW as VST3, AU, CLAP or LV2."}
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: "none found"
 risk_label: "none"

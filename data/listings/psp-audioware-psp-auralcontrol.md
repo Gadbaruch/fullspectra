@@ -22,6 +22,7 @@ first_release_confidence: "high"
 last_update: "2022-08"
 last_update_note: "Now at version 1.3.0 (KVR); its date was not found, so this is the launch month"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: "hands-on"
   why: "A fader, three knobs and three buttons for each channel."

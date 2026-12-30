@@ -16,3 +16,4 @@ For data/listings/dsoniq-realphones-2.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Metering & analysis beside SoundID Reference, the closest tool; Stereo & imaging, where the Waves Nx rooms sit, is the alternative.
 - 2026-12-30 peer check against 2BC multiCORR: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Aligner and Loudness: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against 4U+ BlindTest, Jotter, K-Meter, Visualizer, Perception AB: comparative claims searched, nothing to change (agent loop).

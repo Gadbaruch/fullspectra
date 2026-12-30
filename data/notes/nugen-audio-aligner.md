@@ -14,3 +14,4 @@ For data/listings/nugen-audio-aligner.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: the maker calls it a “phase alignment tool”, and this category holds phase tools such as Sub Align.
+- 2026-12-30 peer check against 4U+ BlindTest, Jotter, K-Meter, Visualizer, Perception AB: comparative claims searched, nothing to change (agent loop).

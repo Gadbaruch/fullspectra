@@ -23,7 +23,7 @@ differentiators:
   - text: "Up to 16 MIDI instrument channels and 16 audio inputs, set up as MIDI-only, audio-only or hybrid racks."
   - text: "Layers and splits across 88 keys with velocity zones, plus songs, scenes and a STAGE view for playing live."
   - text: "Has its own WAV/MP3 backing-track player, with loop and level controls."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: live
     why: "Made for stage use."

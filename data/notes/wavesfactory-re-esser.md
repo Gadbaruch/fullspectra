@@ -41,3 +41,4 @@ For data/listings/wavesfactory-re-esser.md. Never shown on the site.
 - 2026-12-29 peer check against smart:gate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Type X, DS-10 Drum Shaper and Punctuate: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against DSR: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against BLEASS Sidekick: comparative claims searched, nothing to change (agent loop).

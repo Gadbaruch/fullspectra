@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Replaces or layers recorded drum hits, handling ghost notes and bleed."
   - text: "For fixing recorded drums rather than programming beats."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: realistic
     why: "Handles ghost notes, bleed and dynamics."

@@ -1,0 +1,15 @@
+# BLEASS Sidekick: curator notes
+
+For data/listings/bleass-sidekick.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The product picture shows version 1.1.1 of the desktop plug-in.
+- Only the maker’s own demos were picked.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers: ducking is its core; the maker lists it under Creative Effects. Drum synths was the other option.

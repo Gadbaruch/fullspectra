@@ -26,3 +26,4 @@ For data/listings/tobias-erichsen-loopmidi.md. Never shown on the site.
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
 - 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against PSP auralControl: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Gaffel: comparative claims searched, nothing to change (agent loop).

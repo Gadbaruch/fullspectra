@@ -1,0 +1,15 @@
+# Visualizer: curator notes
+
+For data/listings/nugen-audio-visualizer.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- First release: KVR has beta news before Sound On Sound’s January 2008 review; 2007 is our reading, not a stated date.
+- “Used by” is from quotes on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: “audio analysis” on the maker’s page.

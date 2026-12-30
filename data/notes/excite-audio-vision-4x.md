@@ -28,3 +28,4 @@ For data/listings/excite-audio-vision-4x.md. Never shown on the site.
 - 2026-12-29 peer check against Realphones 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against 2BC multiCORR: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Aligner and Loudness: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against 4U+ BlindTest, Jotter, K-Meter, Visualizer, Perception AB: comparative claims searched, nothing to change (agent loop).

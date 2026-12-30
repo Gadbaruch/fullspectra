@@ -1,0 +1,14 @@
+# Jotter: curator notes
+
+For data/listings/nugen-audio-jotter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No category fits notes well; Metering & analysis was chosen because you use it while checking a mix. Routing was the other option.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: the maker lists it under “Loudness & Utilities” and calls it an “annotation utility”.

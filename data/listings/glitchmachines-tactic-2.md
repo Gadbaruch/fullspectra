@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-01"
 last_update_note: "Date of the version 2.0.0 user guide on the maker’s site; no changelog found"
 added: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: glitchy
     why: "Made for broken, stuttering percussion."

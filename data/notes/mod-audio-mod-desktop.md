@@ -15,3 +15,4 @@ For data/listings/mod-audio-mod-desktop.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Plugin hosts: the maker’s launch text calls it a plugin host, and it loads any LV2 plug-in.
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SuperRack Performer, KSHMR Chain: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/fsk-audio-qronicle.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Routing: the maker calls it a utility that bridges the DAW session and what lives outside it.
 - 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against PSP auralControl: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Gaffel: comparative claims searched, nothing to change (agent loop).

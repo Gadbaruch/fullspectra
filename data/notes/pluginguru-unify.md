@@ -31,3 +31,4 @@ For data/listings/pluginguru-unify.md. Never shown on the site.
 - 2026-12-27 differentiators checked against new peer mod-audio-mod-desktop
 - 2026-12-28 peers checked against dubspot-studioport: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against LOWTENCY: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SuperRack Performer, KSHMR Chain: comparative claims searched, nothing to change (agent loop).

@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2024-01"
 last_update_note: "2.0.2, January 2024 (maker’s changelog)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: automatic
     why: "Finds birdsong on its own."

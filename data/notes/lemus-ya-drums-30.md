@@ -14,3 +14,4 @@ For data/listings/lemus-ya-drums-30.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers: its voices play sampled waves from ROM, with filters. Drum synths was the alternative.
 - 2026-12-28 peer check against Bloom Drum Breaks, Vinylistik: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Tactic 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Addictive Trigger: comparative claims searched, nothing to change (agent loop).

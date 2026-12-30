@@ -1,0 +1,16 @@
+# Perception AB: curator notes
+
+For data/listings/meterplugs-perception-ab.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sound On Sound (2021) said VST3 would follow; the maker’s page says only “VST”. VST3 assumed from the maker’s other plug-ins. To confirm.
+- First sold as Perception in June 2014; the date here is the rebuilt version.
+- “Used by” is from quotes on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: beside Metric AB and Ninja AB.

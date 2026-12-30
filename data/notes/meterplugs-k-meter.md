@@ -1,0 +1,17 @@
+# K-Meter: curator notes
+
+For data/listings/meterplugs-k-meter.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sound On Sound notes it is not a full loudness meter: it lacks an integrated value.
+- The picture on the maker’s page still shows version 1.4.3.
+- First release is the public beta, August 2010, from KVR news seen in search results only; the maker was then called Audio Pluggers.
+- The maker’s page features James Wiltshire of The Freemasons in a tutorial; not counted as “Used by”.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: a level meter.

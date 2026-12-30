@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-03"
 last_update_note: "No changelog found; this is the launch month"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: minimal
     why: "A threshold and a range, nothing else."

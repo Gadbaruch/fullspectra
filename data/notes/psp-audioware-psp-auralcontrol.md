@@ -14,3 +14,4 @@ For data/listings/psp-audioware-psp-auralcontrol.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Routing: a channel utility, like NUGEN SigMod there. Alternative: Stereo & imaging, which holds the surround panners.
+- 2026-12-30 peer check against Gaffel: comparative claims searched, nothing to change (agent loop).

@@ -15,3 +15,4 @@ For data/listings/null-audio-lowtency.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by Claude from a link sent by Gad (https://instagram.com/p/Dg3QfQdxX7I/). Filed under workstations/plugin-hosts: it hosts copies of your plug-ins.
+- 2026-12-30 peer check against SuperRack Performer, KSHMR Chain: comparative claims searched, nothing to change (agent loop).

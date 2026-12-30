@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-10"
 last_update_note: "Version 1.2.3 is current but undated; Sound On Sound still had 1.2.1 in Oct 2022, so it is from then or later"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Turns noise down with gates, without altering phase."

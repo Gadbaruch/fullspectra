@@ -14,3 +14,4 @@ For data/listings/boom-library-debird.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under utilities/audio-editors: a repair tool, filed with Acon Digital’s Restoration Suite; noise reducers for voice sit in Pitch & vocal.
+- 2026-12-30 peer check against Batch Pro 2: comparative claims searched, nothing to change (agent loop).

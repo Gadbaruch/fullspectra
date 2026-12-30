@@ -14,3 +14,4 @@ For data/listings/glitchmachines-tactic-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Drum samplers: eight sample slots, a trigger sequencer and a percussion bank. The maker calls it a phrase generator, so Samplers is the alternative.
+- 2026-12-30 peer check against Addictive Trigger: comparative claims searched, nothing to change (agent loop).

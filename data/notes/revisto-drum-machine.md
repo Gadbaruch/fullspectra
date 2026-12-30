@@ -16,3 +16,4 @@ For data/listings/revisto-drum-machine.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Drum samplers: it sequences samples, your own included; Grooveboxes was the alternative.
 - 2026-12-28 peer check against lemus-em-drums-12, lemus-ya-drums-30: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against Tactic 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Addictive Trigger: comparative claims searched, nothing to change (agent loop).
