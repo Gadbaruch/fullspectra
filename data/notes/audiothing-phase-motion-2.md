@@ -14,3 +14,4 @@ For data/listings/audiothing-phase-motion-2.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it a stereo phaser.
 - 2026-12-30 peer check against Things – Motor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Retronaut: comparative claims searched, nothing to change (agent loop).

@@ -22,7 +22,7 @@ first_release_confidence: "medium"
 last_update: "2023-10"
 last_update_note: "Native version listed on UA's store from October 2023 (store publication date); later version dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: "warm"
     why: "Tube make-up gain and transformers colour the sound even with the bands off."

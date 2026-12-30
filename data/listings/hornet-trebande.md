@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-12"
 last_update_note: "Launch month (Rekkerd, 22 Dec 2023); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: warm
     why: "Adds a little saturation along with the EQ."

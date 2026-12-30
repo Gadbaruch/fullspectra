@@ -13,3 +13,4 @@ For data/listings/united-plugins-cryostasis.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: the maker calls it a spectral inertia effect.
 - 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).

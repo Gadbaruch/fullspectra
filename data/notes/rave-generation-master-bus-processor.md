@@ -28,3 +28,4 @@ For data/listings/rave-generation-master-bus-processor.md. Never shown on the si
 - 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Grand Finale 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Finisher VOODOO, Multipass, Snap Heap, Artillery 2, BLEASS Motion FX, Tube-Tech Blue Tone: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Effectrix 2: comparative claims searched, nothing to change (agent loop).

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2023-10"
 last_update_note: "Launch month; version 1.1 (Apple Silicon, VST3) came later, date not confirmed"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: playful
     why: "A cow, the moon and cheese on the panel."

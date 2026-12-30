@@ -14,3 +14,4 @@ For data/listings/freakshow-industries-dumpster-fire.md. Never shown on the site
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/pitch-vocal: Freakshow titles its page Nightmare Shifter; MusicRadar and Plugin Boutique call it a pitch shifter.
 - 2026-12-30 peer check against Crystals, BLEASS Slow Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Dehumaniser 2: comparative claims searched, nothing to change (agent loop).

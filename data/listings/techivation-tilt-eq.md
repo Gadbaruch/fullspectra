@@ -29,7 +29,7 @@ differentiators:
   - text: "A Range control sets where the tilt crosses from cut to boost, and how steeply."
   - text: "Works in left/right or mid/side, with a slider that leans the effect towards one channel."
   - text: "Free, with low-cut and high-cut filters and fixed gain compensation built in."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

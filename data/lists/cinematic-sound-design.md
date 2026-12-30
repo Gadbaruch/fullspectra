@@ -4,7 +4,7 @@ status: approved
 group: sound-design
 premise: "Sounds for picture: textures, impacts, ambiences and movement, from real recordings or built from scratch."
 how_picked: "Picked for each step of the job: recorded source material, tools that generate or find sounds, cleanup for location recordings, and placing it all in space. Two are free."
-updated: 2026-12-22
+updated: 2026-12-30
 sections:
   - heading: Recorded source material
     picks:
@@ -30,6 +30,8 @@ sections:
         why: "Made for film, game and TV sound design: spectral warp, pitch and frequency shift and reverb for creature voices, drones and shifted tails."
       - tool: krotos-reformer-pro
         why: "Perform foley instead of editing it: move, rustle or breathe into a mic and it plays cloth, footsteps or animal sounds in time with you."
+      - tool: krotos-dehumaniser-2
+        why: "Growl into a mic and get a creature: pitch, granular and convolution blocks you wire together. Used on the demon’s growls in The Nun, per A Sound Effect."
       - tool: horror-engine
         why: "Nine modelled horror instruments on one resonant box, free."
   - heading: Clean and place
@@ -38,8 +40,6 @@ sections:
         why: "Learns a noiseprint, then removes hiss, air conditioning and other broadband noise from a recording."
       - tool: waves-doppler
         why: "Simulates a moving source: set the pitch change, speed and distance, and the sound passes the listener."
-      - tool: waves-b360-ambisonics-encoder
-        why: "Mixes mono, stereo and surround tracks into Ambisonics B-format for 360° video and VR projects."
       - tool: steinberg-nuendo
         why: "Everything in Cubase plus post tools: ADR, dialogue editing, video tracks, immersive mixing and links to game-audio middleware."
 ---

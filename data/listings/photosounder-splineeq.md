@@ -30,7 +30,7 @@ differentiators:
   - text: "Gains run from +60 dB down to complete silence, with a built-in limiter for the extremes."
   - text: "Three knobs move the whole curve at once: slide it by up to 10 octaves, raise or lower it, or scale and flip it."
   - text: "The free version can be tried on your own files in the browser before installing."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

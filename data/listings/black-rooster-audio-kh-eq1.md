@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2021-05
 last_update_note: Launch month (the maker’s news page); no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: warm
     why: Adds harmonics band by band.

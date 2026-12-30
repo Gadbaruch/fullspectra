@@ -13,3 +13,4 @@ For data/listings/eventide-crystals.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: Eventide calls it “Pitch Shifter with Reverb and Delay”.
+- 2026-12-30 peer check against Dehumaniser 2: comparative claims searched, nothing to change (agent loop).

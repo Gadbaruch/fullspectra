@@ -1,0 +1,14 @@
+# Knorr: curator notes
+
+For data/listings/klevgrand-knorr.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The iPad price was read during the holidays and may be a sale; the launch articles gave $9.99.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: Klevgrand says it “adds overtones” in a way ordinary distortion can’t.

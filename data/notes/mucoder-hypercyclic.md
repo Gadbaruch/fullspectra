@@ -15,3 +15,4 @@ For data/listings/mucoder-hypercyclic.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: its main use is generating MIDI for other instruments.
 - 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Groove Shaper: comparative claims searched, nothing to change (agent loop).

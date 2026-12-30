@@ -1,0 +1,16 @@
+# Retronaut: curator notes
+
+For data/listings/united-plugins-retronaut.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price: launch news gave $89 and Sound On Sound $95; the store showed only euros to us.
+- Other shelf: Lo-fi & degrade.
+- Quotes on the maker’s page are from lesser-known artists, so none are listed.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it “a multi-voice vibrato and chorus with LoFi effects” and says its heart is modulation.

@@ -69,3 +69,4 @@ For data/listings/waves-loair.md. Never shown on the site.
 - 2026-12-30 differentiator reworded after MBassador, which also works on surround tracks, joined the category (agent loop, listings)
 - 2026-12-30 peer check against Technocolor MK2, PSP Saturator, Escalator, PSP BinAmp and Spicerack: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Knorr and Harmonic Maximizer: comparative claims searched, nothing to change (agent loop).

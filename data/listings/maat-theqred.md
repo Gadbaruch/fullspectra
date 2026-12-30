@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "2.0.0, February 2026 (file date of the maker’s installer; no version history found)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Linear phase: tone changes without phase shift."

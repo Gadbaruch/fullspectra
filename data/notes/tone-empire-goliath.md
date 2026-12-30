@@ -15,3 +15,4 @@ For data/listings/tone-empire-goliath.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: saturation, dynamics and EQ in one window, sold as a retro channel at launch. Saturation & distortion is the alternative.
 - 2026-12-30 peer check against QuickBass: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Voxessor and Autoformer: comparative claims searched, nothing to change (agent loop).

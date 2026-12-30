@@ -13,3 +13,4 @@ For data/listings/softube-tube-tech-blue-tone.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Softube calls it a “tone-enhancer” that joins multiband compression and EQ.
+- 2026-12-30 peer check against Effectrix 2: comparative claims searched, nothing to change (agent loop).

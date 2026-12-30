@@ -27,7 +27,7 @@ keywords:
   - k: experimental
     why: "Dynamic reversal turns loud parts down and quiet parts up for envelope-flipping effects."
 differentiators:
-  - text: "The only tool in this category with dynamic reversal: negative ratios make louder input come out quieter, flipping a sound's envelope."
+  - text: "Dynamic reversal is a main function here, not an extreme limiter setting: negative ratios make louder input come out quieter, flipping a sound's envelope."
   - text: "One Function knob sweeps from heavy expansion through 1:1 to infinite compression and on into negative ratios."
   - text: "Separate Gain Limit and Atten Limit knobs cap how far it can boost or cut, so expansion and reversal stay within set bounds."
   - text: "Models Eventide's own Omnipressor rack unit from the early 1970s, which the company reissued as hardware in 2024."

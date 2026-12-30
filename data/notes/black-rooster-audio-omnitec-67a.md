@@ -29,3 +29,4 @@ For data/listings/black-rooster-audio-omnitec-67a.md. Never shown on the site.
 - 2026-12-30 peer check against MBassador, Bass XXL and LUXE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Technocolor MK2, PSP Saturator, Escalator, PSP BinAmp and Spicerack: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Knorr and Harmonic Maximizer: comparative claims searched, nothing to change (agent loop).

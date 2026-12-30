@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Version 1.03, 14 Feb 2023 (developer’s downloads page)"
 added: &id001 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: experimental
   why: "Hides what its controls do on purpose."

@@ -3,7 +3,7 @@ title: "Low end is mud? Sub, kick and bass tools"
 status: approved
 group: fix
 premise: "For when the bottom of a mix is boomy, the kick and bass fight, or the bass vanishes on small speakers."
-how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, four dedicated bass synths and a kick designer."
+how_picked: "Only tools aimed at the low end: making room between kick and bass, keeping bass centred and steady, making it heard on small speakers, adding sub, three dedicated bass synths and a kick designer."
 updated: 2026-12-30
 sections:
   - heading: Make room
@@ -12,6 +12,8 @@ sections:
         why: "Ducks the bass under the kick with a curve you draw. Ian Kirkpatrick told Sound On Sound he prefers it to sidechain compression for control over recovery."
       - tool: nugen-audio-monofilter
         why: "Narrows the bass to mono below a point you draw, gradually rather than at one frequency, and can realign bass that is out of phase. John Cuniberti starts around 100 Hz (Tape Op)."
+      - tool: mastering-the-mix-fuser
+        why: "Shows in red and yellow where the kick covers the bass, then turns down only those frequencies while they overlap. Can also rotate the phase of layered kicks and basses until they line up."
   - heading: Keep it steady
     picks:
       - tool: waves-bass-rider
@@ -42,8 +44,6 @@ sections:
         why: "Moog's own software bass synth: two layers, each with two oscillators and a sub-oscillator that has a filter of its own. Also on iPad."
       - tool: arturia-pure-sub
         why: "Shapes the fundamental, harmonics and texture separately, then its Sub Processor keeps the low end clean after heavy processing."
-      - tool: gforce-novation-bass-station
-        why: "A software Novation Bass Station made with Novation: the 1993 analogue bass synth, extended with a sub oscillator and more voices."
       - tool: future-audio-workshop-sublab
         why: "A sub-bass instrument for 808s that layers a synth, a sampler and X-Sub, a sub oscillator meant to stay audible on any speaker."
 ---

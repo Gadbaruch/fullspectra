@@ -14,3 +14,4 @@ For data/listings/sonic-charge-bitspeek.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/pitch-vocal: Sonic Charge describes a speech codec effect for vocoder and talkbox sounds.
 - 2026-12-30 peer check against Crystals, BLEASS Slow Machine: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Dehumaniser 2: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,17 @@
+# Valley People Dyna-mite: curator notes
+
+For data/listings/softube-valley-people-dyna-mite.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price: $149 regular in 2019 (MusicTech); the store showed only euros to us.
+- Universal Audio sells its own UAD build, made by Softube; UAD demo videos were left out.
+- Other shelf: Gates, de-essers & shapers.
+- Tape Op’s review is undated on the page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Compressors: Softube calls it “a fireball compressor, expander, and de-esser too”, built around limiting.

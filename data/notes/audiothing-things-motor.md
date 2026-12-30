@@ -12,3 +12,4 @@ For data/listings/audiothing-things-motor.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/modulation: AudioThing calls it a morphing rotor effect with tremolo, vibrato and panner.
+- 2026-12-30 peer check against Retronaut: comparative claims searched, nothing to change (agent loop).

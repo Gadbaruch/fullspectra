@@ -27,3 +27,4 @@ For data/listings/universal-audio-manley-massive-passive.md. Never shown on the 
 - 2026-12-29 peer check against Ultracomb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against LFO-EQ, DeBoom, Sheen Machine, pure:EQ, KH-EQ1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against EQ1A: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against FUSER: comparative claims searched, nothing to change (agent loop).

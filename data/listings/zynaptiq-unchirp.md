@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Version 1.2.0, 15 Dec 2022 (change log on Zynaptiq’s download page)"
 added: &id001 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: transparent
   why: "Aims to remove damage and leave the rest of the sound alone."

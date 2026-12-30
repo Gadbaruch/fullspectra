@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 1.6.3, 22 Apr 2026 (KVR)"
 added: &id001 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: visual
   why: "You draw the LFO shapes on a big display."

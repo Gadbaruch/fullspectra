@@ -1,0 +1,15 @@
+# Effectrix 2: curator notes
+
+For data/listings/sugar-bytes-effectrix-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Sugar Bytes names artists for the first Effectrix, not for this version, so none are listed.
+- The first Effectrix is still sold; it has no listing of its own.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Sugar Bytes describes a “32-step effect sequencer” with 14 effects.

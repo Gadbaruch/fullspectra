@@ -39,3 +39,4 @@ For data/listings/wholetone-games-i-cant-believe-its-not-music.md. Never shown o
 - 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Groove Shaper: comparative claims searched, nothing to change (agent loop).
