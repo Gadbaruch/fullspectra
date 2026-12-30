@@ -34,7 +34,7 @@ differentiators:
   - text: A 12 by 12 grid sends each incoming note to any other, so you can turn every D into an F.
   - text: Listens to the audio to find its key, then moves the notes to another key or scale.
   - text: Handles up to 16 channels, so it runs on surround and immersive tracks such as 7.1.4.
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

@@ -66,3 +66,4 @@ For data/listings/waves-loair.md. Never shown on the site.
 - 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Green Reaper GR9, FURY, Devastor 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 differentiator reworded after MBassador, which also works on surround tracks, joined the category (agent loop, listings)

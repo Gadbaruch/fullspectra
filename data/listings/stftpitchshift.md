@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "v1.1.5, 19 Jul 2026 (GitHub Releases); v1.1 moved to JUCE 8"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: real-time
     why: "Shifts live input, with a low-latency mode tied to the block size."

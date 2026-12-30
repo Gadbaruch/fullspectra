@@ -13,3 +13,4 @@ For data/listings/d16-devastor-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: D16 calls it a multiband distortion unit.
+- 2026-12-30 peer check against MBassador, Bass XXL and LUXE: comparative claims searched, nothing to change (agent loop).

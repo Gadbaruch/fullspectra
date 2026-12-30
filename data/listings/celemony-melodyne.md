@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "5.4.2, adapted to macOS Sequoia; the version history gives no dates"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: detailed
     why: "Every note has its own pitch, vibrato, timing, level and formant."

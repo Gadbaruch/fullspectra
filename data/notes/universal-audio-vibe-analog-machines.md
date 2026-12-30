@@ -60,3 +60,4 @@ For data/listings/universal-audio-vibe-analog-machines.md. Never shown on the si
 - 2026-12-29 peer check against UBERBASS: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against SATV: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Green Reaper GR9, FURY, Devastor 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MBassador, Bass XXL and LUXE: comparative claims searched, nothing to change (agent loop).

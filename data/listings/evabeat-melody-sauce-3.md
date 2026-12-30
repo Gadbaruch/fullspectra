@@ -30,6 +30,7 @@ differentiators:
   - text: "A grid of pads runs from simple to complex and from dark to light; where you click shapes the idea."
   - text: "Hosts your own instrument plug-ins, so its ideas play through your sounds with no MIDI routing."
   - text: "Exports the result as MIDI, or as WAV stems and a full mix."
+peers_checked: 2026-12-30
 tags: []
 industry_use: used by notable artists
 risk_label: none

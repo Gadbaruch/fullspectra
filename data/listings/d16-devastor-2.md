@@ -30,6 +30,7 @@ differentiators:
   - text: "Its three filters are synth-style low-pass, high-pass, band-pass and band-reject types with resonance, not plain EQ bands."
   - text: "Nine routings put the filters before, after or alongside the clipper."
   - text: "One Dynamics knob evens out the input before it clips, and an optional limiter catches the output."
+peers_checked: 2026-12-30
 tags: []
 industry_use: used by notable artists
 risk_label: none

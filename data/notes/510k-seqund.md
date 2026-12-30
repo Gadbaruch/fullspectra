@@ -16,3 +16,4 @@ For data/listings/510k-seqund.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: a MIDI sequencer that needs an instrument to make sound.
 - 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,16 @@
+# PCM2612 Retro Decimator Unit: curator notes
+
+For data/listings/inphonik-pcm2612.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- The desktop version 1.0.1 has no date.
+- Bedroom Producers Blog has a launch article but refuses our page requests (403), so it isn’t linked.
+- Inphonik’s page links the App Store under another id (1558380154); the one used here comes from Apple’s own search.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/lo-fi-degrade: Inphonik calls it a retro decimator that crushes any sound to 8 bits.

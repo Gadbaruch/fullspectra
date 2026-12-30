@@ -29,6 +29,7 @@ differentiators:
   - text: "Has sounds of its own, three sampled instruments at once from an 800 MB library, plus effects and a kick drum."
   - text: "Each instrument can play the whole chord or only the arpeggio, so one pattern becomes several parts."
   - text: "Presets for sounds and sequences load separately, so a rhythm can move to another set of sounds."
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

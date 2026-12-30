@@ -1,0 +1,15 @@
+# Punctuate: curator notes
+
+For data/listings/newfangled-audio-punctuate.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Newfangled’s page says macOS 10.9+, Eventide’s 10.14+; the stricter one is used.
+- The only named user is a quote on the seller’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers: Newfangled calls it an intelligent transient shaper.

@@ -24833,8 +24833,9 @@
     "https://bedroomproducersblog.com/2021/02/27/inphonik-releases-free-pcm2612-retro-decimator-unit/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "inphonik-pcm2612"
   },
   {
    "name": "Things – Motor",
@@ -24846,8 +24847,9 @@
     "https://www.gearnews.com/audiothing-things-motor-hainbachs-intriguing-recreation-of-the-crystal-palace/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-things-motor"
   },
   {
    "name": "MidiShaper",
@@ -24859,8 +24861,9 @@
     "https://www.synthtopia.com/content/2011/05/27/cableguys-midishaper/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "cableguys-midishaper"
   },
   {
    "name": "DUMPSTER FIRE",
@@ -24872,8 +24875,9 @@
     "https://bedroomproducersblog.com/2018/10/31/freakshow-industries-dumpster-fire/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "freakshow-industries-dumpster-fire"
   },
   {
    "name": "Discord4",
@@ -24886,7 +24890,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 30 Dec 2026: audiodamage.com answered 429 to our request; try again later"
   },
   {
    "name": "Pitch 'N Time Pro",
@@ -24899,7 +24904,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 30 Dec 2026: Pro is an AudioSuite plug-in for Pro Tools only and LE runs inside Logic Pro’s and Pro Tools’ own tools, so the single-host rule may exclude both; Gad to decide"
   },
   {
    "name": "UNCHIRP",
@@ -24911,8 +24917,9 @@
     "https://www.soundonsound.com/reviews/zynaptiq-unfilter-unchirp"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "zynaptiq-unchirp"
   },
   {
    "name": "DS-10 Drum Shaper",
@@ -24924,8 +24931,9 @@
     "https://www.musicradar.com/reviews/tech/xln-audio-ds-10-drum-shaper-633822"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "xln-audio-ds-10-drum-shaper"
   },
   {
    "name": "Punctuate",
@@ -24937,8 +24945,9 @@
     "https://www.gearnews.com/eventide-newfangled-update-elevate-bundle-with-saturate-and-punctuate-plug-ins/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "newfangled-audio-punctuate"
   },
   {
    "name": "Type X",
@@ -24950,8 +24959,9 @@
     "https://www.gearnews.com/audiothing-type-audio-enhancer-plug-based-tape-noise-reduction/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "audiothing-type-x"
   },
   {
    "name": "MBassador",
@@ -24963,8 +24973,9 @@
     "https://www.musicradar.com/reviews/meldaproduction-mbassador"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "meldaproduction-mbassador"
   },
   {
    "name": "Bass XXL",
@@ -24976,8 +24987,9 @@
     "https://www.musicradar.com/reviews/denise-audio-bass-xxl-review"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "denise-bass-xxl"
   },
   {
    "name": "LUXE",
@@ -24989,8 +25001,9 @@
     "https://www.gearnews.com/klevgrand-luxe-a-musical-turkey-baster-for-saturation-and-compression/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "klevgrand-luxe"
   },
   {
    "name": "BASS-FACE",
@@ -25003,7 +25016,8 @@
    ],
    "score": 1,
    "status": "queued",
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "reason": "checked 30 Dec 2026: the maker shows prices only in pounds (£15 regular) and listings store dollars or euros; its page also gives no formats. List it when a dollar or euro list price turns up"
   },
   {
    "name": "Bitspeek",
@@ -25015,8 +25029,9 @@
     "https://www.synthtopia.com/content/2011/01/03/sonic-charge-intros-bitspeek-vocoder-effect/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "sonic-charge-bitspeek"
   },
   {
    "name": "Saturate",

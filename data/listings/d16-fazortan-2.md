@@ -30,6 +30,7 @@ differentiators:
   - text: "The LFOs run from 0.01 Hz up to 20 Hz, or lock to the tempo with dotted and triplet values."
   - text: "Four settings of 2, 4, 6 or 8 stages keep it close to classic phasing rather than dense notches."
   - text: "Stereo Phase shifts the sweep between left and right."
+peers_checked: 2026-12-30
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

@@ -37,3 +37,4 @@ For data/listings/instant-audio-tetrasonic.md. Never shown on the site.
 - 2026-12-29 peer check against Delirion, Chorust, Fix Flanger and Doubler: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Waterfall Rotary Speaker: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Fazortan 2, Fix Phaser, Phase Motion 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Things – Motor: comparative claims searched, nothing to change (agent loop).

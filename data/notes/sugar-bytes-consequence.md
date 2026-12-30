@@ -14,3 +14,4 @@ For data/listings/sugar-bytes-consequence.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools beside Thesys: the maker calls it a chord sequencer and arpeggiator with MIDI out. It also has sounds, so Hybrid is the alternative.
+- 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).

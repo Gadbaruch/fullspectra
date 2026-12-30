@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-04
 last_update_note: ShaperBox 3.6.3, the plug-in it runs in (KVR Audio news, 22 Apr 2026, read for our other Shaper listings)
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: You draw pitch as a curve over the waveform.

@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Square waves, tiny samples and old sound chips. Nearly all of it free."
 how_picked: "Browser tools and trackers for writing within old-hardware limits, an easy way into game soundtracks, and two free crushers to make anything sound 8-bit. Everything here is free, except SunVox on phones."
-updated: 2026-12-09
+updated: 2026-12-30
 sections:
   - heading: In the browser
     picks:
@@ -36,8 +36,8 @@ sections:
         why: "A cute console-style editor that writes on a staff; exports WAV and MIDI."
   - heading: Make anything 8-bit
     picks:
-      - tool: xfer-8-bit-shaper
-        why: "Free: crushes the signal to 8 bits through a 'bent' waveshaper, with filters before and after."
+      - tool: inphonik-pcm2612
+        why: "Free: crushes any sound the way the Sega Genesis sound chip played back samples, with the console's own output filter on a switch."
       - tool: xfer-delta-modulator
         why: "Free: a bitcrusher based on the NES console's delta-modulation sample channel, for chiptune crunch on drums or vocals."
       - tool: soraboy

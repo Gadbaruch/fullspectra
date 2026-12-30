@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A breath remover that also runs in Pro Tools, as AAX."
   - text: "Can output only the breaths, and fill reduced spots with room tone."
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: transparent
     why: "Reduces breaths while leaving words untouched."

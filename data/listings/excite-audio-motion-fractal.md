@@ -31,6 +31,7 @@ differentiators:
   - text: "You can draw or record a path for the cursor, then loop it in time with the song as modulation."
   - text: "Adds a 32-step trance gate, a beat repeater and a hall reverb to its two grain engines, in any order."
   - text: "The sound’s own level can move the controls, through an envelope follower."
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

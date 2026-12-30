@@ -33,3 +33,4 @@ For data/listings/offbeat-machines-integrated-amalgamator.md. Never shown on the
 - 2026-12-29 peer check against PEACH: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against POLYLLOP, SEQUND, Tonebank, Hypercyclic, Tonespace: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Melody Sauce 3, Consequence: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).

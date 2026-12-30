@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Year of version 3, estimated from the date in its screenshot's address on the maker's site"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: hands-on
     why: "Attack and sustain each have their own gain and EQ to shape."

@@ -14,3 +14,4 @@ For data/listings/sync-audio-fractiv.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: a buffer and grain engine is at its centre; Plugin Boutique lists it as a multi-effect.
+- 2026-12-30 peer check against UNCHIRP: comparative claims searched, nothing to change (agent loop).

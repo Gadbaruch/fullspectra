@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2022-07"
 last_update_note: "v2.9, build of 26 July 2022 (download file name)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: visual
     why: "Chords and scales are shapes on a coloured grid."

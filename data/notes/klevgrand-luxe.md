@@ -1,0 +1,16 @@
+# LUXE: curator notes
+
+For data/listings/klevgrand-luxe.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- KVR lists the iPad app at $7.99; the App Store shows $5.99, which may be a sale price.
+- Klevgrand writes “VST” without a version; VST3 is assumed from its other plug-ins.
+- Compresses as well as saturates, so Dynamics would also fit.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Klevgrand calls it an audio enhancer: compressor, saturator, enhancer.

@@ -14,3 +14,4 @@ For data/listings/mellowmuse-satv.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: the maker calls it a saturation plug-in.
 - 2026-12-30 peer check against Green Reaper GR9, FURY, Devastor 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MBassador, Bass XXL and LUXE: comparative claims searched, nothing to change (agent loop).

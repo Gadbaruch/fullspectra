@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2024-06"
 last_update_note: "1.0.0, June 2024 (maker’s release notes)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: evolving
     why: "The same blocks return transposed, reversed or changed."

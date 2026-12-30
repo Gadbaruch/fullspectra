@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "iOS version 1.6, 21 Aug 2026 (App Store); desktop version dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: hands-on
     why: "Two XY pads and synth-style knobs to play the pattern live."

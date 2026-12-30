@@ -31,6 +31,7 @@ differentiators:
   - text: "The XY pad sets grain size and position together, and LFOs can link their speed to the grain size."
   - text: "Can be played from a MIDI keyboard or drum pads like a sampler, and runs as a standalone app."
   - text: "Stacks copies of a sound on itself, each with its own direction and pan."
+peers_checked: 2026-12-30
 tags: []
 industry_use: used by notable artists
 risk_label: none

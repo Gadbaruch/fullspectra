@@ -17,7 +17,7 @@ last_update: "2026-06"
 last_update_note: "Waves V17 (24 Jun 2026), the catalogue-wide yearly update: new preset system across all plugins"
 added: 2026-12-07
 differentiators:
-  - text: "The only plugin here that works on surround sources and creates LFE tracks from stereo or 5.0."
+  - text: "Works on surround sources, and is the only plugin here that creates LFE tracks from stereo or 5.0."
   - text: "A subharmonic generator for post-production."
 peers_checked: 2026-12-30
 keywords:

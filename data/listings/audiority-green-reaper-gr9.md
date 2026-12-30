@@ -28,6 +28,7 @@ differentiators:
   - text: "Models the Ibanez Tube Screamer TS9 circuit, with 12 versions of it to switch between."
   - text: "A “To Amp” switch lets each circuit keep its own loudness, for driving an amp simulator placed after it."
   - text: "Adds what the pedal lacks: a noise gate, a mix knob and level controls before and after."
+peers_checked: 2026-12-30
 tags: [emulation]
 industry_use: none found
 risk_label: none

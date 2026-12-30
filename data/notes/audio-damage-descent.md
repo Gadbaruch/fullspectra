@@ -12,3 +12,4 @@ For data/listings/audio-damage-descent.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Spectral & granular: “real-time granular effect plugin” per the developer.
 - 2026-12-29 peer check against Motion: Fractal, Fractiv: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against UNCHIRP: comparative claims searched, nothing to change (agent loop).
