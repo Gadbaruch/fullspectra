@@ -29358,6 +29358,2093 @@
    "slug": "chimera",
    "added": "2026-12-29",
    "new_maker": true
+  },
+  {
+   "name": "Super 808",
+   "developer": "AudioKit Pro",
+   "url": "https://audiokitpro.com/super808/",
+   "why": "release covered by Synthtopia 2026-12-30",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/30/audiokit-pro-releases-super-808-drum-machine-for-iphone-ipad-and-mac/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Natal",
+   "developer": "Matthew Harvey",
+   "url": "https://apps.apple.com/app/id6822092242",
+   "why": "covered by Synthtopia 2026-12-30; App Store release 11 Nov 2026",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "COPRIMIA",
+   "developer": "Trambustissimo",
+   "url": "https://apps.apple.com/us/app/coprimia/id6811014137",
+   "why": "App Store release 25 Dec 2026, covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/coprimia-pairs-subharmonic-synthesis-with-polyrhythmic-sequencing-on-iphone-and-ipad/"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Agent Synth",
+   "developer": "Tal Efronny",
+   "url": "https://agentsynth.app/",
+   "why": "new open-source modular environment covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/agent-synth-is-a-new-open-source-modular-music-environment-with-an-ai-assistant/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "HB-80",
+   "developer": "Hugo Brangwyn",
+   "url": "https://hugobrangwyn.com/",
+   "why": "CS-80 style synth covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/hb-80-emulates-the-yamaha-cs-80-with-mpe-and-80-patches/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: hugobrangwyn.com refuses our requests (403)"
+  },
+  {
+   "name": "Kult",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/kult",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/kult"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Abyss",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/abyss",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/abyss"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Kontrast",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/kontrast",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/kontrast"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Zyklop",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/zyklop",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/zyklop"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Chop Suey",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/chop-suey",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/chop-suey"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Love",
+   "developer": "Dawesome",
+   "url": "https://www.tracktion.com/products/love",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/love"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Waverazor",
+   "developer": "MOK",
+   "url": "https://www.tracktion.com/products/waverazor",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/waverazor"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "SpaceCraft",
+   "developer": "Delta-V Audio",
+   "url": "https://www.tracktion.com/products/spacecraft",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/spacecraft"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Theia",
+   "developer": "Tracktion",
+   "url": "https://www.tracktion.com/products/theia",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/theia"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Horizen",
+   "developer": "Tracktion",
+   "url": "https://www.tracktion.com/products/horizen",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.tracktion.com/products/horizen"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MC2000",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/mc2000/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/mc2000/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "4030 Retro Compressor",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/4030-retro/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/4030-retro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "6030 Ultimate Compressor",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/6030-ultimate/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/6030-ultimate/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SPC2000",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/spc2000/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/spc2000/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "CompressorBank",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/compressor-bank/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/compressor-bank/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ML8000",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/ml8000/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/ml8000/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ML4000",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/ml4000/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/ml4000/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "AE600",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/ae600/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/ae600/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "AE400",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/ae400/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/ae400/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Revolver",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/revolver/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/revolver/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "NF575",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/nf575/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/nf575/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Channel G",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/channel-g/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/channel-g/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Analog Channel",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/analog-channel/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/analog-channel/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "FutzBox",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/futzbox/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/futzbox/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "DE555",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/de555/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/de555/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "NR800",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/nr800/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/nr800/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "6050 Ultimate Channel Strip",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/6050-ultimate-channel-strip/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://mcdsp.com/plugin-index/6050-ultimate-channel-strip/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ISL",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/isl/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/isl/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SEQ-S",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/seq-s/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/seq-s/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Stereoplacer",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/stereoplacer/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/stereoplacer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Halo Upmix",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/haloupmix/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/haloupmix/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "LM-Correct",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/lm-correct/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/lm-correct/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "AB Assist 2",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/abassist2/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/abassist2/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "VisLM",
+   "developer": "NUGEN Audio",
+   "url": "https://nugenaudio.com/vislm/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://nugenaudio.com/vislm/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "GX-80",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/gx-80",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/gx-80"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "DW-8K",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/dw-8k-synthesizer",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/dw-8k-synthesizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "P-10",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/p-10",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/p-10"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "CA2600",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/ca2600",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/ca2600"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Surrealistic MG-1 Plus",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/surrealistic-mg-1-plus",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/surrealistic-mg-1-plus"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Sines",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/sines",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/sines"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Stardust 201",
+   "developer": "Cherry Audio",
+   "url": "https://cherryaudio.com/products/stardust-201",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://cherryaudio.com/products/stardust-201"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "The BUTTON",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/button",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/button"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "The Ghost Limiter",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/ghostlimiter",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/ghostlimiter"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "4WAY Delay",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/4waydelay",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/4waydelay"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "VOIID",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/voiid",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/voiid"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Tonband Tape Panner",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/tonbandtapepanner",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/tonbandtapepanner"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "ARTFCT",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/artfcttape",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/artfcttape"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "SADturator",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/sadturator",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/sadturator"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Record Breaker",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/recordbreaker",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/recordbreaker"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Ballpoint",
+   "developer": "Fischer Music Club",
+   "url": "https://fischermusicclub.com/plugins/p/ballpoint",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://fischermusicclub.com/plugins/p/ballpoint"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "entropy:EQ+",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/entropyeq/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.sonible.com/products/entropyeq/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "proximity:EQ+",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/proximityeq/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.sonible.com/products/proximityeq/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "true:balance",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/truebalance/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.sonible.com/products/truebalance/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "true:level",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/truelevel/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.sonible.com/products/truelevel/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP VintageWarmer2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-vintagewarmer2",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-vintagewarmer2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP FETpressor",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-fetpressor",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-fetpressor"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP oldTimerMB",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-oldtimermb",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-oldtimermb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP MasterComp",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-mastercomp",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-mastercomp"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP BussPressor",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-busspressor",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-busspressor"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP 608MD",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-608md",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-608md"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP McQ",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-mcq",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-mcq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP SpringBox",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-springbox",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-springbox"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP PianoVerb2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-pianoverb",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-pianoverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP HertzRider2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-hertzrider2",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-hertzrider2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP L'otary2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-lotary2",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-lotary2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP Echo",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-echo",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-echo"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "PSP MasterQ2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-masterq2",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-masterq2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "BlueAsh SC-5",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/blueash_sc-5",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blackroosteraudio.com/en/products/blueash_sc-5"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "VEQ-5",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/veq-5",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blackroosteraudio.com/en/products/veq-5"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "VEQ-1P",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/veq-1p",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blackroosteraudio.com/en/products/veq-1p"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Edelweiss '72",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/edelweiss72",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blackroosteraudio.com/en/products/edelweiss72"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Magnetite",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/magnetite",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blackroosteraudio.com/en/products/magnetite"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SquashIt",
+   "developer": "Klevgrand",
+   "url": "https://klevgrand.com/products/squashit",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://klevgrand.com/products/squashit"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Kuvert",
+   "developer": "Klevgrand",
+   "url": "https://klevgrand.com/products/kuvert",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://klevgrand.com/products/kuvert"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "DAW Cassette",
+   "developer": "Klevgrand",
+   "url": "https://klevgrand.com/products/dawcassette",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://klevgrand.com/products/dawcassette"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Silencer",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/silencer/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blacksaltaudio.com/silencer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "CR-1",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/cr-1/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blacksaltaudio.com/cr-1/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "BSA Clipper",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/clipper/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blacksaltaudio.com/clipper/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "TeloFi",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/telofi/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blacksaltaudio.com/telofi/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Oxygen",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/oxygen/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://blacksaltaudio.com/oxygen/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SpecCraft",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/speccraft",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.threebodytech.com/en/products/speccraft"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Transi-Q",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/transiq",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.threebodytech.com/en/products/transiq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Sapphire Drive",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/sapphiredrive",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.threebodytech.com/en/products/sapphiredrive"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Future DS",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/futureds",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.threebodytech.com/en/products/futureds"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Tape Vibe",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/tapevibe",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.threebodytech.com/en/products/tapevibe"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Maselec MEA-2",
+   "developer": "Relab Development",
+   "url": "https://relabdevelopment.com/mea-2",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://relabdevelopment.com/mea-2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Sonsig Rev-A",
+   "developer": "Relab Development",
+   "url": "https://relabdevelopment.com/sonsig-rev-a",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://relabdevelopment.com/sonsig-rev-a"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Q82",
+   "developer": "Relab Development",
+   "url": "https://relabdevelopment.com/q82",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://relabdevelopment.com/q82"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Maselec MLA-4",
+   "developer": "Relab Development",
+   "url": "https://relabdevelopment.com/mla-4",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://relabdevelopment.com/mla-4"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Carve EQ",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/carve_eq",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/carve_eq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Slice EQ",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/slice_eq",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/slice_eq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Disperser",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/disperser",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/disperser"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Filter Table",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/filter_table",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/filter_table"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Faturator",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/faturator",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/faturator"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Shaper Table",
+   "developer": "Kilohearts",
+   "url": "https://kilohearts.com/products/shaper_table",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://kilohearts.com/products/shaper_table"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Soul Squash",
+   "developer": "Tone Empire",
+   "url": "https://tone-empire.com/shop/soulsquash/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://tone-empire.com/shop/soulsquash/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "REPLX-1",
+   "developer": "Tone Empire",
+   "url": "https://tone-empire.com/shop/replx1/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://tone-empire.com/shop/replx1/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Voltczar",
+   "developer": "Tone Empire",
+   "url": "https://tone-empire.com/shop/voltczar/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://tone-empire.com/shop/voltczar/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "TM700",
+   "developer": "Tone Empire",
+   "url": "https://tone-empire.com/shop/tm700/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://tone-empire.com/shop/tm700/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "APX 351",
+   "developer": "Tone Empire",
+   "url": "https://tone-empire.com/shop/apx-351/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://tone-empire.com/shop/apx-351/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SantaCruzEQ",
+   "developer": "MAAT",
+   "url": "https://www.maat.digital/santacruzeq/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.maat.digital/santacruzeq/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "GŌN",
+   "developer": "MAAT",
+   "url": "https://www.maat.digital/gon/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.maat.digital/gon/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "RSPhaseShifter",
+   "developer": "MAAT",
+   "url": "https://www.maat.digital/rsphaseshifter/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.maat.digital/rsphaseshifter/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MtG",
+   "developer": "MAAT",
+   "url": "https://www.maat.digital/mtg/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.maat.digital/mtg/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "2BusControl",
+   "developer": "MAAT",
+   "url": "https://www.maat.digital/2buscontrol/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.maat.digital/2buscontrol/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "The Wall",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/the-wall/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/the-wall/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "T-Bone 2",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/t-bone/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/t-bone/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Gatey Watey",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/gatey-watey/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/gatey-watey/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Little Foot",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/little-foot/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/little-foot/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Big Beautiful Door",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/big-beautiful-door-2/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/big-beautiful-door-2/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Pan Knob",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/pan-knob/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.bozdigitallabs.com/pan-knob/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MRhythmizer",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MRhythmizer",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MRhythmizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MAutoAlign",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MAutoAlign",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MAutoAlign"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MDrumEnhancer",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MDrumEnhancer",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MDrumEnhancer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MCompare",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MCompare",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MCompare"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MTurboReverb",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MTurboReverb",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MTurboReverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "MTrackAlign",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MTrackAlign",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.meldaproduction.com/MTrackAlign"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Chor'X",
+   "developer": "XILS-lab",
+   "url": "https://www.xils-lab.com/store/chorx/",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.xils-lab.com/store/chorx/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Phasor",
+   "developer": "UVI",
+   "url": "https://www.uvi.net/phasor",
+   "why": "Plugin Boutique catalogue (discovery report, 23 Dec 2026); official product page found",
+   "sources": [
+    "https://www.uvi.net/phasor"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "BlueGiant",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/bluegiant",
+   "why": "free public beta covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/the-usual-suspects-makes-three-classic-synth-emulators-free/",
+    "https://theusualsuspects.io/downloads/bluegiant"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Goldfinger",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/goldfinger",
+   "why": "free public beta covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/the-usual-suspects-makes-three-classic-synth-emulators-free/",
+    "https://theusualsuspects.io/downloads/goldfinger"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "SoniqVX",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/soniqvx",
+   "why": "free public beta covered by Synthtopia 2026-12-29",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/29/the-usual-suspects-makes-three-classic-synth-emulators-free/",
+    "https://theusualsuspects.io/downloads/soniqvx"
+   ],
+   "score": 4,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Osirus",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/osirus",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/osirus"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "OsTIrus",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/ostirus",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/ostirus"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Vavra",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/vavra",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/vavra"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Xenia",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/xenia",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/xenia"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "JE8086",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/je8086",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/je8086"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "NodalRed2x",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/nodalred2x",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/nodalred2x"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "88EmuPlayer",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/88emuplayer",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/88emuplayer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Triplex",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/triplex",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/triplex"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "OL-3S",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/ol-3s",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/ol-3s"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "DigiSpace",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/digispace",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/digispace"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "CandyVerb",
+   "developer": "The Usual Suspects",
+   "url": "https://theusualsuspects.io/downloads/candyverb",
+   "why": "on the maker's downloads page; found while checking its new releases",
+   "sources": [
+    "https://theusualsuspects.io/downloads/candyverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Firefly Synth 2",
+   "developer": "Sjoerd van Kreel",
+   "url": "https://github.com/sjoerdvankreel/firefly-synth-2",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/sjoerdvankreel/firefly-synth-2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Spectral Forge",
+   "developer": "Taikakim",
+   "url": "https://github.com/Taikakim/spectral-forge",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/Taikakim/spectral-forge"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "ZL Limiter",
+   "developer": "ZL Audio",
+   "url": "https://github.com/ZL-Audio/ZLLimiter",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/ZL-Audio/ZLLimiter"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Generic DAW",
+   "developer": "Generic DAW project",
+   "url": "https://github.com/generic-daw/generic-daw",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/generic-daw/generic-daw"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "OpenStudio",
+   "developer": "OpenStudio project",
+   "url": "https://github.com/sdevil7th/OpenStudio",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/sdevil7th/OpenStudio"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Luma",
+   "developer": "brummer10",
+   "url": "https://github.com/brummer10/Luma",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/brummer10/Luma"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Guitar RackCraft",
+   "developer": "Varcain",
+   "url": "https://github.com/Varcain/GuitarRackCraft",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/Varcain/GuitarRackCraft"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Nuked SC-55 CLAP",
+   "developer": "John Novak",
+   "url": "https://github.com/johnnovak/Nuked-SC55-CLAP",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/johnnovak/Nuked-SC55-CLAP"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "GSequencer",
+   "developer": "GSequencer project",
+   "url": "https://github.com/gsequencer/gsequencer",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/gsequencer/gsequencer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "MFP (Music For Programmers)",
+   "developer": "Bill Gribble",
+   "url": "https://github.com/bgribble/mfp",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/bgribble/mfp"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Stave",
+   "developer": "Mrityunjay Bhardwaj",
+   "url": "https://github.com/MrityunjayBhardwaj/Stave",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/MrityunjayBhardwaj/Stave"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "SuperDuper DSP",
+   "developer": "fortunto2",
+   "url": "https://github.com/fortunto2/superduper-dsp",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/fortunto2/superduper-dsp"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "MIDI Tape Recorder",
+   "developer": "Uwyn",
+   "url": "https://github.com/gbevin/MIDITapeRecorder",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/gbevin/MIDITapeRecorder"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Chisper",
+   "developer": "Qvantor",
+   "url": "https://github.com/qvantor/chisper",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/qvantor/chisper"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "WhatChord",
+   "developer": "EarthmanMuons",
+   "url": "https://github.com/EarthmanMuons/whatchord",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/EarthmanMuons/whatchord"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Box4",
+   "developer": "60cycle",
+   "url": "https://github.com/60cycle/box4",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/60cycle/box4"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Sova",
+   "developer": "Sova project",
+   "url": "https://github.com/sova-org/Sova",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/sova-org/Sova"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "ModSynth",
+   "developer": "Gallant Realm",
+   "url": "https://github.com/owingsbj/ModSynth",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/owingsbj/ModSynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Audion",
+   "developer": "Audion project",
+   "url": "https://github.com/audion-lang/audion",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/audion-lang/audion"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "LatentScore",
+   "developer": "prabal-rje",
+   "url": "https://github.com/prabal-rje/latentscore",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/prabal-rje/latentscore"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Orfeo",
+   "developer": "Squarebow",
+   "url": "https://github.com/Squarebow/Orfeo",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/Squarebow/Orfeo"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Octavia",
+   "developer": "Lightingale Community",
+   "url": "https://github.com/ltgcgo/octavia",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/ltgcgo/octavia"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "barelymusician",
+   "developer": "anokta",
+   "url": "https://github.com/anokta/barelymusician",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/anokta/barelymusician"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "PulseQuaver",
+   "developer": "Valent-in",
+   "url": "https://github.com/Valent-in/pulseq",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/Valent-in/pulseq"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "MIDI-GPT",
+   "developer": "Metacreation Lab",
+   "url": "https://github.com/Metacreation-Lab/MIDI-GPT",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/Metacreation-Lab/MIDI-GPT"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Omnitone",
+   "developer": "Google Chrome",
+   "url": "https://github.com/GoogleChrome/omnitone",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/GoogleChrome/omnitone"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Atomik Rack",
+   "developer": "Atomik Factory",
+   "url": "https://github.com/atomikfactory/atomik-rack",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/atomikfactory/atomik-rack"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Composer's Desktop Plug-in",
+   "developer": "cdp-wasm-suite",
+   "url": "https://github.com/cdp-wasm-suite/cdp-plugin",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/cdp-wasm-suite/cdp-plugin"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "HOT-Step CPP",
+   "developer": "scragnog",
+   "url": "https://github.com/scragnog/HOT-Step-CPP",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/scragnog/HOT-Step-CPP"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Dōri",
+   "developer": "triadwoozie",
+   "url": "https://github.com/triadwoozie/douri",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/triadwoozie/douri"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "web-audio-api-rs",
+   "developer": "orottier",
+   "url": "https://github.com/orottier/web-audio-api-rs",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/orottier/web-audio-api-rs"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
+  },
+  {
+   "name": "Beamer",
+   "developer": "Helpermedia",
+   "url": "https://github.com/helpermedia/beamer",
+   "why": "open source, active on GitHub (topic search); README and releases read, not tried",
+   "sources": [
+    "https://github.com/helpermedia/beamer"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2026-12-30",
+   "new_maker": true
   }
  ]
 }

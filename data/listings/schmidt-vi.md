@@ -88,6 +88,11 @@ mentions:
     url: "https://www.amazona.de/schmidt-vi-synthesizer-plugin/"
     date: "2026-12"
     note: "In German: system requirements, shops and prices."
+  - outlet: "Sound On Sound"
+    title: "UJAM release Schmidt Vi"
+    url: "https://www.soundonsound.com/news/ujam-release-schmidt-vi"
+    date: "2026-12"
+    note: "How UJAM modelled the circuits, and why the full front panel was kept."
 community:
   channels:
     - {label: "YouTube", url: "https://www.youtube.com/@SchmidtSynthesizer"}
