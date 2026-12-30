@@ -25,3 +25,4 @@ For data/listings/ace-step.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new tools in this category (`minimax-music-3`): no claim broken (agent loop).
 - 2026-12-20 peers re-checked against new listing stable-audio-3: no differentiator needed rewriting.
 - 2026-12-30 peer check against MIDI-GPT: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against latentscore: comparative claims searched, nothing to change (agent loop).

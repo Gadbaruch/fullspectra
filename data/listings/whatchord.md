@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "2026.12.27 on GitHub and Android; the App Store has 2026.10.06"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: educational
     why: "Shows what you play and how it fits the key."

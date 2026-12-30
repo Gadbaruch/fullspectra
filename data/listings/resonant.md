@@ -38,7 +38,7 @@ tags:
   - ai
   - open-source
   - generative
-peers_checked: 2026-12-28
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: use at your own risk
 reality_confidence: medium

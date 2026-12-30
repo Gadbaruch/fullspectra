@@ -16,3 +16,4 @@ For data/listings/yup.md. Never shown on the site.
 - 2026-12-24 filed: Plugin & app frameworks: the developer calls it a C++20 framework for native applications, audio tools and audio plug-ins
 - 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).
 - 2026-12-30 peer check against barelymusician: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against beamer: comparative claims searched, nothing to change (agent loop).

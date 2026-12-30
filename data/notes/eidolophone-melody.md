@@ -16,3 +16,4 @@ For data/listings/eidolophone-melody.md. Never shown on the site.
 - 2026-12-26 peers checked against MAGDA: comparative claims searched, none broken (agent loop).
 - 2026-12-28 critic: itch.io link now opens the product page, not the developer's profile; the price note says what the demo leaves out (itch.io page).
 - 2026-12-28 peer check against pierrecinema-ai-music-studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against hot-step-cpp: comparative claims searched, nothing to change (agent loop).

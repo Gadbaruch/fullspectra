@@ -15,3 +15,4 @@ For data/listings/firefly-synth-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/modular-synths: the maker calls it a “Semi-modular synthesizer and FX plugin”.
+- 2026-12-30 peer check against modsynth: comparative claims searched, nothing to change (agent loop).

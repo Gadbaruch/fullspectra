@@ -23,6 +23,7 @@ differentiators:
   - text: "Scores are plain text in a notation-like syntax of instrument names, note letters and octave marks, aimed at musicians who don't program."
   - text: "Plays through the General MIDI instrument set (with a soundfont you can swap) rather than oscillators and filters you build yourself."
   - text: "An interactive REPL plays each line of music as soon as you enter it."
+peers_checked: 2026-12-30
 keywords:
   - k: high-level
     why: "You write notes, durations and instruments (\"piano: c d e\"), not signal processing."

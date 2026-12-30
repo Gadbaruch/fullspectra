@@ -22,3 +22,4 @@ For data/listings/vult.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
+- 2026-12-30 peer check against audion: comparative claims searched, nothing to change (agent loop).

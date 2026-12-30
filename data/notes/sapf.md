@@ -19,3 +19,4 @@ For data/listings/sapf.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (rtcmix); still hold, `vs` updated (Claude).
 - 2026-12-09 differentiators re-checked against new shelf peers (ciaramella); still hold, `vs` updated (Claude).
 - 2026-12-10 differentiators re-checked against new shelf peers `alda`, `liquidsoap` (batch 16): still hold, `peers_checked` updated (Claude).
+- 2026-12-30 peer check against audion: comparative claims searched, nothing to change (agent loop).

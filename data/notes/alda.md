@@ -16,3 +16,4 @@ For data/listings/alda.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Audio languages: alda.io calls it "a text-based programming language for music composition". Facts from alda.io (home, install, community), the GitHub README, CHANGELOG and LICENSE, search results and YouTube oEmbed.
+- 2026-12-30 peer check against audion: comparative claims searched, nothing to change (agent loop).

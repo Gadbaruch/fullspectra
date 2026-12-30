@@ -31,3 +31,4 @@ For data/listings/steinberg-nuendo.md. Never shown on the site.
 - 2026-12-27 peer check against transit: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against silverdaw: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against openstudio, gsequencer, atomik-rack: comparative claims searched, nothing to change (agent loop).

@@ -23,6 +23,7 @@ differentiators:
   - text: "Built for running audio and video streams rather than synthesis: scripts output to Icecast, Shoutcast, RTMP, SRT and HLS."
   - text: "FFmpeg's encoders, decoders and filters are callable from the language, so a script can transcode or pass video through as well as audio."
   - text: "The playout engine inside the AzuraCast and LibreTime radio-automation systems."
+peers_checked: 2026-12-30
 keywords:
   - k: live
     why: "Made for 24/7 streams and live shows: it switches to a live DJ input automatically when someone connects."

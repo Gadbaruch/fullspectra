@@ -35,3 +35,4 @@ For data/listings/universal-audio-paradise-guitar-studio.md. Never shown on the 
 - 2026-12-29 peer check against Marshall Murder One Lemmy Signature, Celestion Speaker Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against guitar-rackcraft: comparative claims searched, nothing to change (agent loop).

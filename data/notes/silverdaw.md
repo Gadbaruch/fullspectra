@@ -14,3 +14,4 @@ For data/listings/silverdaw.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Full DAWs: the maker calls it a digital audio workstation.
 - 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against openstudio, gsequencer, atomik-rack: comparative claims searched, nothing to change (agent loop).

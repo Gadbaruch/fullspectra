@@ -31,3 +31,4 @@ For data/listings/zaneh-piano-trainer.md. Never shown on the site.
 - 2026-12-26 moved from Utilities › MIDI tools to the new Utilities › Practice & learning shelf (Gad, 26 Dec 2026): the developer calls it a practice app for scales and chords. Differentiators were written against MIDI tools peers; recheck against this shelf when it has peers.
 - 2026-12-26 peers checked against StageMate and Relative Train: differentiators read, none broken.
 - 2026-12-30 peer check against WhatChord: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against orfeo: comparative claims searched, nothing to change (agent loop).

@@ -20,7 +20,7 @@ last_update: "2026-09"
 last_update_note: "Last commit Sep 2026 (GitHub). README says the framework is in maintenance mode and points to a community fork."
 added: 2026-12-07
 differentiators:
-  - text: "The only Rust framework here, building VST3 and CLAP."
+  - text: "Written in Rust, and builds VST3 and CLAP on Mac, Windows and Linux."
   - text: "In maintenance mode, with a community fork continuing."
 peers_checked: 2026-12-30
 keywords:

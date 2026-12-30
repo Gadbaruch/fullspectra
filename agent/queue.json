@@ -31113,9 +31113,10 @@
     "https://github.com/sdevil7th/OpenStudio"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "openstudio"
   },
   {
    "name": "Luma",
@@ -31139,9 +31140,10 @@
     "https://github.com/Varcain/GuitarRackCraft"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "guitar-rackcraft"
   },
   {
    "name": "Nuked SC-55 CLAP",
@@ -31166,9 +31168,10 @@
     "https://github.com/gsequencer/gsequencer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "gsequencer"
   },
   {
    "name": "MFP (Music For Programmers)",
@@ -31193,9 +31196,10 @@
     "https://github.com/MrityunjayBhardwaj/Stave"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "stave"
   },
   {
    "name": "SuperDuper DSP",
@@ -31289,9 +31293,10 @@
     "https://github.com/owingsbj/ModSynth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "modsynth"
   },
   {
    "name": "Audion",
@@ -31302,9 +31307,10 @@
     "https://github.com/audion-lang/audion"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "audion"
   },
   {
    "name": "LatentScore",
@@ -31315,9 +31321,10 @@
     "https://github.com/prabal-rje/latentscore"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "latentscore"
   },
   {
    "name": "Orfeo",
@@ -31328,9 +31335,10 @@
     "https://github.com/Squarebow/Orfeo"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "orfeo"
   },
   {
    "name": "Octavia",
@@ -31408,9 +31416,10 @@
     "https://github.com/atomikfactory/atomik-rack"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "atomik-rack"
   },
   {
    "name": "Composer's Desktop Plug-in",
@@ -31421,9 +31430,10 @@
     "https://github.com/cdp-wasm-suite/cdp-plugin"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "composers-desktop-plug-in"
   },
   {
    "name": "HOT-Step CPP",
@@ -31434,9 +31444,10 @@
     "https://github.com/scragnog/HOT-Step-CPP"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "hot-step-cpp"
   },
   {
    "name": "Dōri",
@@ -31474,9 +31485,10 @@
     "https://github.com/helpermedia/beamer"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "beamer"
   }
  ]
 }

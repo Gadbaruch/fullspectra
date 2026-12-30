@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v0.8.6.1, 5 November 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: modular
     why: "You connect boxes to build a program."

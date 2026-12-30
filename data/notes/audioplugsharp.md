@@ -13,3 +13,4 @@ For data/listings/audioplugsharp.md. Never shown on the site.
 ## History
 - 2026-12-25 created and published by the agent loop from the discovery queue; filed under Plugin & app frameworks: the README says it lets you “write audio plugins in C#”.
 - 2026-12-30 peer check against barelymusician: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against beamer: comparative claims searched, nothing to change (agent loop).

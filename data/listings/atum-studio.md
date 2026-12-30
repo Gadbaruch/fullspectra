@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 1.0.3 (maker’s page and Synthtopia, 29 Dec 2026)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: hardware-like
     why: "Built around an on-screen console with a channel strip on every track."

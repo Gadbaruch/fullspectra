@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "v0.1.1; last change on the main branch 11 May 2026 (GitHub)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: live
     why: "Steps can be rewritten while they play."

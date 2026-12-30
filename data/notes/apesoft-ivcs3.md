@@ -17,3 +17,4 @@ For data/listings/apesoft-ivcs3.md. Never shown on the site.
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Synths › Modular synths, beside the other VCS3 models (Synthi V, XILS 3 LE, XILS 4).
 - 2026-12-29 peer check against Hyperion: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Agent Synth, COPRIMIA, Firefly Synth 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against modsynth: comparative claims searched, nothing to change (agent loop).

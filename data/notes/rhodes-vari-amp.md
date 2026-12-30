@@ -26,3 +26,4 @@ For data/listings/rhodes-vari-amp.md. Never shown on the site.
 - 2026-12-29 peer check against AmpKnob RevC, Solidus VS8100, Marshall Plexi Super Lead 1959: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: differentiators read, nothing to change (agent loop).
+- 2026-12-30 peer check against guitar-rackcraft: comparative claims searched, nothing to change (agent loop).

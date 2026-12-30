@@ -17,3 +17,4 @@ For data/listings/stable-audio-3.md. Never shown on the site.
 ## History
 - 2026-12-20 created and published by Claude (agent loop) from the scout queue. Filed under Code > AI music models as downloadable weights with a Python library. Listed separately from stable-audio-open (a different model family, 2024 vs 2026). Differentiators written after reading every ai-music-models peer (closest: stable-audio-open, musicgen, ace-step, magenta-realtime). Demos checked with YouTube oEmbed; one search result (kqTGlj1SleY) failed oEmbed and was left out.
 - 2026-12-30 peer check against MIDI-GPT: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against latentscore: comparative claims searched, nothing to change (agent loop).

@@ -17,3 +17,4 @@ For data/listings/anklang.md. Never shown on the site.
 - 2026-12-24 filed: New & experimental: the developer calls it an experimental digital audio workstation (could also sit under Full DAWs)
 - 2026-12-26 peers checked against MAGDA: comparative claims searched, none broken (agent loop).
 - 2026-12-28 peer check against pierrecinema-ai-music-studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against hot-step-cpp: comparative claims searched, nothing to change (agent loop).

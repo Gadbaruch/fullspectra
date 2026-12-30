@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v0.866.0, 30 December 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2026-12-30
 keywords:
   - k: modular
     why: "Every sound, effect and mix is built from connected modules."

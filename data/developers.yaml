@@ -9251,3 +9251,99 @@ otto-rottier:
   about: "Started web-audio-api-rs, a Rust version of the Web Audio API, now built with other contributors."
   checked: false
   source: https://github.com/orottier/web-audio-api-rs
+
+openstudio-project:
+  name: "OpenStudio project"
+  site: https://openstudio.org.in/
+  kind: open-source
+  about: "Makes OpenStudio, an open-source DAW with local AI tools."
+  checked: false
+  source: https://github.com/sdevil7th/OpenStudio
+
+joel-krahemann:
+  name: "Joël Krähemann"
+  site: https://www.nongnu.org/gsequencer/
+  kind: open-source
+  about: "Developer of GSequencer, in the works since 2005."
+  checked: false
+  source: https://github.com/gsequencer/gsequencer
+
+atomik-factory:
+  name: "Atomik Factory"
+  site: https://atomikcircus.com/atomik-rack/
+  kind: open-source
+  about: "Makes Atomik Rack, a rack-based DAW, on the site of the music project Atomik Circus."
+  checked: false
+  source: https://atomikcircus.com/atomik-rack/
+
+oli-larkin:
+  name: "Oli Larkin"
+  site: https://olilarkin.com/
+  kind: indie
+  about: "Developer behind the iPlug2 framework and the CDP WASM Suite."
+  checked: false
+  source: https://cdp-wasm-suite.github.io/
+
+scragnog:
+  name: "scragnog"
+  site: https://github.com/scragnog
+  kind: open-source
+  about: "Developer of HOT-Step CPP, an app for running AI music models at home."
+  checked: false
+  source: https://github.com/scragnog/HOT-Step-CPP
+
+mrityunjay-bhardwaj:
+  name: "Mrityunjay Bhardwaj"
+  site: https://stave.live/
+  kind: open-source
+  about: "Makes Stave and Sonic Web, two music-coding tools for the browser."
+  checked: false
+  source: https://github.com/MrityunjayBhardwaj/Stave
+
+audion-project:
+  name: "Audion project"
+  site: https://github.com/audion-lang/audion
+  kind: open-source
+  about: "Makes Audion, a scripting language for music and installations."
+  checked: false
+  source: https://github.com/audion-lang/audion
+
+prabal-gupta:
+  name: "Prabal Gupta"
+  site: https://latentscore.com/
+  kind: indie
+  about: "Developer and researcher behind LatentScore."
+  checked: false
+  source: https://latentscore.com/
+
+helpermedia:
+  name: "Helpermedia"
+  site: https://github.com/helpermedia
+  kind: open-source
+  about: "Makes Beamer, a Rust framework for audio plug-ins."
+  checked: false
+  source: https://github.com/helpermedia/beamer
+
+gallant-realm:
+  name: "Gallant Realm"
+  site: https://github.com/owingsbj
+  kind: indie
+  about: "Brian Owings’s name for his Android synth apps."
+  checked: false
+  source: https://github.com/owingsbj/ModSynth
+
+varcain:
+  name: "Varcain"
+  site: https://github.com/Varcain
+  kind: open-source
+  about: "Developer of Guitar RackCraft for Android."
+  checked: false
+  source: https://github.com/Varcain/GuitarRackCraft
+
+squarebow:
+  name: "SquareBow"
+  site: https://orfeo.cc/
+  kind: indie
+  about: "Makes Orfeo, a free piano-learning app."
+  checked: false
+  source: https://orfeo.cc/

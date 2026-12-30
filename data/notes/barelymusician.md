@@ -15,3 +15,4 @@ For data/listings/barelymusician.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under code/plugin-app-frameworks: the maker calls it “a real-time music engine for interactive systems”.
+- 2026-12-30 peer check against beamer: comparative claims searched, nothing to change (agent loop).

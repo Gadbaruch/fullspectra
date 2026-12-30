@@ -30,3 +30,4 @@ For data/listings/ina-grm-atelier.md. Never shown on the site.
 - 2026-12-29 peer check against μcor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Verdandi: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MFP (Music For Programmers): comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against composers-desktop-plug-in: comparative claims searched, nothing to change (agent loop).

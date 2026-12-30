@@ -16,3 +16,4 @@ For data/listings/negasonic.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Live coding: the maker’s description is “Live code music in your browser with Ruby”.
 - 2026-12-29 peer check against Music Studio, DJ Claude: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Sova: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against stave: comparative claims searched, nothing to change (agent loop).

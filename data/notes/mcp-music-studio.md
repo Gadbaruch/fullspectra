@@ -16,3 +16,4 @@ For data/listings/mcp-music-studio.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under code/live-coding: its player runs live code (Strudel) that you edit while it plays.
 - 2026-12-30 peer check against Sova: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against stave: comparative claims searched, nothing to change (agent loop).

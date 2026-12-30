@@ -14,3 +14,4 @@ For data/listings/audiority-klirrton-grindstein.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the maker calls it a “plugin suite” around a preamp, with a cabinet simulator and a standalone version for guitar.
+- 2026-12-30 peer check against guitar-rackcraft: comparative claims searched, nothing to change (agent loop).

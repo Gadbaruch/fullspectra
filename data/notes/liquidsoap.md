@@ -17,3 +17,4 @@ For data/listings/liquidsoap.md. Never shown on the site.
 
 ## History
 - 2026-12-10 created and published by agent (batch 16B), requested by Gad; filed under Code › Audio languages (coordinator's call): liquidsoap.info calls it an "Audio & Video Streaming Language" and "a real language built for streaming". Facts from liquidsoap.info, the GitHub README, CHANGES.md and COPYING, Radio France's rf-liquidsoap README, search results and YouTube oEmbed.
+- 2026-12-30 peer check against audion: comparative claims searched, nothing to change (agent loop).

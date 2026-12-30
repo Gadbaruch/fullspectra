@@ -14,3 +14,4 @@ For data/listings/whatchord.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/practice-learning: it teaches harmony from what you play. Could also be in MIDI tools (chord helpers).
+- 2026-12-30 peer check against orfeo: comparative claims searched, nothing to change (agent loop).

@@ -13,3 +13,4 @@ For data/listings/trambustissimo-coprimia.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/modular-synths: patchbay instrument, so Modular synths; Analog-style was the alternative.
+- 2026-12-30 peer check against modsynth: comparative claims searched, nothing to change (agent loop).

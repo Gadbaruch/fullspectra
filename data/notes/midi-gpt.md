@@ -16,3 +16,4 @@ For data/listings/midi-gpt.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under code/ai-music-models: the lab calls it a “transformer model for computer-assisted multitrack music composition”.
+- 2026-12-30 peer check against latentscore: comparative claims searched, nothing to change (agent loop).
