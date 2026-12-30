@@ -1,0 +1,15 @@
+# Hikari: curator notes
+
+For data/listings/lese-hikari.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The maker does not say which old reverbs it takes after.
+- Demos checked by title and channel, not watched.
+- Used by: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a random reverb.

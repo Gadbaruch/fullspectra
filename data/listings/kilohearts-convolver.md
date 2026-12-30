@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-03
 last_update_note: Version 2.4.6, 10 Mar 2026 (Kilohearts changelog; all its plug-ins share one version)
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: experimental
     why: Loads any sound as the impulse, not only rooms.

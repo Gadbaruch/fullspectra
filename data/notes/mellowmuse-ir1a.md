@@ -14,3 +14,4 @@ For data/listings/mellowmuse-ir1a.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Reverb: a convolver; the maker lists natural reverbs, guitar cabinets and special effects, and Plugin Boutique files it under Reverb.
+- 2026-12-30 peer check against Hikari, Biverb, SpaceWolf, FireSnareVerb: comparative claims searched, nothing to change (agent loop).

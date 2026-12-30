@@ -1,0 +1,16 @@
+# Hi-Fi: curator notes
+
+For data/listings/epica-audio-hi-fi.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by” rests on quotes on the maker’s own page.
+- Given away at launch in December 2025; it is paid now, and some videos still call it free.
+- Demos checked by title and channel, not watched.
+- Other uses: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a one-knob EQ.

@@ -15,3 +15,4 @@ For data/listings/goodhertz-wow-control.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/lo-fi-degrade: the maker’s copy is about the flaws of tape and turntables; Modulation, where Goodhertz also groups it, was the other option.
 - 2026-12-30 peer check against AK9X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Stylust: comparative claims searched, nothing to change (agent loop).

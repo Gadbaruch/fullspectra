@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2025-10
 last_update_note: Version 1.0.3, 17 Oct 2025 (changelog on the product page)
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: automatic
     why: Listens to the sound and fits the reverb to it.

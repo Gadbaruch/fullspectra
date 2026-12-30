@@ -15,3 +15,4 @@ For data/listings/ballpoint.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: next to Trackspacer, which does the same job; the maker calls it a “spectral sidechain” and a “sidechain EQ”. Could also be in Multiband.
+- 2026-12-30 peer check against Hi-Fi, Picante, Parity EQ: comparative claims searched, nothing to change (agent loop).

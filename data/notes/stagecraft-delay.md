@@ -14,3 +14,4 @@ For data/listings/stagecraft-delay.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a delay plug-in.
+- 2026-12-30 peer check against Strum, Ripple: comparative claims searched, nothing to change (agent loop).

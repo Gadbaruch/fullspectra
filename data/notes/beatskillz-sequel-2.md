@@ -13,3 +13,4 @@ For data/listings/beatskillz-sequel-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Drum samplers, like Vinylistik: sampled kits on pads with a sequencer.
+- 2026-12-30 peer check against Beat ReBuilder: comparative claims searched, nothing to change (agent loop).

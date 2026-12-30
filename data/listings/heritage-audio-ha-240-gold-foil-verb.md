@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2025-05"
 last_update_note: "Launch month (Sonicstate, 6 May 2025); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: vintage
     why: "Modelled on one old gold foil plate unit."

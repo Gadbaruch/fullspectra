@@ -50,7 +50,7 @@ differentiators:
 - text: 'Two kill switches: one mutes what goes in while the tail rings on, the other cuts the tail dead.'
 - text: A playable demo runs in the browser on the maker’s page, with nothing to install.
 - text: Runs on Linux and as an iPhone and iPad plug-in, as well as on Mac and Windows.
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 tags: []
 industry_use: none found
 risk_label: none

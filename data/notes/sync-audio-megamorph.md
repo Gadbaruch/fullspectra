@@ -31,3 +31,4 @@ For data/listings/sync-audio-megamorph.md. Never shown on the site.
 - 2026-12-30 peer check against Fazortan 2, Fix Phaser, Phase Motion 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Things – Motor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Retronaut: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Feedback Chorus: comparative claims searched, nothing to change (agent loop).

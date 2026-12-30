@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2025-06
 last_update_note: Date of the current manual on UVI’s site; no changelog found
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: detailed
     why: Metal, size, shape, tension and each kind of damping can be set.

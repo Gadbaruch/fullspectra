@@ -1,0 +1,14 @@
+# SpaceWolf: curator notes
+
+For data/listings/beatskillz-spacewolf.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Demos checked by title and channel, not watched.
+- Used by: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a reverb processor.

@@ -33,3 +33,4 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 - 2026-12-29 peer check against Tactic 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Addictive Trigger: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against GR-X, Sequel 2, Bolly-X: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Beat ReBuilder: comparative claims searched, nothing to change (agent loop).

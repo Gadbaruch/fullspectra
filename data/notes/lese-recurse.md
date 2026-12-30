@@ -15,3 +15,4 @@ For data/listings/lese-recurse.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: the maker says it “is for unique delays” and tags it Delay, Distortion, Reverb.
 - 2026-12-30 peer check against 4WAY Delay: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Delay: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Strum, Ripple: comparative claims searched, nothing to change (agent loop).

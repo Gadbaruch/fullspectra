@@ -1,0 +1,15 @@
+# FireSnareVerb: curator notes
+
+For data/listings/united-plugins-firesnareverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by” rests on quotes on the maker’s own page.
+- Demos checked by title and channel, not watched.
+- Other uses: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a reverb plug-in for snare drums.

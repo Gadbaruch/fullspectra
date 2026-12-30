@@ -26217,8 +26217,9 @@
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/11955-Strum"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-strum"
   },
   {
    "name": "Ripple",
@@ -26229,8 +26230,9 @@
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/13927-Ripple"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "process-audio-ripple"
   },
   {
    "name": "Feedback Chorus",
@@ -26241,8 +26243,9 @@
     "https://www.pluginboutique.com/product/2-Effects/11-Chorus/17837-Feedback-Chorus"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "epica-audio-feedback-chorus"
   },
   {
    "name": "Stylust",
@@ -26253,8 +26256,9 @@
     "https://www.pluginboutique.com/product/2-Effects/13-Drum-FX/17989-Stylust"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-stylust"
   },
   {
    "name": "Beat ReBuilder",
@@ -26265,8 +26269,9 @@
     "https://www.pluginboutique.com/product/2-Effects/13-Drum-FX/11891-Beat-ReBuilder"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-beat-rebuilder"
   },
   {
    "name": "SplineEQ",
@@ -26304,8 +26309,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/17833-Hi-Fi"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "epica-audio-hi-fi"
   },
   {
    "name": "Picante",
@@ -26316,8 +26322,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/4333-Picante"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-picante"
   },
   {
    "name": "Parity EQ",
@@ -26328,8 +26335,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/14549-Parity-EQ"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-parity-eq"
   },
   {
    "name": "Hikari",
@@ -26340,8 +26348,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/15257-Hikari"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-hikari"
   },
   {
    "name": "Biverb",
@@ -26352,8 +26361,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/13295-Biverb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-biverb"
   },
   {
    "name": "SpaceWolf",
@@ -26364,8 +26374,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17200-SpaceWolf"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-spacewolf"
   },
   {
    "name": "FireSnareVerb",
@@ -26376,8 +26387,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17585-FireSnareVerb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-firesnareverb"
   },
   {
    "name": "Hyperspace",

@@ -1,0 +1,16 @@
+# Ripple: curator notes
+
+For data/listings/process-audio-ripple.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No review found that we could read. A 2024 Gearspace thread reported presets that silenced the output; version 1.0.5’s changelog lists that fix.
+- Not to be confused with Davisynth’s Ripple Delay.
+- Demos checked by title and channel, not watched.
+- Used by: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a creative delay plug-in.

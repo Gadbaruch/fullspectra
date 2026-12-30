@@ -1,0 +1,16 @@
+# Feedback Chorus: curator notes
+
+For data/listings/epica-audio-feedback-chorus.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- “Used by” rests on quotes on the maker’s own page. Joe Chiccarelli also worked with the maker on Resonant Reverb.
+- First release is the date of version 1.0.0 in the page’s version data, not a launch announcement.
+- No demo video found; the maker’s page has before-and-after sound examples.
+- Other uses: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Modulation: the maker calls it a stereo chorus.

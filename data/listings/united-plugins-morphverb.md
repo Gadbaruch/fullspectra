@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2020-05
 last_update_note: Launch month (Synth Anatomy); no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: lush
     why: Smooth, long tails, up to an “infinite” setting.

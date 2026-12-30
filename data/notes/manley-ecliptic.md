@@ -68,3 +68,4 @@ For data/listings/manley-ecliptic.md. Never shown on the site.
 - 2026-12-30 peer check against FireSpacer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Pulsar MP-EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Ballpoint: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Hi-Fi, Picante, Parity EQ: comparative claims searched, nothing to change (agent loop).

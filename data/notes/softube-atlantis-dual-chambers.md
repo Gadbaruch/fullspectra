@@ -14,3 +14,4 @@ For data/listings/softube-atlantis-dual-chambers.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/reverb: the maker calls it a chamber reverb.
 - 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Hikari, Biverb, SpaceWolf, FireSnareVerb: comparative claims searched, nothing to change (agent loop).

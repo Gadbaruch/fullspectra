@@ -1,0 +1,16 @@
+# Stylust: curator notes
+
+For data/listings/beatskillz-stylust.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The picture is the maker’s angled view; no flat screenshot of the whole window was found on its page.
+- Could also sit in Multi-FX.
+- Demos checked by title and channel, not watched.
+- Used by: none found. Light search only; the full outlet and artist searches were not run, and Reddit and Equipboard were not read.
+- Nothing installed.
+
+## History
+- 2026-12-30 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade: the maker describes a chain that takes the sound down to 12 bits, tape and vinyl.

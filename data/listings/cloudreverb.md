@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-04"
 last_update_note: "v0.5, 14 Apr 2026 (GitHub Releases): clears the reverb buffers on bypass or reset"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: spacey
     why: "Multitap echoes and long modulated tails for large, unreal spaces."
