@@ -21,3 +21,4 @@ For data/listings/dplug.md. Never shown on the site.
 - 2026-12-24 differentiators checked against CPLUG, YUP; no change
 - 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).
 - 2026-12-27 critic: formats now given per system (README table: FL Studio format Windows only, AAX not on Linux, AU only on macOS); image description corrected.
+- 2026-12-30 peer check against barelymusician: comparative claims searched, nothing to change (agent loop).

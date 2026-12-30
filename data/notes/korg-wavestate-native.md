@@ -14,3 +14,4 @@ For data/listings/korg-wavestate-native.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the discovery candidates. Filed under Wavetable, next to WAVESTATION and modwave native: KORG calls it a wave sequencing synthesizer. It plays samples, so Hybrid is the alternative.
 - 2026-12-29 peer check against Circle², Curve 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Waverazor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Chisper: comparative claims searched, nothing to change (agent loop).

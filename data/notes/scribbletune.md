@@ -14,3 +14,4 @@ For data/listings/scribbletune.md. Never shown on the site.
 ## History
 - 2026-12-27 created and published by the agent loop from the queue; filed under Web audio libraries: it runs in the browser on Tone.js; Audio & analysis libraries (where Tonal is) was the alternative, since it also writes MIDI files in Node.js.
 - 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).
+- 2026-12-30 peer check against web-audio-api-rs: comparative claims searched, nothing to change (agent loop).

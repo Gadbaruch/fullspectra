@@ -31,7 +31,7 @@ differentiators:
   - text: "Controls are built to work with a mouse, a keyboard and a screen reader."
   - text: "Has a documentation server and a skill for AI coding agents, so they can look up and install components."
 tags: [open-source]
-peers_checked: 2026-12-27
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

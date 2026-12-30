@@ -17,3 +17,4 @@ For data/listings/loopdaw.md. Never shown on the site.
 - 2026-12-19 checked against new shelf peer(s) ComposeYogi, NoteFlow Studio: differentiators still hold, no change (agent loop, listings)
 - 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.
 - 2026-12-26 peers checked against Vibero Studio: differentiators read, none broken.
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

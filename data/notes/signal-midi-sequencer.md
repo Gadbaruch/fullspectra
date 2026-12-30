@@ -26,3 +26,4 @@ For data/listings/signal-midi-sequencer.md. Never shown on the site.
 - 2026-12-21 audit: developer link moved to signalmidi.app (the old vercel.app address redirects there; the GitHub page names it as the site).
 - 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.
 - 2026-12-26 peers checked against Vibero Studio: differentiators read, none broken.
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

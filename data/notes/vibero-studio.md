@@ -14,3 +14,4 @@ For data/listings/vibero-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); filed under Browser DAWs: the makers call it a browser-based digital audio workstation.
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

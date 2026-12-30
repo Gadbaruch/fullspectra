@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.1.15, 29 Dec 2026 (GitHub)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: experimental
     why: "Runs the norns community’s catalogue of unusual instruments and sequencers."

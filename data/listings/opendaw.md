@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "No install, account or tracking, and it can be self-hosted."
   - text: "Built with schools in mind; runs on iPad."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-30
 tags: [open-source]
 industry_use: none found
 risk_label: none

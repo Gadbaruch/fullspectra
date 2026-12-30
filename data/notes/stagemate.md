@@ -14,3 +14,4 @@ For data/listings/stagemate.md. Never shown on the site.
 
 ## History
 - 2026-12-26 created and published by the agent loop (listings task); filed under Practice & learning (sheet-music reader), as queued by Gad.
+- 2026-12-30 peer check against WhatChord: comparative claims searched, nothing to change (agent loop).

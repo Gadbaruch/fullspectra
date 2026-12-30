@@ -9163,3 +9163,91 @@ sjoerd-van-kreel:
   about: "Developer of the open-source Firefly Synth plug-ins."
   checked: false
   source: https://github.com/sjoerdvankreel/firefly-synth-2
+
+fischer-music-club:
+  name: "Fischer Music Club"
+  site: https://fischermusicclub.com/
+  kind: indie
+  about: "Sound design studio making synths, sequencers and effects with bold black panels."
+  checked: false
+  source: https://fischermusicclub.com/about
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/@fischermusicclub
+      - label: Instagram
+        url: https://www.instagram.com/fischermusicclub/
+      - label: TikTok
+        url: https://www.tiktok.com/@fischermusicclub
+
+uwyn:
+  name: "Uwyn"
+  site: https://uwyn.com/
+  kind: indie
+  about: "Geert Bevin’s company; makes MIDI Tape Recorder."
+  checked: false
+  source: https://uwyn.com/mtr
+
+sova-project:
+  name: "Sova project"
+  site: https://sova.livecoding.fr/
+  kind: research
+  about: "Raphaël Forment, Loïg Jezequel and Tanguy Dubois, with the Athénor music centre and the LS2N lab in Nantes, France."
+  checked: false
+  source: https://sova.livecoding.fr/
+
+qvantor:
+  name: "Qvantor"
+  site: https://github.com/qvantor
+  kind: open-source
+  about: "Developer of Chisper, a wavetable synth for the browser."
+  checked: false
+  source: https://github.com/qvantor/chisper
+
+valent-in:
+  name: "Valent-in"
+  site: https://github.com/Valent-in
+  kind: open-source
+  about: "Developer of PulseQuaver, a web app for electronic music."
+  checked: false
+  source: https://github.com/Valent-in/pulseq
+
+bill-gribble:
+  name: "Bill Gribble"
+  site: https://github.com/bgribble
+  kind: open-source
+  about: "Has developed MFP, a patching environment for Linux, in spare time for about 15 years."
+  checked: false
+  source: https://github.com/bgribble/mfp
+
+anokta:
+  name: "anokta"
+  site: https://github.com/anokta
+  kind: open-source
+  about: "Alper Gungormusler, developer of the barelymusician music engine."
+  checked: false
+  source: https://github.com/anokta
+
+metacreation-lab:
+  name: "Metacreation Lab"
+  site: https://metacreation.net/
+  kind: research
+  about: "Research lab at Simon Fraser University, Canada, working on generative music and art."
+  checked: false
+  source: https://github.com/Metacreation-Lab/MIDI-GPT
+
+earthmanmuons:
+  name: "EarthmanMuons"
+  site: https://github.com/EarthmanMuons
+  kind: open-source
+  about: "Makes WhatChord, a free chord-naming app."
+  checked: false
+  source: https://github.com/EarthmanMuons/whatchord
+
+otto-rottier:
+  name: "Otto Rottier"
+  site: https://github.com/orottier
+  kind: open-source
+  about: "Started web-audio-api-rs, a Rust version of the Web Audio API, now built with other contributors."
+  checked: false
+  source: https://github.com/orottier/web-audio-api-rs

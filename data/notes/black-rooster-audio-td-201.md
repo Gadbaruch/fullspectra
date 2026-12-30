@@ -16,3 +16,4 @@ For data/listings/black-rooster-audio-td-201.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: Black Rooster calls it a vintage tape echo, a multi-head delay.
 - 2026-12-30 peer check against Things – Bubbles: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Recurse: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against 4WAY Delay: comparative claims searched, nothing to change (agent loop).

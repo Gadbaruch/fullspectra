@@ -13,3 +13,4 @@ For data/listings/pitch-innovations-groove-shaper.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under MIDI tools: the maker calls it a “hosting-enabled MIDI FX plugin”.
+- 2026-12-30 peer check against MIDI Tape Recorder: comparative claims searched, nothing to change (agent loop).

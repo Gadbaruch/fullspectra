@@ -2,9 +2,9 @@
 title: "Open AI music models you can run yourself"
 status: approved
 group: tech
-premise: "Song generators, sound generators, live models and stem splitters that run on your own machine. Read the licences."
+premise: "Song generators, sound generators, a MIDI writer, live models and stem splitters that run on your own machine. Read the licences."
 how_picked: "Every model here has code and weights you can download and run locally. We note each one's licence, because several restrict commercial use."
-updated: 2026-12-20
+updated: 2026-12-30
 sections:
   - heading: Whole songs
     picks:
@@ -26,6 +26,10 @@ sections:
         why: "Sounds rather than songs: drum loops, foley and textures up to 47 seconds, trained on Creative Commons audio. Stability AI's Community licence; commercial use free below a revenue cap."
       - tool: stable-audio-3
         why: "Stability's 2026 models: instrumental tracks up to about six minutes or short sounds, plus inpainting. Small and Medium weights download; free under the Stability AI Community License below $1M revenue."
+  - heading: Write the notes
+    picks:
+      - tool: midi-gpt
+        why: "Writes MIDI rather than audio: refills the bars you choose or adds tracks to your arrangement, from Python. Code is MIT; the weights are for non-commercial research and education."
   - heading: Play it live
     picks:
       - tool: magenta-realtime

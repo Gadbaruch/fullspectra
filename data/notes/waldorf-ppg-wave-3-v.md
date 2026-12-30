@@ -15,3 +15,4 @@ For data/listings/waldorf-ppg-wave-3-v.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the queue. Filed under Wavetable: “timeless wavetable synthesis” per the developer.
 - 2026-12-29 peer check against Circle², Curve 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Waverazor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Chisper: comparative claims searched, nothing to change (agent loop).

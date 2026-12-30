@@ -16,3 +16,4 @@ For data/listings/openband.md. Never shown on the site.
 ## History
 - 2026-12-26 created and published by the agent loop (listings task), from the queue; filed under Browser DAWs: its README calls it a music studio that runs in your browser.
 - 2026-12-26 peers checked against Vibero Studio: differentiators read, none broken.
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

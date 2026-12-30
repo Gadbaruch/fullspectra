@@ -26,7 +26,7 @@ keywords:
   - k: hands-on
     why: "Made for touch: slide up a key for per-note pressure, or use the ribbon controller."
 differentiators:
-  - text: The only synth in this category for Android phones and tablets.
+  - text: The only synth in this category made as an app for Android phones and tablets.
   - text: A choir generator shapes vowels in real time next to the analog, wavetable and granular sources.
   - text: Records through the phone's microphone or loads WAV files, then plays them as grains.
   - text: Has a six-track, 16-step drum machine and an arpeggiator built in.

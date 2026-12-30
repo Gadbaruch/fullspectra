@@ -24,3 +24,4 @@ For data/listings/audiotool.md. Never shown on the site.
 - 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.
 - 2026-12-26 peers checked against Vibero Studio: differentiators read, none broken.
 - 2026-12-30 audit: facts re-checked on the maker’s site, no change (free, no ads, in the browser) (agent loop).
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

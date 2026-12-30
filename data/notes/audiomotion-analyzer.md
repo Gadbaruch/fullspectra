@@ -18,3 +18,4 @@ For data/listings/audiomotion-analyzer.md. Never shown on the site.
 - 2026-12-24 differentiators checked against audio/ui, Waveform Playlist; no change
 - 2026-12-27 differentiators checked against new peer scribbletune
 - 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).
+- 2026-12-30 peer check against web-audio-api-rs: comparative claims searched, nothing to change (agent loop).

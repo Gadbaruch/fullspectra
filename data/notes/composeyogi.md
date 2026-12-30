@@ -17,3 +17,4 @@ For data/listings/composeyogi.md. Never shown on the site.
 - 2026-12-19 created and published by agent (agent loop, listings), from the scout queue (GitHub topics search). Filed under Browser DAWs: the developer calls it "the open-source Ableton-style music composer for the web" with a multi-track timeline. Differentiators checked against all 19 live listings on the shelf.
 - 2026-12-26 peers checked against OpenBand: all differentiators read, none broken.
 - 2026-12-26 peers checked against Vibero Studio: differentiators read, none broken.
+- 2026-12-30 peer check against PulseQuaver: comparative claims searched, nothing to change (agent loop).

@@ -31,7 +31,7 @@ differentiators:
   - text: "Shows MIDI files as piano rolls beside the audio tracks, and plays them with SoundFont samples."
   - text: "Timed text notes can be attached to the audio, for transcripts and podcast editing."
 tags: [open-source]
-peers_checked: 2026-12-27
+peers_checked: 2026-12-30
 industry_use: none found
 risk_label: none
 reality_confidence: high

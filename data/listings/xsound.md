@@ -70,6 +70,7 @@ demos:
     official: true
 mentions: []
 used_by: []
+peers_checked: 2026-12-30
 ---
 
 ## Summary

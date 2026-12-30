@@ -29934,7 +29934,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows)"
   },
   {
    "name": "The Ghost Limiter",
@@ -29947,7 +29948,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows); also free at Plugin Boutique but $29 on the maker’s site"
   },
   {
    "name": "4WAY Delay",
@@ -29958,9 +29960,10 @@
     "https://fischermusicclub.com/plugins/p/4waydelay"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "4way-delay"
   },
   {
    "name": "VOIID",
@@ -29973,7 +29976,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows)"
   },
   {
    "name": "Tonband Tape Panner",
@@ -29986,7 +29990,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows)"
   },
   {
    "name": "ARTFCT",
@@ -29999,7 +30004,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows)"
   },
   {
    "name": "SADturator",
@@ -30010,9 +30016,10 @@
     "https://fischermusicclub.com/plugins/p/sadturator"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sadturator"
   },
   {
    "name": "Record Breaker",
@@ -30025,7 +30032,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: neither the maker’s page nor Plugin Boutique states platforms or plug-in formats (4WAY Delay, SADturator and Ballpoint pages say AU and VST3, Mac and Windows)"
   },
   {
    "name": "Ballpoint",
@@ -30036,9 +30044,10 @@
     "https://fischermusicclub.com/plugins/p/ballpoint"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ballpoint"
   },
   {
    "name": "entropy:EQ+",
@@ -31067,7 +31076,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: README calls the main branch unfinished and its only release is from April; retry after the next release"
   },
   {
    "name": "ZL Limiter",
@@ -31144,7 +31154,8 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 30 Dec 2026: no interface to picture, needs ROM dumps from the hardware, and the maker limits it to personal and research use; decide how to list it"
   },
   {
    "name": "GSequencer",
@@ -31168,9 +31179,10 @@
     "https://github.com/bgribble/mfp"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mfp"
   },
   {
    "name": "Stave",
@@ -31207,9 +31219,10 @@
     "https://github.com/gbevin/MIDITapeRecorder"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "midi-tape-recorder"
   },
   {
    "name": "Chisper",
@@ -31220,9 +31233,10 @@
     "https://github.com/qvantor/chisper"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "chisper"
   },
   {
    "name": "WhatChord",
@@ -31233,9 +31247,10 @@
     "https://github.com/EarthmanMuons/whatchord"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "whatchord"
   },
   {
    "name": "Box4",
@@ -31260,9 +31275,10 @@
     "https://github.com/sova-org/Sova"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "sova"
   },
   {
    "name": "ModSynth",
@@ -31338,9 +31354,10 @@
     "https://github.com/anokta/barelymusician"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "barelymusician"
   },
   {
    "name": "PulseQuaver",
@@ -31351,9 +31368,10 @@
     "https://github.com/Valent-in/pulseq"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "pulsequaver"
   },
   {
    "name": "MIDI-GPT",
@@ -31364,9 +31382,10 @@
     "https://github.com/Metacreation-Lab/MIDI-GPT"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "midi-gpt"
   },
   {
    "name": "Omnitone",
@@ -31441,9 +31460,10 @@
     "https://github.com/orottier/web-audio-api-rs"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-30",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "web-audio-api-rs"
   },
   {
    "name": "Beamer",

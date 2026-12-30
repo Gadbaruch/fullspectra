@@ -16,3 +16,4 @@ For data/listings/audiothing-outer-space-2.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: AudioThing calls it a vintage tape echo.
 - 2026-12-30 peer check against Things – Bubbles: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Recurse: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against 4WAY Delay: comparative claims searched, nothing to change (agent loop).

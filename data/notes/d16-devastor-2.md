@@ -19,3 +19,4 @@ For data/listings/d16-devastor-2.md. Never shown on the site.
 - 2026-12-30 peer check against Knorr and Harmonic Maximizer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against VPRE-73 and Reelight Pro: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Distinct!: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against SADturator: comparative claims searched, nothing to change (agent loop).

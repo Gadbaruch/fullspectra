@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-04"
 last_update_note: "Version 5.5.5, 5 Apr 2026 (npm)"
 added: 2026-12-27
-peers_checked: 2026-12-27
+peers_checked: 2026-12-30
 keywords:
   - {"k": "high-level", "why": "Rhythms, scales and progressions are written as short strings."}
   - {"k": "loop-based", "why": "Everything is built from clips, as in a DAW’s session view."}

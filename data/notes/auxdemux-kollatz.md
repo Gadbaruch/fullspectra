@@ -38,3 +38,4 @@ For data/listings/auxdemux-kollatz.md. Never shown on the site.
 - 2026-12-30 audit: Android minimum added from itch.io; no risk label, as it is also on Google Play (agent loop).
 - 2026-12-30 peer check against MidiShaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Groove Shaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against MIDI Tape Recorder: comparative claims searched, nothing to change (agent loop).
