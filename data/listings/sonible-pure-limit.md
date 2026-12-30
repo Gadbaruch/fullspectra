@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Launch month (MusicRadar); the current version is 1.1.0, date not read"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: automatic
     why: "Listens to the track and sets the limiter for you."

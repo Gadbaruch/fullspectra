@@ -15,3 +15,4 @@ For data/listings/glitchmachines-subvert-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls version 2 a modular multi-effects processor.
+- 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).

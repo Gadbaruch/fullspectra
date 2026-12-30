@@ -15,3 +15,4 @@ For data/listings/heavyocity-fury.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: the maker calls it a distortion plug-in.
 - 2026-12-30 peer check against MBassador, Bass XXL and LUXE: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Technocolor MK2, PSP Saturator, Escalator, PSP BinAmp and Spicerack: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,17 @@
+# Rerun: curator notes
+
+For data/listings/sinevibes-rerun.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Queued as Rerun v2; version 3 came out on 21 Dec 2026, so that is what is listed.
+- First release: 2019 from the copyright line in the manual.
+- No video of version 3 found; both demos show version 2 and say so.
+- Spectral & granular or Delay would be other places for it; Cache, its sister buffer effect, is in Multi-FX.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: Sinevibes calls it a self-randomizing repeater; filed beside its Cache.

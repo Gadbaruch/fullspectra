@@ -1,0 +1,16 @@
+# TD-201: curator notes
+
+For data/listings/black-rooster-audio-td-201.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Regular price: €49 in the page’s product data; Plugin Boutique also shows about €49.81 before its sale. The maker’s old landing page still says $99.
+- No official video found on YouTube.
+- No dated changelog; the update month is the launch month.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: Black Rooster calls it a vintage tape echo, a multi-head delay.

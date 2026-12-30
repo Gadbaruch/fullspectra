@@ -15,3 +15,4 @@ For data/listings/syre-beats-syntra-lab.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop from the queue. Filed under Multi-FX: the maker calls it a sample flipper and multi-FX.
 - 2026-12-29 peer check against HY-MBMFX3, ENRAGE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Subvert 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).

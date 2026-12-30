@@ -37,6 +37,7 @@ first_release_confidence: high
 last_update: "2021-09"
 last_update_note: "iPad version 1.2.0, 17 Sep 2021 (App Store); the desktop version is 1.1.3, undated"
 added: &id001 2026-12-30
+peers_checked: 2026-12-30
 keywords:
 - k: warm
   why: "Soft compression and saturation together."

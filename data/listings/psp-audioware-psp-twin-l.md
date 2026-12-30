@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2019-02"
 last_update_note: "Launch month (MusicRadar); a 1.1.0 update followed, date not found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-30
 keywords:
   - k: hardware-like
     why: "A single panel of knobs and toggle switches."

@@ -21,3 +21,4 @@ For data/listings/softube-tube-delay.md. Never shown on the site.
 - 2026-12-29 peer check against Mantis, Lexicon PSP 42, PSP stepDelay, Hysteresis: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Deelay: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Echobode: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against PlexiTape, Outer Space 2 and TD-201: comparative claims searched, nothing to change (agent loop).

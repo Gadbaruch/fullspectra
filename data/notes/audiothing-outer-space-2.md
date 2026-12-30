@@ -1,0 +1,16 @@
+# Outer Space 2: curator notes
+
+For data/listings/audiothing-outer-space-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Desktop price: AudioThing’s own page loads it by script and showed “unavailable”; $69/€69 comes from Rekkerd at launch.
+- iPad price: $19.99 regular per Synth Anatomy.
+- The named user is a quote on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/delay: AudioThing calls it a vintage tape echo.

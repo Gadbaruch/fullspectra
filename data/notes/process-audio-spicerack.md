@@ -1,0 +1,15 @@
+# Spicerack: curator notes
+
+For data/listings/process-audio-spicerack.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price not shown to us ($149 at launch, per a search result).
+- The named user is a quote on the maker’s page; Fab Dupont, who leads the parent company, is left out.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Process.Audio calls it a creative distortion plugin.

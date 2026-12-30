@@ -4,7 +4,7 @@ status: approved
 group: ideas
 premise: "For when you already know what you'd do next, and that's the problem."
 how_picked: "Each one has randomness built into the workflow (a dice button, a randomiser or per-step probability) and turns it into something usable rather than noise. Roll, keep what works, roll again."
-updated: 2026-12-27
+updated: 2026-12-30
 sections:
   - heading: Start free
     picks:
@@ -32,8 +32,6 @@ sections:
         why: "A physical-modelling synth with six main controls and a randomiser that hands you new patches on demand. Few controls means each result is easy to tweak."
       - tool: lunacy-cube
         why: "Blends sampled instruments inside a 3D cube; its preset generator rolls the sounds, the motion and the effects at once. The free CUBE Mini is a way in."
-      - tool: unfiltered-audio-lion
-        why: "A deep synth with 26 oscillator modes and 40+ effects. The randomiser is the quickest way through all of that."
       - tool: warsaw-wave-revolt
         why: "Choose which parameters may change and how far, then roll new patches."
       - tool: fkfx-audio-opus-55
@@ -42,4 +40,6 @@ sections:
     picks:
       - tool: friendgineer-labs-chance
         why: "Set how much delay, pitch, reverb, modulation and distortion you want, then roll a big red die. There is no undo, so save or render what you like. Free."
+      - tool: united-plugins-randomachine
+        why: "Put it on a drum loop and every hit comes out a little different: pitch, tone, position and timing drift within limits you set."
 ---

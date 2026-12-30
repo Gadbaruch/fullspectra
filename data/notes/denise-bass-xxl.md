@@ -13,3 +13,4 @@ For data/listings/denise-bass-xxl.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Denise calls it a bass enhancer that works by adding harmonics; filed with MaxxBass and Renaissance Bass.
+- 2026-12-30 peer check against Technocolor MK2, PSP Saturator, Escalator, PSP BinAmp and Spicerack: comparative claims searched, nothing to change (agent loop).

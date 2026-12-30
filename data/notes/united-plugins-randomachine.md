@@ -1,0 +1,15 @@
+# Randomachine: curator notes
+
+For data/listings/united-plugins-randomachine.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- No dated changelog; the update month is the launch month.
+- The named user is a quote on the maker’s page.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: Rekkerd calls it a multi-effect; the maker describes six effects randomised on each trigger.

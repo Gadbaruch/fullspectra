@@ -13,3 +13,4 @@ For data/listings/hy-plugins-hy-mbmfx3.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: the maker calls it a multiband multi-effects plugin.
 - 2026-12-30 peer check against Subvert 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).

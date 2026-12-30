@@ -14,3 +14,4 @@ For data/listings/venomode-maximal-3.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/limiters-clippers: maker calls it a true-peak mastering limiter and loudness maximiser.
 - 2026-12-29 peer check against GARNET: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against UBERLOUD: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Saturate and FireMaximizer: comparative claims searched, nothing to change (agent loop).
