@@ -60,3 +60,4 @@ For data/listings/baby-audio-beat-slammer.md. Never shown on the site.
 - 2026-12-29 peer check against RUBY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against CP1A, CP2V: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against GRIP: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: facts re-checked on the maker’s site, no change (still on the freebies page) (agent loop).

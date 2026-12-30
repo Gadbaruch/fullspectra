@@ -6,7 +6,7 @@ developer: Audio Modeling
 developer_note: "Italy; also makes the SWAM instruments"
 category: workstations/plugin-hosts
 platforms: [macOS, Windows, iOS]
-platforms_note: "macOS 10.14–27 (hosts AU, VST, VST3) · Windows 10/11 (hosts VST, VST3) · iPad, iOS 11+ (hosts AUv3), sold on the App Store as Camelot Pro"
+platforms_note: "macOS 10.14–27 (hosts AU, VST, VST3) · Windows 10/11 (hosts VST, VST3) · iPad, iPadOS 13+ (hosts AUv3), sold on the App Store as Camelot Pro"
 formats: [Standalone]
 price_model: paid
 prices:

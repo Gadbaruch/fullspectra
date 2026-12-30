@@ -74,3 +74,4 @@ For data/listings/baby-audio-transit-2.md. Never shown on the site.
 - 2026-12-29 peer check against SYNTRA LAB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-MBMFX3, ENRAGE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Subvert 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: iOS price $19.99/€22.99 → $29.99/€34.99, read from the US and Italian App Store (agent loop).

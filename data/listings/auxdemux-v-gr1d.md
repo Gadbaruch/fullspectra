@@ -5,31 +5,34 @@ slug: auxdemux-v-gr1d
 developer: auxdemux
 category: workstations/grooveboxes
 platforms: [Android]
+platforms_note: "Android 8.0 or newer · installed from an APK file · USB MIDI for hardware"
 formats: [Standalone]
 price_usd: 0
 price_model: donation
-price_note: "Free download on itch.io (name your own price)"
+price_note: "Free download on itch.io (name your own price); the source code comes with it"
+licence: "GPL-3.0"
 difficulty: beginner
 difficulty_reason: "Drag across a map; two fingers reshape it."
 first_release: "2026-11"
 first_release_confidence: medium
 last_update: "2026-11"
-last_update_note: "Available on itch.io in Dec 2026"
+last_update_note: "Version 1.0.0, the only build on itch.io (30 Dec 2026)"
 added: 2026-12-09
 differentiators:
   - text: "A topographic drum machine for Android: each spot on a terrain is a different beat."
   - text: "Drag to change the pattern; two fingers stretch hills or move the water line."
+  - text: "Any part can switch to a Euclidean pattern or a polyrhythm that still follows the cursor."
   - text: "Plays its own synth or your drum machine over MIDI."
 peers_checked: 2026-12-26
 keywords:
   - k: generative
-    why: "Beats from a landscape."
+    why: "Every point on the terrain gives a different beat."
   - k: hands-on
-    why: "Touch-driven."
+    why: "You play it by dragging and stretching the map with your fingers."
   - k: visual
-    why: "A wireframe terrain."
+    why: "Patterns are drawn as hills, with loops around them."
 industry_use: none found
-risk_label: none
+risk_label: use at your own risk
 reality_confidence: high
 status: approved
 backfill_review: none

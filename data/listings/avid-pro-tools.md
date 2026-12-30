@@ -11,7 +11,7 @@ formats: [Standalone]
 price_usd: 0
 price_eur: 0
 price_model: freemium
-price_note: "Pro Tools Intro is free · paid tiers Artist, Studio and Ultimate are subscriptions, list €99 / €289 / €589 per year on avid.com (excl. VAT) · perpetual licenses sold again through resellers since 2023"
+price_note: "Pro Tools Intro is free · paid tiers Artist, Studio and Ultimate are subscriptions, list $99 / $299 / $599 or €99 / €289 / €589 (excl. VAT) per year on avid.com · perpetual licenses sold again through resellers since 2023"
 difficulty: advanced
 difficulty_reason: "Recording and editing basics are learnable, but its depth, shortcuts and post workflows are a career skill."
 first_release: "1991"

@@ -32,3 +32,4 @@ For data/listings/audulus.md. Never shown on the site.
 - 2026-12-24 differentiators checked against Nallely; no change
 - 2026-12-29 peer check against μcor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Verdandi: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: Pro Module price added from audulus.com/pro-modules; app still free, v4.8.1 (agent loop).

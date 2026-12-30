@@ -22,3 +22,4 @@ For data/listings/rapid-flow-omniclock.md. Never shown on the site.
 - 2026-12-28 peer check against ZestBay: differentiators read, nothing to change (agent loop).
 - 2026-12-29 differentiators checked against new shelf peers (armada, QRonicle); no change.
 - 2026-12-29 peer check against SigMod: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 critic: no errors; two limits from the maker’s help pages added. Product page answered 429, so price not re-read (agent loop).

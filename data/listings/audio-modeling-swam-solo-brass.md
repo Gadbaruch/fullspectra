@@ -18,7 +18,7 @@ difficulty_reason: "Each instrument loads like a plug-in, but realistic phrasing
 first_release: "2020"
 first_release_confidence: medium
 last_update: "2026-12"
-last_update_note: "iOS brass apps V 3.12.4 on 1–2 Dec 2026, after 3.12.3 (8 Oct) and 3.12.2 (16 Sep) (App Store version history: Trumpet, Tenor Trombone, Flugelhorn); desktop release notes last read at V 3.12.1 on 14 May 2026 (search results); 3.12.0 in late Apr 2026 added new Ambiente rooms and support above 48 kHz"
+last_update_note: "V 3.12.5, 15 Dec 2026, after V 3.12.4 on 1 Dec (release notes)"
 added: 2026-12-07
 differentiators:
   - text: "Fifteen physically modelled solo brass instruments, from piccolo trumpet and flugelhorn to French horns, euphonium and tubas."

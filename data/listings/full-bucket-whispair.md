@@ -29,7 +29,7 @@ differentiators:
   - text: "Every control is visible on a single hardware-style page, with no tabs or pop-up editors for the oscillators."
   - text: "Each oscillator can glide between the waves in its table or step through them raw, for harsher jumps."
   - text: "37 built-in wavetables, plus three slots for your own from WAV, Serum or Blofeld files."
-  - text: "Winner of the KVR Developer Challenge 2021, a contest for free plug-ins."
+  - text: "Loads micro-tuning files (TUN, SCL and KBL) and follows MTS-ESP, so it can play outside standard tuning."
 tags: []
 industry_use: none found
 risk_label: none

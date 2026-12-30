@@ -29,3 +29,4 @@ For data/listings/auxdemux-v-gr1d.md. Never shown on the site.
 - 2026-12-24 comparative claims checked against new category peer Egoist; no change.
 - 2026-12-26 peers checked against Twill Studio: differentiators read, none broken.
 - 2026-12-26 peers checked against Battlestation and iMPC Pro 2: differentiators read, all still hold (agent loop).
+- 2026-12-30 critic: added Android 8.0 minimum, GPL-3.0 licence, risk label (APK from a maker without a track record, AI-assisted code) and version; clearer Feel reasons (agent loop).

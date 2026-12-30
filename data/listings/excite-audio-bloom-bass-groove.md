@@ -6,9 +6,10 @@ developer: "Excite Audio"
 category: instruments/sample-based/samplers
 instrument: [bass]
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.15 or later (Intel and Apple silicon) · Windows 7 or later · 64-bit only · also VST2"
+platforms_note: "macOS 10.15 or later (Intel and Apple silicon) · Windows 7 or later · 64-bit only · also VST2 · activated with a licence key from your Plugin Boutique account"
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 59
+price_eur: 59.99
 price_model: paid
 price_note: "$59 full price (January 2025 launch coverage) · €59.99 list at Plugin Boutique, on sale until 11 January when read, 28 Dec 2026 · a Lite edition is sold separately · trial on the product page"
 difficulty: beginner

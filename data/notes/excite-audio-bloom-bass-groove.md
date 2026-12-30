@@ -14,3 +14,4 @@ For data/listings/excite-audio-bloom-bass-groove.md. Never shown on the site.
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers from the maker’s product page.
 - 2026-12-29 peer check against SampleWiz 2, Polygon 2, Bloom Vocal Aether, Bloom Vocal Edit, Igniter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-Slicer2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 critic: no errors; official euro list price and how activation works added (Plugin Boutique, the maker’s Buy Now link; manual p. 3) (agent loop).

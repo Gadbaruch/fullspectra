@@ -5,6 +5,7 @@ slug: auxdemux-kollatz
 developer: auxdemux
 category: utilities/midi-tools
 platforms: [Android]
+platforms_note: "Android 8.0 or newer · USB adapter and MIDI interface for hardware"
 formats: [Standalone]
 price_usd: 5
 price_model: paid

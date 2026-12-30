@@ -10,7 +10,7 @@ formats: [VST3, AU, AAX, AUv3]
 price_usd: 129
 price_eur: 115
 price_model: paid
-price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $19.99 / €22.99 (App Store)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $29.99 / €34.99 (App Store, 30 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "Hard-tuning works out of the box; resynthesis, formant and MIDI-driven harmonies need practice. Reviewers note the wet/dry control is hidden in a menu."
 first_release: "2024-06"

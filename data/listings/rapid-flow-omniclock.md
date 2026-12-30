@@ -5,7 +5,7 @@ slug: rapid-flow-omniclock
 developer: "Rapid Flow"
 category: utilities/routing
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.14+ · Windows 10+ · internet needed to activate, then up to 60 days offline · no iLok"
+platforms_note: "macOS 10.14+ · Windows 10+ · internet needed to activate, then up to 60 days offline · no iLok · on Windows, the DAW and Omniclock can’t share a MIDI port · doesn’t follow Song Position Pointer yet"
 formats: [VST3, AU, AAX]
 price_usd: 69
 price_model: paid

@@ -10,7 +10,7 @@ formats: [VST3, AU, AAX, AUv3]
 price_usd: 69
 price_eur: 59
 price_model: paid
-price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $9.99 / €9.99 (App Store)"
+price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $19.99 / €22.99 (App Store, 30 Dec 2026)"
 difficulty: beginner
 difficulty_reason: "Six one-knob effects; nothing to configure."
 first_release: "2020-03"

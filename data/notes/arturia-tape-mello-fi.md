@@ -43,3 +43,4 @@ For data/listings/arturia-tape-mello-fi.md. Never shown on the site.
 - 2026-12-28 peer check against Megaphone: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Time Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: facts re-checked on the maker’s site, no change (€49, v1.4.1) (agent loop).

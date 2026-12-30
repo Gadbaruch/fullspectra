@@ -39,3 +39,4 @@ For data/listings/baby-audio-super-vhs.md. Never shown on the site.
 - 2026-12-28 peer check against Megaphone: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Time Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: iOS price $9.99/€9.99 → $19.99/€22.99, read from the US and Italian App Store (agent loop).

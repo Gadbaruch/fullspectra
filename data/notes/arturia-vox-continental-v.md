@@ -45,3 +45,4 @@ For data/listings/arturia-vox-continental-v.md. Never shown on the site.
 - 2026-12-28 peers checked against studiologic-numa-player-3: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 audit: facts re-checked on the maker’s site, no change (€99, v2.13.4) (agent loop).

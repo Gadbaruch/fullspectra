@@ -10,7 +10,7 @@ formats: [VST3, AU, AAX, AUv3]
 price_usd: 99
 price_eur: 89
 price_model: paid
-price_note: "List prices: euro from babyaud.io (7 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $4.99 / €5.99 (App Store)"
+price_note: "List prices: euro from babyaud.io (30 Dec 2026), dollar from KVR's marketplace · free trial · also in the Plugin Collection Plan (rent-to-own subscription) · iOS $29.99 / €34.99 (App Store, 30 Dec 2026)"
 difficulty: intermediate
 difficulty_reason: "Fifteen parameters on one screen; easy to get a clean space, more to learn for freeze, shimmer and reverse."
 first_release: "2022-01"

@@ -10,7 +10,7 @@ platforms_note: "Mac, iPad and iPhone (iOS 18 or later per the App Store) · pat
 formats: [Standalone, AUv3]
 price_usd: 0
 price_model: freemium
-price_note: "Free app since v4.7 · Pro Modules are optional in-app purchases (App Store; prices vary by region)"
+price_note: "Free app since v4.7 · Pro Modules are optional, $14.99 each on the developer’s site"
 difficulty: advanced
 difficulty_reason: "Ready-made modules get you playing, but building from nodes and the Lyte DSP language is real patch programming."
 first_release: "2012-05"
