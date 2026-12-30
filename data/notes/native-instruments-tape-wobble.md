@@ -41,3 +41,4 @@ For data/listings/native-instruments-tape-wobble.md. Never shown on the site.
 - 2026-12-30 peer check against BITPUNK: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against PCM2612: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Speakers: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against OTO Biscuit 8-bit Effects, Things – Crusher: comparative claims searched, nothing to change (agent loop).

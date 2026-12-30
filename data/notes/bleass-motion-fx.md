@@ -1,0 +1,15 @@
+# BLEASS Motion FX: curator notes
+
+For data/listings/bleass-motion-fx.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Euro price: BLEASS’s info page showed €29 and its shop page $29; only dollars are listed.
+- App Store price may include a holiday sale; BLEASS’s own page shows the same $7.99.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: 11 effects in one plug-in.

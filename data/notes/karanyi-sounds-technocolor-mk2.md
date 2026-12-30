@@ -16,3 +16,4 @@ For data/listings/karanyi-sounds-technocolor-mk2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Karanyi calls it a saturation plugin.
+- 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).

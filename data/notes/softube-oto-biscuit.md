@@ -1,0 +1,17 @@
+# OTO Biscuit 8-bit Effects: curator notes
+
+For data/listings/softube-oto-biscuit.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Nicolas Godin’s quote says “the Biscuit”; it may be about the hardware.
+- Before June 2018 it ran only on Universal Audio hardware (Resident Advisor).
+- No dated Softube update found; the page lists the newest macOS versions, so it has probably been updated since.
+- The Rekkerd link is its short form.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Lo-fi & degrade: Softube calls it “Lo-fi 8-bit magic” and bit-crushing comes first.

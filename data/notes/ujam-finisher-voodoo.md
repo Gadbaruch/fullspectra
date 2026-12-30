@@ -1,0 +1,16 @@
+# Finisher VOODOO: curator notes
+
+For data/listings/ujam-finisher-voodoo.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Euro price: ujam.com showed dollars to us.
+- Last update: no dated changelog found.
+- That the chains can’t be rewired comes from the page showing no way to do it, as on the other Finishers.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX, next to the other Finishers.

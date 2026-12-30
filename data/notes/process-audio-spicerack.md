@@ -13,3 +13,4 @@ For data/listings/process-audio-spicerack.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: Process.Audio calls it a creative distortion plugin.
+- 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).

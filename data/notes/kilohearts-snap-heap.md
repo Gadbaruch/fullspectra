@@ -1,0 +1,15 @@
+# Snap Heap: curator notes
+
+For data/listings/kilohearts-snap-heap.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- A Mix interview about Everything Everywhere All at Once seems to mention Snap Heap, but mixonline.com answered 429, so it is not listed as a use.
+- The picture is from the manual (version 2.0.7) and carries its numbered markers; the product page has only angled, cropped views.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Kilohearts calls it an “effects playground” and a modular host for its effects.

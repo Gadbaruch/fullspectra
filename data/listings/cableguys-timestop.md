@@ -19,7 +19,7 @@ last_update: "2026-11"
 last_update_note: "v1.1 added tape-starts (KVR, 21 Nov 2026); Cableguys' download is now v1.1.1"
 added: 2026-12-19
 differentiators:
-  - text: "The only dedicated tape-stop effect in this category: you draw the slowdown as DAW automation on one Pitch knob, so its length and curve fit the arrangement."
+  - text: "Does one job, the tape stop: you draw the slowdown as DAW automation on one Pitch knob, so its length and curve fit the arrangement."
   - text: "Modern mode drops the pitch while staying on the beat, sliced by transients or a set interval, alongside the classic pitch-and-speed drop."
   - text: "Loop mode repeats a slice of audio as it slows, for stutter fills and DJ-style transitions; since v1.1 releasing the knob also gives a tape-start."
   - text: "At $16 / €14, one of the cheapest paid tools in this category."

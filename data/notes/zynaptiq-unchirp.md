@@ -15,3 +15,4 @@ For data/listings/zynaptiq-unchirp.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/spectral-granular: Zynaptiq calls it codec artifact removal and transient retrieval; spectral processing.
 - 2026-12-30 peer check against Cryostasis and Frostbite 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).

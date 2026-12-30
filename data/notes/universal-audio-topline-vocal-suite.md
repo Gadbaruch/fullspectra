@@ -26,3 +26,4 @@ For data/listings/universal-audio-topline-vocal-suite.md. Never shown on the sit
 - 2026-12-29 peer check against Spoton: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against dxRevive: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Dumpster Fire and Bitspeek: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Crystals, BLEASS Slow Machine: comparative claims searched, nothing to change (agent loop).

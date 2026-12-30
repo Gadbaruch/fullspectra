@@ -77,3 +77,4 @@ For data/listings/baby-audio-transit-2.md. Never shown on the site.
 - 2026-12-30 audit: iOS price $19.99/€22.99 → $29.99/€34.99, read from the US and Italian App Store (agent loop).
 - 2026-12-30 peer check against Randomachine and Rerun: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Grand Finale 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Finisher VOODOO, Multipass, Snap Heap, Artillery 2, BLEASS Motion FX, Tube-Tech Blue Tone: comparative claims searched, nothing to change (agent loop).

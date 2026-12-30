@@ -27,3 +27,4 @@ For data/listings/datamind-audio-concatenator.md. Never shown on the site.
 - 2026-12-29 peer check against Motion: Fractal, Fractiv: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against UNCHIRP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Cryostasis and Frostbite 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).

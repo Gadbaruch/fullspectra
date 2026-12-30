@@ -1,0 +1,15 @@
+# Tube-Tech Blue Tone: curator notes
+
+For data/listings/softube-tube-tech-blue-tone.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Other shelves: Channel strips or Dynamics.
+- Softube’s feature list names seven modes; the panel shows eight.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: Softube calls it a “tone-enhancer” that joins multiband compression and EQ.

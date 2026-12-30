@@ -16,3 +16,4 @@ For data/listings/sinevibes-rerun.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: Sinevibes calls it a self-randomizing repeater; filed beside its Cache.
 - 2026-12-30 peer check against Grand Finale 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Finisher VOODOO, Multipass, Snap Heap, Artillery 2, BLEASS Motion FX, Tube-Tech Blue Tone: comparative claims searched, nothing to change (agent loop).

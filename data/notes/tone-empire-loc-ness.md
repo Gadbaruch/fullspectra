@@ -1,0 +1,16 @@
+# Loc-Ness V3: curator notes
+
+For data/listings/tone-empire-loc-ness.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Price: $19 on the maker’s store, $29 at Plugin Boutique (70% off $99); the regular price rests on Rekkerd and Plugin Boutique.
+- Demos: two of the six are about version 2 or earlier.
+- Other shelf: Multi-FX, where Plugin Boutique puts it.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Saturation & distortion: Tone Empire gives its type as saturation, compression and filtering, saturation first.

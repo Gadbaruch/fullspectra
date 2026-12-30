@@ -16,3 +16,4 @@ For data/listings/sync-audio-fractiv.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: a buffer and grain engine is at its centre; Plugin Boutique lists it as a multi-effect.
 - 2026-12-30 peer check against UNCHIRP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Cryostasis and Frostbite 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).

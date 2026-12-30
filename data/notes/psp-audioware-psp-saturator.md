@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-saturator.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: PSP describes it as emulating how tape recorders and valve circuits saturate sound.
+- 2026-12-30 peer check against Loc-Ness V3: comparative claims searched, nothing to change (agent loop).

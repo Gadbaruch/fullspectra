@@ -1,0 +1,17 @@
+# Artillery 2: curator notes
+
+For data/listings/sugar-bytes-artillery-2.md. Never shown on the site.
+
+## Pending keywords
+(none: all keywords are from the shared Feels list)
+
+## Missing / to check
+- Dollar price: Sugar Bytes’ page showed euros to us.
+- Last update: version 2.3.6 has no date; it adds Apple Silicon AAX, so it is far newer than 2008.
+- First release: KVR has a launch post for version 2 but refused us (403).
+- Sugar Bytes’ page quotes a Sound On Sound review we could not open.
+- “Used by” got a light search only (shared queries); Equipboard and Reddit were not read.
+- Nothing installed; demos checked by title and channel, not watched.
+
+## History
+- 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX, next to Turnado and Looperator: Sugar Bytes calls it a multi-effect with keyboard zones.

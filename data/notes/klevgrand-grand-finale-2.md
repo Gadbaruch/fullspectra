@@ -14,3 +14,4 @@ For data/listings/klevgrand-grand-finale-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Multi-FX: the maker calls it a multi effect plug-in. Alternative: Mastering assistants, but it makes no suggestions.
+- 2026-12-30 peer check against Finisher VOODOO, Multipass, Snap Heap, Artillery 2, BLEASS Motion FX, Tube-Tech Blue Tone: comparative claims searched, nothing to change (agent loop).
