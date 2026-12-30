@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "The iPhone and iPad version came out on 8 November 2026 (App Store, 1.2.2); date of the last desktop update not found"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: detailed
     why: "Attack and Sustain per band, with split points you drag."

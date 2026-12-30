@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2023-05"
 last_update_note: "Version 1.1, the first one on general sale (Rekkerd); no newer dated version found"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "One button lines the tracks up."

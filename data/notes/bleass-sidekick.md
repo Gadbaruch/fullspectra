@@ -13,3 +13,4 @@ For data/listings/bleass-sidekick.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/gates-de-essers-shapers: ducking is its core; the maker lists it under Creative Effects. Drum synths was the other option.
+- 2026-12-31 peer check against Renegate: comparative claims searched, nothing to change (agent loop).

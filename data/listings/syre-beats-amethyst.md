@@ -21,7 +21,7 @@ first_release_confidence: medium
 last_update: 2026-12
 last_update_note: Version 1.0.1, file dated 25 Dec 2026 on the maker’s site
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: hardware-like
   why: Drawn as a purple rack unit.

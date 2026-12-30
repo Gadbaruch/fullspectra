@@ -1,0 +1,16 @@
+# Hyperspace: curator notes
+
+For data/listings/united-plugins-hyperspace.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Used by: outlets and Equipboard searched on 31 Dec 2026; only quotes on the maker’s page found. Sale price on the page: €13.
+- A free edition, HyperspaceCore, is a separate product and is not listed yet.
+- Moving the XY pads during playback causes glitches (Sound On Sound).
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it an algorithmic reverb.

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2024-10
 last_update_note: Version 1.0.2, 14 October 2024 (changelog on the product page)
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: It decides by itself where to cut and boost.

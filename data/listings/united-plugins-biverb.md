@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2024-10"
 last_update_note: "Around launch (Mix, October 2024); no dated changelog found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: spacey
     why: "Two spaces at once, with tails up to 10 seconds."

@@ -1,0 +1,16 @@
+# Bunkervik Reverb: curator notes
+
+For data/listings/physical-audio-bunkervik-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- macOS minimum: Plugin Boutique says Monterey, the NEMUS downloads page says 10.13.
+- Bedroom Producers Blog covered the release (June 2026) but refused our reader, so it is not linked.
+- Used by: outlets searched on 31 Dec 2026, none found. Matteo Gualeni, who made the presets, recorded in the tunnel itself for his album.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a spatial reverb.

@@ -15,3 +15,4 @@ For data/listings/stagecraft-picante.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a tone shaper and graphic EQ.
+- 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).

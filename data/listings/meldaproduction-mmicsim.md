@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "Copies the sound of specific microphones."

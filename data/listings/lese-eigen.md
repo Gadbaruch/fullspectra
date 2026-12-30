@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2026-08
 last_update_note: Lese’s blog mentions an update to its spatial plug-ins, Eigen included, a few weeks before 24 Aug 2026
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: realistic
     why: Works out reflections from room size and wall material.

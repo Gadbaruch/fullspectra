@@ -72,7 +72,7 @@ mentions:
     date: "2025-11"
     note: "Launch news covering the bands, filters, formats and price."
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

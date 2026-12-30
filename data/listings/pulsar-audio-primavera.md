@@ -37,7 +37,7 @@ differentiators:
 - text: A Tension knob tightens or loosens the springs, which changes the pitch and speed of the wobble.
 - text: Excitation shakes the springs on every hit in the music, for more “boing” on drums.
 - text: The preamp works on its own, tube or germanium, with the reverb turned off.
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: none found
 risk_label: none

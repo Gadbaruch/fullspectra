@@ -92,7 +92,7 @@ used_by:
   - who: "Koen Heldens, mixing engineer"
     what: "Quoted on Pulsar’s page: uses it on his mix bus."
     source_url: https://pulsar.audio/mp-eq/
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

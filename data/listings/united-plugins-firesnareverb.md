@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Launch, 7 July 2026 (United Plugins news); no later update found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: "Made for big, explosive snares."

@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2023-03"
 last_update_note: "v5.2, 22 March 2023 (maker’s changelog)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: realistic
     why: "Plays recorded responses of real rooms and speaker cabinets."

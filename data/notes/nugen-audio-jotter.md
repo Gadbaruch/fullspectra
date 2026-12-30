@@ -12,3 +12,4 @@ For data/listings/nugen-audio-jotter.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: the maker lists it under “Loudness & Utilities” and calls it an “annotation utility”.
+- 2026-12-31 peer check against Sub Ninja: comparative claims searched, nothing to change (agent loop).

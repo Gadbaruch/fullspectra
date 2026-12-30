@@ -26400,8 +26400,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/6231-Hyperspace"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-hyperspace"
   },
   {
    "name": "Bunkervik Reverb",
@@ -26412,8 +26413,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17734-Bunkervik-Reverb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "physical-audio-bunkervik-reverb"
   },
   {
    "name": "Radiance",
@@ -26424,8 +26426,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/12154-Radiance"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "wave-alchemy-radiance"
   },
   {
    "name": "Chameleon",
@@ -26450,8 +26453,9 @@
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/17831-UFO-Filter"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "epica-audio-ufo-filter"
   },
   {
    "name": "Renegate",
@@ -26462,8 +26466,9 @@
     "https://www.pluginboutique.com/product/2-Effects/20-Gate/11937-Renegate"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "auburn-sounds-renegate"
   },
   {
    "name": "spiral",
@@ -26488,8 +26493,9 @@
     "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/13437-Sub-Ninja"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "the-him-sub-ninja"
   },
   {
    "name": "Expanse 3D",

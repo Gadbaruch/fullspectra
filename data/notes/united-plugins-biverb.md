@@ -13,3 +13,4 @@ For data/listings/united-plugins-biverb.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a dual reverb.
+- 2026-12-31 peer check against Hyperspace, Bunkervik Reverb, Radiance: comparative claims searched, nothing to change (agent loop).

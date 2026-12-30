@@ -1,0 +1,16 @@
+# Radiance: curator notes
+
+For data/listings/wave-alchemy-radiance.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release month comes from the date in the maker’s page data (23 May 2023).
+- The maker does not name the studios.
+- Used by: outlets and Equipboard searched on 31 Dec 2026, none found for Radiance itself; Equipboard credits two producers with the bundle it belongs to, not checked.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a plate reverb plug-in. A plug-in in its own right, not a Kontakt library.

@@ -1,0 +1,16 @@
+# Renegate: curator notes
+
+For data/listings/auburn-sounds-renegate.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Is the sequencer free? The 1.4 changelog says the Free Edition has it; the product page and manual still mark it Full only. The listing leaves the question open.
+- Equipboard lists one artist as a user, but the page refused our reader, so it is not claimed.
+- Used by: outlets and Equipboard searched on 31 Dec 2026; only the quote on the maker’s page could be read.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Gates, de-essers & shapers: the maker calls it a full-band gate.

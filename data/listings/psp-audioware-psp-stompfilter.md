@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2016-11"
 last_update_note: "Launch month; no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "Looks and works like a stompbox, with footswitches."

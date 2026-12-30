@@ -28,7 +28,7 @@ first_release_confidence: high
 last_update: 2024-09
 last_update_note: Version 5 (Mix, 15 Sep 2024)
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: detailed
   why: Twelve bands and twelve ways for them to behave.

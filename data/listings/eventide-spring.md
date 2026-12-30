@@ -36,7 +36,7 @@ first_release_confidence: high
 last_update: 2024-03
 last_update_note: iOS 1.2.21, 6 Mar 2024 (App Store); no dated desktop version found
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: The reverb and tremolo of an old guitar amp.

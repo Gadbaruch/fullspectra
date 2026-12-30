@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Month of the maker’s launch post on Instagram; no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: playful
     why: "Drawn like a 1990s paint program."

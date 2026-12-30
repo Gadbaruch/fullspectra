@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-02"
 last_update_note: "Launch, 24 February 2025 (Music Connection); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "A copy of a rack EQ, front panel included."

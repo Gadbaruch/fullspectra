@@ -14,3 +14,4 @@ For data/listings/epica-audio-hi-fi.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a one-knob EQ.
+- 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).

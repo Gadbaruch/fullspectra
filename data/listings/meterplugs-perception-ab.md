@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.5, 18 September 2026: immersive layouts up to 7.1.4 (MeterPlugs press release); 1.5.2 is current"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "Only shifts level and timing so the comparison is fair."

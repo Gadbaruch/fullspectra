@@ -108,7 +108,7 @@ used_by:
   - who: "Zakk Cervini (mixer)"
     what: "On the bass of Blink-182’s “California”, for a small low-end boost (SOS Inside Track, Oct 2016)."
     source_url: https://www.soundonsound.com/techniques/inside-track-blink-182-california
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

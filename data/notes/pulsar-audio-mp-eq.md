@@ -16,3 +16,4 @@ For data/listings/pulsar-audio-mp-eq.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/eq-filter: a passive EQ, in the maker’s Equalizers menu.
 - 2026-12-30 peer check against Ballpoint: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Hi-Fi, Picante, Parity EQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).

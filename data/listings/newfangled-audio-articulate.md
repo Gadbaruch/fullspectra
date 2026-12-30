@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: Version 1.2.5, 8 Nov 2026 (release notes)
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: transparent
   why: Reshapes hits without a compressor’s pumping, on its smooth setting.

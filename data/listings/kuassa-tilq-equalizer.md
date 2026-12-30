@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025"
 last_update_note: "1.0.1 on Kuassa’s downloads page, which gives no date"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: minimal
     why: "One main knob, plus frequency, Q and two filters."

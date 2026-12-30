@@ -1,0 +1,18 @@
+# UFO Filter: curator notes
+
+For data/listings/epica-audio-ufo-filter.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The maker’s video calls the current version UFO Filter II; its page keeps the shorter name.
+- Plugin Boutique lists it at $49.99, lower than the maker’s $69.99.
+- The product picture is 450 px wide, the largest found.
+- First release: the oldest version in the page data is 4 March 2024, which may be the date of the web shop.
+- Used by: outlets and Equipboard searched on 31 Dec 2026; only the quote on the maker’s page found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a stereo filter plug-in.

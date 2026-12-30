@@ -123,7 +123,7 @@ used_by:
     what: "Testimonial on Pulsar Audio’s product page; likes the saturation and transformer options."
     source_url: https://pulsar.audio/poseidon/
 used_by_note: "Artists recorded on the original Trident A-Range consoles aren't counted for the plugin."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

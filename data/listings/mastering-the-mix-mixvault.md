@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Launch month (Bedroom Producers Blog, 4 August 2026); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "The EQ is drawn as a room whose walls move as you boost and cut."

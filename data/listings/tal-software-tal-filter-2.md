@@ -81,7 +81,7 @@ industry_use: none found
 community: {}
 reality_confidence: high
 risk_label: none
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 status: approved
 backfill_review: none
 curator: Gad
