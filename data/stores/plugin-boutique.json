@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "hold": {
   "Waves": "Sells at full list price here while waves.com runs near-constant deals (checked 16 Dec 2026). Link again only with a price check."
  },
  "products": {
+  "510k-peach": {
+   "url": "https://www.pluginboutique.com/products/15779-PEACH",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
+  },
+  "510k-polyllop": {
+   "url": "https://www.pluginboutique.com/products/14957-POLYLLOP",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
+  },
+  "510k-seqund": {
+   "url": "https://www.pluginboutique.com/products/9931-SEQUND",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
+  },
   "aas-chromaphone-3": {
    "url": "https://www.pluginboutique.com/products/6999-Chromaphone-3",
    "checked": "2026-12-29",
@@ -51,6 +69,12 @@
    "checked": "2026-12-29",
    "price": 33.55,
    "currency": "EUR"
+  },
+  "aberrant-dsp-shapeshifter": {
+   "url": "https://www.pluginboutique.com/products/7021-ShapeShifter",
+   "checked": "2026-12-30",
+   "price": 24,
+   "currency": "USD"
   },
   "acon-digital-deverberate-3": {
    "url": "https://www.pluginboutique.com/products/8119-DeVerberate-3",
@@ -724,6 +748,18 @@
    "price": 35.08,
    "currency": "EUR"
   },
+  "audiority-green-reaper-gr9": {
+   "url": "https://www.pluginboutique.com/products/6534-Green-Reaper-GR9",
+   "checked": "2026-12-30",
+   "price": 8,
+   "currency": "USD"
+  },
+  "audiothing-arguments": {
+   "url": "https://www.pluginboutique.com/products/14037-Arguments",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
+  },
   "audiothing-environments": {
    "url": "https://www.pluginboutique.com/products/17349-Environments",
    "checked": "2026-12-29",
@@ -772,6 +808,12 @@
    "price": 39.65,
    "currency": "EUR"
   },
+  "audiothing-phase-motion-2": {
+   "url": "https://www.pluginboutique.com/products/1383-Phase-Motion-2",
+   "checked": "2026-12-30",
+   "price": 9,
+   "currency": "USD"
+  },
   "audiothing-reels": {
    "url": "https://www.pluginboutique.com/products/4778-Reels",
    "checked": "2026-12-29",
@@ -808,6 +850,18 @@
    "price": 39.65,
    "currency": "EUR"
   },
+  "audiothing-things-motor": {
+   "url": "https://www.pluginboutique.com/products/7460-Things-Motor",
+   "checked": "2026-12-30",
+   "price": 9,
+   "currency": "USD"
+  },
+  "audiothing-type-x": {
+   "url": "https://www.pluginboutique.com/products/15089-Type-X",
+   "checked": "2026-12-30",
+   "price": 29,
+   "currency": "USD"
+  },
   "audiothing-valves": {
    "url": "https://www.pluginboutique.com/products/5505-Valves",
    "checked": "2026-12-29",
@@ -819,6 +873,12 @@
    "checked": "2026-12-29",
    "price": 19.31,
    "currency": "EUR"
+  },
+  "audiothing-wurly": {
+   "url": "https://www.pluginboutique.com/products/12499-Wurly",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
   },
   "baby-audio-atoms": {
    "url": "https://www.pluginboutique.com/products/11906-Atoms",
@@ -940,6 +1000,12 @@
    "price": 19.31,
    "currency": "EUR"
   },
+  "black-rooster-audio-omnitec-436c": {
+   "url": "https://www.pluginboutique.com/products/11330-OmniTec-436C",
+   "checked": "2026-12-30",
+   "price": 19,
+   "currency": "USD"
+  },
   "black-rooster-audio-ro-spr": {
    "url": "https://www.pluginboutique.com/products/11352-RO-SPR",
    "checked": "2026-12-29",
@@ -1024,6 +1090,12 @@
    "price": 10.16,
    "currency": "EUR"
   },
+  "cableguys-midishaper": {
+   "url": "https://www.pluginboutique.com/products/14122-MidiShaper",
+   "checked": "2026-12-30",
+   "price": 29,
+   "currency": "USD"
+  },
   "cableguys-panshaper": {
    "url": "https://www.pluginboutique.com/products/9841-PanShaper-4",
    "checked": "2026-12-29",
@@ -1065,6 +1137,12 @@
    "checked": "2026-12-29",
    "price": 31.51,
    "currency": "EUR"
+  },
+  "cherry-audio-blue3-tonewheel-organ": {
+   "url": "https://www.pluginboutique.com/products/13057-Blue3-Tonewheel-Organ",
+   "checked": "2026-12-30",
+   "price": 49,
+   "currency": "USD"
   },
   "cherry-audio-crumar-spirit": {
    "url": "https://www.pluginboutique.com/products/15451-Crumar-Spirit",
@@ -1192,11 +1270,23 @@
    "price": 35.99,
    "currency": "EUR"
   },
+  "d16-devastor-2": {
+   "url": "https://www.pluginboutique.com/products/1864-Devastor-2",
+   "checked": "2026-12-30",
+   "price": 35.4,
+   "currency": "USD"
+  },
   "d16-drumazon-2": {
    "url": "https://www.pluginboutique.com/products/11175-Drumazon-2",
    "checked": "2026-12-29",
    "price": 72.59,
    "currency": "EUR"
+  },
+  "d16-fazortan-2": {
+   "url": "https://www.pluginboutique.com/products/4711-Fazortan-2",
+   "checked": "2026-12-30",
+   "price": 35.4,
+   "currency": "USD"
   },
   "d16-group-nepheton-2": {
    "url": "https://www.pluginboutique.com/products/11709-Nepheton-2",
@@ -1270,6 +1360,12 @@
    "price": 151.49,
    "currency": "EUR"
   },
+  "denise-bass-xxl": {
+   "url": "https://www.pluginboutique.com/products/11763-Bass-XXL",
+   "checked": "2026-12-30",
+   "price": 69,
+   "currency": "USD"
+  },
   "denise-god-mode": {
    "url": "https://www.pluginboutique.com/products/6336-God-Mode",
    "checked": "2026-12-29",
@@ -1306,6 +1402,12 @@
    "price": 121.99,
    "currency": "EUR"
   },
+  "devious-machines-multiband-x6": {
+   "url": "https://www.pluginboutique.com/products/10750-Multiband-X6",
+   "checked": "2026-12-30",
+   "price": 99.99,
+   "currency": "USD"
+  },
   "devious-machines-pitch-monster": {
    "url": "https://www.pluginboutique.com/products/5744-Pitch-Monster",
    "checked": "2026-12-29",
@@ -1317,6 +1419,12 @@
    "checked": "2026-12-29",
    "price": 98.61,
    "currency": "EUR"
+  },
+  "dopesonix-bass-engine-2": {
+   "url": "https://www.pluginboutique.com/products/2724-Bass-Engine-2",
+   "checked": "2026-12-30",
+   "price": 80,
+   "currency": "USD"
   },
   "dreamtonics-synthesizer-v-studio-2-pro": {
    "url": "https://www.pluginboutique.com/products/17506-Synthesizer-V-Studio-2-Pro",
@@ -1347,6 +1455,12 @@
    "checked": "2026-12-29",
    "price": 90.49,
    "currency": "EUR"
+  },
+  "evabeat-melody-sauce-3": {
+   "url": "https://www.pluginboutique.com/products/15887-Melody-Sauce-3",
+   "checked": "2026-12-30",
+   "price": 79,
+   "currency": "USD"
   },
   "eventide-blackhole": {
    "url": "https://www.pluginboutique.com/products/2855-Blackhole",
@@ -1696,6 +1810,24 @@
    "price": 29.49,
    "currency": "EUR"
   },
+  "glitchmachines-subvert-2": {
+   "url": "https://www.pluginboutique.com/products/10558-Subvert-2",
+   "checked": "2026-12-30",
+   "price": 19,
+   "currency": "USD"
+  },
+  "glitchmachines-tactic-2": {
+   "url": "https://www.pluginboutique.com/products/13043-Tactic-2",
+   "checked": "2026-12-30",
+   "price": 19,
+   "currency": "USD"
+  },
+  "goodhertz-faraday-limiter": {
+   "url": "https://www.pluginboutique.com/products/18140-Faraday-Limiter",
+   "checked": "2026-12-30",
+   "price": 79,
+   "currency": "USD"
+  },
   "goodhertz-lossy": {
    "url": "https://www.pluginboutique.com/products/18146-Lossy",
    "checked": "2026-12-29",
@@ -1713,6 +1845,12 @@
    "checked": "2026-12-29",
    "price": 216.7,
    "currency": "EUR"
+  },
+  "heavyocity-fury": {
+   "url": "https://www.pluginboutique.com/products/9721-FURY",
+   "checked": "2026-12-30",
+   "price": 39,
+   "currency": "USD"
   },
   "heavyocity-punish": {
    "url": "https://www.pluginboutique.com/products/2948-PUNISH",
@@ -1737,6 +1875,60 @@
    "checked": "2026-12-29",
    "price": 115.9,
    "currency": "EUR"
+  },
+  "hy-plugins-hy-delay4": {
+   "url": "https://www.pluginboutique.com/products/7933-HY-Delay4",
+   "checked": "2026-12-30",
+   "price": 48,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-filter4": {
+   "url": "https://www.pluginboutique.com/products/8874-HY-Filter4",
+   "checked": "2026-12-30",
+   "price": 55,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-mbmfx3": {
+   "url": "https://www.pluginboutique.com/products/7932-HY-MBMFX3",
+   "checked": "2026-12-30",
+   "price": 60,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-mps3": {
+   "url": "https://www.pluginboutique.com/products/7930-HY-MPS3",
+   "checked": "2026-12-30",
+   "price": 50,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-poly": {
+   "url": "https://www.pluginboutique.com/products/7929-HY-POLY",
+   "checked": "2026-12-30",
+   "price": 60,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-rpe2": {
+   "url": "https://www.pluginboutique.com/products/7928-HY-RPE2",
+   "checked": "2026-12-30",
+   "price": 48,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-seq32": {
+   "url": "https://www.pluginboutique.com/products/7924-HY-SEQ32",
+   "checked": "2026-12-30",
+   "price": 50,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-seqcollection2": {
+   "url": "https://www.pluginboutique.com/products/7927-HY-SeqCollection2",
+   "checked": "2026-12-30",
+   "price": 55,
+   "currency": "USD"
+  },
+  "hy-plugins-hy-slicer-2": {
+   "url": "https://www.pluginboutique.com/products/7923-HY-Slicer-2",
+   "checked": "2026-12-30",
+   "price": 60,
+   "currency": "USD"
   },
   "ik-multimedia-amplitube-5": {
    "url": "https://www.pluginboutique.com/products/12669-AmpliTube-5",
@@ -1954,6 +2146,12 @@
    "price": 22.36,
    "currency": "EUR"
   },
+  "klevgrand-luxe": {
+   "url": "https://www.pluginboutique.com/products/8712-LUXE",
+   "checked": "2026-12-30",
+   "price": 19.99,
+   "currency": "USD"
+  },
   "klevgrand-modley": {
    "url": "https://www.pluginboutique.com/products/8713-Modley",
    "checked": "2026-12-29",
@@ -2158,6 +2356,12 @@
    "price": 151.49,
    "currency": "EUR"
   },
+  "leapwing-limitone": {
+   "url": "https://www.pluginboutique.com/products/13298-LimitOne",
+   "checked": "2026-12-30",
+   "price": 249,
+   "currency": "USD"
+  },
   "leapwing-ultravox-2": {
    "url": "https://www.pluginboutique.com/products/8354-UltraVox-2",
    "checked": "2026-12-29",
@@ -2181,6 +2385,12 @@
    "checked": "2026-12-29",
    "price": 100.65,
    "currency": "EUR"
+  },
+  "maat-theqorange": {
+   "url": "https://www.pluginboutique.com/products/11570-thEQorange",
+   "checked": "2026-12-30",
+   "price": 589,
+   "currency": "USD"
   },
   "mastering-the-mix-animate": {
    "url": "https://www.pluginboutique.com/products/4661-ANIMATE",
@@ -2236,11 +2446,23 @@
    "price": 50.79,
    "currency": "EUR"
   },
+  "meldaproduction-mbassador": {
+   "url": "https://www.pluginboutique.com/products/2766-MBassador",
+   "checked": "2026-12-30",
+   "price": 30,
+   "currency": "USD"
+  },
   "meldaproduction-mdrummer": {
    "url": "https://www.pluginboutique.com/products/1133-MDrummer",
    "checked": "2026-12-29",
    "price": 101.66,
    "currency": "EUR"
+  },
+  "meldaproduction-mturbocomp": {
+   "url": "https://www.pluginboutique.com/products/2725-MTurboComp",
+   "checked": "2026-12-30",
+   "price": 56,
+   "currency": "USD"
   },
   "meldaproduction-powerbrass": {
    "url": "https://www.pluginboutique.com/products/13041-PowerBrass",
@@ -2458,17 +2680,47 @@
    "price": 37.61,
    "currency": "EUR"
   },
+  "newfangled-audio-equivocate": {
+   "url": "https://www.pluginboutique.com/products/8435-EQuivocate",
+   "checked": "2026-12-30",
+   "price": 49.5,
+   "currency": "USD"
+  },
   "newfangled-audio-generate": {
    "url": "https://www.pluginboutique.com/products/6792-Generate",
    "checked": "2026-12-29",
    "price": 50.84,
    "currency": "EUR"
   },
+  "newfangled-audio-invigorate": {
+   "url": "https://www.pluginboutique.com/products/9994-Invigorate",
+   "checked": "2026-12-30",
+   "price": 49.5,
+   "currency": "USD"
+  },
+  "newfangled-audio-punctuate": {
+   "url": "https://www.pluginboutique.com/products/5574-Punctuate",
+   "checked": "2026-12-30",
+   "price": 49.5,
+   "currency": "USD"
+  },
   "newfangled-audio-recirculate": {
    "url": "https://www.pluginboutique.com/products/11842-Recirculate",
    "checked": "2026-12-29",
    "price": 50.84,
    "currency": "EUR"
+  },
+  "node-audio-entonal-studio": {
+   "url": "https://www.pluginboutique.com/products/16429-Entonal-Studio",
+   "checked": "2026-12-30",
+   "price": 95,
+   "currency": "USD"
+  },
+  "node-audio-tonebank": {
+   "url": "https://www.pluginboutique.com/products/16409-Tonebank",
+   "checked": "2026-12-30",
+   "price": 79,
+   "currency": "USD"
   },
   "noiseworks-enshape": {
    "url": "https://www.pluginboutique.com/products/18196-Enshape",
@@ -2487,6 +2739,12 @@
    "checked": "2026-12-29",
    "price": 52.46,
    "currency": "EUR"
+  },
+  "nugen-audio-halo-downmix": {
+   "url": "https://www.pluginboutique.com/products/3335-Halo-Downmix",
+   "checked": "2026-12-30",
+   "price": 299,
+   "currency": "USD"
   },
   "nugen-audio-mastercheck-2": {
    "url": "https://www.pluginboutique.com/products/16645-MasterCheck-2",
@@ -2590,6 +2848,12 @@
    "price": 50.33,
    "currency": "EUR"
   },
+  "psp-audioware-psp-consoleq": {
+   "url": "https://www.pluginboutique.com/products/1170-PSP-ConsoleQ",
+   "checked": "2026-12-30",
+   "price": 34.5,
+   "currency": "USD"
+  },
   "psp-audioware-psp-e27": {
    "url": "https://www.pluginboutique.com/products/10900-PSP-E27",
    "checked": "2026-12-29",
@@ -2602,11 +2866,23 @@
    "price": 151.49,
    "currency": "EUR"
   },
+  "psp-audioware-psp-stereocontroller2": {
+   "url": "https://www.pluginboutique.com/products/10862-PSP-StereoController2",
+   "checked": "2026-12-30",
+   "price": 49.5,
+   "currency": "USD"
+  },
   "psp-audioware-psp-stompdelay": {
    "url": "https://www.pluginboutique.com/products/2222-PSP-stompDelay",
    "checked": "2026-12-29",
    "price": 35.08,
    "currency": "EUR"
+  },
+  "psp-audioware-psp-twin-l": {
+   "url": "https://www.pluginboutique.com/products/5049-PSP-Twin-L",
+   "checked": "2026-12-30",
+   "price": 49.5,
+   "currency": "USD"
   },
   "psp-audioware-psp-xenon": {
    "url": "https://www.pluginboutique.com/products/11021-PSP-Xenon",
@@ -2769,6 +3045,12 @@
    "checked": "2026-12-29",
    "price": 34.87,
    "currency": "EUR"
+  },
+  "robotic-bean-hand-clap-studio": {
+   "url": "https://www.pluginboutique.com/products/7345-Hand-Clap-Studio",
+   "checked": "2026-12-30",
+   "price": 49,
+   "currency": "USD"
   },
   "roland-d-50": {
    "url": "https://www.pluginboutique.com/products/15264-D-50",
@@ -3070,6 +3352,18 @@
    "price": 151.49,
    "currency": "EUR"
   },
+  "softube-fet-compressor-mk-ii": {
+   "url": "https://www.pluginboutique.com/products/10163-FET-Compressor-MK-II",
+   "checked": "2026-12-30",
+   "price": 149,
+   "currency": "USD"
+  },
+  "softube-fix-phaser": {
+   "url": "https://www.pluginboutique.com/products/3973-Fix-Phaser",
+   "checked": "2026-12-30",
+   "price": 49,
+   "currency": "USD"
+  },
   "softube-heartbeat": {
    "url": "https://www.pluginboutique.com/products/2823-Heartbeat",
    "checked": "2026-12-29",
@@ -3159,6 +3453,18 @@
    "checked": "2026-12-29",
    "price": 80.31,
    "currency": "EUR"
+  },
+  "sonic-charge-bitspeek": {
+   "url": "https://www.pluginboutique.com/products/71-Bitspeek",
+   "checked": "2026-12-30",
+   "price": 33,
+   "currency": "USD"
+  },
+  "sonic-charge-echobode": {
+   "url": "https://www.pluginboutique.com/products/1601-Echobode",
+   "checked": "2026-12-30",
+   "price": 44,
+   "currency": "USD"
   },
   "sonic-charge-microtonic": {
    "url": "https://www.pluginboutique.com/products/70-Microtonic",
@@ -3322,6 +3628,12 @@
    "price": 156.16,
    "currency": "EUR"
   },
+  "ssl-fusion-stereo-image": {
+   "url": "https://www.pluginboutique.com/products/8679-SSL-Fusion-Stereo-Image",
+   "checked": "2026-12-30",
+   "price": 99,
+   "currency": "USD"
+  },
   "ssl-fusion-transformer": {
    "url": "https://www.pluginboutique.com/products/8682-SSL-Fusion-Transformer",
    "checked": "2026-12-29",
@@ -3387,6 +3699,12 @@
    "checked": "2026-12-29",
    "price": 49.81,
    "currency": "EUR"
+  },
+  "sugar-bytes-consequence": {
+   "url": "https://www.pluginboutique.com/products/532-Consequence",
+   "checked": "2026-12-30",
+   "price": 119,
+   "currency": "USD"
   },
   "sugar-bytes-cyclop": {
    "url": "https://www.pluginboutique.com/products/527-Cyclop",
@@ -3507,6 +3825,12 @@
    "checked": "2026-12-29",
    "price": 114.68,
    "currency": "EUR"
+  },
+  "tone-empire-firechild": {
+   "url": "https://www.pluginboutique.com/products/8385-FireChild",
+   "checked": "2026-12-30",
+   "price": 29,
+   "currency": "USD"
   },
   "tone-empire-model-5000": {
    "url": "https://www.pluginboutique.com/products/6934-Model-5000",
@@ -3634,11 +3958,23 @@
    "price": 29.73,
    "currency": "EUR"
   },
+  "ujam-subcraft": {
+   "url": "https://www.pluginboutique.com/products/13267-SUBCRAFT",
+   "checked": "2026-12-30",
+   "price": 69,
+   "currency": "USD"
+  },
   "ujam-symphonic-elements-chooir": {
    "url": "https://www.pluginboutique.com/products/17183-Symphonic-Elements-CHOOIR",
    "checked": "2026-12-29",
    "price": 173.26,
    "currency": "EUR"
+  },
+  "ujam-symphonic-elements-drums": {
+   "url": "https://www.pluginboutique.com/products/7752-Symphonic-Elements-DRUMS",
+   "checked": "2026-12-30",
+   "price": 99,
+   "currency": "USD"
   },
   "ujam-usynth-2080": {
    "url": "https://www.pluginboutique.com/products/8685-Usynth-2080",
@@ -3658,11 +3994,35 @@
    "price": 39.98,
    "currency": "EUR"
   },
+  "ujam-virtual-pianist-score": {
+   "url": "https://www.pluginboutique.com/products/11057-Virtual-Pianist-SCORE",
+   "checked": "2026-12-30",
+   "price": 29,
+   "currency": "USD"
+  },
   "ujam-vox-humana": {
    "url": "https://www.pluginboutique.com/products/14552-Vox-Humana",
    "checked": "2026-12-29",
    "price": 22.56,
    "currency": "EUR"
+  },
+  "united-plugins-bitpunk": {
+   "url": "https://www.pluginboutique.com/products/10758-BITPUNK",
+   "checked": "2026-12-30",
+   "price": 8.5,
+   "currency": "USD"
+  },
+  "united-plugins-fireeq": {
+   "url": "https://www.pluginboutique.com/products/11967-FireEQ",
+   "checked": "2026-12-30",
+   "price": 27,
+   "currency": "USD"
+  },
+  "united-plugins-firepresser": {
+   "url": "https://www.pluginboutique.com/products/6229-FirePresser",
+   "checked": "2026-12-30",
+   "price": 5,
+   "currency": "USD"
   },
   "united-plugins-mastermind": {
    "url": "https://www.pluginboutique.com/products/9867-MasterMind",
@@ -3687,6 +4047,12 @@
    "checked": "2026-12-29",
    "price": 5.09,
    "currency": "EUR"
+  },
+  "universal-audio-api-2500-bus-compressor": {
+   "url": "https://www.pluginboutique.com/products/10155-API-2500-Bus-Compressor",
+   "checked": "2026-12-30",
+   "price": 49,
+   "currency": "USD"
   },
   "universal-audio-galaxy-tape-echo": {
    "url": "https://www.pluginboutique.com/products/10170-Galaxy-Tape-Echo",
@@ -3729,6 +4095,12 @@
    "checked": "2026-12-29",
    "price": 151.49,
    "currency": "EUR"
+  },
+  "uvi-opal": {
+   "url": "https://www.pluginboutique.com/products/17471-OPAL",
+   "checked": "2026-12-30",
+   "price": 99,
+   "currency": "USD"
   },
   "uvi-relayer": {
    "url": "https://www.pluginboutique.com/products/15556-ReLayer",
@@ -3916,6 +4288,12 @@
    "price": 70.15,
    "currency": "EUR"
   },
+  "zynaptiq-unchirp": {
+   "url": "https://www.pluginboutique.com/products/2703-UNCHIRP",
+   "checked": "2026-12-30",
+   "price": 69,
+   "currency": "USD"
+  },
   "zynaptiq-unfilter": {
    "url": "https://www.pluginboutique.com/products/2704-UNFILTER-",
    "checked": "2026-12-29",
@@ -3930,6 +4308,11 @@
   }
  },
  "rejected": {
+  "accentize-chameleon": {
+   "url": "https://www.pluginboutique.com/products/8924-Chameleon",
+   "why": "different maker (GuitarML)",
+   "checked": "2026-12-30"
+  },
   "akai-mpc-3": {
    "url": "https://www.pluginboutique.com/products/7759-MPC-3",
    "why": "different maker (AKAI)",
@@ -3950,10 +4333,65 @@
    "why": "different maker (UVI)",
    "checked": "2026-12-29"
   },
+  "boom-library-debird": {
+   "url": "https://www.pluginboutique.com/products/11033-DEBIRD",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-enforcer": {
+   "url": "https://www.pluginboutique.com/products/7978-ENFORCER",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-enrage": {
+   "url": "https://www.pluginboutique.com/products/7976-ENRAGE",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-liftfx": {
+   "url": "https://www.pluginboutique.com/products/7977-LIFTFX",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-rain": {
+   "url": "https://www.pluginboutique.com/products/11212-RAIN",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-recenter": {
+   "url": "https://www.pluginboutique.com/products/7980-RECENTER",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-stereolab": {
+   "url": "https://www.pluginboutique.com/products/11032-STEREOLAB",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-turbine": {
+   "url": "https://www.pluginboutique.com/products/11025-TURBINE",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-uberbass": {
+   "url": "https://www.pluginboutique.com/products/18085-UBERBASS",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
+  "boom-library-uberloud": {
+   "url": "https://www.pluginboutique.com/products/8838-UBERLOUD",
+   "why": "different maker (Boom)",
+   "checked": "2026-12-30"
+  },
   "cacophony": {
    "url": "https://www.pluginboutique.com/products/6320-Cacophony",
    "why": "different maker (Soundiron)",
    "checked": "2026-12-29"
+  },
+  "cfa-sound-grip": {
+   "url": "https://www.pluginboutique.com/products/2110-CFA-Sound-GRIP-Valve-Drive-Compressor",
+   "why": "different maker (Resonance Sound)",
+   "checked": "2026-12-30"
   },
   "daniel-gergely-emergence": {
    "url": "https://www.pluginboutique.com/products/8397-Emergence",
@@ -3974,6 +4412,11 @@
    "url": "https://www.pluginboutique.com/products/18060-Mix-Bus",
    "why": "different maker (Black Salt Audio)",
    "checked": "2026-12-29"
+  },
+  "harrison-mpc-channel-strip": {
+   "url": "https://www.pluginboutique.com/products/11835-MPC-Channel-Strip",
+   "why": "different maker (Harrison Consoles)",
+   "checked": "2026-12-30"
   },
   "infinite": {
    "url": "https://www.pluginboutique.com/products/9129-INFINITE",
