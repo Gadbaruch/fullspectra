@@ -248,6 +248,16 @@ export function keywordIndex(list: Listing[]) {
 }
 
 export type Developer = CollectionEntry<'developers'>['data'] & { slug: string };
+let onlySites: Promise<Map<string, string>> | undefined;
+/** Sites of makers with just one tool listed, by developer slug. Worked out once per build. */
+export function onlyToolSites(): Promise<Map<string, string>> {
+  return (onlySites ??= (async () => {
+    const all = await getListings();
+    const n = new Map<string, number>();
+    for (const e of all) { const id = devSlug(e.data.developer); n.set(id, (n.get(id) ?? 0) + 1); }
+    return new Map([...(await getDevelopers(all))].flatMap(([id, d]) => (n.get(id) === 1 && d.site ? [[id, d.site] as const] : [])));
+  })());
+}
 export const DEV_KIND_LABEL = { indie: 'Indie', company: 'Company', startup: 'Startup', 'open-source': 'Open source', research: 'Research' } as const;
 export const DEV_KIND_COLOR = { indie: '#8EEBCB', company: '#9FB6FF', startup: '#FFB98F', 'open-source': '#B79CFF', research: '#F2E28A' } as const;
 export const DEV_SIZE_LABEL = { solo: 'One person', small: 'Small team', medium: 'Mid-size', large: 'Large' } as const;

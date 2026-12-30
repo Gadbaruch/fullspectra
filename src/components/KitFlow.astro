@@ -1,14 +1,15 @@
 ---
 // "Find my next tool": the four questions. Used in the popup (KitPopup, on any first page) and on /kit/.
-// Big tappable cards, one question per screen; single-choice steps move on by themselves.
+// Big tappable cards, one question per screen, one tap each: every choice moves on by itself, and the
+// budget (last) finishes. The device is guessed and sits above the budget, for those who need to change it.
 // Finishing goes to /kit/?<answers> (a shareable link). Matching: src/lib/kit-core.ts.
 import { GENRES, LEVELS, GOALS, BUDGETS, DEVICES } from '../lib/kit-core';
 interface Props { mode: 'popup' | 'page' }
 const { mode } = Astro.props;
 const steps = [
-  { n: 1, key: 'g', title: 'What do you make?', sub: 'Pick one or two.', opts: GENRES, multi: true },
-  { n: 2, key: 'l', title: 'How long have you been at it?', sub: '', opts: LEVELS, multi: false },
-  { n: 3, key: 'w', title: 'What are you after right now?', sub: '', opts: GOALS, multi: false },
+  { n: 1, key: 'g', title: 'What do you make?', sub: '', opts: GENRES },
+  { n: 2, key: 'l', title: 'How long have you been at it?', sub: '', opts: LEVELS },
+  { n: 3, key: 'w', title: 'What are you after right now?', sub: '', opts: GOALS },
 ];
 ---
 <div class="kf" data-kitflow data-mode={mode}>
@@ -22,22 +23,21 @@ const steps = [
     <section class="kf-step" data-step={s.n} hidden={s.n !== 1}>
       <h2 class="kf-h">{s.title}</h2>
       {s.sub && <p class="kf-sub">{s.sub}</p>}
-      <div class="kf-opts" data-key={s.key} data-multi={s.multi ? '2' : undefined}>
+      <div class="kf-opts" data-key={s.key}>
         {s.opts.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span>{'hint' in o && o.hint && <small>{o.hint}</small>}</button>)}
       </div>
-      {s.multi && <button type="button" class="rainbow kf-next" data-next disabled>Next</button>}
     </section>
   ))}
   <section class="kf-step" data-step="4" hidden>
-    <h2 class="kf-h">Your budget for a tool?</h2>
-    <div class="kf-opts kf-opts--row" data-key="b">
-      {BUDGETS.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span></button>)}
-    </div>
-    <h3 class="kf-h kf-h--small">And you make music on…</h3>
-    <div class="kf-opts kf-opts--row" data-key="on" data-multi="5">
+    <h3 class="kf-h kf-h--small">You make music on… <small>(our guess)</small></h3>
+    <div class="kf-opts kf-opts--row" data-key="on" data-multi>
       {DEVICES.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span></button>)}
     </div>
-    <button type="button" class="rainbow kf-next" data-finish disabled>Show my kit</button>
+    <h2 class="kf-h">Your budget for a tool?</h2>
+    <div class="kf-opts" data-key="b">
+      {BUDGETS.map((o) => <button type="button" class="kf-opt" data-id={o.id} aria-pressed="false"><span>{o.label}</span></button>)}
+    </div>
+    <p class="kf-sub kf-last">Pick one and your kit opens.</p>
   </section>
 </div>
 
@@ -72,13 +72,18 @@ const steps = [
       root.querySelectorAll<HTMLElement>('[data-dot]').forEach((d) => d.classList.toggle('on', Number(d.dataset.dot) <= n));
       $('[data-count]').textContent = `${n} / 4`;
       $<HTMLButtonElement>('[data-back]').hidden = n === 1;
-      root.querySelector<HTMLElement>(`.kf-step[data-step="${n}"] .kf-opt`)?.focus({ preventScroll: true });
+      root.querySelector<HTMLElement>(`.kf-step[data-step="${n}"] [data-key]:not([data-key="on"]) .kf-opt`)?.focus({ preventScroll: true });
+      root.dispatchEvent(new CustomEvent('kit:step', { bubbles: true, detail: n }));
       if (n > 1) track('Kit step', { ...ctx(), step: n });
     };
-    const ready = () => {
-      $<HTMLButtonElement>('.kf-step[data-step="1"] [data-next]').disabled = a.g.length === 0;
-      $<HTMLButtonElement>('[data-finish]').disabled = !a.b || a.on.length === 0;
+    const finish = () => {
+      const q = toQuery(a);
+      try { localStorage.setItem('fs-kit', q); } catch {}
+      track('Kit finish', { ...ctx(), g: a.g.join(','), l: a.l, w: a.w, b: a.b, on: a.on.join(',') });
+      const v = root.dataset.v ? `&v=${root.dataset.v}` : '';
+      location.href = `/kit/?${q}${v}&from=${root.dataset.mode}`;
     };
+    let started = false, moving = false; // moving: a second tap while the next question slides in doesn't count
 
     root.addEventListener('click', (e) => {
       const t = e.target as HTMLElement;
@@ -87,35 +92,31 @@ const steps = [
         const box = opt.closest<HTMLElement>('.kf-opts')!;
         const key = box.dataset.key as keyof Answers;
         const id = opt.dataset.id!;
-        if (step === 1 && a.g.length === 0 && key === 'g') track('Kit start', ctx());
-        if (box.dataset.multi) {
-          const max = Number(box.dataset.multi);
-          let ids = pressed(key);
-          ids = ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id].slice(-max);
-          (a[key] as string[]) = ids;
-          sync(key, ids);
-        } else {
-          (a[key] as string) = id;
-          sync(key, [id]);
-          if (key !== 'b') setTimeout(() => show(step + 1), 160); // single choice: move on by itself
+        if (moving) return;
+        if (key === 'on') {
+          const ids = pressed('on');
+          a.on = !ids.includes(id) ? [...ids, id] : ids.length > 1 ? ids.filter((x) => x !== id) : ids; // always at least one
+          sync('on', a.on);
+          return;
         }
-        ready();
+        if (!started) {
+          started = true;
+          root.dispatchEvent(new CustomEvent('kit:start', { bubbles: true }));
+          track('Kit start', ctx());
+        }
+        if (key === 'g') a.g = [id];
+        else (a[key] as string) = id;
+        sync(key, [id]);
+        moving = true;
+        setTimeout(() => { moving = false; if (key === 'b') finish(); else show(step + 1); }, 160);
         return;
       }
-      if (t.closest('[data-next]')) show(step + 1);
-      else if (t.closest('[data-back]')) show(step - 1);
-      else if (t.closest('[data-finish]')) {
-        const q = toQuery(a);
-        try { localStorage.setItem('fs-kit', q); } catch {}
-        track('Kit finish', { ...ctx(), g: a.g.join(','), l: a.l, w: a.w, b: a.b, on: a.on.join(',') });
-        const v = root.dataset.v ? `&v=${root.dataset.v}` : '';
-        location.href = `/kit/?${q}${v}&from=${root.dataset.mode}`;
-      } else if (t.closest('[data-close]')) {
+      if (t.closest('[data-back]')) show(step - 1);
+      else if (t.closest('[data-close]')) {
         track('Kit dismiss', { ...ctx(), at: step });
         root.dispatchEvent(new CustomEvent('kit:close', { bubbles: true }));
       }
     });
-    root.addEventListener('kit:reset', () => { a.g = []; a.l = a.w = a.b = ''; ['g', 'l', 'w', 'b'].forEach((k) => sync(k, [])); ready(); show(1); });
   }
 </script>
 
@@ -136,7 +137,10 @@ const steps = [
   @keyframes kf-in { from { opacity: .4; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .kf-step { animation: none; } }
   .kf-h { margin: 0; font-size: 22px; font-weight: 300; color: var(--text-hi); }
-  .kf-h--small { font-size: 15px; margin-top: 6px; color: var(--text); }
+  .kf-h--small { font-size: 15px; color: var(--text); }
+  .kf-h--small + .kf-opts { margin-bottom: 10px; }
+  .kf-h--small small { margin-left: 4px; font-size: 12.5px; color: var(--text-3b); }
+  .kf-sub.kf-last { margin: 0; }
   .kf-sub { margin: -6px 0 0; font-size: 13.5px; color: var(--text-2b); }
   .kf-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .kf-opts--row { display: flex; flex-wrap: wrap; }
@@ -146,7 +150,5 @@ const steps = [
   .kf-opt:hover { color: var(--text-hi); box-shadow: inset 0 1px 0 var(--hl), 0 0 0 1px var(--text-4); }
   .kf-opt:active { transform: scale(.98); }
   .kf-opt[aria-pressed='true'] { color: var(--text-hi); box-shadow: inset 0 1px 0 var(--hl), 0 0 0 2px #C6B2FF; }
-  .kf-next { height: 44px; justify-content: center; font-size: 14.5px; }
-  .kf-next:disabled { opacity: .45; cursor: default; filter: none; }
   @media (max-width: 420px) { .kf-opt { padding: 11px 12px; font-size: 14px; } .kf-h { font-size: 20px; } }
 </style>

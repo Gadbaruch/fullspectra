@@ -2,6 +2,16 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2026-12-30 — "Find my next tool" is really four taps; /submit works; maker names lead somewhere (Gad: "let's do fixes")
+- **Nothing had broken:** starts were steady (19 of 123 invited on 14–21 Dec, 16 of 127 on 22–29 Dec). But only 35 of 250 started, 18 got a kit, and 12 of the 17 recorded exits happened on question 1.
+- **The popup opens on the first question.** The "Let's go" screen before it is gone.
+- **One tap per question.** "Pick one or two" plus Next is now one tap; picking a budget opens the kit. The guessed device sits above the budget. Cost: a kit now mixes one kind of music, not two (old links with two still work).
+- **It stays on listing pages:** 15 of the 35 starts and 9 of the 18 kits came from there.
+- **The headline test ends in a tie** (A 18 of 123, B 17 of 127). The new flow is version C, so `npm run usage` and the visits report keep old and new apart. From C on, "started" means the first question was answered. Beat 14% started and 7% finished.
+- **`/submit` goes to `/suggest/`**, since a visitor typed it and got "page not found".
+- **The maker's name on a listing** opens their own site when we list only one of their tools; otherwise their entry on `/developers/`, as before.
+- *Undo:* revert this commit.
+
 ## 2026-12-29 — The roulette follows the filters; Feels filter on the home and category pages (Gad)
 - **With any filter set** (Free only, Feels, Tags, price, platform…), the roulette picks from every tool that matches, well-known ones included, says so under the tool, and spins again when the filters change. Without filters it keeps its mix of about 60 lesser-known tools.
 - **Feels join the filters on the home and category pages**, which had every filter but that one. A tool with a tag that is also a Feel (Experimental, Generative, Acoustic realism, Hyper minimal) counts for both, so links like `/?tag=experimental` find the same tools as before.

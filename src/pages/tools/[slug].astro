@@ -19,7 +19,7 @@ import PaidTag from '../../components/PaidTag.astro';
 import { shopLinks } from '../../lib/shops';
 import {
   sceneOf, sceneWhy,
-  getListings, summaryOf, splitSummary, clipText, toolTitle, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
+  getListings, onlyToolSites, summaryOf, splitSummary, clipText, toolTitle, priceLabel, priceOptions, fmtYearMonth, fmtDate, LEVEL_LABEL, LEVEL_COLOR, type Listing,
 } from '../../lib/listings';
 
 export async function getStaticPaths() {
@@ -69,7 +69,10 @@ const free = d.price_model === 'free' || d.price_model === 'open-source';
 const eurPrice = priceIn(d, 'EUR');
 const sales = salesOf(d.slug);
 const shops = shopLinks(d);
-const paidBy = [...new Set([d.url, ...shops.map((s) => s.url), ...linkRows.map((l) => l.url), ...Object.values(sales).map((s) => s.url)].flatMap((u) => affiliateName(u) ?? []))];
+// The maker's name opens their entry on /developers/ (all their tools), or their own site when this is their only one.
+const devId = devSlug(d.developer);
+const devSite = (await onlyToolSites()).get(devId);
+const paidBy = [...new Set([d.url, ...(devSite ? [devSite] : []), ...shops.map((s) => s.url), ...linkRows.map((l) => l.url), ...Object.values(sales).map((s) => s.url)].flatMap((u) => affiliateName(u) ?? []))];
 const pageUrl = new URL(href.tool(d.slug), Astro.site).toString();
 const crumbs = [
   { name: ctx.category.name, url: href.category(ctx.category) },
@@ -198,7 +201,7 @@ const MENTIONS_SHOWN = 2;
       <div class="g-info">
         <p class="tool-kind" style={`--k:${kindColor(d.category)}`}>{kindOf(d)}</p>
         <h1 class="name" data-pagefind-meta="title">{d.name}</h1>
-        <div class="dev">by <a class="dev-link" href={`/developers/#${devSlug(d.developer)}`}>{d.developer}</a>{d.developer_note && <span class="dev-note"> · {d.developer_note}</span>}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
+        <div class="dev">by {devSite ? <a class="dev-link" {...outAttrs(devSite)} data-out="developer" data-slug={d.slug}>{d.developer} ↗<PaidTag url={devSite} /></a> : <a class="dev-link" href={`/developers/#${devId}`}>{d.developer}</a>}{d.developer_note && <span class="dev-note"> · {d.developer_note}</span>}{d.fixture && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>FIXTURE</span>}{d.status === 'draft' && <span class="fixture-flag" style="margin-left:10px" data-pagefind-ignore>DRAFT</span>}</div>
         <div class="summary"><p class="lead">{lead}</p>{rest && <details class="fold"><summary>Read more</summary><p>{rest}</p></details>}</div>
         <div class="buy" data-pagefind-ignore>
           <div class="buy-top">
