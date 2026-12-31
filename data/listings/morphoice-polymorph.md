@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.0.4, December 2026 (developer’s site)
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: aggressive
   why: The filter growls and screams when the resonance goes up.

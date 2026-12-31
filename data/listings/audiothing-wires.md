@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "Version 1.2.5, 17 Jun 2025 (changelog; same version on the App Store)"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: lo-fi
     why: "Narrow, noisy wire sound with dropouts and clicks."

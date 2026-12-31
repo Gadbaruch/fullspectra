@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 4.1.2, 16 Oct 2026 (changelog)"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Models Roland’s early-1980s SH-101, tuned against a hardware unit."

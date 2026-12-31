@@ -32,3 +32,4 @@ For data/listings/universal-audio-manley-massive-passive.md. Never shown on the 
 - 2026-12-30 peer check against Ballpoint: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Hi-Fi, Picante, Parity EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against UFO Filter: differentiators read, nothing to change (agent loop).
+- 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).

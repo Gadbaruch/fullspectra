@@ -20,7 +20,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "3.8.0d, 11 Dec 2026 (developer’s download page)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "Designed after rack samplers, the Yamaha TX16W above all."

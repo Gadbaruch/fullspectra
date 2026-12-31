@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2022-11"
 last_update_note: "Version 1.2, 7 Nov 2022 (user guide)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: experimental
     why: "Echoes drift out of tune in ways a normal delay can’t."

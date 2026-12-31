@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "1.5.4 (8 Jun 2026): support for the latest iPads (App Store version history)"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: "vintage"
     why: "Models the Minimoog, first sold in 1970, with its oscillator bank, mixer and filter."

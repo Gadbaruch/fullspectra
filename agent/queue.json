@@ -31536,8 +31536,9 @@
     "https://www.synthtopia.com/content/2008/12/24/sugar-bytes-wow-filter-demonstration/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "sugar-bytes-wow2"
   },
   {
    "name": "Notes",
@@ -31574,8 +31575,9 @@
     "https://www.musicradar.com/news/robotic-bean-portatron-portastudio-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "robotic-bean-portatron"
   },
   {
    "name": "Combobulator",
@@ -31662,8 +31664,9 @@
     "https://www.musicradar.com/news/have-a-ball-with-sinevibes-new-dispersion-delay-plugin"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "sinevibes-dispersion"
   },
   {
    "name": "VLA-3A",
@@ -31773,8 +31776,9 @@
     "https://www.soundonsound.com/reviews/imaginando-bam-beat-maker-music-maker"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "imaginando-bam"
   },
   {
    "name": "K7D - Tape Delay",
@@ -32077,8 +32081,9 @@
     "https://www.soundonsound.com/news/minidust-sound-particles-out-now"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "sound-particles-minidust"
   },
   {
    "name": "InShaper",
@@ -32090,8 +32095,9 @@
     "https://www.soundonsound.com/news/sound-particles-release-inshaper"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "sound-particles-inshaper"
   },
   {
    "name": "Mirror",

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "3.1.8 (8 Dec 2026): detects the pitch of each sample pad, plus automatic tuning for subscribers (App Store)"
 added: 2026-12-26
+peers_checked: 2026-12-31
 keywords:
   - k: "loop-based"
     why: "Beats are built as sequences on pads, then arranged into a song."

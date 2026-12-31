@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Launch month (The Beat Community, 17 October 2024); version 1.2 seen in a shop’s title, date not found"
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: detailed
     why: "Small foley sounds, clicks and textures for the edges of a track."

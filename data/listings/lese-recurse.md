@@ -78,7 +78,7 @@ mentions:
     note: "Launch news."
 community: {"places": [{"type": "Discord", "status": "official", "url": "https://discord.gg/YMA3HzNeqY", "note": "Invite from lese.io, 15 Dec 2026"}], "channels": [{"label": "YouTube", "url": "https://www.youtube.com/@lese-audio"}, {"label": "Instagram", "url": "https://www.instagram.com/lese.io/"}, {"label": "Facebook", "url": "https://www.facebook.com/lese.io/"}]}
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

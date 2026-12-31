@@ -23,7 +23,7 @@ differentiators:
   - text: "Drag to change the pattern; two fingers stretch hills or move the water line."
   - text: "Any part can switch to a Euclidean pattern or a polyrhythm that still follows the cursor."
   - text: "Plays its own synth or your drum machine over MIDI."
-peers_checked: 2026-12-26
+peers_checked: 2026-12-31
 keywords:
   - k: generative
     why: "Every point on the terrain gives a different beat."

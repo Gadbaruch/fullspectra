@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Launch month (sonicstate, 25 March 2026); no later version date found"
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: ensemble
     why: "Basses, cellos, violas and violins, as sections and stacks."

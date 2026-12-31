@@ -94,3 +94,4 @@ For data/listings/arturia-vocoder-v.md. Never shown on the site.
 - 2026-12-29 peer check against HY-POLY: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 audit: facts re-checked on the maker’s site, no change (€149, v1.6.5) (agent loop).
 - 2026-12-30 peer check against BlueGiant, Goldfinger: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MiniDust: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/excite-audio-bloom-vocal-edit.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Samplers, with the other melodic Bloom titles: sampled phrases you play and edit, not a realistic singer.
 - 2026-12-29 peer check against HY-Slicer2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Portatron: comparative claims searched, nothing to change (agent loop).

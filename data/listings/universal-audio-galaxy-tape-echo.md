@@ -22,7 +22,7 @@ first_release_confidence: "low"
 last_update: "2022-03"
 last_update_note: "Native version listed on UA's store from March 2022 (store publication date); later version dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: "vintage"
     why: "Models a 1970s tape echo and its spring reverb."

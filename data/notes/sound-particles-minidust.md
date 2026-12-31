@@ -1,0 +1,16 @@
+# MiniDust: curator notes
+
+For data/listings/sound-particles-minidust.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Its sister SkyDust 3D is in FM & additive; MiniDust has no FM, so it is filed with the oscillator-and-filter synths. It models no specific hardware.
+- Date of the last update not found.
+- Production Expert’s news is closed to our reader. Used by: none found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Analog-style: a dual-oscillator synth with filters, per the maker. FM & additive (where SkyDust 3D is) was the alternative.

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "1.0.5 (5 Jan 2026): crash cymbal switch and small optimisations (App Store version history)"
 added: 2026-12-26
+peers_checked: 2026-12-31
 keywords:
   - k: "generative"
     why: "Each of the three synths writes its own patterns, after the Turing Machine module."

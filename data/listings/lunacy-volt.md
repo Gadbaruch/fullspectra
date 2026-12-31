@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Year = when it was confirmed as still offered (Dec 2026); no changelog found"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: "Pushes from drive to bit-crushed noise."

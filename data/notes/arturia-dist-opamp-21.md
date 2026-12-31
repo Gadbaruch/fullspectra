@@ -74,3 +74,4 @@ For data/listings/arturia-dist-opamp-21.md. Never shown on the site.
 - 2026-12-30 peer check against Distinct!: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SADturator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Drivedown, Redoptor 2, Volt: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against inShaper: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/hy-plugins-hy-slicer-2.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/sample-based/samplers: the maker calls it a sampler type plugin.
+- 2026-12-31 peer check against Portatron: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,17 @@
+# WOW2: curator notes
+
+For data/listings/sugar-bytes-wow2.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The dollar list price was not read on an official page: the maker shows euros here. MusicRadar gave $99 in 2013.
+- Used by: the maker’s page names Skrillex, Boys Noize, Siriusmo and Modeselektor, with no detail. Equipboard entries exist (Mike Shinoda, Boys Noize) but were seen only in search results.
+- Desktop version 2.2.9 is undated.
+- MusicTech’s and Bedroom Producers Blog’s reviews were not opened (robots or refused).
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a multi-filterbox.

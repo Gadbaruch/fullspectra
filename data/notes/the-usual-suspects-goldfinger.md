@@ -13,3 +13,4 @@ For data/listings/the-usual-suspects-goldfinger.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style: the Q is a virtual-analog synth; Wavetable was the alternative.
+- 2026-12-31 peer check against MiniDust: comparative claims searched, nothing to change (agent loop).

@@ -16,3 +16,4 @@ For data/listings/epica-audio-ufo-filter.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a stereo filter plug-in.
+- 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).

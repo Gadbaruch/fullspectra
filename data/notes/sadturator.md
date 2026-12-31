@@ -17,3 +17,4 @@ For data/listings/sadturator.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/saturation-distortion: the maker calls it a “3-band saturator plugin”.
 - 2026-12-31 peer check against Drivedown, Redoptor 2, Volt: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against inShaper: comparative claims searched, nothing to change (agent loop).

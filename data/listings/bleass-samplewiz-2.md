@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "iOS 1.14.0, 16 Jul 2026 (App Store); no dated desktop version found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: hands-on
     why: "Record any sound and play it from the keys within a few taps."

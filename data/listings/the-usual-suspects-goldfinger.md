@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 2.2.32, 24 December 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Emulates the Waldorf Q hardware."

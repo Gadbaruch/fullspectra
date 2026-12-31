@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "Launch month (Sound On Sound, 3 March 2025); no later version date found"
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: immersive
     why: "Drones, pads and textures meant to surround a track."

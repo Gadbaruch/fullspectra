@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-08
 last_update_note: Version 1.1.2, August 2026 (date of the maker’s installer)
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: vintage
   why: Models Roland’s JX-8P, Super JX-10 and MKS-70 from the mid-1980s.

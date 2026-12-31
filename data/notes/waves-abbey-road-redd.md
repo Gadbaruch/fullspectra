@@ -72,3 +72,4 @@ For data/listings/waves-abbey-road-redd.md. Never shown on the site.
 - 2026-12-30 peer check against Ballpoint: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Hi-Fi, Picante, Parity EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).

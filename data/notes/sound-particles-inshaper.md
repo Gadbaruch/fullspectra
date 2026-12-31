@@ -1,0 +1,16 @@
+# inShaper: curator notes
+
+For data/listings/sound-particles-inshaper.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Date of the last update not found.
+- KVR was not opened (refused); Production Expert and rekkerd.org are closed to our reader.
+- Used by: none found.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a waveshaper for creative distortions.

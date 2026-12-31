@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 1.0.5, 2 October 2026 (developer’s changelog)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "Draws the echoes as moving rings of sand."

@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Version 2.0.0, 2 September 2026 (version data in the maker’s page)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: evolving
     why: "An LFO keeps the filter moving."

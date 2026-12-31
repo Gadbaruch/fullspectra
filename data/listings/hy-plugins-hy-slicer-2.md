@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "1.1.5, January 2026 (maker’s release notes)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: loop-based
     why: "Rebuilds loops on a step grid."
