@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.23.0, 27 December 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "Every window has a live display, such as a spectrum strip."

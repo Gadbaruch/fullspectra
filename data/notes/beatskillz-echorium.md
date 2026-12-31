@@ -1,0 +1,14 @@
+# Echorium: curator notes
+
+For data/listings/beatskillz-echorium.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release from the web address of a news post on The Beat Community (19 August 2026), which refused our reader.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched. Only quotes on the maker’s own page count here.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/delay: the maker calls it a tape delay with space effects.

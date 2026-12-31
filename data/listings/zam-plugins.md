@@ -82,7 +82,7 @@ community:
     status: official
     url: https://github.com/zamaudio/zam-plugins/issues
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

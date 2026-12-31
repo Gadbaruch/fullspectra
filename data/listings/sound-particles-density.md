@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-07"
 last_update_note: "version 1.1.6, from the date of its release-notes file"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: "ensemble"
     why: "Makes a solo part sound like a section or a choir."

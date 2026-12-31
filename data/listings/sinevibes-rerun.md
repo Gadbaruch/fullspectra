@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 3.0.0, 21 Dec 2026 (Sinevibes’ updates page)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: glitchy
   why: "Turns sound into stutters and repeats."

@@ -1,0 +1,15 @@
+# DarkFire: curator notes
+
+For data/listings/united-plugins-darkfire.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Minimum system versions come from Plugin Boutique’s page.
+- The simpler WideFire, from the same maker, is listed separately.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched. Only quotes on the maker’s own page count here.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker calls it a preamp and saturator.

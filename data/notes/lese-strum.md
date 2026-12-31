@@ -16,3 +16,4 @@ For data/listings/lese-strum.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a multiband delay.
 - 2026-12-31 peer check against Dispersion: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MSpectralDelay: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-echorium, epica-audio-andes-echo: comparative claims searched by script, nothing to change (agent loop).

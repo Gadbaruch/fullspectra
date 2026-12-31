@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2026-03
 last_update_note: Launch month (rekkerd, 31 March 2026); no later version date found
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: loop-based
   why: Rebuilds a loop into new grooves as it plays.

@@ -1,0 +1,16 @@
+# SubBass Doctor 808: curator notes
+
+For data/listings/united-plugins-subbass-doctor-808.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The queue’s link was dead; the live page is /SubBassDoctor808/.
+- Could also sit in EQ & filter. Filed with the other sub-bass enhancers, Submarine and Renaissance Bass.
+- Minimum system versions come from Plugin Boutique’s page.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched. Only quotes on the maker’s own page count here.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: it adds sub-bass and saturation; the other bass enhancers are here.

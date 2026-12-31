@@ -28,3 +28,4 @@ For data/listings/blok-memory.md. Never shown on the site.
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Transformer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).

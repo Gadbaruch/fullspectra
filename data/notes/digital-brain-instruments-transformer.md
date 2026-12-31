@@ -16,3 +16,4 @@ For data/listings/digital-brain-instruments-transformer.md. Never shown on the s
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/spectral-granular: the maker describes applying “the spectral content” of one sound to another by convolution.
 - 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).

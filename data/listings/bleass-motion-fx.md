@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "iOS version 1.3.0, 23 Dec 2026 (App Store); no date found for the desktop version"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: evolving
     why: "A sequencer keeps the effect moving."

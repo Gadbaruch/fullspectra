@@ -1,0 +1,15 @@
+# Master Tape: curator notes
+
+For data/listings/epica-audio-master-tape.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- It was free for a short time at launch in March 2026; some videos still call it free.
+- The product page lists Linux and LV2 in its format line; its requirements table leaves both out.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched. Only quotes on the maker’s own page count here.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker calls it a one-knob saturation plug-in.

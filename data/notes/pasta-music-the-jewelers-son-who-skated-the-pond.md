@@ -58,3 +58,4 @@ For data/listings/pasta-music-the-jewelers-son-who-skated-the-pond.md. Never sho
 - 2026-12-30 peer check against NFuse: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Box4: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SuperDuper DSP: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against united-plugins-bassrift: comparative claims searched by script, nothing to change (agent loop).

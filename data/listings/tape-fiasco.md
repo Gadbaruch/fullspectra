@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Tape Fiasco 2 released (Synthtopia, 25 June 2026); the maker has added effects since, without dates"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: glitchy
     why: "Slices, repeats and scrambles audio on the beat."

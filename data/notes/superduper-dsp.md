@@ -16,3 +16,4 @@ For data/listings/superduper-dsp.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Multi-FX: one collection of many effect types.
+- 2026-12-31 peer check against united-plugins-bassrift: comparative claims searched by script, nothing to change (agent loop).

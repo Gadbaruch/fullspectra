@@ -51,3 +51,4 @@ For data/listings/d16-sigmund-2.md. Never shown on the site.
 - 2026-12-30 peer check against Strum, Ripple: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dispersion: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MSpectralDelay: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-echorium, epica-audio-andes-echo: comparative claims searched by script, nothing to change (agent loop).

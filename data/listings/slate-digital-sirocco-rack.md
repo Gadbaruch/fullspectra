@@ -85,7 +85,7 @@ mentions:
     date: "2026-12"
     note: "Launch news."
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

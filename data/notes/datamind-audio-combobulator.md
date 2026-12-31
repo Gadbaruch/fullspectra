@@ -15,3 +15,4 @@ For data/listings/datamind-audio-combobulator.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Spectral & granular beside the maker’s Concatenator: an effect that resynthesises its input. Multi-FX was the alternative.
+- 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).
