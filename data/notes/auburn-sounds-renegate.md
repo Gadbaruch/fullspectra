@@ -17,3 +17,4 @@ For data/listings/auburn-sounds-renegate.md. Never shown on the site.
 - 2026-12-31 price now shown as two rows, Free and Full Edition: the single price hid the free edition (schema: freemium starts at 0) (agent loop).
 - 2026-12-31 peer check against dime[tt]: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-nanopulse: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-ramp: comparative claims searched by script, nothing to change (agent loop).

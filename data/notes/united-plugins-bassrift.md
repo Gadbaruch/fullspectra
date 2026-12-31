@@ -13,3 +13,4 @@ For data/listings/united-plugins-bassrift.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker calls it an all-in-one bass tool: split, three effect stages, EQ and maximiser.
+- 2026-12-31 peer check against united-plugins-phantomix, stagecraft-glitch-machine, stagecraft-disarray, lunacy-time: comparative claims searched by script, nothing to change (agent loop).

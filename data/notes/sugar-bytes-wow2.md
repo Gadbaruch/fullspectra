@@ -15,3 +15,4 @@ For data/listings/sugar-bytes-wow2.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under EQ & filter: the maker calls it a multi-filterbox.
+- 2026-12-31 peer check against lunacy-bismuth, process-audio-filter-factory: comparative claims searched by script, nothing to change (agent loop).

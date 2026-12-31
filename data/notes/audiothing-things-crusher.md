@@ -20,3 +20,4 @@ For data/listings/audiothing-things-crusher.md. Never shown on the site.
 - 2026-12-31 critic: €19 list price and €11 sale read on the maker’s page in a browser (the note said none was shown); euro App Store price and activation added.
 - 2026-12-31 peer check against BitCrusher, S12X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatskillz-rekraft: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against united-plugins-lofinity: comparative claims searched by script, nothing to change (agent loop).

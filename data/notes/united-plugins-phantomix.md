@@ -1,0 +1,15 @@
+# Phantomix: curator notes
+
+For data/listings/united-plugins-phantomix.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The effects run in a fixed order, per Magnetic Magazine’s review of September 2025; a later update may have changed that.
+- Other quotes on the maker’s page praise it without saying how it is used, so they were left out.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker describes a dynamic splitter feeding a suite of effects; made by Muramasa Audio for United Plugins.

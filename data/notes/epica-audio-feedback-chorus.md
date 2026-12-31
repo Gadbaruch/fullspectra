@@ -15,3 +15,4 @@ For data/listings/epica-audio-feedback-chorus.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Modulation: the maker calls it a stereo chorus.
 - 2026-12-31 peer check against Godfazer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-funkwolf: comparative claims searched by script, nothing to change (agent loop).

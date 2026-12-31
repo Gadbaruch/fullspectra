@@ -14,3 +14,4 @@ For data/listings/robotic-bean-portatron.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Samplers: it plays samples and loops from four tape tracks; the maker calls it a tape synthesizer and a tape loop instrument.
+- 2026-12-31 peer check against stagecraft-dropzone: comparative claims searched by script, nothing to change (agent loop).

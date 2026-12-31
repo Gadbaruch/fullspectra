@@ -1,0 +1,15 @@
+# Filter Factory: curator notes
+
+For data/listings/process-audio-filter-factory.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Not the Electrix Filter Factory, a hardware unit.
+- The maker’s FAQ counts LP and HP as one filter in its list of eight names; the panel shows them apart.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a creative filter plugin.

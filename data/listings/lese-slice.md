@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-08"
 last_update_note: "Version 1.1, which added dropping in your own samples, 16 August 2025 (Lese blog)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: playful
     why: "The maker calls it a looper for happy accidents."

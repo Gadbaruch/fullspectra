@@ -6820,7 +6820,7 @@
   {
    "name": "FLTRS",
    "developer": "MNTRA Instruments",
-   "url": "",
+   "url": "https://shop.mntra.io/products/fltrs",
    "why": "Plugin Boutique catalogue (Effects / Filter); named by 2 outlet(s): Bedroom Producers Blog, Attack Magazine",
    "sources": [
     "https://bedroomproducersblog.com/2026/04/25/mntra-fltrs-le/",
@@ -6829,7 +6829,7 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-09",
-   "reason": "checked 16 Dec 2026: mntra.io refuses our requests (403)"
+   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research"
   },
   {
    "name": "SSL 4K G",
@@ -9128,7 +9128,7 @@
   {
    "name": "MPE Drift",
    "developer": "Christophe Kalkau",
-   "url": "",
+   "url": "https://www.christophek.de/MPEDrift/",
    "why": "Steam round follow-up (Gad, 10 Dec 2026): CLAP/VST3/AU plug-in by the maker of MPE Keys (listed as mpe-keys); found during that listing's research.",
    "sources": [
     "https://store.steampowered.com/app/5216600/"
@@ -9136,7 +9136,7 @@
    "score": 2,
    "status": "queued",
    "added": "2026-12-10",
-   "reason": "checked 16 Dec 2026: christophek.de refuses our requests (403)"
+   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research"
   },
   {
    "name": "MPE Insight",
@@ -26871,8 +26871,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/15897-Lofinity"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-lofinity"
   },
   {
    "name": "DropZone",
@@ -26883,8 +26884,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17156-DropZone"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-dropzone"
   },
   {
    "name": "Bismuth",
@@ -26895,8 +26897,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17061-Bismuth"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lunacy-bismuth"
   },
   {
    "name": "Phantomix",
@@ -26907,8 +26910,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/15482-Phantomix"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-phantomix"
   },
   {
    "name": "FunkWolf",
@@ -26919,8 +26923,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17007-FunkWolf"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-funkwolf"
   },
   {
    "name": "Glitch Machine",
@@ -26931,8 +26936,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2349-Glitch-Machine"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-glitch-machine"
   },
   {
    "name": "Disarray",
@@ -26943,8 +26949,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/8990-Disarray"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-disarray"
   },
   {
    "name": "Filter Factory",
@@ -26955,8 +26962,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/15569-Filter-Factory"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "process-audio-filter-factory"
   },
   {
    "name": "Time",
@@ -26967,8 +26975,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/13268-Time"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lunacy-time"
   },
   {
    "name": "Ohmboyz Infinity",
@@ -26979,8 +26988,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17422-Ohmboyz-Infinity"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "ohm-force-ohmboyz-infinity"
   },
   {
    "name": "Fletcher",
@@ -26991,8 +27001,9 @@
     "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17584-Fletcher"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-fletcher"
   },
   {
    "name": "Ramp 2",
@@ -27003,8 +27014,9 @@
     "https://www.pluginboutique.com/product/2-Effects/63-Envelope-Shaper/9403-Ramp-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-ramp"
   },
   {
    "name": "dime[mb]",

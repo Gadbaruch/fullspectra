@@ -16,3 +16,4 @@ For data/listings/united-plugins-retronaut.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Modulation: the maker calls it “a multi-voice vibrato and chorus with LoFi effects” and says its heart is modulation.
 - 2026-12-30 peer check against Feedback Chorus: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Godfazer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-funkwolf: comparative claims searched by script, nothing to change (agent loop).

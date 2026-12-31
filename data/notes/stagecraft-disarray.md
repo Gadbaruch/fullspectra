@@ -1,0 +1,15 @@
+# Disarray: curator notes
+
+For data/listings/stagecraft-disarray.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the earliest dated page found is Bedroom Producers Blog’s of 11 April 2022 (date in its web address; the site refuses our reader). It may be older.
+- The picture shows version 8.67; the current version is 9.47.
+- “Used by”: the music press and Equipboard were searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker describes controlling chains of effects on an XY plane.

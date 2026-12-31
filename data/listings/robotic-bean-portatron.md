@@ -17,6 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-09"
 last_update_note: "version 2.0, 4 Sep 2026 (developer’s blog)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: "lo-fi"
     why: "Wobble, dropouts, noise and drive from worn cassette tape."

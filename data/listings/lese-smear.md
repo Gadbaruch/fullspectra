@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Version 1.3, which added the Bloom and Prism processors, 27 October 2026 (Lese blog)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: experimental
     why: "Freezes, folds, warps and breaks up the spectrum."

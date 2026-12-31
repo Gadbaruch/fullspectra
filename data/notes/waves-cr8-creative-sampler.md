@@ -42,3 +42,4 @@ For data/listings/waves-cr8-creative-sampler.md. Never shown on the site.
 - 2026-12-29 peer check against SampleWiz 2, Polygon 2, Bloom Vocal Aether, Bloom Vocal Edit, Igniter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against HY-Slicer2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Portatron: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against stagecraft-dropzone: comparative claims searched by script, nothing to change (agent loop).

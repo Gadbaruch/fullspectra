@@ -44,3 +44,4 @@ For data/listings/baby-audio-hyperwarp.md. Never shown on the site.
 - 2026-12-31 audit: re-verified on babyaud.io; v1.1.3 added.
 - 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against lese-fletcher: comparative claims searched by script, nothing to change (agent loop).

@@ -16,3 +16,4 @@ For data/listings/sound-particles-density.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Spectral & granular: the maker says it creates voices with granular technology. Pitch & vocal and Modulation were the alternatives.
 - 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against lese-fletcher: comparative claims searched by script, nothing to change (agent loop).

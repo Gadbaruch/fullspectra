@@ -16,3 +16,4 @@ For data/listings/box4.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/multi-fx: three pedals (delay, modulation, filter) in one plug-in, so Multi-FX; Delay was the alternative.
 - 2026-12-30 peer check against SuperDuper DSP: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-bassrift: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against united-plugins-phantomix, stagecraft-glitch-machine, stagecraft-disarray, lunacy-time: comparative claims searched by script, nothing to change (agent loop).

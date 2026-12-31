@@ -14,3 +14,4 @@ For data/listings/meldaproduction-mspectraldelay.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/delay: MeldaProduction calls it a creative delay that works in the spectral domain; Spectral & granular was the alternative.
 - 2026-12-31 peer check against beatskillz-echorium, epica-audio-andes-echo: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against ohm-force-ohmboyz-infinity: comparative claims searched by script, nothing to change (agent loop).

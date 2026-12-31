@@ -12,3 +12,4 @@ For data/listings/beatskillz-echorium.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/delay: the maker calls it a tape delay with space effects.
+- 2026-12-31 peer check against ohm-force-ohmboyz-infinity: comparative claims searched by script, nothing to change (agent loop).

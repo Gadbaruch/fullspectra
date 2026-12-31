@@ -15,3 +15,4 @@ For data/listings/time-off-audio-dime-tt.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/gates-de-essers-shapers: the maker calls it a transient shaper.
 - 2026-12-31 peer check against united-plugins-nanopulse: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against beatskillz-ramp: comparative claims searched by script, nothing to change (agent loop).

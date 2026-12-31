@@ -17,3 +17,4 @@ For data/listings/stagecraft-bitcrusher.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: the maker describes bit crushing with bit rate, rate reduction and spread.
 - 2026-12-31 peer check against beatskillz-rekraft: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against united-plugins-lofinity: comparative claims searched by script, nothing to change (agent loop).

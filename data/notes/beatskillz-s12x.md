@@ -16,3 +16,4 @@ For data/listings/beatskillz-s12x.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: the maker calls it a capture of a 12-bit hardware sampler; it processes audio, it doesn’t play samples.
 - 2026-12-31 peer check against beatskillz-rekraft: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against united-plugins-lofinity: comparative claims searched by script, nothing to change (agent loop).

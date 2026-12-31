@@ -14,3 +14,4 @@ For data/listings/lunacy-grains.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/spectral-granular: the maker calls it a real-time granular effect.
+- 2026-12-31 peer check against lese-fletcher: comparative claims searched by script, nothing to change (agent loop).
