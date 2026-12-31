@@ -40,6 +40,7 @@ first_release_confidence: "high"
 last_update: "2025-10"
 last_update_note: "Version 2.3, 22 Oct 2025 (changelog on the product page)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: "cold"
   why: "Turns sounds into still, icy beds."

@@ -22,6 +22,7 @@ first_release_confidence: "high"
 last_update: "2022-10"
 last_update_note: "No dated changelog found; this is the launch month"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: "cold"
   why: "Turns a sound into a still, icy tail."

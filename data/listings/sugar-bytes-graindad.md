@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "iPad app 1.0.4, 18 Dec 2026 (App Store); the date of the current desktop version was not found"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: glitchy
     why: "Slices, stutters and reverses a part as it plays."

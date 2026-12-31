@@ -16,3 +16,4 @@ For data/listings/audiothing-frostbite-2.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Spectral & granular: the maker calls it a spectral freezing plugin.
 - 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).

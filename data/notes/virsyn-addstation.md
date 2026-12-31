@@ -13,3 +13,4 @@ For data/listings/virsyn-addstation.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under FM & additive: the maker calls it an additive synthesizer.
 - 2026-12-29 peer check against The Infinity, asd.4op: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).

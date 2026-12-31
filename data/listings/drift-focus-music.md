@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.3, 30 Nov 2026 (App Store)"
 added: 2026-12-24
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 differentiators:
   - text: "Composes on the device with no account and nothing to stream or download, so it plays with no connection."
   - text: "All seventeen moods are free with no time limit; Pro adds longer focus rounds, the full journal and a builder for your own moods."

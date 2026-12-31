@@ -24,3 +24,4 @@ For data/listings/bleass-spectral-gate.md. Never shown on the site.
 - 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Transformer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).

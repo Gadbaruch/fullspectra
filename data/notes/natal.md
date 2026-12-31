@@ -13,3 +13,4 @@ For data/listings/natal.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under toys/generative-pieces: made mainly for listening to and exploring sign pairings.
+- 2026-12-31 peer check against WeatherGen: comparative claims searched, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.0, December 2026 (developer’s site)"
 added: 2026-12-25
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: "glassy"
     why: "The maker’s own examples are clean electric pianos and glassy pads, the usual ground of FM."

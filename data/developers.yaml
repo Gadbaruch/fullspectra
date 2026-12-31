@@ -9379,3 +9379,11 @@ lightingale-community:
   about: "Makes Octavia, a MIDI library, and related tools."
   checked: false
   source: https://github.com/ltgcgo/octavia
+
+jordan-alegant:
+  name: "Jordan Alegant"
+  site: https://apps.apple.com/us/developer/jordan-alegant/id6842064384
+  kind: indie
+  about: "Makes WeatherGen, an iPhone app that grew out of a Max/MSP project from Berklee in 2010."
+  checked: false
+  source: https://apps.apple.com/us/app/weathergen/id6843739339

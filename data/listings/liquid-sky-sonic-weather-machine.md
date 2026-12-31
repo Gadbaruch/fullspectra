@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0, on the App Store 22 Dec 2026"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: spacey
     why: "Reverb, shimmer and freeze turn short sounds into wide clouds."

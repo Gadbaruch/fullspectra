@@ -31,3 +31,4 @@ For data/listings/pasta-music-organs-of-the-machine-world.md. Never shown on the
 - 2026-12-30 peer check against Pocket Dimension: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MCharacter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Transformer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).

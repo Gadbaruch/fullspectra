@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2018-09"
 last_update_note: "Launch month; no dated update found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: cinematic
     why: "Made for creatures, impacts and foley."

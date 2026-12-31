@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 2.2.1, 17 December 2026 (App Store)
 added: 2026-12-28
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
 - k: evolving
   why: Sounds morph from block to block.

@@ -26,3 +26,4 @@ For data/listings/endel.md. Never shown on the site.
 - 2026-12-17 differentiators re-checked against new shelf peer `linuxwave`: still hold (agent loop).
 - 2026-12-24 comparative claims checked against new category peer Drift: Focus Music; no change.
 - 2026-12-30 peer check against Natal: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against WeatherGen: comparative claims searched, nothing to change (agent loop).

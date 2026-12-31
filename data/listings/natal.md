@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.5.3, 16 December 2026 (App Store)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: generative
     why: "Music is made live from the signs you pick."

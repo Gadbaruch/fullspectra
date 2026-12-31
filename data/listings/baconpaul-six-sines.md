@@ -27,7 +27,7 @@ differentiators:
   - {"text": "Each knob in the matrix and mixer has its own envelope and LFO for every voice."}
   - {"text": "Operators can also run phase distortion in the style of Casio’s CZ synths, a resonant sweep or noise, and the first one can take sidechain audio."}
   - {"text": "Free and open source, with a CLAP version, MPE support and builds for Linux."}
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 tags: []
 industry_use: "none found"
 risk_label: "none"
