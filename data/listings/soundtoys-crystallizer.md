@@ -82,6 +82,11 @@ demos:
     official: false
     kind: short
 mentions:
+  - outlet: "CDM"
+    title: "Soundtoys' Crystallizer is so much more than crystal echoes: sound guide"
+    url: https://cdm.link/soundtoys-crystallizer-sound-guide/
+    date: "2026-12"
+    note: "Sponsored by Soundtoys: a sound guide that traces the effect back to the Eventide H3000 and explores settings beyond the familiar shimmer."
   - outlet: "Sound On Sound"
     title: "Sound Toys Native Effects"
     url: https://www.soundonsound.com/reviews/sound-toys-native-effects

@@ -31525,6 +31525,831 @@
    "added": "2026-12-30",
    "new_maker": true,
    "slug": "beamer"
+  },
+  {
+   "name": "WOW 2",
+   "developer": "Sugar Bytes",
+   "url": "https://sugar-bytes.de/wow2",
+   "why": "discovery report 30 Dec 2026: named by Synthtopia; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/690-WOW-2",
+    "https://www.synthtopia.com/content/2008/12/24/sugar-bytes-wow-filter-demonstration/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Notes",
+   "developer": "Future Audio Workshop",
+   "url": "https://futureaudioworkshop.com/product/notes/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16476-Notes"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Mainframe",
+   "developer": "Rankin Audio",
+   "url": "https://rankinaudio.com/products/mainframe",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18308-Mainframe"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Portatron",
+   "developer": "Robotic Bean",
+   "url": "https://roboticbean.com/products/portatron/",
+   "why": "discovery report 30 Dec 2026: named by MusicRadar; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8849-Portatron",
+    "https://www.musicradar.com/news/robotic-bean-portatron-portastudio-plugin",
+    "https://www.musicradar.com/news/robotic-bean-portatron-portastudio-plugin"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Combobulator",
+   "developer": "DataMind Audio",
+   "url": "https://datamindaudio.ai/combobulator/",
+   "why": "discovery report 30 Dec 2026: named by MusicRadar; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/15913-Combobulator-",
+    "https://www.musicradar.com/news/datamind-audio-combobulator",
+    "https://www.musicradar.com/news/datamind-audio-combobulator"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "MISHBY",
+   "developer": "Freakshow Industries",
+   "url": "https://freakshowindustries.com/mishby",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/30-Distortion/6592-MISHBY"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "RYM2612 Iconic FM Synthesizer",
+   "developer": "Inphonik",
+   "url": "https://www.inphonik.com/products/rym2612-iconic-fm-synthesizer/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/5635-RYM2612-Iconic-FM-Synthesizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BLUW",
+   "developer": "BEATSURFING",
+   "url": "https://beatsurfing.com/bluw/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18640-BLUW"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Eternal Arps",
+   "developer": "Pitch Innovations",
+   "url": "https://pitchinnovations.com/products/eternal-arps",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/14-MIDI-Arp/13924-Eternal-Arps"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Rhythm Box",
+   "developer": "Pitch Innovations",
+   "url": "https://pitchinnovations.com/products/rhythm-box",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/24-Sequencer/12681-Rhythm-Box"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Dispersion",
+   "developer": "Sinevibes",
+   "url": "https://www.sinevibes.com/dispersion/",
+   "why": "discovery report 30 Dec 2026: named by MusicRadar; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/8050-Dispersion",
+    "https://www.musicradar.com/news/have-a-ball-with-sinevibes-new-dispersion-delay-plugin"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "VLA-3A",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/vla-3a",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11333-VLA-3A"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BlackAsh SC-5",
+   "developer": "Black Rooster Audio",
+   "url": "https://blackroosteraudio.com/en/products/blackash_sc-5",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11335-BlackAsh-SC-5"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "WidthShaper 3",
+   "developer": "Cableguys",
+   "url": "https://www.cableguys.com/widthshaper",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/9845-WidthShaper-3"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Motion Filter",
+   "developer": "Denise Audio",
+   "url": "https://www.deniseaudio.com/plugins/motion-filter",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/12171-Motion-Filter"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Equalize 3",
+   "developer": "Acon Digital",
+   "url": "https://acondigital.com/products/equalize",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/1287-Equalize-3"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "DeFilter",
+   "developer": "Acon Digital",
+   "url": "https://acondigital.com/products/defilter",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/1532-DeFilter"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Baervaag",
+   "developer": "Klevgrand",
+   "url": "https://klevgrand.com/products/baervaag",
+   "why": "discovery report 30 Dec 2026: named by Gearnews; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/3359-Baervaag",
+    "https://www.gearnews.com/baervaag-minimalist-unpronounceable-fm-synth-klevgrand/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Scratch Track",
+   "developer": "Stagecraft Software",
+   "url": "https://www.stagecraftsoftware.com/products/scratchtrack/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/73-DJ-Tools/1241-Scratch-Track"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BAM - Beat Maker & Music Maker",
+   "developer": "Imaginando",
+   "url": "https://www.imaginando.pt/products/bam-beat-maker-and-music-maker",
+   "why": "discovery report 30 Dec 2026: named by Sound on Sound; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/6-Groovebox/12006-BAM-Beat-Maker-Music-Maker",
+    "https://www.soundonsound.com/reviews/imaginando-bam-beat-maker-music-maker"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "K7D - Tape Delay",
+   "developer": "Imaginando",
+   "url": "https://www.imaginando.pt/products/k7d-tape-delay",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/9050-K7D-Tape-Delay"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "PSP EasyVerb 2",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-easyverb",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14117-PSP-EasyVerb-2"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "PSP ClassicQ",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-classicq",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/1169-PSP-ClassicQ"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "DC19",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/dc19/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/18141-DC19"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "CanOpener Studio",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/canopener-studio/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/3-Studio-Tools/95-Referencing-Tools/18135-CanOpener-Studio"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "H949 Harmonizer",
+   "developer": "Eventide",
+   "url": "https://www.eventideaudio.com/plug-ins/h949-harmonizer/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/91-Harmonizer/7947-H949-Harmonizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Precision Time Align",
+   "developer": "Eventide",
+   "url": "https://www.eventideaudio.com/plug-ins/precision-time-align/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/3403-Precision-Time-Align"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Reviver",
+   "developer": "Black Salt Audio",
+   "url": "https://blacksaltaudio.com/reviver/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/36-Transient-Shaper/10586-Reviver"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BLEASS Alpha Synthesizer",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/alpha/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8407-BLEASS-Alpha-Synthesizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BLEASS Omega Synth",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/omega/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8612-BLEASS-Omega-Synth"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BLEASS Shimmer",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/shimmer/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/7534-BLEASS-Shimmer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "BLEASS Motion EQ",
+   "developer": "BLEASS",
+   "url": "https://www.bleass.com/motion-eq/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/9299-BLEASS-Motion-EQ"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Interakt",
+   "developer": "Digital Brain Instruments",
+   "url": "https://www.digitalbrain-instruments.com/interakt",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/5-Sampler/9377-Interakt"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Multiplex Vocoder 3",
+   "developer": "Digital Brain Instruments",
+   "url": "https://www.digitalbrain-instruments.com/multiplex-vocoder",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/43-Vocoder/8996-Multiplex-Vocoder-3"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Philicorda",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/instruments/philicorda/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/11880-Philicorda"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Materia",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/instruments/materia/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18058-Materia"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Orbita",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/instruments/orbita/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17790-Orbita"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Octaves",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/effects/octaves/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/19-Filter/17151-Octaves"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Echo Cube",
+   "developer": "AudioThing",
+   "url": "https://www.audiothing.net/effects/echo-cube/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/16919-Echo-Cube"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "VO-TT",
+   "developer": "Three-Body Technology",
+   "url": "https://www.threebodytech.com/en/products/vott",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/14727-VO-TT"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "smart:comp 3",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/smartcomp3/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/8-Compressor/16541-smart-comp-3"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "pure:verb",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/pureverb/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/17-Reverb/10388-pure-verb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "smart:deess",
+   "developer": "sonible",
+   "url": "https://www.sonible.com/products/smartdeess/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/59-De-Esser/11480-smart-deess"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Density",
+   "developer": "Sound Particles",
+   "url": "https://soundparticles.com/products/density",
+   "why": "discovery report 30 Dec 2026: named by Sound on Sound; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/9110-Density",
+    "https://www.soundonsound.com/reviews/sound-particles-density",
+    "https://www.soundonsound.com/news/sound-particles-release-density"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "MiniDust",
+   "developer": "Sound Particles",
+   "url": "https://soundparticles.com/products/minidust",
+   "why": "discovery report 30 Dec 2026: named by Sound on Sound; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/14963-MiniDust",
+    "https://www.soundonsound.com/news/minidust-sound-particles-out-now"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "InShaper",
+   "developer": "Sound Particles",
+   "url": "https://soundparticles.com/products/inshaper",
+   "why": "discovery report 30 Dec 2026: named by Sound on Sound; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/16757-InShaper",
+    "https://www.soundonsound.com/news/sound-particles-release-inshaper"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Mirror",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/Mirror/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/8658-Mirror"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "FireCobra",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/FireCobra/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/6221-FireCobra"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Things",
+   "developer": "Sampleson",
+   "url": "https://sampleson.com/things-synthesizer.html",
+   "why": "discovery report 30 Dec 2026: named by Gearnews; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6969-Things",
+    "https://www.gearnews.com/sampleson-gets-playful-and-intuitive-with-things-the-synth-for-fun-times/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Akoustic",
+   "developer": "Sampleson",
+   "url": "https://sampleson.com/akoustic-spectral-synthesizer.html",
+   "why": "discovery report 30 Dec 2026: named by Gearnews; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6959-Akoustic",
+    "https://www.gearnews.com/sampleson-akoustic-spectral-synthesizer-with-organic-spectral-acoustic-modelling/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Brushify Pro",
+   "developer": "Sampleson",
+   "url": "https://sampleson.com/brushify-pro-brush-drums-vst.html",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6948-Brushify-Pro"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Imperial Delay",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/product/imperial-delay/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/2146-Imperial-Delay"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Width Knob",
+   "developer": "Boz Digital Labs",
+   "url": "https://www.bozdigitallabs.com/product/width-knob/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/2717-Width-Knob"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Space Station UM282",
+   "developer": "Audiority",
+   "url": "https://www.audiority.com/shop/space-station-um282/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/8565-Space-Station-UM282"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Deleight",
+   "developer": "Audiority",
+   "url": "https://www.audiority.com/shop/deleight/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/3436-Deleight"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Blue Cat's Late Replies",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_LateReplies/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/3777-Blue-Cat-s-Late-Replies"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Blue Cat's Re-Guitar",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_ReGuitar/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/5139-Blue-Cat-s-Re-Guitar"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Blue Cat's Triple EQ",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_TripleEQ/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/16-EQ/276-Blue-Cat-s-Triple-EQ"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Model 84 Polyphonic Synthesizer",
+   "developer": "Softube",
+   "url": "https://www.softube.com/products/plug-ins/model-84-polyphonic-synthesizer",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/7550-Model-84-Polyphonic-Synthesizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Vacuum Pro",
+   "developer": "AIR Music Technology",
+   "url": "https://www.airmusictech.com/virtual-instruments/vacuum-pro/",
+   "why": "discovery report 30 Dec 2026: named by Attack Magazine; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/1558-Vacuum-Pro",
+    "https://www.attackmagazine.com/reviews/gear-software/air-vacuum-pro/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "SA-3 Spectral Processor",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/sa-3/",
+   "why": "discovery report 30 Dec 2026: named by Sound on Sound; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/25-Spectral-Analysis/11638-SA-3-Spectral-Processor",
+    "https://www.soundonsound.com/news/mcdsp-announce-sa-3-spectral-processor"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "MSpectralDelay",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MSpectralDelay",
+   "why": "discovery report 30 Dec 2026: named by MusicRadar; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/10-Delay/4453-MSpectralDelay",
+    "https://www.musicradar.com/reviews/meldaproduction-mspectraldelay"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "MPowerSynth",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MPowerSynth",
+   "why": "discovery report 30 Dec 2026: named by Gearnews; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/1-Instruments/4-Synth/1296-MPowerSynth",
+    "https://www.gearnews.com/50-off-meldaproduction-plug-ins-mdrummer-mpowersynth-mmultianalyzer/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "MSuperLooper",
+   "developer": "MeldaProduction",
+   "url": "https://www.meldaproduction.com/MSuperLooper",
+   "why": "discovery report 30 Dec 2026: named by Gearnews; official page opened, title read only",
+   "sources": [
+    "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/6338-MSuperLooper",
+    "https://www.gearnews.com/meldaproduction-msuperlooper-live-looping-on-16-tracks/"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "WeatherGen",
+   "developer": "Jordan Alegant",
+   "url": "https://apps.apple.com/us/app/weathergen/id6843739339",
+   "why": "first release (App Store date 25 Dec 2026) covered by Synthtopia 2026-12-30: iPhone app that turns live weather into generative ambient music",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2026-12-31",
+   "new_maker": true
+  },
+  {
+   "name": "STECKFELD",
+   "developer": "grosserd",
+   "url": "https://shop.grosserd.com/l/steckfeld",
+   "why": "modular synth for gaming handhelds, covered by Synthtopia 2026-12-30",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/"
+   ],
+   "score": 0,
+   "status": "skipped",
+   "reason": "runs only on TrimUI and Anbernic handhelds with Knulli firmware, not a supported platform (Synthtopia, 31 Dec 2026)",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Midside Matrix",
+   "developer": "Goodhertz",
+   "url": "https://goodhertz.com/midside-matrix/",
+   "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only. Not the same page as Midside, also queued",
+   "sources": [
+    "https://goodhertz.com/midside-matrix/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
   }
  ]
 }
