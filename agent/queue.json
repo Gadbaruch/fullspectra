@@ -29630,8 +29630,9 @@
     "https://www.tracktion.com/products/love"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-love-2"
   },
   {
    "name": "Waverazor",
@@ -29670,8 +29671,9 @@
     "https://www.tracktion.com/products/theia"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-theia"
   },
   {
    "name": "Horizen",
@@ -29682,8 +29684,9 @@
     "https://www.tracktion.com/products/horizen"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-horizen"
   },
   {
    "name": "MC2000",
@@ -29694,8 +29697,9 @@
     "https://mcdsp.com/plugin-index/mc2000/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-mc2000"
   },
   {
    "name": "4030 Retro Compressor",
@@ -29706,8 +29710,9 @@
     "https://mcdsp.com/plugin-index/4030-retro/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-4030-retro-compressor"
   },
   {
    "name": "6030 Ultimate Compressor",
@@ -29718,8 +29723,9 @@
     "https://mcdsp.com/plugin-index/6030-ultimate/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-6030-ultimate-compressor"
   },
   {
    "name": "SPC2000",
@@ -29730,8 +29736,9 @@
     "https://mcdsp.com/plugin-index/spc2000/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-spc2000"
   },
   {
    "name": "CompressorBank",
@@ -29742,8 +29749,9 @@
     "https://mcdsp.com/plugin-index/compressor-bank/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-compressorbank"
   },
   {
    "name": "ML8000",
@@ -29754,8 +29762,9 @@
     "https://mcdsp.com/plugin-index/ml8000/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-ml8000"
   },
   {
    "name": "ML4000",
@@ -29766,8 +29775,9 @@
     "https://mcdsp.com/plugin-index/ml4000/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-ml4000"
   },
   {
    "name": "AE600",
@@ -29778,8 +29788,9 @@
     "https://mcdsp.com/plugin-index/ae600/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-ae600"
   },
   {
    "name": "AE400",
@@ -29790,8 +29801,9 @@
     "https://mcdsp.com/plugin-index/ae400/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-ae400"
   },
   {
    "name": "Revolver",

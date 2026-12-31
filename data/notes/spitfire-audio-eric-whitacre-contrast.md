@@ -56,3 +56,4 @@ For data/listings/spitfire-audio-eric-whitacre-contrast.md. Never shown on the s
 - 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dawesome Zyklop: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Theia, Horizen: comparative claims searched, nothing to change (agent loop).

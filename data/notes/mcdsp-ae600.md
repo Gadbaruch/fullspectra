@@ -1,0 +1,13 @@
+# AE600 Active EQ: curator notes
+
+For data/listings/mcdsp-ae600.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Next to the older AE400: more bands, more EQ shapes, and separate settings for the fixed and moving parts.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: McDSP lists it under Equalizers.

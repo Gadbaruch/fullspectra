@@ -15,3 +15,4 @@ For data/listings/the-usual-suspects-soniqvx.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/hybrid: sampled waves with synthesis, like Jade; Wavetable was the alternative.
 - 2026-12-31 peer check against Dawesome Zyklop: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Theia, Horizen: comparative claims searched, nothing to change (agent loop).

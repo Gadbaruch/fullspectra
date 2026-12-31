@@ -27,3 +27,4 @@ For data/listings/softube-bus-processor-670.md. Never shown on the site.
 - 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against 4030 Retro Compressor, 6030 Ultimate Compressor, SPC2000, CompressorBank: comparative claims searched, nothing to change (agent loop).

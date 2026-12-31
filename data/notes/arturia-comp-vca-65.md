@@ -73,3 +73,4 @@ For data/listings/arturia-comp-vca-65.md. Never shown on the site.
 - 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor CP3603 Compressor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check: rewrote the “only model of the dbx 165” claim, because CompressorBank also has a dbx 165-style setting (agent loop).

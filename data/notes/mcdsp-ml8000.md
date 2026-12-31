@@ -1,0 +1,13 @@
+# ML8000 Advanced Limiter: curator notes
+
+For data/listings/mcdsp-ml8000.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Could also sit in Multiband; filed under limiters because McDSP calls it a limiter first.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/limiters-clippers: McDSP calls it a limiter.

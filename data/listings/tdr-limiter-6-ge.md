@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Version 2.0 with Linux support, June 2026 (news reports); 2.0.1 is current, undated on the maker’s page"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: detailed
     why: "Every stage has its own drive, threshold, mode and gain reduction meter."

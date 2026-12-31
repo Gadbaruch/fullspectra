@@ -1,0 +1,14 @@
+# AE400 Active EQ: curator notes
+
+For data/listings/mcdsp-ae400.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Picture: McDSP’s own one has callout lines over it, so the clean front view comes from Plugin Boutique, an official store.
+- The SOS review dates from 2014, before version 7; some of its complaints may be fixed.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: McDSP lists it under Equalizers.

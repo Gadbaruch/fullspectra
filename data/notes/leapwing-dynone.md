@@ -16,3 +16,4 @@ For data/listings/leapwing-dynone.md. Never shown on the site.
 - 2026-12-31 peer check against SA-3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against dime[mb]: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Complexer 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MC2000: comparative claims searched, nothing to change (agent loop).

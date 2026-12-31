@@ -15,3 +15,4 @@ For data/listings/goodhertz-vulf-compressor.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker lists it under Compressors / Limiters; marked staple on three Sound On Sound mix breakdowns.
 - 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor CP3603 Compressor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against 4030 Retro Compressor, 6030 Ultimate Compressor, SPC2000, CompressorBank: comparative claims searched, nothing to change (agent loop).
