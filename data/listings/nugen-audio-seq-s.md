@@ -23,6 +23,7 @@ first_release_confidence: medium
 last_update: 2020-01
 last_update_note: Resizable window and matching presets, shown at NAMM 2020 (TV Tech)
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: You draw the curve directly on the spectrum.

@@ -16,3 +16,4 @@ For data/listings/time-off-audio-dime-mb.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/multiband: the maker calls it a multiband processor.
 - 2026-12-31 peer check against Complexer 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MC2000: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP oldTimerMB: comparative claims searched, nothing to change (agent loop).

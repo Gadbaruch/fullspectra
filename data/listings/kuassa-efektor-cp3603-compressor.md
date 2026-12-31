@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2022-07"
 last_update_note: "1.2.0 on Mac, July 2022 (Apple Silicon); 1.1.0 on Windows"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: minimal
     why: "Only compression, release and level."

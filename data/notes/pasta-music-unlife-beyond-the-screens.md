@@ -64,3 +64,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-31 peer check against AE600, AE400: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against NF575 Noise Filter, SEQ-S: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against proximity:EQ, entropy:EQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP McQ: comparative claims searched, nothing to change (agent loop).

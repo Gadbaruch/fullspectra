@@ -12,3 +12,4 @@ For data/listings/mcdsp-mc2000.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/multiband: McDSP calls it a multi-band compressor.
+- 2026-12-31 peer check against PSP oldTimerMB: comparative claims searched, nothing to change (agent loop).

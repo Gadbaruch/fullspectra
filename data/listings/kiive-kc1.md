@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2024-05"
 last_update_note: "Launch month; no dated update found"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: warm
     why: "Tube-style compression with adjustable harmonic distortion."

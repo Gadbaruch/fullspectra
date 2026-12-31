@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: Bug-fix release, 17 Nov 2026 (maker’s changelog)
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: modular
     why: You load your own plug-ins on each band.

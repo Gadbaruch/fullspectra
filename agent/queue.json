@@ -30276,8 +30276,9 @@
     "https://www.pspaudioware.com/products/psp-vintagewarmer2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-vintagewarmer2"
   },
   {
    "name": "PSP FETpressor",
@@ -30288,8 +30289,9 @@
     "https://www.pspaudioware.com/products/psp-fetpressor"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-fetpressor"
   },
   {
    "name": "PSP oldTimerMB",
@@ -30300,8 +30302,9 @@
     "https://www.pspaudioware.com/products/psp-oldtimermb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-oldtimermb"
   },
   {
    "name": "PSP MasterComp",
@@ -30312,8 +30315,9 @@
     "https://www.pspaudioware.com/products/psp-mastercomp"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-mastercomp"
   },
   {
    "name": "PSP BussPressor",
@@ -30324,8 +30328,9 @@
     "https://www.pspaudioware.com/products/psp-busspressor"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-busspressor"
   },
   {
    "name": "PSP 608MD",
@@ -30348,8 +30353,9 @@
     "https://www.pspaudioware.com/products/psp-mcq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-mcq"
   },
   {
    "name": "PSP SpringBox",

@@ -14,3 +14,4 @@ For data/listings/sonible-proximity-eq.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under eq-filter: sonible calls it a dereverb EQ; it could also go under Reverb.
+- 2026-12-31 peer check against PSP McQ: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/mcdsp-6030-ultimate-compressor.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: McDSP lists it under Compressors.
+- 2026-12-31 peer check against PSP VintageWarmer2, PSP FETpressor, PSP MasterComp, PSP BussPressor: comparative claims searched, nothing to change (agent loop).

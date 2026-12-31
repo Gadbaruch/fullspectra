@@ -69,3 +69,4 @@ For data/listings/brainworx-bx-townhouse-buss-compressor.md. Never shown on the 
 - 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor CP3603 Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against 4030 Retro Compressor, 6030 Ultimate Compressor, SPC2000, CompressorBank: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP VintageWarmer2, PSP FETpressor, PSP MasterComp, PSP BussPressor: comparative claims searched, nothing to change (agent loop).
