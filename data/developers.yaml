@@ -9387,3 +9387,20 @@ jordan-alegant:
   about: "Makes WeatherGen, an iPhone app that grew out of a Max/MSP project from Berklee in 2010."
   checked: false
   source: https://apps.apple.com/us/app/weathergen/id6843739339
+
+basic-wavez:
+  name: "Basic Wavez"
+  site: https://basicwavez.com/
+  kind: company
+  about: "Makes drum and MIDI plug-ins, sample packs and presets, mostly for melodic house and techno."
+  checked: false
+  source: https://basicwavez.com/
+
+ear-candy-technologies:
+  name: "Ear Candy Technologies"
+  site: https://earcandytech.com/
+  kind: company
+  based: Mexico City, Mexico
+  about: "Effect plug-ins from a team that began as audio engineering students in Mexico City."
+  checked: false
+  source: https://earcandytech.com/about

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes, read 22 Dec); no changelog for this plug-in alone found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: bright
     why: "Built for leads that sit on top of a track."

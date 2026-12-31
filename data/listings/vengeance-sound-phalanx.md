@@ -74,6 +74,7 @@ mentions:
     date: "2013-09"
     note: "Computer Music’s review; it sees a drum sampler more than a full sampler."
 used_by: []
+peers_checked: 2026-12-31
 ---
 
 ## Summary

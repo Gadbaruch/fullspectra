@@ -15,3 +15,4 @@ For data/listings/beatsurfing-beatfader.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/drums-percussion/drum-samplers: it plays its own drum kits from a fader; its sibling DRUW is here too.
+- 2026-12-31 peer check against Dr. Fill, Shake and Bake: comparative claims searched, nothing to change (agent loop).

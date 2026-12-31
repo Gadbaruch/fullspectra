@@ -14,3 +14,4 @@ For data/listings/chisper.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/wavetable: the maker calls it a “free wavetable synthesizer”.
+- 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).

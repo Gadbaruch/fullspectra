@@ -77,6 +77,7 @@ mentions:
     note: "Video post on the three free emulators, with notes on the files they need."
 community: {"places": [{"type": "Discord", "status": "official", "url": "https://discord.gg/WJ9cxySnsM", "note": "The Usual Suspects' Discord, linked from the product page"}], "channels": []}
 used_by: []
+peers_checked: 2026-12-31
 ---
 
 ## Summary

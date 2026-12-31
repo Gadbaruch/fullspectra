@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2024-07"
 last_update_note: "v2.6.3 added VST3, AAX and Apple Silicon (KVR, 17 Jul 2024)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "You draw the waves, and see their harmonics behind the line."

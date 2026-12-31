@@ -93,6 +93,7 @@ used_by:
   - who: "Lars Deutsch"
     what: "Used it on a saxophone quartet, in a quote on the maker’s own page."
     source_url: https://unitedplugins.com/DarkFire/
+peers_checked: 2026-12-31
 ---
 
 ## Summary

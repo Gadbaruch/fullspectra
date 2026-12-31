@@ -111,6 +111,7 @@ used_by:
 - who: "Jeremy SH Griffith"
   what: "In the mix of Olivia Rodrigo’s Amazon Music Songline performance of ‘stupid song’, per Goodhertz."
   source_url: https://goodhertz.com/megaverb/
+peers_checked: 2026-12-31
 ---
 
 ## Summary

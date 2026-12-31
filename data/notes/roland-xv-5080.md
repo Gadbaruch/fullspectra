@@ -24,3 +24,4 @@ For data/listings/roland-xv-5080.md. Never shown on the site.
 - 2026-12-29 peer check against Bass Engine 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Flashback: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Dawesome Zyklop: comparative claims searched, nothing to change (agent loop).

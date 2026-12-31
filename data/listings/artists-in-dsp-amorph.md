@@ -17,7 +17,7 @@ first_release_confidence: "low"
 last_update: "2026-09"
 last_update_note: "1.0 public beta, Sept 2026 (Synthtopia)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - {"k": "experimental", "why": "The instrument doesn’t exist until you describe it."}
   - {"k": "high-level", "why": "Plain sentences stand in for DSP code."}

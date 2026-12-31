@@ -13,3 +13,4 @@ For data/listings/united-plugins-darkfire.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker calls it a preamp and saturator.
+- 2026-12-31 peer check against Zafiro II: comparative claims searched, nothing to change (agent loop).

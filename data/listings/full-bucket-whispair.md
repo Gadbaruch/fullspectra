@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-11"
 last_update_note: "Version 1.1.5, 17 Nov 2024 (release notes)"
 added: 2026-12-25
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: "evolving"
     why: "Envelopes and LFOs sweep each oscillator through its wavetable."

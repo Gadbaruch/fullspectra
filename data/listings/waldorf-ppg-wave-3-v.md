@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-09"
 last_update_note: "Version 2.0, 4 Sep 2025 (Gearnews, Synth Anatomy)"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Modelled on the PPG Wave synths of the 1980s."

@@ -16,3 +16,4 @@ For data/listings/beatskillz-rekraft.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: the maker calls it a lo-fi processor.
 - 2026-12-31 peer check against united-plugins-lofinity: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Tapewave: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TAL-DAC: comparative claims searched, nothing to change (agent loop).

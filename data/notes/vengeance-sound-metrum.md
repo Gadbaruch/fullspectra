@@ -12,3 +12,4 @@ For data/listings/vengeance-sound-metrum.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/drums-percussion/drum-synths: the maker calls it a kick synthesizer.
+- 2026-12-31 peer check against Snarey Poppins, Dawesome Chop Suey: comparative claims searched, nothing to change (agent loop).

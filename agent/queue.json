@@ -29457,8 +29457,9 @@
     "https://tal-software.com/products/tal-dac"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tal-software-tal-dac"
   },
   {
    "name": "TAL-G-Verb",
@@ -29469,8 +29470,9 @@
     "https://tal-software.com/products/tal-g-verb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tal-software-tal-g-verb"
   },
   {
    "name": "CHIMERA",
@@ -29563,8 +29565,9 @@
     "https://www.tracktion.com/products/kult"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-kult"
   },
   {
    "name": "Abyss",
@@ -29575,8 +29578,9 @@
     "https://www.tracktion.com/products/abyss"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-abyss-ii"
   },
   {
    "name": "Kontrast",
@@ -29587,8 +29591,9 @@
     "https://www.tracktion.com/products/kontrast"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-kontrast"
   },
   {
    "name": "Zyklop",
@@ -29599,8 +29604,9 @@
     "https://www.tracktion.com/products/zyklop"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-zyklop"
   },
   {
    "name": "Chop Suey",
@@ -29611,8 +29617,9 @@
     "https://www.tracktion.com/products/chop-suey"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tracktion-dawesome-chop-suey"
   },
   {
    "name": "Love",
@@ -33012,9 +33019,10 @@
     "https://basicwavez.com/product/dr-fill-drum-fill-generator/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-31",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "basic-wavez-dr-fill"
   },
   {
    "name": "Snarey Poppins",
@@ -33025,9 +33033,10 @@
     "https://basicwavez.com/product/snareypoppins/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-31",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "basic-wavez-snarey-poppins"
   },
   {
    "name": "Shake and Bake",
@@ -33038,9 +33047,10 @@
     "https://basicwavez.com/product/shake-and-bake/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-31",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "basic-wavez-shake-and-bake"
   },
   {
    "name": "Esmeralda II",
@@ -33051,9 +33061,10 @@
     "https://earcandytech.com/esmeraldaii"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-31",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ear-candy-technologies-esmeralda-ii"
   },
   {
    "name": "Zafiro II",
@@ -33064,9 +33075,10 @@
     "https://earcandytech.com/zafiroii"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-31",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "ear-candy-technologies-zafiro-ii"
   },
   {
    "name": "UFX DISTORT",

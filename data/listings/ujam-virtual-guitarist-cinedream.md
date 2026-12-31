@@ -73,7 +73,7 @@ mentions:
     date: "2025-04-18"
     note: "Launch news on the two playing modes, amps and effects."
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

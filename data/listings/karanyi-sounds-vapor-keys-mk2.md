@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "MK2 went on sale in the maker’s store on 25 Nov 2026; its downloads page lists v2.0.10"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Electric pianos and bells in the style of the 1990s."

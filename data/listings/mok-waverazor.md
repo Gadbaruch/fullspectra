@@ -102,7 +102,7 @@ used_by:
   - who: "Richard Devine, electronic artist and sound designer"
     what: "Made a sound bank for it and says he created sounds he had never heard before, as quoted by Tracktion."
     source_url: https://www.tracktion.com/products/waverazor
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

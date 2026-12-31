@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2019-08"
 last_update_note: "Release month; the maker’s page shows no changelog"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "Plays the whole rise or fall by itself, in time with the song."

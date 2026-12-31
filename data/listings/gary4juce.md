@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 5.2.0, December 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - {"k": "experimental", "why": "Its original model continues your audio in unexpected directions."}
   - {"k": "generative", "why": "Writes loops, songs and continuations."}

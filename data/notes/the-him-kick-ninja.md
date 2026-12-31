@@ -16,3 +16,4 @@ For data/listings/the-him-kick-ninja.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/drums-percussion/drum-synths: a kick drum synthesizer, beside PunchBox 2 and Kick 3.
 - 2026-12-30 peer check against Super 808: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against RANDOM, 7DeadlySnares, Metrum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Snarey Poppins, Dawesome Chop Suey: comparative claims searched, nothing to change (agent loop).

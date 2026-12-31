@@ -45,3 +45,4 @@ For data/listings/spitfire-audio-artist-collaborations.md. Never shown on the si
 - 2026-12-27 peer check against Amorph: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against liftFX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against RAIN: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Dawesome Abyss II, Dawesome KULT: comparative claims searched, nothing to change (agent loop).

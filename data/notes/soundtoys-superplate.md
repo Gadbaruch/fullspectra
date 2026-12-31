@@ -67,3 +67,4 @@ For data/listings/soundtoys-superplate.md. Never shown on the site.
 - 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-Reverb-4: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Esmeralda II, TAL-G-Verb: comparative claims searched, nothing to change (agent loop).

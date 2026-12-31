@@ -79,6 +79,7 @@ used_by:
   - who: "Pablo Stipicic, producer and engineer"
     what: "Uses it to thicken thin sounds, in a quote on the maker’s own page."
     source_url: https://www.epicaaudio.com/products/master-tape
+peers_checked: 2026-12-31
 ---
 
 ## Summary

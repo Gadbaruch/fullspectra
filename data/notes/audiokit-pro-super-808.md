@@ -13,3 +13,4 @@ For data/listings/audiokit-pro-super-808.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/drums-percussion/drum-synths: the maker calls it a “synth based” drum machine.
 - 2026-12-31 peer check against RANDOM, 7DeadlySnares, Metrum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Snarey Poppins, Dawesome Chop Suey: comparative claims searched, nothing to change (agent loop).

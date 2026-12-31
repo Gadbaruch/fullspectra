@@ -78,6 +78,7 @@ used_by:
   - who: "Scoop DeVille"
     what: "Uses it on short bass kicks and distorted 808s, in a quote on the maker’s own page. He also helped test it and made presets, the maker says."
     source_url: https://unitedplugins.com/SubBassDoctor808/
+peers_checked: 2026-12-31
 ---
 
 ## Summary

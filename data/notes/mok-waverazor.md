@@ -16,3 +16,4 @@ For data/listings/mok-waverazor.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/wavetable: Tracktion’s page calls it an “Advanced Wavetable Synth Plugin”.
 - 2026-12-30 peer check against Chisper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).

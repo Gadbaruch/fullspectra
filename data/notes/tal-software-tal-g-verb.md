@@ -1,0 +1,14 @@
+# TAL-G-Verb: curator notes
+
+For data/listings/tal-software-tal-g-verb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The picture shows version 2.2.1.
+- No press links: Amazona covers it, but refuses our reader (403).
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched on their own; press and interview searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: TAL’s shop files it under reverb effects.

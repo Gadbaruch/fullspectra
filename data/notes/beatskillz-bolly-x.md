@@ -16,3 +16,4 @@ For data/listings/beatskillz-bolly-x.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Drum samplers, like Vinylistik: the page calls it a drum machine with layered samples.
 - 2026-12-30 peer check against Beat ReBuilder: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatfader, Phalanx: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Dr. Fill, Shake and Bake: comparative claims searched, nothing to change (agent loop).

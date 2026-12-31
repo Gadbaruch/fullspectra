@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 3, December 2026 (KVR news and the developer’s site)"
 added: 2026-12-25
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: "experimental"
     why: "Sound comes from beams and particles hitting objects in space."

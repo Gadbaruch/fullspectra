@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-01"
 last_update_note: "Version 1.17.0, 19 Jan 2026 (GitHub releases)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - {"k": "glitchy", "why": "Raw file data drives the pitch, so jumps and repeats are the material."}
   - {"k": "chaotic", "why": "Fast reading and random timing make the result hard to predict."}

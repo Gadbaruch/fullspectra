@@ -13,3 +13,4 @@ For data/listings/boom-library-rain.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/experimental: a sound generator that is not a synth of notes, filed next to the maker’s liftFX.
+- 2026-12-31 peer check against Dawesome Abyss II, Dawesome KULT: comparative claims searched, nothing to change (agent loop).
