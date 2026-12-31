@@ -42,3 +42,4 @@ For data/listings/arturia-dx7-v.md. Never shown on the site.
 - 2026-12-28 peers checked against virsyn-addstation: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against The Infinity, asd.4op: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).

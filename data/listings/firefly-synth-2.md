@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v2.1.8, 4 December 2026 (GitHub releases)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: modular
     why: "Audio and modulation can be routed freely."

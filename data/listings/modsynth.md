@@ -18,6 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 8.03, 28 December 2026 (GitHub); Google Play showed August 2024"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: modular
     why: "Every sound is a patch of linked modules."

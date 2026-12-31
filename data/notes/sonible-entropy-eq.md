@@ -1,0 +1,16 @@
+# entropy:EQ: curator notes
+
+For data/listings/sonible-entropy-eq.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The product used to be called entropy:EQ+, and still is on Plugin Boutique, in its window and in the videos.
+- Last update: the changelog has no dates; version 1.0.6 added macOS 13 support.
+- Bonedo and Amazona were skimmed for the parts on this plug-in, not read in full.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+- “Used by” had one or two shared searches in four or five magazines; Mix with the Masters, Pensado’s Place, Tape Notes and Equipboard were not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under eq-filter: sonible and Plugin Boutique call it an EQ; it could also go with transient shapers.

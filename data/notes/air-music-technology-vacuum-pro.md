@@ -16,3 +16,4 @@ For data/listings/air-music-technology-vacuum-pro.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: AIR calls it a polyphonic analog synthesizer.
 - 2026-12-31 peer check against TAL-U-NO-LX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Rhodes Chroma: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Surrealistic MG-1 Plus, GX-80, P-10: comparative claims searched, nothing to change (agent loop).

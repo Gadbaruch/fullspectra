@@ -16,3 +16,4 @@ For data/listings/agent-synth.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/modular-synths: the maker calls it a “modular synth and DAW” and the README a “modular synth”; Workstations › Modular & patching was the alternative.
 - 2026-12-30 peer check against modsynth: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against CA2600: comparative claims searched, nothing to change (agent loop).

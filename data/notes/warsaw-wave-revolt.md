@@ -28,3 +28,4 @@ For data/listings/warsaw-wave-revolt.md. Never shown on the site.
 - 2026-12-30 peer check against Agent Synth, COPRIMIA, Firefly Synth 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against modsynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 audit: re-verified on the maker’s site: version 1.2 with MCP, price rows for the free and full versions, the free version’s limits, Linux marked experimental.
+- 2026-12-31 peer check against CA2600: comparative claims searched, nothing to change (agent loop).

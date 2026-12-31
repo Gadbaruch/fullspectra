@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-07"
 last_update_note: "Version 1.3.1, 2 Jul 2025 (GitHub releases)"
 added: 2026-12-17
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "A leveler rides the volume towards a loudness target by itself."

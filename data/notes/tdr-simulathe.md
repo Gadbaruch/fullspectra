@@ -14,3 +14,4 @@ For data/listings/tdr-simulathe.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; REF and CUT kept in one listing, as the queue asked; filed under utilities/metering-analysis: the maker calls it a simulation of the disk mastering process with extensive metering and analysis.
+- 2026-12-31 peer check against AB Assist 2, VisLM: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/asd-4op.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/fm-additive: the maker calls it a synth with four operators, using FM and drawn harmonics.
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).

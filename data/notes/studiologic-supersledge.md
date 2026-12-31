@@ -26,3 +26,4 @@ For data/listings/studiologic-supersledge.md. Never shown on the site.
 - 2026-12-30 peer check against Waverazor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Chisper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against DW-8K: comparative claims searched, nothing to change (agent loop).

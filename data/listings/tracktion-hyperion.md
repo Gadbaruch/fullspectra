@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "v1.64, the newest version in the maker’s news (post dated 5 Mar 2025)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: modular
     why: "You wire oscillators, filters and logic together as nodes."

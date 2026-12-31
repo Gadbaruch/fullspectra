@@ -29970,8 +29970,9 @@
     "https://nugenaudio.com/lm-correct/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-lm-correct"
   },
   {
    "name": "AB Assist 2",
@@ -29982,8 +29983,9 @@
     "https://nugenaudio.com/abassist2/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-ab-assist-2"
   },
   {
    "name": "VisLM",
@@ -29994,8 +29996,9 @@
     "https://nugenaudio.com/vislm/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-vislm"
   },
   {
    "name": "GX-80",
@@ -30006,8 +30009,9 @@
     "https://cherryaudio.com/products/gx-80"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-gx-80"
   },
   {
    "name": "DW-8K",
@@ -30018,8 +30022,9 @@
     "https://cherryaudio.com/products/dw-8k-synthesizer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-dw-8k"
   },
   {
    "name": "P-10",
@@ -30030,8 +30035,9 @@
     "https://cherryaudio.com/products/p-10"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-p-10"
   },
   {
    "name": "CA2600",
@@ -30042,8 +30048,9 @@
     "https://cherryaudio.com/products/ca2600"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-ca2600"
   },
   {
    "name": "Surrealistic MG-1 Plus",
@@ -30054,8 +30061,9 @@
     "https://cherryaudio.com/products/surrealistic-mg-1-plus"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-surrealistic-mg-1-plus"
   },
   {
    "name": "Sines",
@@ -30066,8 +30074,9 @@
     "https://cherryaudio.com/products/sines"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-sines"
   },
   {
    "name": "Stardust 201",
@@ -30078,8 +30087,9 @@
     "https://cherryaudio.com/products/stardust-201"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "cherry-audio-stardust-201"
   },
   {
    "name": "The BUTTON",
@@ -30216,8 +30226,9 @@
     "https://www.sonible.com/products/entropyeq/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "sonible-entropy-eq"
   },
   {
    "name": "proximity:EQ+",
@@ -30228,8 +30239,9 @@
     "https://www.sonible.com/products/proximityeq/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "sonible-proximity-eq"
   },
   {
    "name": "true:balance",

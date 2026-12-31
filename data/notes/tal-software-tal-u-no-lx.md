@@ -15,3 +15,4 @@ For data/listings/tal-software-tal-u-no-lx.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: the maker describes it as a recreation of the Juno-60.
 - 2026-12-31 peer check against Rhodes Chroma: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Surrealistic MG-1 Plus, GX-80, P-10: comparative claims searched, nothing to change (agent loop).

@@ -12,3 +12,4 @@ For data/listings/tracktion-dawesome-kontrast.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/wavetable: the maker and Sound On Sound call it a wavetable synth.
+- 2026-12-31 peer check against DW-8K: comparative claims searched, nothing to change (agent loop).
