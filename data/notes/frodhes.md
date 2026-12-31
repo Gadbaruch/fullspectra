@@ -15,3 +15,4 @@ For data/listings/frodhes.md. Never shown on the site.
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/real-instruments/keys: the maker describes physical models of an electric piano, vibraphone and marimba, worked out from “how the real instrument works”.
 - 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Wurlitzer by Rhodes: comparative claims searched, nothing to change (agent loop).

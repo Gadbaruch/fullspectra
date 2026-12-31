@@ -14,3 +14,4 @@ For data/listings/stagecraft-glitch-machine.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker describes mixing up beats with stutters, filter and pitch.
+- 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2020-03"
 last_update_note: "Launch month; later version dates not found"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: bright
     why: "Roland describes a clear tone with bright harmonics."

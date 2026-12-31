@@ -13,3 +13,4 @@ For data/listings/goodhertz-vulf-compressor.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker lists it under Compressors / Limiters; marked staple on three Sound On Sound mix breakdowns.
+- 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).

@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2024-09
 last_update_note: Cherry Audio’s launch month (Gearnews, Sound On Sound); no later version date found
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: Models Hammond organs and their rotary speakers.

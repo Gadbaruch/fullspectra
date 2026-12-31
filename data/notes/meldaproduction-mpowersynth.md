@@ -14,3 +14,4 @@ For data/listings/meldaproduction-mpowersynth.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: MeldaProduction describes oscillators, distorting filters and a modular effects engine; the layout is subtractive.
 - 2026-12-31 peer check against TAL-U-NO-LX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Rhodes Chroma: comparative claims searched, nothing to change (agent loop).

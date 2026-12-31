@@ -14,3 +14,4 @@ For data/listings/beatskillz-dirtydyna.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Compressors: the page describes compression chains, and Plugin Boutique files it there too.
 - 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).

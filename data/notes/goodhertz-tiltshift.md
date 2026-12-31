@@ -13,3 +13,4 @@ For data/listings/goodhertz-tiltshift.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a new type of EQ plugin.
+- 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).

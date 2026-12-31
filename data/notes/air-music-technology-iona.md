@@ -71,3 +71,4 @@ For data/listings/air-music-technology-iona.md. Never shown on the site.
 - 2026-12-31 peer check against MiniDust: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Vacuum Pro, MPowerSynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-U-NO-LX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Rhodes Chroma: comparative claims searched, nothing to change (agent loop).

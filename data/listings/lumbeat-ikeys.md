@@ -32,7 +32,7 @@ differentiators:
   - text: "The left hand stays at C3 or above, leaving the low end free for a bass player."
   - text: "Can lead or follow Lumbeat’s bass and drum apps inside one AUv3 host, changing parts on the same bar."
   - text: "A second, MIDI-only plug-in sends the same part to any other instrument."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: none found
 risk_label: none

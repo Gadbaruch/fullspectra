@@ -1,0 +1,14 @@
+# Pivot: curator notes
+
+For data/listings/venomode-pivot.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release and last update come from KVR headlines in search results (August 2016; version 1.7.0, September 2026); KVR refuses our reader.
+- Only one demo found, for version 1.5. No press articles found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a tilt EQ.

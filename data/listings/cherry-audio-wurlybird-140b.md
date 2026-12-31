@@ -28,7 +28,7 @@ keywords:
   - k: gritty
     why: "Tube overdrive and LoFi pedals for a dirtier, barking sound."
 differentiators:
-  - text: "The only Wurlitzer 140B in this category, the early-1960s model; Wurli V and Waves' Electric 200 recreate the later 200."
+  - text: "The only Wurlitzer 140B in this category, the early-1960s model; Wurli V, Electric 200 and Wurlitzer by Rhodes recreate the later 200 and 200A."
   - text: "Multi-sampled key by key from one restored 1964 unit, with a modelled preamp and randomised key-release and pedal noises."
   - text: "Eight stompbox pedals sit on the lid, from tube overdrive and a 70s phaser to rotary, LoFi and a seven-band graphic EQ."
   - text: "An adjustable background hum knob sits on the front panel beside vibrato, tune and velocity curve."
@@ -36,7 +36,7 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: high
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 status: approved
 backfill_review: none
 curator: Gad

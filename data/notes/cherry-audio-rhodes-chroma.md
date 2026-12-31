@@ -1,0 +1,15 @@
+# Rhodes Chroma: curator notes
+
+For data/listings/cherry-audio-rhodes-chroma.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Also sold by Rhodes Music, its partner since October 2024. Listed under Cherry Audio, who made it.
+- Used by: the maker’s page has quotes from Mike Dean, Howard Goodall and others, but none names a finished work, so none is listed.
+- Last update: no dated release found; screenshots on the Rhodes page show 1.1.0.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: a model of a 1982 analogue polysynth.

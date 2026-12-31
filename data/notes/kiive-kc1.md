@@ -1,0 +1,15 @@
+# KC1: curator notes
+
+For data/listings/kiive-kc1.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the shop’s product data gives 22 May 2024.
+- Reviewers call it a take on the Tube-Tech CL 1B; the maker’s page doesn’t name a unit, so the listing doesn’t.
+- No press articles found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker calls it an opto-style tube compressor.

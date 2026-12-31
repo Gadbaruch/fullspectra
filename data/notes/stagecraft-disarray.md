@@ -13,3 +13,4 @@ For data/listings/stagecraft-disarray.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker describes controlling chains of effects on an XY plane.
+- 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).

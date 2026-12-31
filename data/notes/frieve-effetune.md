@@ -33,3 +33,4 @@ For data/listings/frieve-effetune.md. Never shown on the site.
 - 2026-12-30 peer check against Box4: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-bassrift: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-phantomix, stagecraft-glitch-machine, stagecraft-disarray, lunacy-time: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).

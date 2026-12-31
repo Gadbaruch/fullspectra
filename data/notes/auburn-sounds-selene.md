@@ -51,3 +51,4 @@ For data/listings/auburn-sounds-selene.md. Never shown on the site.
 - 2026-12-30 peer check against Hikari, Biverb, SpaceWolf, FireSnareVerb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Hyperspace, Bunkervik Reverb, Radiance: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).

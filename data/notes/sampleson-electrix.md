@@ -16,3 +16,4 @@ For data/listings/sampleson-electrix.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Real instruments › Keys: the maker calls it “the recreation of a rare suitcase model electric piano”.
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Wurlitzer by Rhodes: comparative claims searched, nothing to change (agent loop).

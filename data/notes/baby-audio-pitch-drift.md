@@ -53,3 +53,4 @@ For data/listings/baby-audio-pitch-drift.md. Never shown on the site.
 - 2026-12-31 audit: re-verified (freebies page and App Store version): no change.
 - 2026-12-31 peer check against Godfazer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatskillz-funkwolf: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against Trem Control: comparative claims searched, nothing to change (agent loop).

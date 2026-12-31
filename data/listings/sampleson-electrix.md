@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2018-09"
 last_update_note: "BPB Edition with stereo tremolo (Bedroom Producers Blog); the current version, 1.5.0, is undated"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Recreates an electric piano of the early 1970s."

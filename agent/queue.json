@@ -28509,8 +28509,9 @@
     "https://goodhertz.com/trem-ctrl"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-trem-control"
   },
   {
    "name": "CP1A",
@@ -28619,8 +28620,9 @@
     "https://rhodesmusic.com/rhodes-chroma/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "cherry-audio-rhodes-chroma"
   },
   {
    "name": "Wurlitzer by Rhodes",
@@ -28631,8 +28633,9 @@
     "https://rhodesmusic.com/wurlitzer-by-rhodes-plugin/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "rhodes-wurlitzer"
   },
   {
    "name": "PEACH",
@@ -28715,8 +28718,9 @@
     "https://www.vocaloid.com/en/learn-cat/vocalo-changer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "yamaha-vocalo-changer"
   },
   {
    "name": "dxRevive",
@@ -28981,8 +28985,9 @@
     "https://www.kiiveaudio.com/products/xbus"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-xbus"
   },
   {
    "name": "MK-609",
@@ -28993,8 +28998,9 @@
     "https://www.kiiveaudio.com/products/mk-609"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-mk-609"
   },
   {
    "name": "XL-305R",
@@ -29005,8 +29011,9 @@
     "https://www.kiiveaudio.com/products/xl-305r"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-xl-305r"
   },
   {
    "name": "KC1",
@@ -29017,8 +29024,9 @@
     "https://www.kiiveaudio.com/products/kc1"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kiive-kc1"
   },
   {
    "name": "Pivot",
@@ -29029,8 +29037,9 @@
     "https://venomode.com/plugins/pivot"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-pivot"
   },
   {
    "name": "DeeQ",
@@ -29041,8 +29050,9 @@
     "https://venomode.com/plugins/deeq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-deeq"
   },
   {
    "name": "Plenum",
@@ -29053,8 +29063,9 @@
     "https://venomode.com/plugins/plenum"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-plenum"
   },
   {
    "name": "Complexer 2",
@@ -29065,8 +29076,9 @@
     "https://venomode.com/plugins/complexer-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-complexer-2"
   },
   {
    "name": "Lowtility 2",

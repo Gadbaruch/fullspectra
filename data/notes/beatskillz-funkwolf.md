@@ -13,3 +13,4 @@ For data/listings/beatskillz-funkwolf.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/modulation: the maker calls it a vintage phaser; Plugin Boutique sells it as a multi-effect.
+- 2026-12-31 peer check against Trem Control: comparative claims searched, nothing to change (agent loop).

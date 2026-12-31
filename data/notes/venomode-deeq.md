@@ -1,0 +1,14 @@
+# DeeQ: curator notes
+
+For data/listings/venomode-deeq.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: a guess. Rekkerd’s undated launch post mentions a Black Friday sale, and KVR headlines put DeeQ after Pivot (August 2016) and before April 2019.
+- No press articles that we could read, and no official demo video found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it an auto filter and dynamic EQ.

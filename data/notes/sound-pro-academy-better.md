@@ -59,3 +59,4 @@ For data/listings/sound-pro-academy-better.md. Never shown on the site.
 - 2026-12-31 peer check against lunacy-bismuth, process-audio-filter-factory: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Arbiter, TDR Infrasonic, TDR Ultrasonic, Tone Control, Tiltshift, Lohi: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
