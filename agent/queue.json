@@ -30252,8 +30252,9 @@
     "https://www.sonible.com/products/truebalance/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "sonible-true-balance"
   },
   {
    "name": "true:level",
@@ -30264,8 +30265,9 @@
     "https://www.sonible.com/products/truelevel/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "sonible-true-level"
   },
   {
    "name": "PSP VintageWarmer2",
@@ -30341,8 +30343,9 @@
     "https://www.pspaudioware.com/products/psp-608md"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-608md"
   },
   {
    "name": "PSP McQ",
@@ -30366,8 +30369,9 @@
     "https://www.pspaudioware.com/products/psp-springbox"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-springbox"
   },
   {
    "name": "PSP PianoVerb2",
@@ -30378,8 +30382,9 @@
     "https://www.pspaudioware.com/products/psp-pianoverb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-pianoverb2"
   },
   {
    "name": "PSP HertzRider2",
@@ -30390,8 +30395,9 @@
     "https://www.pspaudioware.com/products/psp-hertzrider2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-hertzrider2"
   },
   {
    "name": "PSP L'otary2",
@@ -33669,6 +33675,18 @@
    "why": "discovery report 30 Dec 2026: listed maker, tool not listed; official page opened, title read only",
    "sources": [
     "https://www.imaginando.pt/products/dlym-chorus-and-flanger"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "PSP PianoVerb",
+   "developer": "PSP Audioware",
+   "url": "https://www.pspaudioware.com/products/psp-pianoverb",
+   "why": "Free first version, a separate plug-in from PianoVerb2; official page read 31 Dec 2026",
+   "sources": [
+    "https://www.pspaudioware.com/products/psp-pianoverb"
    ],
    "score": 0,
    "status": "queued",

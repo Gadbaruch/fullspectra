@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2023-10"
 last_update_note: "Version 2 launch, 10 Oct 2023 (Mix); no later dated update found"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: minimal
     why: "One window with big letters to press."

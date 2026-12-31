@@ -13,3 +13,4 @@ For data/listings/tal-software-tal-g-verb.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: TAL’s shop files it under reverb effects.
 - 2026-12-31 peer check against Revolver: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP SpringBox, PSP PianoVerb2: comparative claims searched, nothing to change (agent loop).

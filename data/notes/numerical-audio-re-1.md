@@ -47,3 +47,4 @@ For data/listings/numerical-audio-re-1.md. Never shown on the site.
 - 2026-12-31 peer check against ohm-force-ohmboyz-infinity: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor DL3606 Delay: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Stardust 201 Tape Echo: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP 608MD: comparative claims searched, nothing to change (agent loop).

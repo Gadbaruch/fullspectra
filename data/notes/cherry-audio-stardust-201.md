@@ -13,3 +13,4 @@ For data/listings/cherry-audio-stardust-201.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under delay: a tape echo.
+- 2026-12-31 peer check against PSP 608MD: comparative claims searched, nothing to change (agent loop).

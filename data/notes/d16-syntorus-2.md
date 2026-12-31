@@ -43,3 +43,4 @@ For data/listings/d16-syntorus-2.md. Never shown on the site.
 - 2026-12-31 peer check against Trem Control: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor CH3604 Chorus: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-Chorus-LX: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PSP HertzRider2: comparative claims searched, nothing to change (agent loop).

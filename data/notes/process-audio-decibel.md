@@ -16,3 +16,4 @@ For data/listings/process-audio-decibel.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/metering-analysis: the developer files it under Metering.
 - 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against AB Assist 2, VisLM: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against true:balance, true:level: comparative claims searched, nothing to change (agent loop).
