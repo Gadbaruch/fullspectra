@@ -20,3 +20,4 @@ For data/listings/rytmos.md. Never shown on the site.
 - 2026-12-23 comparative claims checked against the new MOMENT: A Clockwork Melody: still hold (agent loop).
 - 2026-12-24 differentiators checked against the new Dewdrop: still true (agent loop).
 - 2026-12-26 audit: dead developer site replaced by the official Steam page (agent loop).
+- 2026-12-31 audit: re-verified on the App Store and Steam. Price rows added; the main link now opens the App Store page, where the free version is visible (Steam sells only the full game; it stays under stores). The Android listing was not re-read.

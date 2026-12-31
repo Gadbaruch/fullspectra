@@ -8,9 +8,12 @@ category: workstations/full-daws
 platforms: [macOS, Windows]
 platforms_note: "Mac and Windows · runs VST3 and AU plugins · imports Serato DJ crates · SLAB hardware controller (AlphaTheta) since Dec 2025"
 formats: [Standalone]
-price_usd: 149
+prices:
+  - { label: "Free", usd: 0, note: "feature-limited" }
+  - { label: "Serato Studio", usd: 149, note: "one-time purchase" }
+  - { label: "Producer Suite", usd: 9.99, note: "per month; adds Serato Sample and Hex FX" }
 price_model: freemium
-price_note: "Free feature-limited version · $149 to buy · or $9.99/month subscription (Producer Suite adds Serato Sample and Hex FX) · free trial"
+price_note: "Serato’s pricing page, 31 Dec 2026 · Free is limited to one audio track, four decks and four scenes, with no automation · free trial of the full version"
 difficulty: beginner
 difficulty_reason: "Built for making beats fast from samples and DJ tracks; fewer menus than a full DAW."
 first_release: "2019"

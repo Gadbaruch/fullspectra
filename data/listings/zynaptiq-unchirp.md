@@ -21,7 +21,7 @@ first_release: "2014-08"
 first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Version 1.2.0, 15 Dec 2022 (change log on Zynaptiq’s download page)"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-30
 keywords:
 - k: transparent
@@ -44,7 +44,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.zynaptiq.com/unchirp/"
 stores: []
 links:

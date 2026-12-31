@@ -20,3 +20,4 @@ For data/listings/cherry-audio-ensoniq-esq-1.md. Never shown on the site.
 - 2026-12-29 peer check against Circle², Curve 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Waverazor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Chisper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 critic: no errors; $69 list and $49 sale still on the maker’s page.

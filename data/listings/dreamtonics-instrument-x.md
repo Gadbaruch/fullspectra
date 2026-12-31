@@ -12,7 +12,7 @@ platforms_note: "macOS 11+ or Windows 10/11 · Intel/AMD x64 or Apple silicon ·
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 99
 price_model: paid
-price_note: "The Instrument X host is free with any expansion: single instruments $99 (Production Expert), Woodwinds Collection $279 and Complete Collection 2026 $649 on Plugin Boutique (8 Dec 2026), Brass Collection about $249 (launch coverage) · 14-day editor trial and 7-day instrument trials · Dreamtonics' own store not readable (Cloudflare check)"
+price_note: "The Instrument X host is free with any expansion: single instruments $99 (Production Expert), Woodwinds Collection $279 and Complete Collection 2026 $649 on Plugin Boutique (8 Dec 2026), Brass Collection about $249 (launch coverage) · 14-day editor trial and 7-day instrument trials"
 difficulty: intermediate
 difficulty_reason: "Notes and MusicXML play back with automatic articulations and dynamics, but it works like a note editor rather than a keyboard-played library, which takes some getting used to."
 first_release: "2026-08"
@@ -95,13 +95,13 @@ mentions:
   - outlet: "Production Expert"
     title: "Dreamtonics Instrument X: How Good Does This Sample-Free Orchestra Sound?"
     url: https://www.production-expert.com/production-expert-1/dreamtonics-instrument-x-how-good-does-this-sample-free-orchestra-sound
-    note: "Listening test of the sample-free approach (title and gist from search results; page not reachable from this session)."
+    note: "Listening test of the sample-free approach."
 community:
   places:
     - type: Forum
       status: unofficial
       url: https://vi-control.net/community/threads/dreamtonics-instrument-x-what-do-we-think.174688/
-      note: "Long VI-Control discussion thread (50+ pages, from search results)"
+      note: "Long VI-Control discussion thread (50+ pages)"
     - type: Discord
       status: none-found
     - type: Subreddit

@@ -14,8 +14,8 @@ difficulty: intermediate
 difficulty_reason: "Set a target curve and turn one threshold knob for fast results; per-node overrides are for surgical work."
 first_release: "2025-04"
 first_release_confidence: high
-last_update: "2025-04"
-last_update_note: "Pro launch (April 2025); later updates not dated. Original Smooth Operator v1 dates from about 2021."
+last_update: "2025-10"
+last_update_note: "v1.2, 21 Oct 2025 (changelog on the product page)"
 added: 2026-12-07
 differentiators:
   - text: "Set a target curve with EQ nodes, and it cuts mud, masking and harsh resonances only when and where they build up."

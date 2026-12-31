@@ -22,7 +22,7 @@ first_release: "2015"
 first_release_confidence: medium
 last_update: "2015"
 last_update_note: "Launch year; no dated update found"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: aggressive
@@ -45,7 +45,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.xlnaudio.com/products/addictive_fx/effect/ds-10_drum_shaper"
 stores:
 - label: "Plugin Boutique"

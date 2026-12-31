@@ -25,7 +25,7 @@ first_release: "2021-02"
 first_release_confidence: high
 last_update: "2021-02"
 last_update_note: "Launch month; the later version 1.0.1 has no date in the release notes"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-30
 keywords:
 - k: chiptune
@@ -49,7 +49,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.inphonik.com/products/pcm2612-retro-decimator-unit/"
 stores:
 - label: "App Store"

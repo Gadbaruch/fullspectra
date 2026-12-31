@@ -6,11 +6,13 @@ developer: Steven Slate Drums
 developer_note: "Drum software line from producer Steven Slate's company, also behind Slate Digital"
 category: instruments/drums-percussion/drum-kits
 platforms: [macOS, Windows]
-platforms_note: "Mac and Windows · plugin and standalone"
+platforms_note: "Mac (Intel or Apple Silicon) and Windows · 4 GB RAM · iLok account required, no dongle · three activations"
 formats: [Standalone, VST3, AU, AAX]
-price_usd: 119.99
+prices:
+  - { label: "SSD 5.5 Free", usd: 0, note: "one kit, an extra snare and three presets" }
+  - { label: "SSD 5.5", usd: 119.99 }
 price_model: freemium
-price_note: "SSD 5.5 Free (smaller kit set) · full version $119.99 list ($49 in the Black Friday sale seen 8 Dec 2026) · expansion packs extra"
+price_note: "On sale at $49 on the maker’s site, 31 Dec 2026; $119.99 is the list price seen earlier in December · the free version doesn’t expire · expansion packs extra"
 difficulty: beginner
 difficulty_reason: "Pick a kit, drag a groove; the mixer and articulation editor go deeper."
 first_release: "2018"
@@ -39,12 +41,12 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://stevenslatedrums.com/ssd5/
+url: https://stevenslatedrums.com/ssd5/free
 links:
-  - label: Developer
-    url: https://stevenslatedrums.com/ssd5/
-  - label: Free version
-    url: https://stevenslatedrums.com/ssd-free/
+  - label: SSD 5.5 Free
+    url: https://stevenslatedrums.com/ssd5/free
+  - label: SSD 5.5 (full version)
+    url: https://stevenslatedrums.com/ssd5
 images:
   - src: /images/tools/steven-slate-drums-ssd-5/mixer.webp
     alt: "SSD 5 mixer page with a fader per drum and microphone, plus kit articulation settings"
@@ -67,4 +69,4 @@ used_by: []
 ---
 
 ## Summary
-A drum sampler of processed, mix-ready acoustic kits recorded for rock, pop and metal, from producer Steven Slate's company. Version 5.5 adds Groove AI, which listens to a song and suggests MIDI grooves from a 2,400-groove library. The free edition carries a smaller set of kits; expansion packs add producer-signature drums.
+A drum sampler of processed, mix-ready acoustic kits recorded for rock, pop and metal, from producer Steven Slate's company. Version 5.5 adds Groove AI, which listens to a song and suggests MIDI grooves from a 2,400-groove library. The free edition carries one kit, an extra snare and three presets; expansion packs add producer-signature drums.

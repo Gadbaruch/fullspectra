@@ -28,7 +28,7 @@ keywords:
   - k: lush
     why: Dense diffusion with movement in the tail.
   - k: hardware-like
-    why: Laid out like a metal rack unit with red displays.
+    why: Laid out like a metal rack unit, with digital displays and a level meter.
   - k: evolving
     why: Modulation keeps the tail moving.
 differentiators:
@@ -56,7 +56,7 @@ links:
     url: https://d16.pl/toraverb2
 images:
   - src: /images/tools/d16-toraverb-2/ui.webp
-    alt: "Toraverb 2: a silver rack panel with red number displays, small black knobs for early and late reflections and an output meter"
+    alt: "Toraverb 2: a silver rack panel with blue number displays, metal knobs for early and late reflections and an output meter"
     source: "Image: D16 Group"
     permission: official site, https://d16.pl/toraverb2, downloaded 2026-12-28
 demos:

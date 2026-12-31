@@ -21,7 +21,7 @@ first_release: "2018-07"
 first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.15.5, 8 Nov 2026 (release notes)"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: detailed
@@ -44,7 +44,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.newfangledaudio.com/punctuate"
 stores: []
 links:

@@ -21,7 +21,7 @@ first_release: "2018-10"
 first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Version 1.03, 14 Feb 2023 (developer’s downloads page)"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-30
 keywords:
 - k: experimental
@@ -43,7 +43,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://freakshowindustries.com/dumpster-fire"
 stores:
 - label: "Plugin Boutique"

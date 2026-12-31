@@ -22,3 +22,4 @@ For data/listings/dreamtonics-instrument-x.md. Never shown on the site.
 - 2026-12-09 differentiators re-checked against new shelf peers (tekit-audio-recsoprano); still hold, `vs` updated (Claude).
 - 2026-12-13 audit: image added (official video thumbnail, Dreamtonics YouTube) (Claude)
 - 2026-12-30 peer check against Hollywood Pop Brass: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 critic: research remarks about unreachable pages removed from the visible notes (Dreamtonics’ store and Production Expert’s page were only seen through search results and launch coverage). The maker’s site still refuses our reader, so its facts were not re-checked.

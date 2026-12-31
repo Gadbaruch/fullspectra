@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Hard-tuning works out of the box; resynthesis, formant and MIDI-driven harmonies need practice. Reviewers note the wet/dry control is hidden in a menu."
 first_release: "2024-06"
 first_release_confidence: high
-last_update: "2025-07"
-last_update_note: "iOS v1.1.1 (App Store, 8 Jul 2025); desktop v1.1 added a low-latency mode"
+last_update: "2026-08"
+last_update_note: "Desktop v1.2.2, 4 Aug 2026 (changelog on the product page); iOS v1.1.1, 8 Jul 2025 (App Store)"
 added: 2026-12-07
 differentiators:
   - text: "Turns sung takes into robotic vocals with FFT retuning, resynthesis and freeze."

@@ -8,9 +8,12 @@ category: toys/music-games
 platforms: [iOS, Android, macOS, Windows]
 platforms_note: "iPhone/iPad (iOS 11+), also on Apple-silicon Macs and Apple Vision via the App Store · Android (released after iOS in 2023, per Pocket Gamer) · Windows and Mac on Steam · Nintendo Switch"
 formats: [Standalone]
-price_usd: 4.99
+prices:
+  - { label: "iPhone, iPad and Android", platforms: [iOS, Android], usd: 0, note: "free to start" }
+  - { label: "Full game on iPhone and iPad", platforms: [iOS], usd: 4.99, note: "one in-app purchase" }
+  - { label: "Steam", platforms: [macOS, Windows], usd: 14.99, eur: 14.79 }
 price_model: freemium
-price_note: "iOS/Android: free to try, then 'Unlock the galaxy' in-app purchase ($4.99 US App Store, 7 Dec 2026) · Steam: $14.99 · Switch about $15 (store and region prices vary)"
+price_note: "App Store and Steam prices, 31 Dec 2026 · about $15 on Nintendo Switch"
 difficulty: beginner
 difficulty_reason: "A relaxing maze puzzler; the music builds itself from your solutions, no musical skill needed."
 first_release: "2023-02"
@@ -40,7 +43,7 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-07
-url: https://store.steampowered.com/app/1634220/Rytmos/
+url: https://apps.apple.com/us/app/rytmos/id1673697954
 stores:
   - label: "App Store"
     url: https://apps.apple.com/us/app/rytmos/id1673697954

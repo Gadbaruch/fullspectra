@@ -82,3 +82,4 @@ For data/listings/baby-audio-spaced-out.md. Never shown on the site.
 - 2026-12-30 peer check against NFuse: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Box4: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against SuperDuper DSP: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 audit: re-verified on babyaud.io; system requirements added.

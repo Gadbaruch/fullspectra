@@ -9,7 +9,7 @@ platforms_note: "macOS 10.15+ (Intel and Apple silicon): VST3, AU, AAX, standalo
 formats: [VST3, AU, AAX, Standalone]
 price_usd: 99
 price_model: paid
-price_note: "$99 for a lifetime licence, per the FAQ on LANDR’s page (28 Dec 2026) · also included in any LANDR Studio subscription"
+price_note: "$99 for a lifetime licence, per the FAQ on LANDR’s page (31 Dec 2026) · also included in any LANDR Studio subscription, from $8.25 a month"
 difficulty: beginner
 difficulty_reason: "Point it at your sample folders, press Load samples and play; slicing and sequencing are optional extras."
 first_release: "2025-05"

@@ -6,11 +6,13 @@ developer: The Crow Hill Company
 developer_note: "UK sample library company of composer Christian Henson, known for free and low-cost libraries"
 category: instruments/real-instruments/keys
 platforms: [macOS, Windows]
-platforms_note: "Windows 10-11 and macOS 12-15 (Intel and Apple Silicon) · installed through the Crow Hill app · 16 GB RAM · 15 GB now, 60-100 GB when complete"
+platforms_note: "Windows 10-11 and macOS 12-15 (Intel and Apple Silicon) · also VST2 · installed through the Crow Hill app · 16 GB RAM · 15 GB now, 60-100 GB when complete"
 formats: [VST3, AU, AAX]
-price_usd: 102
+prices:
+  - { label: "GUM Free", usd: 0, eur: 0 }
+  - { label: "GUM (full version)", usd: 112, eur: 102, note: "December 2026 price; it rises with each new bank" }
 price_model: freemium
-price_note: "€102 early price for the full version (€235 shown as original), rising each time a bank is added · free 'lite' version · USD assumed from €"
+price_note: "The free version has all 128 programs planned, with fewer notes sampled, one or two dynamic layers and no round robins or release samples · the maker’s schedule takes the full version to $125 / €114 in January and $256 / €235 by November 2027"
 difficulty: beginner
 difficulty_reason: "Pick an instrument and play; a few macro knobs per sound."
 first_release: "2026-11"
@@ -39,10 +41,14 @@ backfill_review: none
 curator: Gad
 approved_by: [claude]
 approved_on: 2026-12-08
-url: https://thecrowhillcompany.com/gum/
+url: https://thecrowhillcompany.com/tools/gum-free/
 links:
-  - label: Developer
-    url: https://thecrowhillcompany.com/gum/
+  - label: GUM Free
+    url: https://thecrowhillcompany.com/tools/gum-free/
+  - label: GUM (full version)
+    url: https://thecrowhillcompany.com/explore/gum/
+  - label: FAQ and price schedule
+    url: https://thecrowhillcompany.com/gum-faq/
 images:
   - src: /images/tools/crow-hill-gum/interface.webp
     alt: "GUM interface: a large dial and four knobs above a keyboard on a cream panel"

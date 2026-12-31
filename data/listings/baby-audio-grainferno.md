@@ -15,8 +15,8 @@ difficulty: advanced
 difficulty_reason: "Presets play instantly, but grains, two-source morphing and audio-rate grain synthesis take real study; MusicTech flags a steep curve for designing from scratch."
 first_release: "2026-03"
 first_release_confidence: high
-last_update: "2026"
-last_update_note: "v1.2 (new light theme shown on the product page); exact date not found"
+last_update: "2026-07"
+last_update_note: "v1.2, 30 Jul 2026 (changelog on the product page)"
 added: 2026-12-07
 differentiators:
   - text: "Grains fast enough to become oscillators, playing as a synth voice tuned to your song."

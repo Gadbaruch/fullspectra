@@ -5,13 +5,13 @@ slug: audiothing-things-crusher
 developer: "AudioThing"
 category: effects/lo-fi-degrade
 platforms: [macOS, Windows, Linux, iOS]
-platforms_note: "macOS 10.13 or later · Windows 7 or later · Ubuntu 20.04 or later · iOS/iPadOS 14 or later · also VST2"
+platforms_note: "macOS 10.13 or later · Windows 7 or later · Ubuntu 20.04 or later · iOS/iPadOS 14 or later · also VST2 · three computers, no iLok, offline activation"
 formats: [VST3, AU, AAX, CLAP, AUv3, Standalone]
 prices:
   - { label: "Desktop", platforms: [macOS, Windows, Linux], usd: 19, eur: 19, note: "plug-in" }
-  - { label: "iPhone and iPad", platforms: [iOS], usd: 4.99, note: "App Store" }
+  - { label: "iPhone and iPad", platforms: [iOS], usd: 4.99, eur: 5.99, note: "App Store" }
 price_model: paid
-price_note: "$19 / €19 regular price at launch (KVR and Gearnews); AudioThing’s page loads the price by script and showed none · $4.99 in the App Store, 30 Dec 2026 · demo goes silent for 3 seconds every 45 and can’t save"
+price_note: "Regular euro price on AudioThing’s site, 31 Dec 2026, on sale at €11 that day; $19 from KVR · App Store prices, 31 Dec 2026 · demo goes silent for 3 seconds every 45 and can’t save"
 difficulty: beginner
 difficulty_reason: "Seven knobs on one panel."
 first_release: "2022-05"

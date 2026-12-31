@@ -36,7 +36,7 @@ first_release: "2020-01"
 first_release_confidence: high
 last_update: "2021-09"
 last_update_note: "iPad version 1.2.0, 17 Sep 2021 (App Store); the desktop version is 1.1.3, undated"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: warm
@@ -58,7 +58,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://klevgrand.com/products/luxe"
 stores:
 - label: "App Store"

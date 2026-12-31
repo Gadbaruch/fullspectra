@@ -32,3 +32,4 @@ For data/listings/crow-hill-gum.md. Never shown on the site.
 - 2026-12-29 peer check against Electrix: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 audit: re-verified on the maker’s pages. The $102 was a euro figure; the FAQ gives $112 / €102 for December. Free and full versions now have their own price rows, and Visit developer opens the free version’s page.

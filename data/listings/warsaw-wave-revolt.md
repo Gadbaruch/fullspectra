@@ -6,17 +6,19 @@ developer: Warsaw Wave
 developer_note: "Small Polish team behind the Revolt Patchable Synth"
 category: instruments/synths/modular-synths
 platforms: [macOS, Windows, Linux]
-platforms_note: "Windows 10+ VST3/standalone · macOS 12+ (Apple Silicon native) AU/VST3/standalone · Linux x86_64 VST3/LV2/standalone · online activation"
+platforms_note: "Windows 10+ VST3/standalone · macOS 12+ (Apple Silicon native) AU/VST3/standalone · Linux x86_64 VST3/LV2/standalone, which the maker calls experimental · online or offline activation, three computers"
 formats: [Standalone, VST3, AU, LV2]
-price_usd: 89
+prices:
+  - { label: "Free version", usd: 0 }
+  - { label: "Full version", usd: 89 }
 price_model: freemium
-price_note: "$89 list ($59 introductory and Black Friday price) · free version with its own patches · 14-day full trial"
+price_note: "On sale at $59, 31 Dec 2026, tax may be added · the free version has two oscillator slots, four modulators, one filter and two effects (reverb and delay), and saves presets · 14-day trial of the full version"
 difficulty: intermediate
 difficulty_reason: "One page, but you choose and wire the oscillators, modulators, filters and effects yourself."
 first_release: "2026-10"
 first_release_confidence: high
-last_update: "2026-11"
-last_update_note: "Version 1.1 available; weekly free preset and colour packs in Nov 2026"
+last_update: "2026-12"
+last_update_note: "Version 1.2 (on the maker’s site 31 Dec 2026; 1.1 was current on 8 Dec), which lets AI apps set up sounds through MCP"
 added: 2026-12-08
 differentiators:
   - text: "You fill four oscillator slots and eight modulator slots with the types you want, then connect them on one page."

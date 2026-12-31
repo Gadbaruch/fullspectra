@@ -26,3 +26,4 @@ For data/listings/serato-studio.md. Never shown on the site.
 - 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against openstudio, gsequencer, atomik-rack: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Generic DAW, Dōri: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 audit: prices re-verified on Serato’s pricing page; the free version now has its own price row, with its limits.

@@ -22,7 +22,7 @@ first_release: "2016-08"
 first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: warm
@@ -45,7 +45,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.meldaproduction.com/MBassador"
 stores: []
 links:

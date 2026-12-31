@@ -15,7 +15,7 @@ difficulty_reason: "Two parallel faders and a few knobs; built for a fast workfl
 first_release: "2020-07"
 first_release_confidence: high
 last_update: "2020"
-last_update_note: "Desktop changelog not checked"
+last_update_note: "Launch year; the product page has no changelog"
 added: 2026-12-07
 differentiators:
   - text: "Parallel compression and parallel saturation side by side in one plugin, with no bus routing."

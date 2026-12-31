@@ -17,3 +17,4 @@ For data/listings/audiothing-things-crusher.md. Never shown on the site.
 - 2026-12-30 peer check against Wow Control: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against AK9X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Stylust: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 critic: €19 list price and €11 sale read on the maker’s page in a browser (the note said none was shown); euro App Store price and activation added.

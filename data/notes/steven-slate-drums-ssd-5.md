@@ -26,3 +26,4 @@ For data/listings/steven-slate-drums-ssd-5.md. Never shown on the site.
 - 2026-12-29 peer check against Beatmaker CIRCUITS, Virtual Drummer BRUTE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Beat Machine 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Hand Clap Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 audit: re-verified on the maker’s pages. Free and full versions have their own price rows, Visit developer opens the free version’s page, and the free kit set and activation are stated. The site shows only the $49 sale price, so the $119.99 list price was not confirmed today.

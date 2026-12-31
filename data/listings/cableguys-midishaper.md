@@ -21,7 +21,7 @@ first_release: "2011-08"
 first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 1.6.3, 22 Apr 2026 (KVR)"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-30
 keywords:
 - k: visual
@@ -44,7 +44,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.cableguys.com/midishaper"
 stores: []
 links:

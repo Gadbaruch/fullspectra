@@ -18,3 +18,4 @@ For data/listings/eventide-sp2016-reverb.md. Never shown on the site.
 - 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Hikari, Biverb, SpaceWolf, FireSnareVerb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Hyperspace, Bunkervik Reverb, Radiance: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 critic: five main sliders (mix, predelay, decay, position, diffusion), not four. The three Sound On Sound claims re-read: they hold.

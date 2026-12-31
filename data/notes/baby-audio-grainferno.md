@@ -25,3 +25,4 @@ For data/listings/baby-audio-grainferno.md. Never shown on the site.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) migamo-mosaic: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-19 peers checked against DUST (soundmorph-dust): no change
 - 2026-12-30 peer check against SpaceCraft: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 audit: re-verified on babyaud.io; date of v1.2 added.

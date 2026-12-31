@@ -16,7 +16,7 @@ price_usd: 99
 price_model: paid
 price_note: $99 on eventideaudio.com, 29 Dec 2026 · 14-day demo
 difficulty: beginner
-difficulty_reason: Four main sliders and an EQ, all on one panel.
+difficulty_reason: Five main sliders and an EQ, all on one panel.
 first_release: '2018'
 first_release_confidence: medium
 last_update: '2018'

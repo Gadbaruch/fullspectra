@@ -9,7 +9,7 @@ formats: [VST3, AU, AAX]
 price_usd: 35
 price_eur: 35
 price_model: paid
-price_note: "List prices: euro from babyaud.io (7 Dec 2026); dollar price not confirmed · also free with the Plugin Collection Plan"
+price_note: "List prices: euro from babyaud.io (31 Dec 2026); dollar price not confirmed · free trial · also in the Plugin Collection Plan (rent-to-own subscription)"
 difficulty: beginner
 difficulty_reason: "Two knobs and one fader; 'set and forget' (MusicTech)."
 first_release: "2019"

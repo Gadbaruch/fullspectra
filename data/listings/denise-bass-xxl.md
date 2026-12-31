@@ -21,7 +21,7 @@ first_release: "2023-12"
 first_release_confidence: high
 last_update: "2023-12"
 last_update_note: "Launch month; the current version 1.3 has no date on the downloads page"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: warm
@@ -44,7 +44,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.deniseaudio.com/plugins/bass-xxl"
 stores: []
 links:

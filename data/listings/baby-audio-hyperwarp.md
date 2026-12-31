@@ -15,8 +15,8 @@ difficulty: intermediate
 difficulty_reason: "Drawing on the time graph is intuitive; combining it with seven granular profiles takes exploration."
 first_release: "2026-10"
 first_release_confidence: high
-last_update: "2026-10"
-last_update_note: "Launch version"
+last_update: "2026-12"
+last_update_note: "v1.1.3, 22 Dec 2026 (changelog on the product page); v1.1 in November improved the randomiser"
 added: 2026-12-07
 differentiators:
   - text: "Draw speed shifts, stutters and direction changes on a graph, and the granular engine follows."

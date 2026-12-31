@@ -38,7 +38,7 @@ first_release: "2025-06"
 first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "Version 1.0.1, 14 June 2025 (changelog); the iOS app is at 1.0"
-added: &id001 2026-12-30
+added: 2026-12-30
 peers_checked: 2026-12-31
 keywords:
 - k: vintage
@@ -62,7 +62,7 @@ backfill_review: none
 curator: Gad
 approved_by:
 - claude
-approved_on: *id001
+approved_on: 2026-12-30
 url: "https://www.audiothing.net/effects/type-x/"
 stores:
 - label: "App Store"
