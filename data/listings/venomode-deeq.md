@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Version 1.6.1; the maker updated all its plug-ins on 19 June 2026"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "A graph shows the filter you set and where it is now."

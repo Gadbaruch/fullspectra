@@ -36,3 +36,4 @@ For data/listings/auburn-sounds-panagement-2.md. Never shown on the site.
 - 2026-12-31 price now shown as two rows, Free and Full Edition: the single price hid the free edition (schema: freemium starts at 0) (agent loop).
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).

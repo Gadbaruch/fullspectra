@@ -26,7 +26,7 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "Version 1.1, 22 May 2025 (AudioThing changelog)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Models 1950s broadcast and lab equipment."

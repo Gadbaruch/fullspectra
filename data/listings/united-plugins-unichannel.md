@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2021-11"
 last_update_note: "Launch month; no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Modelled on gear from the 1950s to the 1980s."

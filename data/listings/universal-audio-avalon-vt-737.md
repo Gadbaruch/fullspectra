@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2023-11"
 last_update_note: "Native version for any computer (Gearnews, 7 Nov 2023); no changelog read"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: warm
     why: "Models a valve preamp stage."

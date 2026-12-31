@@ -20,3 +20,4 @@ For data/listings/sugar-bytes-wow2.md. Never shown on the site.
 - 2026-12-31 peer check against TDR Arbiter, TDR Infrasonic, TDR Ultrasonic, Tone Control, Tiltshift, Lohi: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against AE600, AE400: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against NF575 Noise Filter, SEQ-S: comparative claims searched, nothing to change (agent loop).

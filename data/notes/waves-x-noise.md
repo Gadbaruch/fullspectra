@@ -48,3 +48,4 @@ For data/listings/waves-x-noise.md. Never shown on the site.
 - 2026-12-31 peer check against Combobulator, Density: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against lunacy-grains, lese-slice, lese-smear: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against lese-fletcher: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against NR800 Noise Reduction Processor: comparative claims searched, nothing to change (agent loop).

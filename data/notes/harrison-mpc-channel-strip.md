@@ -17,3 +17,4 @@ For data/listings/harrison-mpc-channel-strip.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: name and maker’s description.
 - 2026-12-30 peer check against QuickBass: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Voxessor and Autoformer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Channel G, 6050 Ultimate Channel Strip: comparative claims searched, nothing to change (agent loop).

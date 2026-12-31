@@ -13,3 +13,4 @@ For data/listings/ear-candy-technologies-esmeralda-ii.md. Never shown on the sit
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: the maker calls it a hybrid reverb.
+- 2026-12-31 peer check against Revolver: comparative claims searched, nothing to change (agent loop).

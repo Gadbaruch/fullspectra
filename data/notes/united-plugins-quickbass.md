@@ -15,3 +15,4 @@ For data/listings/united-plugins-quickbass.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: Sound On Sound calls it a channel strip optimised for bass guitar, and the maker uses “channel strip” for its sister QuickAG. Alternative: Multi-FX.
 - 2026-12-30 peer check against Voxessor and Autoformer: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Channel G, 6050 Ultimate Channel Strip: comparative claims searched, nothing to change (agent loop).

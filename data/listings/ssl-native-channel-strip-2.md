@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-10"
 last_update_note: "Version 2, with fader, pan and width, came with SSL 360° v1.4 in October 2022; no dated later version found"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "The EQ is designed to avoid the squeezed top end of many digital EQs."

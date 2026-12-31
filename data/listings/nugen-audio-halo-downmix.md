@@ -27,7 +27,7 @@ keywords:
   - k: visual
     why: "A round display shows where the sound sits among the speakers."
 differentiators:
-  - text: "Folds surround down to stereo, the opposite job to the upmixer in this category."
+  - text: "Folds surround down to stereo, the opposite job to its sibling, Halo Upmix."
   - text: "Balances direct sound against ambience, to keep dialogue clear or tame heavy artificial reverb."
   - text: "Delay controls remove the timing errors that appear when rear channels are summed."
   - text: "Also works surround to surround, to rebalance a finished 5.1 or 7.1 mix."

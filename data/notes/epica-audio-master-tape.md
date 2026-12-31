@@ -14,3 +14,4 @@ For data/listings/epica-audio-master-tape.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker calls it a one-knob saturation plug-in.
 - 2026-12-31 peer check against Zafiro II: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Analog Channel: comparative claims searched, nothing to change (agent loop).

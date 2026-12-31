@@ -80,3 +80,4 @@ For data/listings/waves-x-fdbk.md. Never shown on the site.
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against BasiQ 2 Equalizer, EVE-MP5 Equalizer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against AE600, AE400: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against NF575 Noise Filter, SEQ-S: comparative claims searched, nothing to change (agent loop).

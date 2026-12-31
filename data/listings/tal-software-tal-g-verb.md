@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 2.2.4, 9 Sep 2026, per the change log on TAL’s page"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: lush
     why: "Color and Chaos make the tail wide and dense."

@@ -11,3 +11,4 @@ For data/listings/mcdsp-ml8000.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/limiters-clippers: McDSP calls it a limiter.
+- 2026-12-31 peer check against ISL: comparative claims searched, nothing to change (agent loop).

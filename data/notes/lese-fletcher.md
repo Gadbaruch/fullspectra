@@ -14,3 +14,4 @@ For data/listings/lese-fletcher.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/spectral-granular: the maker calls it a temporal smoother that works spectrally.
+- 2026-12-31 peer check against NR800 Noise Reduction Processor: comparative claims searched, nothing to change (agent loop).

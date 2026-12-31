@@ -15,3 +15,4 @@ For data/listings/lese-teuri.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: Lese calls it a distortion morphing plug-in.
 - 2026-12-31 peer check against united-plugins-subbass-doctor-808, united-plugins-darkfire, united-plugins-plamen, epica-audio-master-tape: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Zafiro II: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Analog Channel: comparative claims searched, nothing to change (agent loop).

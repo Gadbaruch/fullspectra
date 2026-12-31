@@ -11,3 +11,4 @@ For data/listings/mcdsp-ae600.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: McDSP lists it under Equalizers.
+- 2026-12-31 peer check against NF575 Noise Filter, SEQ-S: comparative claims searched, nothing to change (agent loop).

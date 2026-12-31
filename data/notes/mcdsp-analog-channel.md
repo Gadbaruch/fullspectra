@@ -1,0 +1,16 @@
+# Analog Channel: curator notes
+
+For data/listings/mcdsp-analog-channel.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: only the year is given, from a 2002 TEC Award nomination named by Mix; it may be older.
+- McDSP’s feature list on this page looks copied from an active EQ, so it was not used.
+- The Classic Pack video covers the bundle this plug-in is part of.
+- No review of its own was found on a site we can read.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: McDSP says it emulates tape machines, tape and channel amplifiers. Plugin Boutique files it under Channel Strip, but it has no compressor or EQ section of its own.

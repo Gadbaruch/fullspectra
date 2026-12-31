@@ -14,3 +14,4 @@ For data/listings/tal-software-tal-reverb-4.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: TAL calls it a plate reverb.
 - 2026-12-31 peer check against Esmeralda II, TAL-G-Verb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Revolver: comparative claims searched, nothing to change (agent loop).

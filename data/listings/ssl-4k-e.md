@@ -29,7 +29,7 @@ differentiators:
   - text: "Uses the Revision 4 channel compressor, with a soft knee, fast or slow attack and a logarithmic release."
   - text: "Saturates at both ends: a Jensen transformer mic preamp at the input and a dbx 202 “gold can” fader at the output."
   - text: "Shows up in SSL 360°, a virtual console that also holds SSL's other channel strips; a paid sonible add-on sets the EQ and dynamics for you."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

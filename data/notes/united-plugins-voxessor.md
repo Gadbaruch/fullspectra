@@ -15,3 +15,4 @@ For data/listings/united-plugins-voxessor.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Channel strips: one panel with EQ, dynamics, de-esser and gate; an artist on the maker’s page calls it a “VO channel strip”.
+- 2026-12-31 peer check against Channel G, 6050 Ultimate Channel Strip: comparative claims searched, nothing to change (agent loop).

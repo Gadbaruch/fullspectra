@@ -80,7 +80,7 @@ used_by:
   - who: "Paul Massey, re-recording mixer (Bohemian Rhapsody, The Martian)"
     what: "Puts it on every channel when mixing in Pro Tools (Mix, January 2024)."
     source_url: https://www.mixonline.com/sfp/paul-massey-leans-hard-on-these-mixing-tools
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

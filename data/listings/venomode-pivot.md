@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Version 1.7.0; the month is from a KVR news listing"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: minimal
     why: "One large knob and a few small ones."

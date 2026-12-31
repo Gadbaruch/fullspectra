@@ -14,3 +14,4 @@ For data/listings/tdr-elliptical.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/stereo-imaging: the maker says it specializes in controlling the stereo width at low frequencies.
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).

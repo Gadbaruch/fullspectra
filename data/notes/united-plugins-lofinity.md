@@ -15,3 +15,4 @@ For data/listings/united-plugins-lofinity.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: the maker calls it a lo-fi degrader; made by JMG Sound for United Plugins.
 - 2026-12-31 peer check against Tapewave: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-DAC: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against FutzBox: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/united-plugins-nanopulse.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/gates-de-essers-shapers: the maker describes transient shaping with attack and sustain control.
 - 2026-12-31 peer check against beatskillz-ramp: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Multiband Sidechain3: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against DE555 Advanced De-Esser: comparative claims searched, nothing to change (agent loop).

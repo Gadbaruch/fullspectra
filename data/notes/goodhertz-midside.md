@@ -15,3 +15,4 @@ For data/listings/goodhertz-midside.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/stereo-imaging: the maker lists it under Stereo Field.
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).

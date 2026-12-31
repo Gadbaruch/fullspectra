@@ -79,7 +79,7 @@ used_by:
   - who: "Tom Salta, game composer (Deathloop, Halo)"
     what: "Calls it a go-to that could fit in every mix, in a quote on the maker’s page."
     source_url: https://tone-empire.com/shop/goliath-v2/
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

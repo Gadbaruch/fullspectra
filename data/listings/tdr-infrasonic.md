@@ -23,6 +23,7 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "1.1.2, May 2026 (file date of the maker’s demo download; the changelog gives no dates)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
 - k: transparent
   why: "Made to clear the lowest lows with little audible change."

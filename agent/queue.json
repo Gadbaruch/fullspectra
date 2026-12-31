@@ -29814,8 +29814,9 @@
     "https://mcdsp.com/plugin-index/revolver/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-revolver"
   },
   {
    "name": "NF575",
@@ -29826,8 +29827,9 @@
     "https://mcdsp.com/plugin-index/nf575/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-nf575"
   },
   {
    "name": "Channel G",
@@ -29838,8 +29840,9 @@
     "https://mcdsp.com/plugin-index/channel-g/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-channel-g"
   },
   {
    "name": "Analog Channel",
@@ -29850,8 +29853,9 @@
     "https://mcdsp.com/plugin-index/analog-channel/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-analog-channel"
   },
   {
    "name": "FutzBox",
@@ -29862,8 +29866,9 @@
     "https://mcdsp.com/plugin-index/futzbox/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-futzbox"
   },
   {
    "name": "DE555",
@@ -29874,8 +29879,9 @@
     "https://mcdsp.com/plugin-index/de555/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-de555"
   },
   {
    "name": "NR800",
@@ -29886,8 +29892,9 @@
     "https://mcdsp.com/plugin-index/nr800/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-nr800"
   },
   {
    "name": "6050 Ultimate Channel Strip",
@@ -29898,8 +29905,9 @@
     "https://mcdsp.com/plugin-index/6050-ultimate-channel-strip/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "mcdsp-6050-ultimate-channel-strip"
   },
   {
    "name": "ISL",
@@ -29910,8 +29918,9 @@
     "https://nugenaudio.com/isl/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-isl"
   },
   {
    "name": "SEQ-S",
@@ -29922,8 +29931,9 @@
     "https://nugenaudio.com/seq-s/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-seq-s"
   },
   {
    "name": "Stereoplacer",
@@ -29934,8 +29944,9 @@
     "https://nugenaudio.com/stereoplacer/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-stereoplacer"
   },
   {
    "name": "Halo Upmix",
@@ -29946,8 +29957,9 @@
     "https://nugenaudio.com/haloupmix/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "nugen-audio-halo-upmix"
   },
   {
    "name": "LM-Correct",

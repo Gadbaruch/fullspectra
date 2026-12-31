@@ -1,0 +1,14 @@
+# NF575 Noise Filter: curator notes
+
+For data/listings/mcdsp-nf575.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The live spectrum is not available in the HD (AAX DSP) version.
+- The guitar-feedback Short is listed because it came up for this plug-in in search; check that it shows the NF575.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: McDSP describes a filter set for removing noise and lists it under Noise Reduction, which is not a shelf here; its nearest peer, X-Hum, is in the same place.

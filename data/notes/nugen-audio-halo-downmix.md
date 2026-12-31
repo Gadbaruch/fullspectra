@@ -19,3 +19,4 @@ For data/listings/nugen-audio-halo-downmix.md. Never shown on the site.
 - 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Stereoplacer, Halo Upmix: one line rewritten: the category now has two upmixers, so the line names Halo Upmix (agent loop).

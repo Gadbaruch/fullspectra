@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Version 1.1.0, announced on Lese’s blog on 3 August 2026"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: evolving
     why: "The sound slides slowly from one state to the next."

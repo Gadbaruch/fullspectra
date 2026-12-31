@@ -13,3 +13,4 @@ For data/listings/tal-software-tal-dac.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: TAL’s shop files it as a DAC resampler and bitcrusher effect.
+- 2026-12-31 peer check against FutzBox: comparative claims searched, nothing to change (agent loop).

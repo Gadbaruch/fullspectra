@@ -28,3 +28,4 @@ For data/listings/mastering-the-mix-stereovault.md. Never shown on the site.
 - 2026-12-30 peer check against Monofilter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).
