@@ -27,3 +27,4 @@ For data/listings/vienna-symphonic-library-synchron-power-drums.md. Never shown 
 - 2026-12-29 peer check against Beatmaker CIRCUITS, Virtual Drummer BRUTE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Beat Machine 3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-29 peer check against Hand Clap Studio: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against LunchTable: comparative claims searched, nothing to change (agent loop).

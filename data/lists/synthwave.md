@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Big polysynths, FM bells, wide chorus and the reverbs of early digital gear."
 how_picked: "Models of the 1980s synths, drum machines and effects the style borrows from, plus a few free alternatives. Three are free."
-updated: 2026-12-26
+updated: 2026-12-31
 sections:
   - heading: Polysynths
     picks:
@@ -40,8 +40,8 @@ sections:
     picks:
       - tool: baby-audio-super-vhs
         why: "Six one-knob 80s effects, including a dark Juno-style chorus, tape saturation and VHS static. Quick retro colour for any synth."
-      - tool: xfer-dimension-expander
-        why: "A free chorus-style 'dimension' widener that spreads a mono synth across the stereo field."
+      - tool: tal-software-tal-chorus-lx
+        why: "Free: the chorus of the Roland Juno-60 on its own, with the same two buttons, to widen any synth. EERA put it on a lot of bass synths (MusicRadar)."
   - heading: Drum machines
     picks:
       - tool: gforce-icondrum

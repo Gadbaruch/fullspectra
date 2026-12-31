@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "Launch date; no later version date found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: gritty
     why: "Samples passed through old samplers, preamps and compressors."

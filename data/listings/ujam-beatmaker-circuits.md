@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Now part of the shared Beatmaker plug-in that holds every title; the date of that change wasn’t found"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Kits in the style of 1970s and 80s analog drum machines."

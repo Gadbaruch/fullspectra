@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v1.0.3, 30 December 2026 (App Store)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Drum sounds in the style of an early-80s analog drum machine."

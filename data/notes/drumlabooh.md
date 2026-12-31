@@ -19,3 +19,4 @@ For data/listings/drumlabooh.md. Never shown on the site.
 - 2026-12-29 peer check against Tactic 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Addictive Trigger: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Beat ReBuilder: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatfader, Phalanx: comparative claims searched, nothing to change (agent loop).

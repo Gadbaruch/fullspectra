@@ -20,3 +20,4 @@ For data/listings/sugar-bytes-effectrix-2.md. Never shown on the site.
 - 2026-12-31 peer check against united-plugins-bassrift: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-phantomix, stagecraft-glitch-machine, stagecraft-disarray, lunacy-time: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Fracture, Quadrant 2, Tape Stop: comparative claims searched, nothing to change (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2025-12"
 last_update_note: "Version 2.2.0, 18 Dec 2025 (GNOME’s app page)"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - {"k": "loop-based", "why": "You build and repeat short drum patterns."}
   - {"k": "linear", "why": "One row per sound, one square per step, page after page."}

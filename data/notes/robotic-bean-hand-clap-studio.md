@@ -14,3 +14,4 @@ For data/listings/robotic-bean-hand-clap-studio.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under Drum kits: sampled and ready to play. AudioThing’s Hand Clapper is a synth, so it sits in Drum synths.
+- 2026-12-31 peer check against LunchTable: comparative claims searched, nothing to change (agent loop).

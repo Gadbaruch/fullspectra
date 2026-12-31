@@ -39,3 +39,4 @@ For data/listings/rob-papen-punch-2.md. Never shown on the site.
 - 2026-12-28 peer check against KR-55C Drum Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Kick Ninja: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Super 808: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against RANDOM, 7DeadlySnares, Metrum: comparative claims searched, nothing to change (agent loop).

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-03"
 last_update_note: "Launch date; no later version date found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: loop-based
     why: "45 patterns and a step sequencer."

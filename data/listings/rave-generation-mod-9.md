@@ -29,7 +29,7 @@ differentiators:
   - text: "Switches the bass drum, rim shot and hi-hats to earlier versions of the TR-909 circuit boards."
   - text: "Copies the hardware’s side effects as options: stepped velocity, late MIDI timing, hiss and the level shared by crash and ride."
   - text: "Ten individual outputs, one for each jack on the hardware, and a bus compressor for the whole kit."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: [emulation]
 industry_use: none found
 risk_label: none

@@ -14,3 +14,4 @@ For data/listings/united-plugins-phantomix.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker describes a dynamic splitter feeding a suite of effects; made by Muramasa Audio for United Plugins.
 - 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Fracture, Quadrant 2, Tape Stop: comparative claims searched, nothing to change (agent loop).

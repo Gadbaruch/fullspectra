@@ -12,3 +12,4 @@ For data/listings/kuassa-efektor-rv3604-reverb.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: the maker sells it as a reverb.
+- 2026-12-31 peer check against TAL-Reverb-4: comparative claims searched, nothing to change (agent loop).

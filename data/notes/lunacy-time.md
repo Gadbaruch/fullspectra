@@ -15,3 +15,4 @@ For data/listings/lunacy-time.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker calls it a time warp and buffer shuffler.
 - 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Fracture, Quadrant 2, Tape Stop: comparative claims searched, nothing to change (agent loop).

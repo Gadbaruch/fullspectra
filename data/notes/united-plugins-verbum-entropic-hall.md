@@ -39,3 +39,4 @@ For data/listings/united-plugins-verbum-entropic-hall.md. Never shown on the sit
 - 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TAL-Reverb-4: comparative claims searched, nothing to change (agent loop).

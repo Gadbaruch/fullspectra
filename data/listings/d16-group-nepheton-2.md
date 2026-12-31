@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-12"
 last_update_note: "Release month; 2.0.3 followed, undated in D16’s changelog"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "The sounds of a 1980 drum machine."

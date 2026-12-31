@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "1.3.1: Apple Silicon support and VST3 (AIR’s product page)"
 added: 2026-12-27
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: Kits in the style of the 808, 909, CR-78 and 606.

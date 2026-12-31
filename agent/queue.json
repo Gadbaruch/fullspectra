@@ -29288,8 +29288,9 @@
     "https://glitchmachines.com/products/fracture/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "glitchmachines-fracture"
   },
   {
    "name": "Quadrant 2",
@@ -29300,8 +29301,9 @@
     "https://glitchmachines.com/products/quadrant/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "glitchmachines-quadrant-2"
   },
   {
    "name": "Tectonic",
@@ -29313,7 +29315,8 @@
    ],
    "score": 0,
    "status": "queued",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "reason": "checked 31 Dec 2026: aberrantdsp.com answers our reader with 403 Forbidden, so no fact, price or picture could be read there"
   },
   {
    "name": "RANDOM",
@@ -29324,8 +29327,9 @@
     "https://beatsurfing.com/audio-plugins/random/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "beatsurfing-random"
   },
   {
    "name": "LunchTable",
@@ -29336,8 +29340,9 @@
     "https://beatsurfing.com/audio-plugins/lunchtable-1st-pen-tapping-plugin/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "beatsurfing-lunchtable"
   },
   {
    "name": "7DeadlySnares",
@@ -29348,8 +29353,9 @@
     "https://beatsurfing.com/audio-plugins/7deadlysnares/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "beatsurfing-7deadlysnares"
   },
   {
    "name": "Beatfader",
@@ -29360,8 +29366,9 @@
     "https://beatsurfing.com/audio-plugins/beatfader/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "beatsurfing-beatfader"
   },
   {
    "name": "Phalanx",
@@ -29372,8 +29379,9 @@
     "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-phalanx"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "vengeance-sound-phalanx"
   },
   {
    "name": "Metrum",
@@ -29384,8 +29392,9 @@
     "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-metrum"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "vengeance-sound-metrum"
   },
   {
    "name": "Multiband Sidechain 3",
@@ -29396,8 +29405,9 @@
     "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-multiband-sidechain3"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "vengeance-sound-multiband-sidechain-3"
   },
   {
    "name": "Tape Stop",
@@ -29408,8 +29418,9 @@
     "https://www.vengeance-sound.com/plugins/vengeance-producer-suite-tape-stop"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "vengeance-sound-tape-stop"
   },
   {
    "name": "TAL-Chorus-LX",
@@ -29420,8 +29431,9 @@
     "https://tal-software.com/products/tal-chorus-lx"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tal-software-tal-chorus-lx"
   },
   {
    "name": "TAL-Reverb-4",
@@ -29432,8 +29444,9 @@
     "https://tal-software.com/products/tal-reverb-4"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tal-software-tal-reverb-4"
   },
   {
    "name": "TAL-DAC",

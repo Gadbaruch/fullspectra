@@ -16,3 +16,4 @@ For data/listings/xln-audio-addictive-trigger.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under instruments/drums-percussion/drum-samplers: beside InTrigger Drum Replacer; Gates, de-essers & shapers (KeySpike) was the other option.
 - 2026-12-30 peer check against GR-X, Sequel 2, Bolly-X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Beat ReBuilder: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against beatfader, Phalanx: comparative claims searched, nothing to change (agent loop).
