@@ -17,3 +17,4 @@ For data/listings/audiothing-things-motor.md. Never shown on the site.
 - 2026-12-31 peer check against Godfazer: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatskillz-funkwolf: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Trem Control: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor CH3604 Chorus: comparative claims searched, nothing to change (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "No version numbers; code changes up to 25 Dec 2026 (GitHub), including a fix for the amp controls on phones"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "Drawn as an amp head and stompboxes modelled on familiar ones."

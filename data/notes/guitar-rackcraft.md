@@ -15,3 +15,4 @@ For data/listings/guitar-rackcraft.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/amp-sims: the README calls it “a real-time guitar effects processor for Android”.
+- 2026-12-31 peer check against Amplifikation Vermilion, Amplifikation Rectifor, Cerberus Bass Amplifikation: comparative claims searched, nothing to change (agent loop).

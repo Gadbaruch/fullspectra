@@ -12,3 +12,4 @@ For data/listings/kiive-mk-609.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker calls it a compressor/limiter.
+- 2026-12-31 peer check against Efektor CP3603 Compressor: comparative claims searched, nothing to change (agent loop).

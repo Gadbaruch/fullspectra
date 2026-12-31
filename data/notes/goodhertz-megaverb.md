@@ -15,3 +15,4 @@ For data/listings/goodhertz-megaverb.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: the maker calls it a digital reverb plugin; not marked staple, as three of the four uses are reported by the maker.
 - 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).

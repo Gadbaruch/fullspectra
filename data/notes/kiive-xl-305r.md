@@ -12,3 +12,4 @@ For data/listings/kiive-xl-305r.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: the maker calls it a spring reverb.
+- 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).

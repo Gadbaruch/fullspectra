@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "Version 3.0.0 across the whole catalogue, adding VST3 (developer’s news page)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: gritty
     why: "From light warmth to metal distortion."

@@ -60,3 +60,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Arbiter, TDR Infrasonic, TDR Ultrasonic, Tone Control, Tiltshift, Lohi: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against BasiQ 2 Equalizer, EVE-MP5 Equalizer: comparative claims searched, nothing to change (agent loop).

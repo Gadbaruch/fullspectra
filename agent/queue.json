@@ -29089,8 +29089,9 @@
     "https://venomode.com/plugins/lowtility-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-lowtility-2"
   },
   {
    "name": "Phrasebox 2",
@@ -29101,8 +29102,9 @@
     "https://venomode.com/plugins/phrasebox-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "venomode-phrasebox-2"
   },
   {
    "name": "Spoton",
@@ -29156,8 +29158,9 @@
     "https://krotos.studio/weaponiser"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "krotos-weaponiser"
   },
   {
    "name": "Efektor DL3606 Delay",
@@ -29168,8 +29171,9 @@
     "https://www.kuassa.com/products/efektor-dl3606-delay/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-efektor-dl3606-delay"
   },
   {
    "name": "Efektor CP3603 Compressor",
@@ -29180,8 +29184,9 @@
     "https://www.kuassa.com/products/efektor-cp3603-compressor/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-efektor-cp3603-compressor"
   },
   {
    "name": "Efektor RV3604 Reverb",
@@ -29192,8 +29197,9 @@
     "https://www.kuassa.com/products/efektor-rv3604-reverb/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-efektor-rv3604-reverb"
   },
   {
    "name": "Amplifikation Vermilion",
@@ -29204,8 +29210,9 @@
     "https://www.kuassa.com/products/amplifikation-vermilion"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-amplifikation-vermilion"
   },
   {
    "name": "Amplifikation Rectifor",
@@ -29216,8 +29223,9 @@
     "https://www.kuassa.com/products/amplifikation-rectifor/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-amplifikation-rectifor"
   },
   {
    "name": "Cerberus Bass Amplifikation",
@@ -29228,8 +29236,9 @@
     "https://www.kuassa.com/products/cerberus-bass-amplifikation"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-cerberus-bass-amp"
   },
   {
    "name": "Efektor CH3604 Chorus",
@@ -29240,8 +29249,9 @@
     "https://www.kuassa.com/products/efektor-ch3604-chorus/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-efektor-ch3604-chorus"
   },
   {
    "name": "BasiQ",
@@ -29252,8 +29262,9 @@
     "https://www.kuassa.com/products/basiq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-basiq2-equalizer"
   },
   {
    "name": "EVE-MP5",
@@ -29264,8 +29275,9 @@
     "https://www.kuassa.com/products/eve-mp5-equalizer/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "kuassa-eve-mp5-equalizer"
   },
   {
    "name": "Fracture",

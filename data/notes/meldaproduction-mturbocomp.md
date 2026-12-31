@@ -23,3 +23,4 @@ For data/listings/meldaproduction-mturbocomp.md. Never shown on the site.
 - 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XBus, MK-609, KC1: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor CP3603 Compressor: comparative claims searched, nothing to change (agent loop).

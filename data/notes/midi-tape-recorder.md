@@ -15,3 +15,4 @@ For data/listings/midi-tape-recorder.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: it records and plays MIDI.
 - 2026-12-31 peer check against MPE Drift, Forager: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Phrasebox 2: comparative claims searched, nothing to change (agent loop).

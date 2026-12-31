@@ -14,3 +14,4 @@ For data/listings/tdr-ultrasonic.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a filter for ultrasonic content.
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against BasiQ 2 Equalizer, EVE-MP5 Equalizer: comparative claims searched, nothing to change (agent loop).

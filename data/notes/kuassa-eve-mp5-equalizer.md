@@ -1,0 +1,13 @@
+# EVE-MP5 Equalizer: curator notes
+
+For data/listings/kuassa-eve-mp5-equalizer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release is the Reason Rack Extension; Kuassa’s post is dated 2 January 2015 and may follow a December 2014 launch. The VST, AU and AAX version followed in May 2015.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it an equalizer.

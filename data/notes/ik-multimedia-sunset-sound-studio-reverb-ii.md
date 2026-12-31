@@ -51,3 +51,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-31 peer check against Hyperspace, Bunkervik Reverb, Radiance: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).

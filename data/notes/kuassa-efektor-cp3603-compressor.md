@@ -1,0 +1,13 @@
+# Efektor CP3603 Compressor: curator notes
+
+For data/listings/kuassa-efektor-cp3603-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- No press articles and no independent demo found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker sells it as a compressor.

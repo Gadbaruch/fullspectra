@@ -11,3 +11,4 @@ For data/listings/goodhertz-trem-control.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/modulation: the maker calls it a tremolo.
+- 2026-12-31 peer check against Efektor CH3604 Chorus: comparative claims searched, nothing to change (agent loop).

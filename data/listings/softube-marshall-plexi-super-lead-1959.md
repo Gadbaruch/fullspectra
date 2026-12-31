@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2020-02
 last_update_note: First native version (Rekkerd, 11 Feb 2020); no changelog found
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: A 1967 amp with a cabinet of its era.

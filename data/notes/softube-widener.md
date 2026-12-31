@@ -14,3 +14,4 @@ For data/listings/softube-widener.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/stereo-imaging: Softube describes it as a tool to widen, narrow or create a stereo signal.
 - 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).

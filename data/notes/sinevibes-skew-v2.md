@@ -58,3 +58,4 @@ For data/listings/sinevibes-skew-v2.md. Never shown on the site.
 - 2026-12-31 peer check against MSpectralDelay: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatskillz-echorium, epica-audio-andes-echo: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against ohm-force-ohmboyz-infinity: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor DL3606 Delay: comparative claims searched, nothing to change (agent loop).

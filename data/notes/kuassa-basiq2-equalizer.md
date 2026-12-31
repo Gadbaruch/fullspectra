@@ -1,0 +1,14 @@
+# BasiQ 2 Equalizer: curator notes
+
+For data/listings/kuassa-basiq2-equalizer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- The queue named version 1 (basiQ), which Kuassa still offers; this listing is for its successor, BasiQ 2, and links to version 1.
+- Date of 2.0.3 not found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it an equalizer.

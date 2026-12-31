@@ -1,0 +1,14 @@
+# Efektor RV3604 Reverb: curator notes
+
+For data/listings/kuassa-efektor-rv3604-reverb.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Only one demo found. No press articles found.
+- Version: Kuassa’s July 2022 post says all Mac Efektors moved to 1.2.0, but the downloads page lists 1.1.0 for this one.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit, Mix with the Masters, Pensado’s Place and Tape Notes were not searched; press searches covered several products at once.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: the maker sells it as a reverb.

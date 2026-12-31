@@ -21,3 +21,4 @@ For data/listings/eventide-sp2016-reverb.md. Never shown on the site.
 - 2026-12-31 critic: five main sliders (mix, predelay, decay, position, diffusion), not four. The three Sound On Sound claims re-read: they hold.
 - 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against XL-305R: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Efektor RV3604 Reverb: comparative claims searched, nothing to change (agent loop).

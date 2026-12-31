@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-01"
 last_update_note: "Version 1.3.2, January 2024 (changelog on the product page)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: "Built for death metal guitar."

@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2022-05
 last_update_note: Launch month; the site shows a newer interface but gives no version dates
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: High-gain metal guitar.

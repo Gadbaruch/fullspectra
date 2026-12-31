@@ -34,3 +34,4 @@ For data/listings/polyphone.md. Never shown on the site.
 - 2026-12-29 peer check against HY-Slicer2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Portatron: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against stagecraft-dropzone: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against Weaponiser: comparative claims searched, nothing to change (agent loop).

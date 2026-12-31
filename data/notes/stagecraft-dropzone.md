@@ -15,3 +15,4 @@ For data/listings/stagecraft-dropzone.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/sample-based/samplers: the maker describes loading samples and scratching them.
+- 2026-12-31 peer check against Weaponiser: comparative claims searched, nothing to change (agent loop).

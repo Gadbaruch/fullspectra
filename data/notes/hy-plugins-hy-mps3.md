@@ -19,3 +19,4 @@ For data/listings/hy-plugins-hy-mps3.md. Never shown on the site.
 - 2026-12-30 peer check against Groove Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MIDI Tape Recorder: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MPE Drift, Forager: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Phrasebox 2: comparative claims searched, nothing to change (agent loop).

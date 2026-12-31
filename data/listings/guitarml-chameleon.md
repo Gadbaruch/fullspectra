@@ -29,7 +29,7 @@ differentiators:
   - text: "Three fixed sounds from one vintage-style head: Red for high gain, Gold for crunch and Green for clean."
   - text: "The amp is a neural network trained on recordings, with nothing to load; Gain and EQ then adjust it."
   - text: "Models the head only, so it needs a cabinet or impulse-response plug-in after it."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: [open-source]
 industry_use: none found
 risk_label: none

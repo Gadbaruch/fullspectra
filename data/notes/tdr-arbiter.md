@@ -15,3 +15,4 @@ For data/listings/tdr-arbiter.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a frequency-specific spectral balancer with bell and shelf bands.
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against BasiQ 2 Equalizer, EVE-MP5 Equalizer: comparative claims searched, nothing to change (agent loop).

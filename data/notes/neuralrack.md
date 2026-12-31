@@ -27,3 +27,4 @@ For data/listings/neuralrack.md. Never shown on the site.
 - 2026-12-29 peer check against Altar: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Klirrton Grindstein and GA-GT2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against guitar-rackcraft: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Amplifikation Vermilion, Amplifikation Rectifor, Cerberus Bass Amplifikation: comparative claims searched, nothing to change (agent loop).

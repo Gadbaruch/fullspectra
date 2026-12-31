@@ -30,3 +30,4 @@ For data/listings/panorama-audio-labs-panoramic.md. Never shown on the site.
 - 2026-12-30 peer check against Widener: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Expanse 3D, Transfer, Frahm: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
