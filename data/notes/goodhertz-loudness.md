@@ -15,3 +15,4 @@ For data/listings/goodhertz-loudness.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: it is a gain tool with full loudness metering; Goodhertz’s page title leads with LUFS and true peak metering.
 - 2026-12-30 peer check against 4U+ BlindTest, Jotter, K-Meter, Visualizer, Perception AB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sub Ninja: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).

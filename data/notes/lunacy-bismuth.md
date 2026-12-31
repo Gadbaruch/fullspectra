@@ -13,3 +13,4 @@ For data/listings/lunacy-bismuth.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a color resonator that adds resonant filters.
+- 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).

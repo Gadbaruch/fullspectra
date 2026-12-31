@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "iOS version 1.2 on 18 Dec 2026 (App Store); version 1.0 on 26 Oct 2026"
 added: 2026-12-19
+peers_checked: 2026-12-31
 keywords:
   - k: educational
     why: "Made for learning parts: stems, a following score, A/B loops and slow-down."

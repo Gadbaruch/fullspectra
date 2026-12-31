@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "Launch with the Icons collection (Production Expert, 31 January 2023); no dated changelog read"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: "Very fast attack and an all-buttons-in mode."

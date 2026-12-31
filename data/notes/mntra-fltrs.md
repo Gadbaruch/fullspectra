@@ -1,0 +1,16 @@
+# FLTRS: curator notes
+
+For data/listings/mntra-fltrs.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: the product page shows a March 2026 article and the first press found is April 2026; no launch announcement was read.
+- Bedroom Producers Blog covered FLTRS-LE but refuses our reader.
+- The free page is headed “JUNO-6” in its title but describes a Jupiter-6 filter throughout; Gearnews also says Jupiter-6.
+- “Used by”: the music press was searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a creative filter plug-in; free LE edition linked first.

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021-11"
 last_update_note: "Launch month; the maker’s 1.5 update video gives no date we could read"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: vintage
     why: "Modelled on the Fairchild tube limiter of the 1950s."

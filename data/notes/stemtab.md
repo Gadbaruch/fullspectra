@@ -15,3 +15,4 @@ For data/listings/stemtab.md. Never shown on the site.
 
 ## History
 - 2026-12-19 created and published by agent from site suggestion form; filed under Stem separation: the developer calls it "a stem separation and music transcription tool" (developer page).
+- 2026-12-31 peer check against Simple Stems, UNMIX::DRUMS: comparative claims searched, nothing to change (agent loop).

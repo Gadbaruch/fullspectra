@@ -25,3 +25,4 @@ For data/listings/ultimate-vocal-remover.md. Never shown on the site.
 - 2026-12-10 backfilled to v13 (judgement, Claude, audit): 3 differentiators, checked against all 11 other live listings on the shelf. Facts from the listing's own summary and fields. Comparison sentence moved out of the Summary.
 - 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-31 peer check against Simple Stems, UNMIX::DRUMS: comparative claims searched, nothing to change (agent loop).

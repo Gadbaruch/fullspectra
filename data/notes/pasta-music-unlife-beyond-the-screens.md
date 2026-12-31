@@ -57,3 +57,4 @@ For data/listings/pasta-music-unlife-beyond-the-screens.md. Never shown on the s
 - 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against lunacy-bismuth, process-audio-filter-factory: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).

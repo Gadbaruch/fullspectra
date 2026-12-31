@@ -47,3 +47,4 @@ For data/listings/eventide-omnipressor.md. Never shown on the site.
 - 2026-12-30 peer check against Valley People Dyna-mite: “the only dynamic reversal” reworded, as Dyna-mite’s limiter also has a negative ratio (agent loop).
 - 2026-12-30 peer check against Complexx, Pulsar VM-Comp, Rockruepel COMP.TWO: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).

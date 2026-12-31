@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2025-10"
 last_update_note: "Renamed from Pulsar Mu and given a new interface, October 2025; 2.0.13 is current, undated"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "Slow, soft gain control that leaves transients alone."

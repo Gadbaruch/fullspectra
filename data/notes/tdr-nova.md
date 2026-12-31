@@ -1,0 +1,15 @@
+# TDR Nova: curator notes
+
+For data/listings/tdr-nova.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- List price: €60 for GE is worked out from the 25% sale price on the maker’s page; no struck-out price is shown.
+- First release: November 2015 comes from the date in a Bedroom Producers Blog address and search results; that site refuses our reader.
+- “Used by”: the music press was searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a parallel dynamic equalizer; free edition linked first.

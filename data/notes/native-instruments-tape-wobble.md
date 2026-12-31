@@ -49,3 +49,4 @@ For data/listings/native-instruments-tape-wobble.md. Never shown on the site.
 - 2026-12-31 peer check against BitCrusher, S12X: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against beatskillz-rekraft: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against united-plugins-lofinity: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against Tapewave: comparative claims searched, nothing to change (agent loop).

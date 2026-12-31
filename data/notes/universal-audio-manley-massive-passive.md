@@ -34,3 +34,4 @@ For data/listings/universal-audio-manley-massive-passive.md. Never shown on the 
 - 2026-12-31 peer check against UFO Filter: differentiators read, nothing to change (agent loop).
 - 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against lunacy-bismuth, process-audio-filter-factory: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).

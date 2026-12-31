@@ -16,3 +16,4 @@ For data/listings/pulsar-audio-vm-comp.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: variable-bias tube compressor, in the maker’s Compressors menu.
 - 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).

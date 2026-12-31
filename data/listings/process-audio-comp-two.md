@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-06"
 last_update_note: "Launch month; no dated update found, though CLAP support came later"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: warm
     why: "All-tube path with modelled output transformers."

@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2021-10"
 last_update_note: "1.3.8, October 2021, the last entry in the maker’s release notes; its screenshots show 1.4.84"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "Four of its modes take after hardware sequencers."

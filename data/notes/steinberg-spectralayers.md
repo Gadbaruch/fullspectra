@@ -22,3 +22,4 @@ For data/listings/steinberg-spectralayers.md. Never shown on the site.
 - 2026-12-10 differentiators re-checked against new shelf peer `stemroller` (batch 16 merge): still hold, `peers_checked` updated (Claude).
 - 2026-12-19 audit: added interface image (SpectraLayers Pro 13 still from Steinberg's official YouTube video).
 - 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).
+- 2026-12-31 peer check against Simple Stems, UNMIX::DRUMS: comparative claims searched, nothing to change (agent loop).

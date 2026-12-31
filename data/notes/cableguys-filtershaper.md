@@ -64,3 +64,4 @@ For data/listings/cableguys-filtershaper.md. Never shown on the site.
 - 2026-12-31 peer check against UFO Filter: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against WOW2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against lunacy-bismuth, process-audio-filter-factory: comparative claims searched by script, nothing to change (agent loop).
+- 2026-12-31 peer check against FLTRS, TDR Nova, TDR SlickEQ M: comparative claims searched, nothing to change (agent loop).

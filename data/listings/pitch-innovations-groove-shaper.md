@@ -96,7 +96,7 @@ used_by:
   - who: "Zardonic, DJ and producer"
     what: "Quoted as an endorser on Pitch Innovations’ page."
     source_url: https://pitchinnovations.com/products/groove-shaper
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

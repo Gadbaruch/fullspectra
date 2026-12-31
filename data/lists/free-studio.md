@@ -4,7 +4,7 @@ status: approved
 group: start
 premise: "A DAW, synths, sounds and effects that cost nothing: free versions you keep, not time-limited trials."
 how_picked: "Only tools that are free or have a real free version. A few need a free account: the NI picks all come in NI's free Komplete Start bundle, and LABS needs a free Splice account."
-updated: 2026-12-16
+updated: 2026-12-31
 sections:
   - heading: The DAW
     picks:
@@ -40,8 +40,8 @@ sections:
         why: "Reverbs and endless feedback echoes in 23 modes, from dense and fast to slow and vast. An easy first big reverb."
       - tool: native-instruments-replika
         why: "A delay with clean, gritty vintage-digital and smeared diffusion modes, plus a resonant filter and phaser on the repeats."
-      - tool: xfer-dimension-expander
-        why: "A stereo widener that uses short modulated delays rather than mid/side tricks. Few controls, for pads and synths that need to sit wider."
+      - tool: tdr-nova
+        why: "The EQ: four bands that can each react to how loud the sound is, plus high- and low-pass filters. It can also work as a de-esser or a compressor."
       - tool: chow-tape-model
         why: "Open-source tape: a physical model of a reel-to-reel machine for drive, wow and flutter, and worn-out tape."
       - tool: sync-audio-megamod

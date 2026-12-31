@@ -1,0 +1,15 @@
+# TDR SlickEQ M: curator notes
+
+For data/listings/tdr-slickeq-m.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- List price: €50 is worked out from the 25% sale price on the maker’s page, and matches Gearnews’s 2016 price.
+- The smaller SlickEQ editions (a free one and a GE) are separate products and are not listed here.
+- “Used by”: the music press was searched with several products in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a stereophonic equalizer for mastering; the page says SlickEQ Mastering or SlickEQ M.

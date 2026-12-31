@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-08"
 last_update_note: "Version 1.5.0, 30 August 2026 (midish.org); commits continue on GitHub (December 2026)"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: lightweight
     why: "A small command-line program built for steady real-time timing."

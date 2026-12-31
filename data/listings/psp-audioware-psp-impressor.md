@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-02"
 last_update_note: "Launch month (Gearnews, 28 February 2022); no dated changelog found"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "A wood-sided panel with two VU meters."

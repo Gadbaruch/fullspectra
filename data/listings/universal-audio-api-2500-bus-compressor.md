@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2016-11"
 last_update_note: "Launch month for UAD hardware; the date of the native version was not found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: hardware-like
     why: "A panel close to the API unit’s."

@@ -14,3 +14,4 @@ For data/listings/mcdsp-sa-3.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/multiband: McDSP calls it a spectral processor that turns down spikes across 1,000+ bands.
+- 2026-12-31 peer check against dime[mb]: comparative claims searched, nothing to change (agent loop).

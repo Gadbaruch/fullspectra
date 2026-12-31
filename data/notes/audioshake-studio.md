@@ -23,3 +23,4 @@ For data/listings/audioshake-studio.md. Never shown on the site.
 - 2026-12-19 audit: image search repeated (audioshake.ai, official video stills, web search); nothing showing the current Studio, none added.
 - 2026-12-19 differentiators re-checked against new shelf peer(s) stemtab: still hold; `peers_checked` updated (Claude, social finds round).
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
+- 2026-12-31 peer check against Simple Stems, UNMIX::DRUMS: comparative claims searched, nothing to change (agent loop).

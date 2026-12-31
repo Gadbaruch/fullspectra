@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: Version 5.5, 8 November 2026 (release notes)
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: A fast detector that pumps, and overdrive at one end of the range.

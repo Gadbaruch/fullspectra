@@ -60,7 +60,7 @@ community:
     - {type: GitHub Discussions, status: official, url: "https://github.com/ZL-Audio/ZLCompressor/discussions"}
   channels: []
 used_by: []
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 ---
 
 ## Summary

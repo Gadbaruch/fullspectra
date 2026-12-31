@@ -34,3 +34,4 @@ For data/listings/full-bucket-tricent-mk-iii.md. Never shown on the site.
 - 2026-12-30 peer check against BlueGiant, Goldfinger: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MiniDust: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Vacuum Pro, MPowerSynth: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TAL-U-NO-LX: comparative claims searched, nothing to change (agent loop).

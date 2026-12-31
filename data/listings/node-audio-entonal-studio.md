@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "iPad app 1.2.3, January 2026 (App Store); the desktop version’s date was not found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: experimental
     why: "Opens up tunings outside the usual twelve notes."

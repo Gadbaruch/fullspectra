@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "The manual file is dated 1 December 2026; KVR lists version 2.1.0"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: aggressive
     why: "Meant to be driven hard for punch."

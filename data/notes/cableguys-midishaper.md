@@ -15,3 +15,4 @@ For data/listings/cableguys-midishaper.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/midi-tools: Cableguys describes it as sending drawable LFOs to MIDI CC-controllable synths and effects.
 - 2026-12-30 peer check against Groove Shaper: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against MIDI Tape Recorder: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MPE Drift, Forager: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/leapwing-dynone.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/multiband: the maker calls it a “parallel multi-band dynamics processor”.
 - 2026-12-31 peer check against SA-3: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against dime[mb]: comparative claims searched, nothing to change (agent loop).

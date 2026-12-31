@@ -6827,9 +6827,10 @@
     "https://www.attackmagazine.com/technique/tutorials/how-to-use-mntra-fltrs/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-09",
-   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research"
+   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research",
+   "slug": "mntra-fltrs"
   },
   {
    "name": "SSL 4K G",
@@ -9134,9 +9135,10 @@
     "https://store.steampowered.com/app/5216600/"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-10",
-   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research"
+   "note": "rechecked 31 Dec 2026: the site now answers and robots.txt allows us; ready to research",
+   "slug": "mpe-drift"
   },
   {
    "name": "MPE Insight",
@@ -27027,8 +27029,9 @@
     "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/16943-dime-mb-"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "time-off-audio-dime-mb"
   },
   {
    "name": "Tapewave",
@@ -27039,8 +27042,9 @@
     "https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/13916-Tapewave"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "wave-alchemy-tapewave"
   },
   {
    "name": "GainAim",
@@ -27065,8 +27069,9 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/48-Audio-Editor/9449-Simple-Stems"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-simple-stems"
   },
   {
    "name": "Decibel",
@@ -27077,8 +27082,9 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/8605-Decibel"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "process-audio-decibel"
   },
   {
    "name": "UNMIX::DRUMS",
@@ -27089,8 +27095,9 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/80-Drum-Tools/2708-UNMIX-DRUMS"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "zynaptiq-unmix-drums"
   },
   {
    "name": "Forager Mini",
@@ -27101,8 +27108,10 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/8875-Forager-Mini"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "duplicate",
+   "added": "2026-12-28",
+   "slug": "harvest-plugins-forager",
+   "reason": "smaller edition, covered in the Forager listing"
   },
   {
    "name": "Forager",
@@ -27113,8 +27122,9 @@
     "https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/7069-Forager"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "harvest-plugins-forager"
   },
   {
    "name": "ro-mono-303",
@@ -27989,8 +27999,9 @@
     "https://tal-software.com/products/tal-u-no-lx"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tal-software-tal-u-no-lx"
   },
   {
    "name": "HY-POLY",
@@ -28141,8 +28152,9 @@
     "https://www.tokyodawn.net/tdr-molot-ge/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-molot-ge"
   },
   {
    "name": "TDR Nova",
@@ -28153,9 +28165,10 @@
     "https://www.tokyodawn.net/tdr-nova-ge/"
    ],
    "score": 0,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "note": "free edition and paid GE: one listing, link the free one first"
+   "note": "free edition and paid GE: one listing, link the free one first",
+   "slug": "tdr-nova"
   },
   {
    "name": "TDR SlickEQ M",
@@ -28166,8 +28179,9 @@
     "https://www.tokyodawn.net/tdr-slickeq-m/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-slickeq-m"
   },
   {
    "name": "TDR Infrasonic",
