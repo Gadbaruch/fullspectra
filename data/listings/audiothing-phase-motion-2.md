@@ -29,7 +29,7 @@ differentiators:
   - text: "Left and right can have completely different settings, as if you had two phasers."
   - text: "Runs on Linux as well as Mac and Windows, and comes as CLAP too."
   - text: "Feedback goes both ways, positive and negative, and each side can differ."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: none found
 risk_label: none

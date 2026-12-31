@@ -20,7 +20,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 0.5.1 on alaudra.com, 2026-12-26; no changelog found"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 differentiators:
   - text: "Its Smart detector (Max) is a small trained model that tells breaths from soft words and runs on your computer, offline."
   - text: "Keep room tone aims to stop each breath at the room's own background instead of silence."

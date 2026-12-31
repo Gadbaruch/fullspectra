@@ -29,3 +29,4 @@ For data/listings/auburn-sounds-lens.md. Never shown on the site.
 - 2026-12-29 peer check against Cramit: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against DynOne: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 price now shown as two rows, Free and Full Edition: the single price hid the free edition (schema: freemium starts at 0) (agent loop).
+- 2026-12-31 peer check against SA-3: comparative claims searched, nothing to change (agent loop).

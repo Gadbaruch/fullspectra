@@ -1,0 +1,15 @@
+# Godfazer: curator notes
+
+For data/listings/d16-group-godfazer.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- MusicRadar said on 21 Oct 2019 it would be available soon, so the release may be a little later.
+- The 2020 magazine quotes on D16’s page were not traced to their sources.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/modulation: D16 calls it a modulation effect.

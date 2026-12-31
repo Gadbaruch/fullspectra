@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2019-04"
 last_update_note: "Version 1.1.6 on the App Store, 2 April 2019; no date found for the current desktop build"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: gritty
     why: "12-bit crunch and aliasing when the bandwidth comes down."

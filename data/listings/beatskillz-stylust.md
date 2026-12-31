@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Launch month; no later update found"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: lo-fi
     why: "Bit loss, tape wobble and record noise."

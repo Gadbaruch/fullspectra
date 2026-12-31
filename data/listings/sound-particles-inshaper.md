@@ -18,6 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-02"
 last_update_note: "Launch month; no dated changelog found"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: "gritty"
     why: "Wave folding and shaping from mild to torn."

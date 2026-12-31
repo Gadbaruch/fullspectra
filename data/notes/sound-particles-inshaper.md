@@ -14,3 +14,4 @@ For data/listings/sound-particles-inshaper.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a waveshaper for creative distortions.
+- 2026-12-31 peer check against Cyberdrive, Teuri: comparative claims searched, nothing to change (agent loop).

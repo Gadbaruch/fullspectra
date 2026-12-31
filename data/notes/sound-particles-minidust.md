@@ -14,3 +14,4 @@ For data/listings/sound-particles-minidust.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Analog-style: a dual-oscillator synth with filters, per the maker. FM & additive (where SkyDust 3D is) was the alternative.
+- 2026-12-31 peer check against Vacuum Pro, MPowerSynth: comparative claims searched, nothing to change (agent loop).

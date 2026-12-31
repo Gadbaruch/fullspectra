@@ -1,0 +1,15 @@
+# Cyberdrive: curator notes
+
+For data/listings/united-plugins-cyberdrive.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Current minimum macOS and Windows versions were not read on the maker’s page.
+- Cyberdrive Core is also sold on its own; not listed separately.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker calls it a distortion.

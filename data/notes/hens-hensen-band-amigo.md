@@ -14,3 +14,4 @@ For data/listings/hens-hensen-band-amigo.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under workstations/live-looping: the maker calls it a backing tracks player and stage software.
+- 2026-12-31 peer check against MSuperLooper: comparative claims searched, nothing to change (agent loop).

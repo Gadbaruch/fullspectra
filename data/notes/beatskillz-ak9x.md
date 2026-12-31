@@ -15,3 +15,4 @@ For data/listings/beatskillz-ak9x.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Lo-fi & degrade, beside SampleX V3: the page describes an effect with preamp saturation and a decimator.
 - 2026-12-30 peer check against Stylust: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against BitCrusher, S12X: comparative claims searched, nothing to change (agent loop).

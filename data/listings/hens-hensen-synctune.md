@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "On sale by 29 Dec 2026 (maker’s page)"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "Tuning, timing and a first comp are suggested for you."

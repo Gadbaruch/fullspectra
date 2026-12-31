@@ -1,0 +1,15 @@
+# MPowerSynth: curator notes
+
+For data/listings/meldaproduction-mpowersynth.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Shelf: its Harmonics oscillators would also suit FM & additive.
+- Equipboard says A. G. Cook is seen using it in a Tape Notes video (from a search result; the page refuses our reader and the video was not found), so it is not claimed.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: MeldaProduction describes oscillators, distorting filters and a modular effects engine; the layout is subtractive.

@@ -60,3 +60,4 @@ For data/listings/baby-audio-humanoid.md. Never shown on the site.
 - 2026-12-30 peer check against Crystals, BLEASS Slow Machine: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Dehumaniser 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 audit: re-verified on babyaud.io and the App Store; desktop v1.2.2 added.
+- 2026-12-31 peer check against PITCHSHIFT: comparative claims searched, nothing to change (agent loop).

@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "1.3, 16 Dec 2026 (App Store)"
 added: 2026-12-29
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: live
     why: "Built for solo gigs, with setlists, pedals and a screen for the audience."

@@ -13,3 +13,4 @@ For data/listings/krotos-dehumaniser-2.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal: Krotos calls it “a powerful vocal processor”.
+- 2026-12-31 peer check against PITCHSHIFT: comparative claims searched, nothing to change (agent loop).

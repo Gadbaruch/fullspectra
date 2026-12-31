@@ -23,3 +23,4 @@ For data/listings/amos-elkana-dacapo.md. Never shown on the site.
 - 2026-12-23 facts re-verified: also runs on Mac, one purchase covers both (developer page and App Store) (agent loop, audit).
 - 2026-12-26 flag (wrong-info, via the report page: price now $14, one purchase for iPad and Mac): checked the App Store page, Apple's lookup API (US $14, Italy €15) and the developer page. Price changed from $44 to $14 and €15 added; the "costs once" line updated. Platforms were already iPad and Mac. The old $44 / €49 readings were cleared from the nightly App Store price history so the new price doesn't show as a sale.
 - 2026-12-29 peer check against Guitar Vocals Pro, Band Amigo: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MSuperLooper: comparative claims searched, nothing to change (agent loop).

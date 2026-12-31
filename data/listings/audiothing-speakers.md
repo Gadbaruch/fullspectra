@@ -40,7 +40,7 @@ first_release_confidence: "high"
 last_update: "2026-08"
 last_update_note: "Version 1.3.3, 7 Aug 2026 (changelog on the product page)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: "lo-fi"
   why: "Old phones, radios, toys and tape recorders."

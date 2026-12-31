@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "Launch; no changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "Aims to take out noise and leave the voice as it was."

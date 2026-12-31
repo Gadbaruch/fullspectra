@@ -14,3 +14,4 @@ For data/listings/bleass-slow-machine.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under Pitch & vocal, next to HalfTime and TimeStop, the tools it competes with: BLEASS calls it a “tape stop and slow down effect” that changes rhythm and pitch.
 - 2026-12-30 peer check against Dehumaniser 2: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against PITCHSHIFT: comparative claims searched, nothing to change (agent loop).

@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2023-10"
 last_update_note: "Version 3.12.6, 13 October 2023 (Leapwing’s release notes)"
 added: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "Made to raise detail without sounding compressed."

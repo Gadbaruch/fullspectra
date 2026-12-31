@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 3.15, released with Tupe Wow around the end of 2026 (KVR news listing, Goodhertz downloads page)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: lo-fi
     why: "Cassette mode, hiss and pitch wobble."

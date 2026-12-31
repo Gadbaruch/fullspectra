@@ -26598,8 +26598,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/12928-Cyberdrive"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "united-plugins-cyberdrive"
   },
   {
    "name": "Teuri",
@@ -26610,8 +26611,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/17023-Teuri"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "lese-teuri"
   },
   {
    "name": "BitCrusher",
@@ -26622,8 +26624,9 @@
     "https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/1736-BitCrusher"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "stagecraft-bitcrusher"
   },
   {
    "name": "S12X",
@@ -26634,8 +26637,9 @@
     "https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/11769-S12X"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "beatskillz-s12x"
   },
   {
    "name": "Godfazer",
@@ -26646,8 +26650,9 @@
     "https://www.pluginboutique.com/product/2-Effects/33-Modulator/5818-Godfazer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "d16-group-godfazer"
   },
   {
    "name": "TIME FACTORY II",
@@ -26658,8 +26663,9 @@
     "https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4376-TIME-FACTORY-II"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "skipped",
+   "added": "2026-12-28",
+   "reason": "checked 31 Dec 2026: Zynaptiq still sells it, but its pages ask for an Intel Mac and list no macOS newer than 10.15, so it can’t be recommended for current computers"
   },
   {
    "name": "PITCHSHIFT PRO",
@@ -26670,8 +26676,9 @@
     "https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/13378-PITCHSHIFT-PRO"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "zynaptiq-pitchshift"
   },
   {
    "name": "Nanopulse",
@@ -26707,8 +26714,9 @@
     "https://www.pluginboutique.com/product/2-Effects/36-Transient-Shaper/14948-dime-tt-"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-28"
+   "status": "listed",
+   "added": "2026-12-28",
+   "slug": "time-off-audio-dime-tt"
   },
   {
    "name": "SubBass Doctor 808",
@@ -32269,8 +32277,9 @@
     "https://www.attackmagazine.com/reviews/gear-software/air-vacuum-pro/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "air-music-technology-vacuum-pro"
   },
   {
    "name": "SA-3 Spectral Processor",
@@ -32282,8 +32291,9 @@
     "https://www.soundonsound.com/news/mcdsp-announce-sa-3-spectral-processor"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "mcdsp-sa-3"
   },
   {
    "name": "MSpectralDelay",
@@ -32295,8 +32305,9 @@
     "https://www.musicradar.com/reviews/meldaproduction-mspectraldelay"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "meldaproduction-mspectraldelay"
   },
   {
    "name": "MPowerSynth",
@@ -32308,8 +32319,9 @@
     "https://www.gearnews.com/50-off-meldaproduction-plug-ins-mdrummer-mpowersynth-mmultianalyzer/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "meldaproduction-mpowersynth"
   },
   {
    "name": "MSuperLooper",
@@ -32321,8 +32333,9 @@
     "https://www.gearnews.com/meldaproduction-msuperlooper-live-looping-on-16-tracks/"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "meldaproduction-msuperlooper"
   },
   {
    "name": "WeatherGen",

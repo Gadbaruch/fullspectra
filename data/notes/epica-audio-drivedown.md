@@ -16,3 +16,4 @@ For data/listings/epica-audio-drivedown.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Saturation & distortion: the maker calls it a distortion plug-in.
 - 2026-12-31 peer check against inShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Cyberdrive, Teuri: comparative claims searched, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/hens-hensen-guitar-vocals-pro.md. Never shown on the site.
 
 ## History
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under workstations/live-looping: the maker’s page describes a live app with a looper, setlists and accompaniment.
+- 2026-12-31 peer check against MSuperLooper: comparative claims searched, nothing to change (agent loop).

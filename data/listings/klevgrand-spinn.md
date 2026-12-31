@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2021-09"
 last_update_note: "iPad version 1.1, Sep 2021 (App Store); desktop 1.1.2 is undated on Klevgrand's site"
 added: 2026-12-26
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: evolving
     why: "Four rotors at different speeds keep shifting against each other."

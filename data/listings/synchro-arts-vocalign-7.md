@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-09"
 last_update_note: "Version 7, 24 Sep 2026 (Sound On Sound)"
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "Presets snap a stack of takes to a guide without manual cutting."

@@ -1,0 +1,15 @@
+# MSpectralDelay: curator notes
+
+For data/listings/meldaproduction-mspectraldelay.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- Free for a few days at launch in 2018; paid now.
+- Used by: none found. The maker’s page quotes Mr. Bill and Justin Raisen praising it without saying where they used it, so they are left out.
+- Demos checked by title and channel, not watched. Nothing installed.
+- Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/delay: MeldaProduction calls it a creative delay that works in the spectral domain; Spectral & granular was the alternative.

@@ -31,7 +31,7 @@ differentiators:
   - text: "B can be the input, the input upside down, silence, or another track through the sidechain, so two sounds can morph."
   - text: "You can mute bits in any order, where an ordinary bitcrusher removes them one after another."
   - text: "A and B each have their own rate reducer, frequency shifter, delay and filters."
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: used by notable artists
 risk_label: none

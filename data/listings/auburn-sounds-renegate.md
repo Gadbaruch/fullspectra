@@ -19,6 +19,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 1.6 (user’s guide), with the developer’s Mouse Wheel Update of 11 February 2026"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: "Made to open and close smoothly unless you turn it to Raw."

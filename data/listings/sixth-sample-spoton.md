@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Month of the maker’s 1.1.0 picture; the newest version, 1.1.2, has no date"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: automatic
     why: "Corrects pitch by itself while you sing."

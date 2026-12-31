@@ -67,3 +67,4 @@ For data/listings/ik-multimedia-tape-machine-440.md. Never shown on the site.
 - 2026-12-30 peer check against SADturator: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Drivedown, Redoptor 2, Volt: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against inShaper: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Cyberdrive, Teuri: comparative claims searched, nothing to change (agent loop).

@@ -19,3 +19,4 @@ For data/listings/loudly-music-maker-jam.md. Never shown on the site.
 - 2026-12-22 differentiators compared with the live listings in Live looping
 - 2026-12-22 comparative claims checked against the new Vortex DJ: still hold (agent loop).
 - 2026-12-29 peer check against Guitar Vocals Pro, Band Amigo: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MSuperLooper: comparative claims searched, nothing to change (agent loop).

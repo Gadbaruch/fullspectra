@@ -15,3 +15,4 @@ For data/listings/hy-plugins-hy-poly.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/analog-style: the maker calls it a subtractive polyphonic synthesizer.
 - 2026-12-30 peer check against BlueGiant, Goldfinger: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MiniDust: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Vacuum Pro, MPowerSynth: comparative claims searched, nothing to change (agent loop).

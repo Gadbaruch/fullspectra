@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-05"
 last_update_note: "Launch month (Bedroom Producers Blog, from search results); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
   - k: lo-fi
     why: "Bit and sample-rate reduction on one control."

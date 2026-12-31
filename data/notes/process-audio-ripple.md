@@ -15,3 +15,4 @@ For data/listings/process-audio-ripple.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a creative delay plug-in.
 - 2026-12-31 peer check against Dispersion: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against MSpectralDelay: comparative claims searched, nothing to change (agent loop).

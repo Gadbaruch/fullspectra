@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 2.6.1, 20 December 2026 (GitHub)
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 keywords:
 - k: real-time
   why: A Live mode with 2.7 ms delay for singing through it.

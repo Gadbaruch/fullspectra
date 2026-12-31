@@ -55,3 +55,4 @@ For data/listings/arturia-rotary-cls-222.md. Never shown on the site.
 - 2026-12-30 peer check against Things – Motor: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Retronaut: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Feedback Chorus: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Godfazer: comparative claims searched, nothing to change (agent loop).

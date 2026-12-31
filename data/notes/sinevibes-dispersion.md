@@ -13,3 +13,4 @@ For data/listings/sinevibes-dispersion.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Delay: the maker calls it a bouncing ball delay.
+- 2026-12-31 peer check against MSpectralDelay: comparative claims searched, nothing to change (agent loop).

@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Released 18 December 2026 (Steam)"
 added: 2026-12-22
-peers_checked: 2026-12-29
+peers_checked: 2026-12-31
 keywords:
   - k: live
     why: "Built for mixing tracks in front of people or at home."

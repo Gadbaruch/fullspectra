@@ -36,7 +36,7 @@ differentiators:
 - text: 'Does one thing: it makes a sound come out of an electric megaphone, with two loudspeaker models.'
 - text: Copies the slap echo and howl of a megaphone whose microphone hears its own speaker.
 - text: The click of the talk button and the speaker’s hiss can be triggered, or follow the level of the voice.
-peers_checked: 2026-12-30
+peers_checked: 2026-12-31
 tags: []
 industry_use: none found
 risk_label: none
