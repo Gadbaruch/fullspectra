@@ -13,3 +13,4 @@ For data/listings/tdr-slickeq-m.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a stereophonic equalizer for mastering; the page says SlickEQ Mastering or SlickEQ M.
+- 2026-12-31 peer check against TDR Arbiter, TDR Infrasonic, TDR Ultrasonic, Tone Control, Tiltshift, Lohi: comparative claims searched, nothing to change (agent loop).

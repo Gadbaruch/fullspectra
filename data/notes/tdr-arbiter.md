@@ -1,0 +1,16 @@
+# TDR Arbiter: curator notes
+
+For data/listings/tdr-arbiter.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- List price: €50 is worked out from the 25% sale price on the maker’s page; no struck-out price is shown.
+- The music press was searched with all five new Tokyo Dawn plug-ins in one query; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- The manual still says three bands in places; the product page and the 1.2.0 changelog say six.
+- Shelf: could also be Multiband or De-essers.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a frequency-specific spectral balancer with bell and shelf bands.

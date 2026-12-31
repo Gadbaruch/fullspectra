@@ -24,6 +24,7 @@ first_release_confidence: medium
 last_update: 2026-11
 last_update_note: Version 1.3.7, 5 November 2026 (changelog on the product page)
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: Loudness, spectrum and stereo drawn as large meters.

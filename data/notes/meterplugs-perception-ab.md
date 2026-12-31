@@ -16,3 +16,4 @@ For data/listings/meterplugs-perception-ab.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: beside Metric AB and Ninja AB.
 - 2026-12-31 peer check against Sub Ninja: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,14 @@
+# Lohi: curator notes
+
+For data/listings/goodhertz-lohi.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: guessed from the maker’s beta preview video of October 2014; its next video, in May 2015, shows the finished plug-in. It could be early 2015.
+- The three searches of the music press covered several Goodhertz plug-ins at once; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it a filter plugin for sweeps and realtime control.

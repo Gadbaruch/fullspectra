@@ -16,3 +16,4 @@ For data/listings/kiive-complexx.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under effects/dynamics/compressors: compression leads the maker’s description, with expansion and limiting beside it.
 - 2026-12-30 peer check against DirtyDyna, The Hammer II: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).

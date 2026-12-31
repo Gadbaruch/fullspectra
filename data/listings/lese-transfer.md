@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Ambisonic output, announced for Lese’s spatial plug-ins on 3 August 2026"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: immersive
     why: "Places a sound anywhere around your head."

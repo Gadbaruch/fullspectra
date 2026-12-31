@@ -28192,8 +28192,9 @@
     "https://www.tokyodawn.net/tdr-infrasonic/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-infrasonic"
   },
   {
    "name": "TDR Ultrasonic",
@@ -28204,8 +28205,9 @@
     "https://www.tokyodawn.net/tdr-ultrasonic/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-ultrasonic"
   },
   {
    "name": "TDR Arbiter",
@@ -28216,8 +28218,9 @@
     "https://www.tokyodawn.net/tdr-arbiter/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-arbiter"
   },
   {
    "name": "TDR Elliptical",
@@ -28228,8 +28231,9 @@
     "https://www.tokyodawn.net/tdr-elliptical/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "tdr-elliptical"
   },
   {
    "name": "TDR SimuLathe",
@@ -28240,9 +28244,10 @@
     "https://www.tokyodawn.net/tdr-simulathe-cut/"
    ],
    "score": 0,
-   "status": "queued",
+   "status": "listed",
    "added": "2026-12-29",
-   "note": "CUT and REF editions: one listing"
+   "note": "CUT and REF editions: one listing",
+   "slug": "tdr-simulathe"
   },
   {
    "name": "UBERLOUD",
@@ -28413,8 +28418,9 @@
     "https://goodhertz.com/vulf-comp"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-vulf-compressor"
   },
   {
    "name": "Tone Control",
@@ -28425,8 +28431,9 @@
     "https://goodhertz.com/tone-ctrl"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-tone-control"
   },
   {
    "name": "Tiltshift",
@@ -28437,8 +28444,9 @@
     "https://goodhertz.com/tiltshift"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-tiltshift"
   },
   {
    "name": "Megaverb",
@@ -28449,8 +28457,9 @@
     "https://goodhertz.com/megaverb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-megaverb"
   },
   {
    "name": "Lohi",
@@ -28461,8 +28470,9 @@
     "https://goodhertz.com/lohi"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-lohi"
   },
   {
    "name": "Midside",
@@ -28473,8 +28483,9 @@
     "https://goodhertz.com/midside"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-midside"
   },
   {
    "name": "Panpot",
@@ -28485,8 +28496,9 @@
     "https://goodhertz.com/panpot"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-29"
+   "status": "listed",
+   "added": "2026-12-29",
+   "slug": "goodhertz-panpot"
   },
   {
    "name": "Trem Control",

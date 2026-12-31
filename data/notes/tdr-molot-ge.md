@@ -12,3 +12,4 @@ For data/listings/tdr-molot-ge.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker calls it a dynamic range compressor; the free Molotok, which the maker calls a simplified version, is covered here and linked first.
+- 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).

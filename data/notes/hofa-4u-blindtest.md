@@ -15,3 +15,4 @@ For data/listings/hofa-4u-blindtest.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/metering-analysis: a comparison tool, beside Metric AB, Ninja AB and WAV Compare.
 - 2026-12-31 peer check against Sub Ninja: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).

@@ -1,0 +1,15 @@
+# Tone Control: curator notes
+
+For data/listings/goodhertz-tone-control.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: 2014, from the maker’s text (“64 years” after 1950) and its August 2014 video. No month confirmed.
+- The three searches of the music press covered several Goodhertz plug-ins at once; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- No press article about this plug-in was found.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: the maker calls it an equalizer.

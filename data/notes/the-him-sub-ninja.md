@@ -15,3 +15,4 @@ For data/listings/the-him-sub-ninja.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Metering & analysis: it shows the signal and does not change it.
 - 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).

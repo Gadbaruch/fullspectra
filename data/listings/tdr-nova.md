@@ -29,6 +29,7 @@ first_release_confidence: medium
 last_update: 2026-10
 last_update_note: 2.2.3 with a Linux version, October 2026 (file date of the maker’s download; the changelog gives no dates)
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: transparent
     why: Made to fix problems without adding a colour.

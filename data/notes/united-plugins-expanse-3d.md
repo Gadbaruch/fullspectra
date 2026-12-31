@@ -13,3 +13,4 @@ For data/listings/united-plugins-expanse-3d.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Stereo & imaging: the maker calls it a space enhancer, and shops sell it as a stereo widener. The queue’s link was broken; the page is /Expanse3D/.
+- 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).

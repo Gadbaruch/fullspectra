@@ -27,6 +27,7 @@ first_release_confidence: high
 last_update: 2026-03
 last_update_note: 1.0.7, March 2026 (file date of the maker’s Molotok download; the changelog gives no dates)
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: gritty
     why: Saturation and even bit-crushing are part of it.

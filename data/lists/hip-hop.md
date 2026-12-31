@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chop a record, make the drums knock and keep the dust in."
 how_picked: "Tools for sampling and chopping, for old-sampler and vinyl character, and for drums with weight. Several have sourced use on hip-hop records."
-updated: 2026-12-25
+updated: 2026-12-31
 sections:
   - heading: Sample and chop
     picks:
@@ -26,6 +26,8 @@ sections:
         why: "Copies the converters of early Akai and E-mu samplers, with an MPC60 preset. Anthony Kilhoffer, a producer for Kanye West and Jay-Z, calls it a favourite secret plugin (MusicRadar)."
       - tool: xln-audio-rc-20-retro-color
         why: "Noise, wobble, distortion and bit-crush modules with one Magnitude knob; version 2 adds an echo."
+      - tool: goodhertz-vulf-compressor
+        why: "A compressor modelled on the Vinyl Sim effect in the Boss SP-303 sampler, with record wobble and lo-fi noise built in, for loops and drums."
   - heading: Drums that knock
     picks:
       - tool: soundtoys-decapitator
@@ -34,8 +36,6 @@ sections:
         why: "Console summing for analogue colour. Used on the beat sub-mix of 'All The Stars' and on every beat track of Lil Tecca's 'Ransom' (SOS Inside Track)."
       - tool: altered-labs-8a8
         why: "An 808-inspired drum machine for €9: a kick that stretches into a long boom, drive on every voice."
-      - tool: xln-audio-db-30-drum-butter
-        why: "A drum multi-effect whose Boom module adds a pitched low-end layer, next to compression, saturation and space, all scaled by one Magnitude slider."
       - tool: gforce-oberheim-dmx
         why: "The official recreation of the 1981 Oberheim DMX, the drum machine heard across early hip hop and electro, with MIDI files of classic patterns."
   - heading: Where it comes together

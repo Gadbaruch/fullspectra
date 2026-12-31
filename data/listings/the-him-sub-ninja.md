@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 1.4.0, 4 December 2026 (maker’s release notes)"
 added: 2026-12-31
+peers_checked: 2026-12-31
 keywords:
   - k: visual
     why: "The whole tool is a picture of your low end."

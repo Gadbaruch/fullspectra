@@ -17,3 +17,4 @@ For data/listings/epica-audio-the-hammer.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Compressors: the page calls it an aggressive compressor.
 - 2026-12-31 peer check against TDR Molot GE: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against Vulf Compressor: comparative claims searched, nothing to change (agent loop).

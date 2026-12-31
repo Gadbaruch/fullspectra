@@ -14,3 +14,4 @@ For data/listings/wave-alchemy-radiance.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under Reverb: the maker calls it a plate reverb plug-in. A plug-in in its own right, not a Kontakt library.
+- 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).

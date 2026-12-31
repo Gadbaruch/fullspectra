@@ -39,3 +39,4 @@ For data/listings/youlean-loudness-meter-2.md. Never shown on the site.
 - 2026-12-30 peer check against 4U+ BlindTest, Jotter, K-Meter, Visualizer, Perception AB: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sub Ninja: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).
+- 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).

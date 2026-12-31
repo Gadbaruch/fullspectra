@@ -1,0 +1,15 @@
+# Vulf Compressor: curator notes
+
+For data/listings/goodhertz-vulf-compressor.md. Never shown on the site.
+
+## Pending keywords
+(none)
+
+## Missing / to check
+- First release: 2014 per the maker’s VCME page; its first demo video dates from June 2014. No month confirmed.
+- The three searches of the music press covered several Goodhertz plug-ins at once; Mix with the Masters, Pensado’s Place and Tape Notes were not searched.
+- The Mix review date is from the page’s data and may be the date the article was moved online.
+- Demos checked by title and channel, not watched. Nothing installed. Reddit was not searched.
+
+## History
+- 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker lists it under Compressors / Limiters; marked staple on three Sound On Sound mix breakdowns.

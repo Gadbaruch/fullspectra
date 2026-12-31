@@ -36,3 +36,4 @@ For data/listings/kern-audio-open.md. Never shown on the site.
 - 2026-12-29 peer check against IR1A, Chameleon: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Hikari, Biverb, SpaceWolf, FireSnareVerb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Hyperspace, Bunkervik Reverb, Radiance: differentiators read, nothing to change (agent loop).
+- 2026-12-31 peer check against Megaverb: comparative claims searched, nothing to change (agent loop).
