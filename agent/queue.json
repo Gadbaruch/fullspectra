@@ -33703,6 +33703,875 @@
    "score": 0,
    "status": "queued",
    "added": "2026-12-31"
+  },
+  {
+   "name": "Virtual Pianist GRIT",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/pianist/grit/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/pianist/grit/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Pianist VIBE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/pianist/vibe/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/pianist/vibe/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Pianist VOGUE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/pianist/vogue/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/pianist/vogue/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Pianist RELIC",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/pianist/relic/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/pianist/relic/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Pianist NOCTURNE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/pianist/nocturne/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/pianist/nocturne/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker CHROMED",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/chromed/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/chromed/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker HUSTLE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/hustle/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/hustle/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker KANDY",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/kandy/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/kandy/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker EDEN",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/eden/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/eden/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker VOID",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/void/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/void/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker KAYA",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/kaya/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/kaya/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker BERSERK",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/berserk/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/berserk/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker DOPE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/dope/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/dope/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker GLORY",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/glory/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/glory/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker HYPE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/hype/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/hype/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker IDOL",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/idol/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/idol/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker NEMESIS",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/nemesis/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/nemesis/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker RICO",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/rico/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/rico/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker VICE",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/vice/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/vice/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Beatmaker GLOOM",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/beatmaker/gloom/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/beatmaker/gloom/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Drummer LEGEND",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/drummer/legend/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/drummer/legend/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Virtual Drummer HOT",
+   "developer": "UJAM",
+   "url": "https://www.ujam.com/drummer/hot/",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.ujam.com/drummer/hot/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Evolve Dark Matter",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/evolvedarkmatter",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/evolvedarkmatter"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Evolve Velvet",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/evolvevelvet",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/evolvevelvet"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Bloom Vocal Choir",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/bloomvocalchoir",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/bloomvocalchoir"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Bloom Palette Modular",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/bloompalettemodular",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/bloompalettemodular"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Evolve Elastic",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/evolveelastic",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/evolveelastic"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Bloom Bass Impulse",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/bloombassimpulse",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/bloombassimpulse"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Motion: Harmonic",
+   "developer": "Excite Audio",
+   "url": "https://www.excite-audio.com/motionharmonic",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.excite-audio.com/motionharmonic"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Strata",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-strata",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-strata"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Horizon",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-horizon",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-horizon"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Guitar",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-guitar",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-guitar"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Retro",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-retro",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-retro"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Neon",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-neon",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-neon"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR Circuit",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-circuit",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-circuit"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR VoxVerb",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-vox-verb",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-vox-verb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR FX Acoustic",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-fx-acoustic",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-fx-acoustic"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR FX Bass",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-fx-bass",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-fx-bass"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR FX Voice",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-fx-voice",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-fx-voice"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR FX Beats",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-fx-beats",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-fx-beats"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR FX Electric",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-fx-electric",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-fx-electric"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR VoxChain",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-vox-chain",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-vox-chain"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LANDR VoxDeEss",
+   "developer": "LANDR",
+   "url": "https://www.landr.com/plugins/landr-vox-de-ess",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.landr.com/plugins/landr-vox-de-ess"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "SubGen",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/subgen",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/subgen"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "SSL LMC+",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/lmc",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/lmc"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blitzer",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/blitzer",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/blitzer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "autoEQ",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/ssl-autoeq",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/ssl-autoeq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "PlateVerb",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/ssl-plateverb",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/ssl-plateverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "SSL Guitarstrip",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/guitarstrip",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/guitarstrip"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Module8",
+   "developer": "Solid State Logic",
+   "url": "https://solidstatelogic.com/products/module8",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://solidstatelogic.com/products/module8"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Xtra Loud",
+   "developer": "Denise Audio",
+   "url": "https://www.deniseaudio.com/plugins/xtra-loud",
+   "why": "30 Dec 2026 discovery report: listed maker, tool not listed; official page opened 1 Jan 2027, mostly title read only",
+   "sources": [
+    "https://www.deniseaudio.com/plugins/xtra-loud"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "VoiceAssist",
+   "developer": "NoiseWorks",
+   "url": "https://noiseworksaudio.com/products/voiceassist/",
+   "why": "listed maker, tool not listed; official page opened 1 Jan 2027, title and description read",
+   "sources": [
+    "https://noiseworksaudio.com/products/voiceassist/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "DynAssist",
+   "developer": "NoiseWorks",
+   "url": "https://noiseworksaudio.com/products/dynassist/",
+   "why": "listed maker, tool not listed; official page opened 1 Jan 2027, title and description read",
+   "sources": [
+    "https://noiseworksaudio.com/products/dynassist/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "PloseAssist",
+   "developer": "NoiseWorks",
+   "url": "https://noiseworksaudio.com/products/ploseassist/",
+   "why": "listed maker, tool not listed; official page opened 1 Jan 2027, title and description read",
+   "sources": [
+    "https://noiseworksaudio.com/products/ploseassist/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Scythe",
+   "developer": "Plastaq",
+   "url": "https://www.plastaq.com/scythe/",
+   "why": "new maker; iPad synth and AUv3 instrument, $4.99; official page partly read 1 Jan 2027. The page also links a separate Scythe VST",
+   "sources": [
+    "https://www.plastaq.com/scythe/"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "BambooTracker",
+   "developer": "BambooTracker",
+   "url": "https://github.com/BambooTracker/BambooTracker",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: tracker for the Yamaha YM2608 chip; last release Mar 2025",
+   "sources": [
+    "https://github.com/BambooTracker/BambooTracker"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Prism",
+   "developer": "Boof2015",
+   "url": "https://github.com/Boof2015/prism",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: analyzer and meter rack, standalone and VST3/AU/CLAP; files still marked beta (v0.5.0). Not the same as Prism by Alchemy Electronica, already listed",
+   "sources": [
+    "https://github.com/Boof2015/prism"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "strdltn",
+   "developer": "alienmind",
+   "url": "https://github.com/alienmind/strdltn",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: DAW-style live coding built on Strudel, runs in the browser; first release 13 Dec 2026",
+   "sources": [
+    "https://github.com/alienmind/strdltn"
+   ],
+   "score": 5,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blokkily",
+   "developer": "Andrew Fader",
+   "url": "https://github.com/andrewfader/blokkily",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: pattern-based DAW with tracker, piano roll and step grid",
+   "sources": [
+    "https://github.com/andrewfader/blokkily"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "JS80P",
+   "developer": "Attila M. Magyar",
+   "url": "https://github.com/attilammagyar/js80p",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: MIDI-driven synth plug-in, v4.1.1",
+   "sources": [
+    "https://github.com/attilammagyar/js80p"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "DaisySP",
+   "developer": "Electrosmith",
+   "url": "https://github.com/daisyaudio/DaisySP",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: DSP library in C++ (Code)",
+   "sources": [
+    "https://github.com/daisyaudio/DaisySP"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "EEGsynth",
+   "developer": "EEGsynth",
+   "url": "https://github.com/eegsynth/eegsynth",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: turns brain and body signals into sound control; Python, needs EEG hardware: check scope",
+   "sources": [
+    "https://github.com/eegsynth/eegsynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "PRO8",
+   "developer": "mtzvfilm",
+   "url": "https://github.com/mtzvfilm/PRO8",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: 8-voice synth modelled on a Behringer PRO-800; first release 26 Nov 2026",
+   "sources": [
+    "https://github.com/mtzvfilm/PRO8"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "JSyn",
+   "developer": "Phil Burk",
+   "url": "https://github.com/philburk/jsyn",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: modular synthesis library for Java (Code)",
+   "sources": [
+    "https://github.com/philburk/jsyn"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "SoundFlow",
+   "developer": "LSXPrime",
+   "url": "https://github.com/LSXPrime/SoundFlow",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: audio and MIDI engine for .NET (Code); maintainer on hiatus until Feb 2027",
+   "sources": [
+    "https://github.com/LSXPrime/SoundFlow"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Bulka",
+   "developer": "timoncool",
+   "url": "https://github.com/timoncool/Bulka",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: Russian-language live-coding app, a Strudel fork: check it differs enough",
+   "sources": [
+    "https://github.com/timoncool/Bulka"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "NPlug",
+   "developer": "Alexandre Mutel (xoofx)",
+   "url": "https://github.com/xoofx/NPlug",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: library for writing VST3 plug-ins in .NET (Code)",
+   "sources": [
+    "https://github.com/xoofx/NPlug"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Synth1X",
+   "developer": "yasuyuki-baba",
+   "url": "https://github.com/yasuyuki-baba/synth1x",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: virtual analog synth that plays Synth1 patches",
+   "sources": [
+    "https://github.com/yasuyuki-baba/synth1x"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Stratawright",
+   "developer": "Goldwaterfung",
+   "url": "https://github.com/Goldwaterfung/Stratawright",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: DAW that AI agents can control; macOS package only",
+   "sources": [
+    "https://github.com/Goldwaterfung/Stratawright"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "RustySynth",
+   "developer": "sinshu",
+   "url": "https://github.com/sinshu/rustysynth",
+   "why": "open source, found through GitHub topics 1 Jan 2027; README opening and release list read, not tried: SoundFont MIDI synthesizer library in Rust (Code); no GitHub release, check crates.io",
+   "sources": [
+    "https://github.com/sinshu/rustysynth"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Patch Grid",
+   "developer": "apeirophobe",
+   "url": "https://apeirophobe.net/",
+   "why": "Synthtopia 2026-12-30",
+   "sources": [
+    "https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/"
+   ],
+   "score": 0,
+   "status": "skipped",
+   "added": "2027-01-01",
+   "reason": "hardware-specific: an editor that only works with the Sequential Prophet X and AS-1 synths (same call as n/vision Editor)"
   }
  ]
 }
