@@ -35431,9 +35431,10 @@
     "https://www.tbproaudio.de/products/gainrider"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-gainrider"
   },
   {
    "name": "VX-Q",
@@ -35468,9 +35469,10 @@
     "https://www.tbproaudio.de/products/geq12"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-geq12"
   },
   {
    "name": "Efektor Bass Smasher Distortion",
@@ -35517,9 +35519,10 @@
     "https://www.tbproaudio.de/products/gsatplus"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-gsat-plus"
   },
   {
    "name": "Paradox VC Rotary",
@@ -35578,9 +35581,10 @@
     "https://www.tbproaudio.de/products/impress"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-impress"
   },
   {
    "name": "Blue Cat's Oscilloscope Multi",
@@ -35677,9 +35681,10 @@
     "https://www.tbproaudio.de/products/laxlimit"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-laxlimit"
   },
   {
    "name": "Blue Cat's Plug'n Script",
@@ -35726,9 +35731,10 @@
     "https://www.tbproaudio.de/products/mvmeter2"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-mvmeter2"
   },
   {
    "name": "Blue Cat's PolyVibe",
