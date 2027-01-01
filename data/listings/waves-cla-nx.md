@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Chris Lord-Alge's Mix LA control room over any headphones."
   - text: "For monitoring mixes anywhere."
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: transparent
     why: "Reliable room reference."

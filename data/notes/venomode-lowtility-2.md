@@ -14,3 +14,4 @@ For data/listings/venomode-lowtility-2.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/stereo-imaging: the maker calls it a stereo bass utility, and its main control is the width of the lows.
 - 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-checked against new shelf peer TBProAudio ST1; no change needed.

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-10
 last_update_note: Version 3 announced 9 Oct 2026 (Production Expert); the first CenterOne is from 2017
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: transparent
     why: Aims to move the centre without changing tone or phase.

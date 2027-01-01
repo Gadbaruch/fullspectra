@@ -35781,9 +35781,10 @@
     "https://www.tbproaudio.de/products/slm2"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-slm2"
   },
   {
    "name": "Efektor Meloditron Smart Harmony",
@@ -35806,9 +35807,10 @@
     "https://www.tbproaudio.de/products/st1"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-st1"
   },
   {
    "name": "Blue Cat's Re-Head",
@@ -35843,9 +35845,10 @@
     "https://www.tbproaudio.de/products/stilt"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-stilt"
   },
   {
    "name": "Efektor Omnivibe Optical Vibe Machine",
@@ -35880,9 +35883,10 @@
     "https://www.tbproaudio.de/products/tbpaclip"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-tbpaclip"
   },
   {
    "name": "Efektor PH3605 Phaser",
@@ -35929,9 +35933,10 @@
     "https://www.tbproaudio.de/products/tbpamove"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-tbpamove"
   },
   {
    "name": "Efektor Rotarion Rotary Effect",
@@ -35954,9 +35959,10 @@
     "https://www.tbproaudio.de/products/tbpavolume"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-tbpavolume"
   },
   {
    "name": "Efektor Silencer",

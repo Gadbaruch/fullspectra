@@ -45,3 +45,4 @@ For data/listings/waves-nx-virtual-mix-room.md. Never shown on the site.
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Stereoplacer, Halo Upmix: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-checked against new shelf peer TBProAudio ST1; no change needed.

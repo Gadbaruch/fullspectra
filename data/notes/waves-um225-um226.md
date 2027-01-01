@@ -49,3 +49,4 @@ For data/listings/waves-um225-um226.md. Never shown on the site.
 - 2026-12-31 peer check against TDR Elliptical, Midside, Panpot: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Lowtility 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Stereoplacer, Halo Upmix: one line rewritten: no longer “the only surround upmixer”, since Halo Upmix joined (agent loop).
+- 2027-01-01 differentiators re-checked against new shelf peer TBProAudio ST1; no change needed.
