@@ -45,7 +45,7 @@ links:
   - label: "Manual (PDF)"
     url: https://www.tbproaudio.de/assets/content/manuals/ST1V2%20manual.pdf
 images:
-  - src: /images/tools/tbproaudio-st1/ui.webp
+  - src: /images/tools/tbproaudio-st1/panel.webp
     alt: "ST1 V2: a narrow black panel with a stereo scope on top, width sliders and a large yellow pan dial"
     source: "Image: TBProAudio"
     permission: "official source, https://www.tbproaudio.de/products/st1, downloaded 2027-01-01, cropped to the interface"

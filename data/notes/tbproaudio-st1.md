@@ -13,3 +13,4 @@ For data/listings/tbproaudio-st1.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it “Stereo imaging control”.
+- 2027-01-01 picture recut: the first crop trimmed the top and bottom of the panel.
