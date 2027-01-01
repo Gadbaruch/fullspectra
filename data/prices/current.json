@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T10:57:31.682Z",
+  "updated": "2027-01-01T11:07:37.786Z",
   "listings": {
     "1bitdragon": [
       {
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1864790/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 34.99,
@@ -24,7 +24,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1667250/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -42,7 +42,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4801960/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -61,7 +61,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1633243177",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -80,7 +80,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6775213422",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -99,7 +99,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1294928298",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -118,7 +118,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6502302630",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -137,7 +137,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1465860248",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -156,7 +156,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1014191410",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -175,7 +175,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id450527929",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -194,7 +194,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1527105121",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -213,7 +213,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6478916283",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -232,7 +232,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6827605288",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -251,7 +251,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6827605975",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -270,7 +270,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6827606050",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -289,7 +289,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6827604804",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -308,7 +308,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6835469004",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14,
@@ -326,7 +326,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/svt-vr",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 75,
@@ -341,7 +341,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id565880268",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -360,7 +360,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id665703927",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -378,7 +378,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/clearmountain-domain",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 149,
@@ -393,7 +393,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id682658836",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -410,7 +410,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id408709785",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -429,7 +429,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id634148309",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 199.99,
@@ -446,7 +446,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1615087040",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -465,7 +465,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id634159523",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -484,7 +484,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1373926760",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -503,7 +503,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6469712202",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -522,7 +522,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1487732556",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -541,7 +541,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6759299476",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -560,7 +560,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1253069666",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -579,7 +579,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1252122327",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -598,7 +598,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6760843522",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -617,7 +617,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6670520767",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -636,7 +636,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1670715321",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -655,7 +655,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1496058931",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -674,7 +674,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6783483639",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -693,7 +693,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1326331127",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -712,7 +712,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1458109152",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -729,7 +729,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1458095196",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -748,7 +748,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1457864409",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -767,7 +767,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1458132239",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -786,7 +786,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1129130361",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -805,7 +805,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761598947",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -822,7 +822,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761598762",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -841,7 +841,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6838600152",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -860,7 +860,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6830418753",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -879,7 +879,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6741535277",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -898,7 +898,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1525005035",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -917,7 +917,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1640487139",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -936,7 +936,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6736359975",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -955,7 +955,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6752956183",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -973,7 +973,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/235800/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -992,7 +992,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6737157145",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1011,7 +1011,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1664229692",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1030,7 +1030,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1660423191",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1049,7 +1049,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6478895441",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1068,7 +1068,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761718980",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1087,7 +1087,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1659941144",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1106,7 +1106,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6698876374",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1125,7 +1125,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1673492755",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1144,7 +1144,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1665705598",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1163,7 +1163,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6461267498",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1182,7 +1182,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1673531514",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1201,7 +1201,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6464411437",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1220,7 +1220,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6754172250",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1239,7 +1239,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6473747074",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1258,7 +1258,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6833960907",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -1277,7 +1277,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1662498557",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1296,7 +1296,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6742197286",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1315,15 +1315,15 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6816018585",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
-            "regular": 6.99,
-            "current": 6.99
+            "regular": 9.99,
+            "current": 9.99
           },
           "EUR": {
-            "regular": 7.99,
-            "current": 7.99
+            "regular": 9.99,
+            "current": 9.99
           }
         }
       }
@@ -1334,7 +1334,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6754387695",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1353,7 +1353,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6451117849",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1372,7 +1372,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1662610743",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1391,7 +1391,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6478314147",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1410,7 +1410,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6739143757",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1429,7 +1429,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6804759733",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1448,7 +1448,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1662271287",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1467,7 +1467,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6449363172",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1486,7 +1486,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6498930828",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1505,7 +1505,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6473037203",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -1524,7 +1524,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6743257841",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1543,7 +1543,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6451152227",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1562,7 +1562,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6741780414",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1581,7 +1581,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6745450025",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -1600,7 +1600,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1661379414",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1619,7 +1619,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6474792239",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -1638,7 +1638,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1592022030",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1657,7 +1657,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1034348186",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1674,7 +1674,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6745871298",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1693,7 +1693,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1503221259",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1712,7 +1712,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6569241930",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1728,7 +1728,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/atoms",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -1747,7 +1747,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6449602868",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1763,7 +1763,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/ba-1",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -1782,7 +1782,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446279607",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -1798,7 +1798,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/comeback-kid-delay-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 69,
@@ -1817,7 +1817,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1609936795",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1833,7 +1833,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/crystalline",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -1851,7 +1851,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/grainferno",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -1870,7 +1870,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6618145781",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -1886,7 +1886,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/humanoid",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -1904,7 +1904,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/hyperwarp",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -1922,7 +1922,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/i-heart-ny-parallel-compression-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39,
@@ -1941,7 +1941,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1639903928",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1957,7 +1957,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/ihny-2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -1976,7 +1976,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1597777029",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -1995,7 +1995,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1604356083",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2013,7 +2013,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/parallel-aggressor-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 69,
@@ -2032,7 +2032,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1659406720",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2050,7 +2050,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/smooth-operator-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -2068,7 +2068,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/spaced-out-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -2086,7 +2086,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/subculture",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -2105,7 +2105,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446288776",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2121,7 +2121,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/super-vhs-multi-fx-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 69,
@@ -2140,7 +2140,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6446287957",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2156,7 +2156,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/taip-plugin",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -2175,7 +2175,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6752663225",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -2191,7 +2191,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/tekno",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -2210,7 +2210,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6753751150",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -2226,7 +2226,7 @@
         "source": "fastspring",
         "store": "babyaud.io",
         "url": "https://babyaud.io/transit",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 129,
@@ -2245,7 +2245,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6738417201",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2264,7 +2264,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id968585775",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2282,7 +2282,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/620980/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2301,7 +2301,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1060317024",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -2320,7 +2320,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6744604337",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2338,7 +2338,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/hg-2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -2352,7 +2352,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5560840/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -2371,7 +2371,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6464041408",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -2390,7 +2390,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1532709125",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -2409,7 +2409,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1448509525",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -2428,7 +2428,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6451042791",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -2447,7 +2447,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1596728818",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2466,7 +2466,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1589410030",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2485,7 +2485,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1551643475",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -2504,7 +2504,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6478235964",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -2523,7 +2523,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6756374105",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -2542,7 +2542,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1611006344",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -2561,7 +2561,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1457212864",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -2580,7 +2580,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1501504776",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2599,7 +2599,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1536755427",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -2618,7 +2618,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1462418779",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -2637,7 +2637,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1544923864",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -2656,7 +2656,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6803151287",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -2675,7 +2675,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6740145405",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -2694,7 +2694,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6448981475",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2713,7 +2713,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id292792586",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -2730,7 +2730,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1438214016",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -2749,7 +2749,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1613742194",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2768,7 +2768,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id561369733",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -2786,7 +2786,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/868400/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -2805,7 +2805,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1110684238",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -2823,7 +2823,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_aura",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -2837,7 +2837,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_clipper",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -2851,7 +2851,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_console-ssl-4000-e",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 175,
@@ -2865,7 +2865,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_crispytuner",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 200,
@@ -2879,7 +2879,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_delay-2500",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 100,
@@ -2893,7 +2893,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_digital-v3",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -2907,7 +2907,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_dyneq-v2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -2921,7 +2921,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_glue",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -2935,7 +2935,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_limiter-true-peak",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -2949,7 +2949,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/brainworx-bx_masterdesk-pro",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 175,
@@ -2963,7 +2963,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_mastering-studio",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 299,
@@ -2977,7 +2977,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_meter",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49,
@@ -2991,7 +2991,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_oberhausen",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -3005,7 +3005,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/brainworx-bx_pulsar",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 69,
@@ -3019,7 +3019,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_refinement-v3",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -3033,7 +3033,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_rockrack-v3",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 75,
@@ -3047,7 +3047,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_rooms",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 100,
@@ -3061,7 +3061,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_saturator-v2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 100,
@@ -3075,7 +3075,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_stereomaker",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -3089,7 +3089,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_subsynth",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 75,
@@ -3103,7 +3103,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_tonebox",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 69,
@@ -3117,7 +3117,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_townhouse-buss-compressor",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -3131,7 +3131,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/bx_xl-v3",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -3146,7 +3146,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6754467726",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -3165,7 +3165,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1122156899",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -3184,7 +3184,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1180524479",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 30.99,
@@ -3202,7 +3202,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5438700/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3221,7 +3221,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1557806564",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -3239,7 +3239,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4940350/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3258,7 +3258,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6443816236",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -3276,7 +3276,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/297110/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 2.99,
@@ -3295,7 +3295,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6799144050",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3313,7 +3313,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1208550/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3332,7 +3332,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1530441977",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -3351,7 +3351,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1605657678",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -3370,7 +3370,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1560048103",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3387,7 +3387,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1390797126",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -3403,7 +3403,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2422830/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3422,7 +3422,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1391256308",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -3440,7 +3440,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5209950/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -3459,7 +3459,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6767820667",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -3475,7 +3475,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4594920/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -3493,7 +3493,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4163480/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -3512,7 +3512,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6764767449",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -3531,7 +3531,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1469365718",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -3550,7 +3550,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6760581484",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -3568,7 +3568,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/864960/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -3587,7 +3587,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6845496457",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -3605,7 +3605,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/385130/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -3623,7 +3623,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5233500/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -3641,7 +3641,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/691160/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -3659,7 +3659,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/elysia-alpha-compressor-v2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -3673,7 +3673,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/karacter",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 75,
@@ -3688,7 +3688,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1346247457",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -3707,7 +3707,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1477959945",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -3724,7 +3724,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1519021843",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -3743,7 +3743,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1504257443",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -3762,7 +3762,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1463787067",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -3781,7 +3781,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1463786028",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -3800,7 +3800,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1480037666",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -3819,7 +3819,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1463784516",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -3837,7 +3837,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/606920/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -3856,7 +3856,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1094758623",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 11.99,
@@ -3875,7 +3875,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6757433041",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -3894,7 +3894,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468273683",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -3913,7 +3913,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468277373",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -3932,7 +3932,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468295823",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -3951,7 +3951,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468280455",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -3970,7 +3970,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6741810394",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -3989,7 +3989,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6470926753",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -4008,7 +4008,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1518975160",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -4027,7 +4027,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1569170071",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -4046,7 +4046,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1671810470",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -4065,7 +4065,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1594574554",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -4084,7 +4084,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6783070206",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4102,7 +4102,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2490830/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -4121,7 +4121,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1104816326",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 2.99,
@@ -4140,7 +4140,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1313209081",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4159,7 +4159,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6764072690",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4177,7 +4177,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/243220/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -4196,7 +4196,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6846757824",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9,
@@ -4215,7 +4215,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6670253122",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -4234,7 +4234,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1091734833",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4251,7 +4251,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1245652090",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99.99,
@@ -4270,7 +4270,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6673895619",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4289,7 +4289,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1454398991",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4308,7 +4308,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6474871937",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4327,7 +4327,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6846604212",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -4346,7 +4346,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6841339982",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -4365,7 +4365,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6502380900",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4384,7 +4384,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6844346466",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4402,7 +4402,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/3844030/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -4420,7 +4420,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5027650/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -4439,7 +4439,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1479000758",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8,
@@ -4458,7 +4458,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1637599765",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -4477,7 +4477,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id973055710",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -4496,7 +4496,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1381392223",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -4515,7 +4515,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id944972221",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4534,7 +4534,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1553328948",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4553,7 +4553,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6806627058",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 2.99,
@@ -4572,7 +4572,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1406136418",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -4591,7 +4591,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id364824621",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -4609,7 +4609,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4237790/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -4627,7 +4627,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4399790/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -4645,7 +4645,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4603410/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -4664,7 +4664,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6475314304",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4683,7 +4683,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1125826534",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4702,7 +4702,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1477029326",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -4721,7 +4721,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6758866918",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0.99,
@@ -4740,7 +4740,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6480135731",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 34.99,
@@ -4759,7 +4759,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1318750537",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -4778,7 +4778,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1481283602",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -4797,7 +4797,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6843739339",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -4811,7 +4811,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5065060/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 10.99,
@@ -4830,7 +4830,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6751810900",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0.99,
@@ -4848,7 +4848,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/tape-face",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 100,
@@ -4863,7 +4863,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1198179436",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -4882,7 +4882,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1289165912",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -4895,13 +4895,32 @@
         }
       }
     ],
+    "klevgrand-daw-cassette": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1368962464",
+        "platform": "iOS",
+        "checked": "2027-01-01",
+        "prices": {
+          "USD": {
+            "regular": 4.99,
+            "current": 4.99
+          },
+          "EUR": {
+            "regular": 5.99,
+            "current": 5.99
+          }
+        }
+      }
+    ],
     "klevgrand-daw-lp": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1391494450",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 13.99,
@@ -4920,7 +4939,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1398817871",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -4939,7 +4958,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6743630486",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -4958,7 +4977,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1627529212",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -4977,7 +4996,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1399551938",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -4996,7 +5015,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444091341",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -5015,7 +5034,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1488336769",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 10.99,
@@ -5034,7 +5053,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1151014469",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -5053,7 +5072,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1438836422",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -5072,7 +5091,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1482079319",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -5091,7 +5110,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1483028688",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -5110,7 +5129,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1465573187",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 16.99,
@@ -5129,7 +5148,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6808267765",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -5148,7 +5167,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1155545387",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -5167,7 +5186,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1596751927",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 10.99,
@@ -5186,7 +5205,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1540736941",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -5205,7 +5224,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1441935745",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -5224,7 +5243,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6670312866",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -5243,7 +5262,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1534141705",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -5262,7 +5281,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1559680828",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -5281,7 +5300,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1508181276",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 15.99,
@@ -5294,13 +5313,32 @@
         }
       }
     ],
+    "klevgrand-squashit": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id796836524",
+        "platform": "iOS",
+        "checked": "2027-01-01",
+        "prices": {
+          "USD": {
+            "regular": 9.99,
+            "current": 9.99
+          },
+          "EUR": {
+            "regular": 9.99,
+            "current": 9.99
+          }
+        }
+      }
+    ],
     "klevgrand-syndtsphere": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1273945851",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -5319,7 +5357,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1504827763",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -5338,7 +5376,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6752895025",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -5357,7 +5395,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1449584007",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -5375,7 +5413,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1806340/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -5394,7 +5432,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id791077159",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -5412,7 +5450,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2298070/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -5431,7 +5469,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id452559831",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -5450,7 +5488,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1118072618",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -5469,7 +5507,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1055636344",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -5488,7 +5526,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6448799140",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5506,7 +5544,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/80-series",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -5521,7 +5559,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6816399589",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -5540,7 +5578,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6815805463",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -5559,7 +5597,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6823106525",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5578,7 +5616,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1492670451",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5597,7 +5635,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id880929886",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5616,7 +5654,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1378203792",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5635,7 +5673,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6820679028",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5653,7 +5691,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/572630/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -5671,7 +5709,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2701700/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -5690,7 +5728,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6746701451",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5709,7 +5747,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6835828388",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5728,7 +5766,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1453137215",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -5747,7 +5785,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6809621751",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -5766,7 +5804,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1642467684",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5785,7 +5823,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1483123496",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -5801,7 +5839,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1174980/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -5820,7 +5858,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1273836217",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5837,7 +5875,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1232018647",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -5854,7 +5892,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1313112984",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -5870,7 +5908,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/766300/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -5889,7 +5927,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id940268124",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5908,7 +5946,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1474895145",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5925,7 +5963,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6504540940",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5944,7 +5982,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6838171458",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -5963,7 +6001,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761276852",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -5982,7 +6020,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761276852",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6001,15 +6039,15 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1468259834",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
-            "current": 9.99
+            "current": 14.99
           },
           "EUR": {
             "regular": 17.99,
-            "current": 9.99
+            "current": 17.99
           }
         }
       }
@@ -6019,7 +6057,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1654810/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6037,7 +6075,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/260990/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -6056,7 +6094,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1058801458",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6075,7 +6113,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1642344241",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6094,7 +6132,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1515796612",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6112,7 +6150,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5375520/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -6131,7 +6169,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id817419955",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -6150,7 +6188,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1088768073",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -6169,7 +6207,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6471704891",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -6188,7 +6226,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1339418001",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6207,7 +6245,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1041465860",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6220,13 +6258,32 @@
         }
       }
     ],
+    "mpe-drift": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id6818784473",
+        "platform": "iOS",
+        "checked": "2027-01-01",
+        "prices": {
+          "USD": {
+            "regular": 22.99,
+            "current": 22.99
+          },
+          "EUR": {
+            "regular": 24.99,
+            "current": 24.99
+          }
+        }
+      }
+    ],
     "mpe-keys": [
       {
         "source": "appstore",
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6808290593",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 12.99,
@@ -6242,7 +6299,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5216600/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6261,7 +6318,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1154429580",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6279,7 +6336,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2579440/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -6298,7 +6355,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1130289718",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6317,7 +6374,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6822092242",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6335,7 +6392,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1035180/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 79.99,
@@ -6354,7 +6411,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id883901115",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6370,7 +6427,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1176140/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 149.99,
@@ -6388,7 +6445,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/warble",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -6402,7 +6459,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/wunderlich",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 125,
@@ -6417,7 +6474,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6843489425",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -6436,7 +6493,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1668299428",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6455,7 +6512,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1540587912",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6474,7 +6531,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6759180810",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6493,7 +6550,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1548397820",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6512,7 +6569,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id300309944",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -6531,7 +6588,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6816042715",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -6550,7 +6607,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6779712751",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6569,7 +6626,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1407764053",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -6588,7 +6645,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1185984394",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -6607,7 +6664,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1465262829",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -6624,7 +6681,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6654915211",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -6642,7 +6699,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1627870/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -6661,7 +6718,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1556016869",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6679,7 +6736,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/279280/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 124.99,
@@ -6698,7 +6755,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1106270489",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6717,7 +6774,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1612549576",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -6736,7 +6793,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6747340770",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -6754,7 +6811,7 @@
         "source": "woocommerce",
         "store": "output.com",
         "url": "https://output.com/products/movement",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 149,
@@ -6768,7 +6825,7 @@
         "source": "woocommerce",
         "store": "output.com",
         "url": "https://output.com/products/portal",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 149,
@@ -6782,7 +6839,7 @@
         "source": "woocommerce",
         "store": "output.com",
         "url": "https://output.com/products/thermal",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 149,
@@ -6796,7 +6853,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1949650/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 6.99,
@@ -6814,7 +6871,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/685240/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -6833,7 +6890,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id880626868",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,
@@ -6851,7 +6908,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2235310/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -6870,7 +6927,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1631913793",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -6887,7 +6944,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6778567476",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6906,7 +6963,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1619014008",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6924,7 +6981,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4923680/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 59,
@@ -6942,7 +6999,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2949300/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -6961,7 +7018,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6473122351",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -6980,7 +7037,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1626412949",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 2.99,
@@ -6998,7 +7055,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5043200/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7017,7 +7074,26 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761276852",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
+        "prices": {
+          "USD": {
+            "regular": 0,
+            "current": 0
+          },
+          "EUR": {
+            "regular": 0,
+            "current": 0
+          }
+        }
+      }
+    ],
+    "process-audio-decibel": [
+      {
+        "source": "appstore",
+        "store": "App Store",
+        "url": "https://apps.apple.com/app/id1480358065",
+        "platform": "iOS",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7036,7 +7112,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1268082518",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7053,7 +7129,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1156213359",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -7072,7 +7148,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6566189873",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7088,7 +7164,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1345820/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -7107,7 +7183,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6834988862",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -7125,7 +7201,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/774181/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -7144,7 +7220,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1571139807",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7163,7 +7239,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6834072824",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -7179,7 +7255,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5157640/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7197,7 +7273,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/657280/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -7213,7 +7289,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/375840/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 17.99,
@@ -7229,7 +7305,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/432330/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -7248,7 +7324,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1673697954",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7264,7 +7340,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1634220/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -7283,7 +7359,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1006401965",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7300,7 +7376,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1034950576",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 59.99,
@@ -7318,7 +7394,7 @@
         "source": "woocommerce",
         "store": "scalermusic.com",
         "url": "https://scalermusic.com/products/scaler-liquify/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -7332,7 +7408,7 @@
         "source": "woocommerce",
         "store": "scalermusic.com",
         "url": "https://scalermusic.com/products/scaler-3/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 99,
@@ -7347,7 +7423,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id506703636",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 11.99,
@@ -7365,7 +7441,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/2438590/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -7383,7 +7459,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/mastering-compressor",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 150,
@@ -7397,7 +7473,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4255900/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -7416,7 +7492,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1093131935",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7433,7 +7509,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1437906083",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7449,7 +7525,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1545450/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7468,7 +7544,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6764012689",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7487,7 +7563,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6795057060",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -7506,7 +7582,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6830393154",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -7524,7 +7600,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/3431440/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -7543,7 +7619,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6755516794",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7562,7 +7638,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1207839273",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -7581,7 +7657,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1556625090",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7600,7 +7676,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6821851258",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7619,7 +7695,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id976074849",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7638,7 +7714,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6502191304",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7655,7 +7731,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1669196945",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7674,7 +7750,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id859084874",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7693,7 +7769,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1458743434",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7712,7 +7788,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6801091293",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7731,7 +7807,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1506569603",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7750,7 +7826,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6801127704",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7769,7 +7845,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id655513441",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7788,7 +7864,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6798598018",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7807,7 +7883,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id614418823",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7826,7 +7902,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id666864434",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7845,7 +7921,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id324462544",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -7864,7 +7940,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6747075643",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -7883,7 +7959,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444807461",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7901,7 +7977,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1355640/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -7919,7 +7995,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1517890/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -7938,7 +8014,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1344470087",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -7957,7 +8033,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6790597981",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -7974,7 +8050,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6790821324",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -7993,7 +8069,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6829395587",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -8011,7 +8087,7 @@
         "source": "woocommerce",
         "store": "tensorpunk.com",
         "url": "https://tensorpunk.com/product/mace/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 49.99,
@@ -8025,7 +8101,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4661420/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 39.99,
@@ -8044,7 +8120,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6831282798",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8063,7 +8139,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id958676734",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8077,7 +8153,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/5352130/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -8096,7 +8172,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6811014137",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 7.99,
@@ -8115,7 +8191,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6818252016",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -8133,7 +8209,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/4939510/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -8151,7 +8227,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/903910/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -8169,7 +8245,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1059990/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -8188,7 +8264,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id312164495",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -8207,7 +8283,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1177592149",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8224,7 +8300,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6759987244",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8243,7 +8319,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id401438496",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -8260,7 +8336,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id690359266",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8279,7 +8355,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1638381373",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8298,7 +8374,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6743767101",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 29.99,
@@ -8317,7 +8393,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6764648922",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8335,7 +8411,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/dent-2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 25,
@@ -8349,7 +8425,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/g8",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 35,
@@ -8364,7 +8440,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444068732",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8383,7 +8459,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444132258",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8402,7 +8478,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444164740",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8421,7 +8497,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6444164617",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8439,7 +8515,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/delay/valhalladelay/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8453,7 +8529,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/reverb/valhallafutureverb/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8467,7 +8543,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/reverb/valhalla-plate/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8481,7 +8557,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/reverb/valhalla-room/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8495,7 +8571,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/reverb/valhalla-shimmer/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8509,7 +8585,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/delay/valhalla-uber-mod/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8523,7 +8599,7 @@
         "source": "woocommerce",
         "store": "valhalladsp.com",
         "url": "https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 50,
@@ -8537,7 +8613,7 @@
         "source": "shopify",
         "store": "plugin-alliance.com",
         "url": "https://www.plugin-alliance.com/products/vsc-2",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 75,
@@ -8551,7 +8627,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/642770/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -8567,7 +8643,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/3507110/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
@@ -8586,7 +8662,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1500919657",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -8605,7 +8681,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1578464219",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -8623,7 +8699,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1213710/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -8642,7 +8718,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6478200421",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8661,7 +8737,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1052970183",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8680,15 +8756,15 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6832980432",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 3.99,
-            "current": 3.99
+            "current": 0
           },
           "EUR": {
             "regular": 3.99,
-            "current": 3.99
+            "current": 0
           }
         }
       }
@@ -8699,7 +8775,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6761481412",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 24.99,
@@ -8718,7 +8794,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id596036905",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 19.99,
@@ -8737,7 +8813,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6746478754",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 14.99,
@@ -8756,7 +8832,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id544597426",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8775,7 +8851,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1000431316",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8791,7 +8867,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1094110/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 5.99,
@@ -8810,7 +8886,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6758409779",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8828,7 +8904,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1279020/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0.99,
@@ -8846,7 +8922,7 @@
         "source": "steam",
         "store": "Steam",
         "url": "https://store.steampowered.com/app/1667090/",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 9.99,
@@ -8865,7 +8941,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id432079746",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8884,7 +8960,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1344821101",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8903,7 +8979,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1065440354",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8922,7 +8998,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id964743113",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 4.99,
@@ -8941,7 +9017,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id959883039",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 0,
@@ -8960,7 +9036,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id1581881354",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 8.99,
@@ -8979,7 +9055,7 @@
         "store": "App Store",
         "url": "https://apps.apple.com/app/id6762574335",
         "platform": "iOS",
-        "checked": "2026-12-31",
+        "checked": "2027-01-01",
         "prices": {
           "USD": {
             "regular": 1.99,

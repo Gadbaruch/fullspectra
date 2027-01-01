@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "hold": {
   "Waves": "Sells at full list price here while waves.com runs near-constant deals (checked 16 Dec 2026). Link again only with a price check."
  },
@@ -1966,11 +1966,47 @@
    "price": 79,
    "currency": "USD"
   },
+  "goodhertz-lohi": {
+   "url": "https://www.pluginboutique.com/products/18138-Lohi",
+   "checked": "2027-01-01",
+   "price": 49,
+   "currency": "USD"
+  },
   "goodhertz-lossy": {
    "url": "https://www.pluginboutique.com/products/18146-Lossy",
    "checked": "2026-12-29",
    "price": 56.94,
    "currency": "EUR"
+  },
+  "goodhertz-megaverb": {
+   "url": "https://www.pluginboutique.com/products/18147-Megaverb",
+   "checked": "2027-01-01",
+   "price": 79,
+   "currency": "USD"
+  },
+  "goodhertz-midside": {
+   "url": "https://www.pluginboutique.com/products/18130-Midside",
+   "checked": "2027-01-01",
+   "price": 95,
+   "currency": "USD"
+  },
+  "goodhertz-panpot": {
+   "url": "https://www.pluginboutique.com/products/18136-Panpot",
+   "checked": "2027-01-01",
+   "price": 49,
+   "currency": "USD"
+  },
+  "goodhertz-tiltshift": {
+   "url": "https://www.pluginboutique.com/products/18143-Tiltshift",
+   "checked": "2027-01-01",
+   "price": 29,
+   "currency": "USD"
+  },
+  "goodhertz-tone-control": {
+   "url": "https://www.pluginboutique.com/products/18139-Tone-Control",
+   "checked": "2027-01-01",
+   "price": 95,
+   "currency": "USD"
   },
   "goodhertz-tupe": {
    "url": "https://www.pluginboutique.com/products/18131-Tupe",
@@ -1983,6 +2019,12 @@
    "checked": "2026-12-29",
    "price": 216.7,
    "currency": "EUR"
+  },
+  "goodhertz-vulf-compressor": {
+   "url": "https://www.pluginboutique.com/products/18149-Vulf-Compressor",
+   "checked": "2027-01-01",
+   "price": 149,
+   "currency": "USD"
   },
   "goodhertz-wow-control": {
    "url": "https://www.pluginboutique.com/products/18134-Wow-Control",
@@ -2248,6 +2290,12 @@
    "price": 25.99,
    "currency": "USD"
   },
+  "kiive-mk-609": {
+   "url": "https://www.pluginboutique.com/products/14435-MK-609",
+   "checked": "2027-01-01",
+   "price": 149.99,
+   "currency": "USD"
+  },
   "kiive-nfuse": {
    "url": "https://www.pluginboutique.com/products/12008-NFuse",
    "checked": "2026-12-31",
@@ -2344,6 +2392,12 @@
    "price": 29.99,
    "currency": "USD"
   },
+  "klevgrand-kuvert": {
+   "url": "https://www.pluginboutique.com/products/8711-Kuvert",
+   "checked": "2027-01-01",
+   "price": 39.99,
+   "currency": "USD"
+  },
   "klevgrand-luxe": {
    "url": "https://www.pluginboutique.com/products/8712-LUXE",
    "checked": "2026-12-30",
@@ -2415,6 +2469,12 @@
    "checked": "2026-12-29",
    "price": 44.74,
    "currency": "EUR"
+  },
+  "klevgrand-squashit": {
+   "url": "https://www.pluginboutique.com/products/8726-SquashIt",
+   "checked": "2027-01-01",
+   "price": 39.99,
+   "currency": "USD"
   },
   "klevgrand-stark": {
    "url": "https://www.pluginboutique.com/products/8728-STARK",
@@ -2529,6 +2589,30 @@
    "checked": "2026-12-29",
    "price": 119.96,
    "currency": "EUR"
+  },
+  "kuassa-amplifikation-rectifor": {
+   "url": "https://www.pluginboutique.com/products/9310-Amplifikation-Rectifor",
+   "checked": "2027-01-01",
+   "price": 25,
+   "currency": "USD"
+  },
+  "kuassa-amplifikation-vermilion": {
+   "url": "https://www.pluginboutique.com/products/1989-Amplifikation-Vermilion",
+   "checked": "2027-01-01",
+   "price": 19,
+   "currency": "USD"
+  },
+  "kuassa-cerberus-bass-amp": {
+   "url": "https://www.pluginboutique.com/products/1987-Cerberus-Bass-Amplifikation",
+   "checked": "2027-01-01",
+   "price": 25,
+   "currency": "USD"
+  },
+  "kuassa-efektor-ch3604-chorus": {
+   "url": "https://www.pluginboutique.com/products/3766-EFEKTOR-CH3604-Chorus",
+   "checked": "2027-01-01",
+   "price": 13,
+   "currency": "USD"
   },
   "kv331-audio-synthmaster-2": {
    "url": "https://www.pluginboutique.com/products/559-SynthMaster-2",
@@ -4186,10 +4270,46 @@
    "price": 67.1,
    "currency": "EUR"
   },
+  "tdr-arbiter": {
+   "url": "https://www.pluginboutique.com/products/11675-TDR-Arbiter",
+   "checked": "2027-01-01",
+   "price": 25,
+   "currency": "USD"
+  },
+  "tdr-elliptical": {
+   "url": "https://www.pluginboutique.com/products/11676-TDR-Elliptical",
+   "checked": "2027-01-01",
+   "price": 19,
+   "currency": "USD"
+  },
+  "tdr-infrasonic": {
+   "url": "https://www.pluginboutique.com/products/11677-TDR-Infrasonic",
+   "checked": "2027-01-01",
+   "price": 19,
+   "currency": "USD"
+  },
   "tdr-limiter-6-ge": {
    "url": "https://www.pluginboutique.com/products/4654-TDR-Limiter-6-GE",
    "checked": "2026-12-31",
    "price": 29,
+   "currency": "USD"
+  },
+  "tdr-molot-ge": {
+   "url": "https://www.pluginboutique.com/products/7002-TDR-Molot-GE",
+   "checked": "2027-01-01",
+   "price": 15,
+   "currency": "USD"
+  },
+  "tdr-slickeq-m": {
+   "url": "https://www.pluginboutique.com/products/4655-TDR-SlickEQ-M",
+   "checked": "2027-01-01",
+   "price": 19,
+   "currency": "USD"
+  },
+  "tdr-ultrasonic": {
+   "url": "https://www.pluginboutique.com/products/11678-TDR-Ultrasonic",
+   "checked": "2027-01-01",
+   "price": 19,
    "currency": "USD"
   },
   "the-him-kick-ninja": {
@@ -4898,6 +5018,11 @@
    "url": "https://www.pluginboutique.com/products/8732-SyndtSphere",
    "why": "no price",
    "checked": "2026-12-29"
+  },
+  "krotos-weaponiser": {
+   "url": "https://www.pluginboutique.com/meta_products/5370-Krotos-Weaponiser",
+   "why": "page not understood",
+   "checked": "2027-01-01"
   },
   "liquid-sky-xen-fx-lab": {
    "url": "https://www.pluginboutique.com/products/10200-XEN-FX-LAB",
