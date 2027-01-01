@@ -13,3 +13,4 @@ For data/listings/mcdsp-channel-g.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/channel-strips: McDSP lists it under Channel Strips.
 - 2027-01-01 peer check against Edelweiss`72: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against S-Quick Strip, KStrip: all differentiators re-read, nothing to change (agent loop).

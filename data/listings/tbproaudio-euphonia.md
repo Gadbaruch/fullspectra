@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "v3.0.23, 20 October 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-01
 keywords:
   - k: automatic
     why: "Works out the whole EQ curve from your mix."

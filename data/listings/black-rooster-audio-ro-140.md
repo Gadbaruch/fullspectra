@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2021-01
 last_update_note: Launch month; no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: Follows the EMT 140 plate from 1957.

@@ -56,3 +56,4 @@ For data/listings/ik-multimedia-sunset-sound-studio-reverb-ii.md. Never shown on
 - 2026-12-31 peer check against Esmeralda II, TAL-G-Verb: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Revolver: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP SpringBox, PSP PianoVerb2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Q82, Sonsig Rev-A: comparative claims searched by script, nothing to change (agent loop).

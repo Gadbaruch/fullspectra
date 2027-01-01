@@ -40,7 +40,7 @@ first_release_confidence: high
 last_update: 2026-02
 last_update_note: Version 1.3.5, 23 Feb 2026 (changelog; same version on the App Store)
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: Springs from old amps, echo units and a 1970s synth.

@@ -37,7 +37,7 @@ differentiators:
 - text: Grain speed slides from forward through a full stop to reverse, like a hand on a tape reel.
 - text: Freeze holds the cloud for as long as you like while the dry signal plays on top.
 - text: A filter shapes the sound before it is recorded into the buffer, so the cloud can be darker than the source.
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 tags: []
 industry_use: none found
 risk_label: none

@@ -13,3 +13,4 @@ For data/listings/three-body-technology-transi-q.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under EQ & filter from the maker’s name for it, “Transient-Preserving EQ”.
+- 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).

@@ -48,7 +48,7 @@ differentiators:
   - text: You pick a space from six wheels of photos with a magnifying glass, instead of a preset list.
   - text: Up to three microphone positions per place, with a note on its history and a 360° view.
   - text: Also runs on iPad, as a standalone app and inside other music apps.
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 tags: []
 industry_use: none found
 risk_label: none

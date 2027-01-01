@@ -13,3 +13,4 @@ For data/listings/mcdsp-revolver.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/reverb: McDSP calls it a convolution reverb.
 - 2026-12-31 peer check against PSP SpringBox, PSP PianoVerb2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Q82, Sonsig Rev-A: comparative claims searched by script, nothing to change (agent loop).

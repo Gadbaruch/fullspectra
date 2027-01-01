@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Version 2.6.0; the maker updated all its plug-ins on 19 June 2026"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: detailed
     why: "Attack, hold, release, look-ahead and three kinds of detection per stage."

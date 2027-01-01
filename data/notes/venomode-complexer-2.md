@@ -14,3 +14,4 @@ For data/listings/venomode-complexer-2.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/multiband: the maker’s page title and first line call it a multiband compressor.
 - 2026-12-31 peer check against MC2000: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP oldTimerMB: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Maselec MLA-4: all differentiators re-read, nothing to change (agent loop).

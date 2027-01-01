@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2022-05
 last_update_note: Launch month; no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: bright
     why: Hard walls give airy high-frequency echoes, per the maker.

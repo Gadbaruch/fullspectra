@@ -30681,8 +30681,9 @@
     "https://relabdevelopment.com/mea-2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "relab-maselec-mea-2"
   },
   {
    "name": "Sonsig Rev-A",
@@ -30693,8 +30694,9 @@
     "https://relabdevelopment.com/sonsig-rev-a"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "relab-sonsig-rev-a"
   },
   {
    "name": "Q82",
@@ -30705,8 +30707,9 @@
     "https://relabdevelopment.com/q82"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "relab-q82"
   },
   {
    "name": "Maselec MLA-4",
@@ -30717,8 +30720,9 @@
     "https://relabdevelopment.com/mla-4"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "relab-maselec-mla-4"
   },
   {
    "name": "Carve EQ",
@@ -30729,8 +30733,9 @@
     "https://kilohearts.com/products/carve_eq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-carve-eq"
   },
   {
    "name": "Slice EQ",
@@ -30741,8 +30746,9 @@
     "https://kilohearts.com/products/slice_eq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-slice-eq"
   },
   {
    "name": "Disperser",
@@ -30753,8 +30759,9 @@
     "https://kilohearts.com/products/disperser"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-disperser"
   },
   {
    "name": "Filter Table",
@@ -30765,8 +30772,9 @@
     "https://kilohearts.com/products/filter_table"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-filter-table"
   },
   {
    "name": "Faturator",
@@ -34795,8 +34803,9 @@
     "https://www.kiiveaudio.com/products/s-quick"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2027-01-01"
+   "status": "listed",
+   "added": "2027-01-01",
+   "slug": "kiive-s-quick-strip"
   },
   {
    "name": "FireCharger",
@@ -34869,8 +34878,9 @@
     "https://www.kiiveaudio.com/products/warmy-ep1a-v2"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2027-01-01"
+   "status": "listed",
+   "added": "2027-01-01",
+   "slug": "kiive-warmy-ep1a"
   },
   {
    "name": "FirePreamp",
@@ -35271,8 +35281,9 @@
     "https://www.kiiveaudio.com/products/m5133"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2027-01-01"
+   "status": "listed",
+   "added": "2027-01-01",
+   "slug": "kiive-m5133"
   },
   {
    "name": "Blue Cat's FreqAnalyst Multi",
@@ -35395,8 +35406,9 @@
     "https://www.kiiveaudio.com/products/kstrip"
    ],
    "score": 1,
-   "status": "queued",
-   "added": "2027-01-01"
+   "status": "listed",
+   "added": "2027-01-01",
+   "slug": "kiive-kstrip"
   },
   {
    "name": "Efektor Bass Cruncher Preamp",

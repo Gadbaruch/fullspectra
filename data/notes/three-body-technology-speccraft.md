@@ -13,3 +13,4 @@ For data/listings/three-body-technology-speccraft.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under EQ & filter: the maker calls it a dynamic resonance suppressor, spectrum compressor and smart EQ, and Plugin Boutique files it under EQ.
+- 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).

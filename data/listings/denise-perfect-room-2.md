@@ -131,7 +131,7 @@ approved_by:
 - claude
 approved_on: '2026-12-19'
 added: '2026-12-19'
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 ---
 
 ## Summary

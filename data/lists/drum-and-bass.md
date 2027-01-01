@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Chopped breaks, heavy basses and a clean sub, at 170 BPM."
 how_picked: "One or two tools for each job a drum and bass track needs: slicing breaks, designing basses, distorting them without losing the sub, and making it all hit. Four are free."
-updated: 2026-12-09
+updated: 2027-01-01
 sections:
   - heading: Breaks
     picks:
@@ -34,8 +34,8 @@ sections:
         why: "Free, one knob, and a fixture of electronic bass: pushes detail up and peaks down for that hyped, in-your-face sound."
       - tool: native-instruments-transient-master
         why: "Three knobs to push the attack of a break forward or pull back its room. Quick punch for chopped drums."
-      - tool: minimal-audio-rift
-        why: "Distortion with a multi-band crossover, a feedback module tuned to notes and drag-and-drop modulation, for basses that move."
+      - tool: kilohearts-disperser
+        why: "Smears a hit’s lows and highs apart in time, for zappy drums and wet, rubbery basses. Noisia’s Nik Roos is quoted on the maker’s page."
   - heading: Space
     picks:
       - tool: valhalla-supermassive

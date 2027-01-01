@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v2.10.7, 22 December 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-01
 keywords:
   - k: hardware-like
     why: "Knobs, faders and VU meters laid out like a console channel."

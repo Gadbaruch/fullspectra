@@ -14,3 +14,4 @@ For data/listings/black-rooster-audio-veq-1p.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under EQ & filter from the maker’s “Program Equalizer”.
 - 2027-01-01 peer check against SpecCraft, Transi-Q: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).

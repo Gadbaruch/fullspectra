@@ -14,3 +14,4 @@ For data/listings/tbproaudio-geq12.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it an “Equalizer”.
+- 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).

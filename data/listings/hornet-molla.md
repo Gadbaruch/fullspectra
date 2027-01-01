@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2022-12
 last_update_note: Launch month (MusicRadar); no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: The spring sound of old amps and organs.

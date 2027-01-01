@@ -15,3 +15,4 @@ For data/listings/tbproaudio-euphonia.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because it changes the sound with an EQ curve only. Mastering assistants is the alternative, as the maker places it after the final mix.
+- 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "Month the maker’s page last changed; the newest version, 1.3.2, has no date"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: aggressive
     why: "Heavy up-and-down compression in the style of the OTT preset."

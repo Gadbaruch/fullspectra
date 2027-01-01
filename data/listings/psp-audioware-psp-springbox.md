@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "No dated update found; this is the year it was confirmed on sale and supported"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Recreates hardware spring reverb."

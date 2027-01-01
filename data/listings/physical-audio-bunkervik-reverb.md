@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.3.1; the installer on the maker’s site is dated 26 December 2026"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: realistic
     why: "Built from sweeps recorded in the real tunnel."

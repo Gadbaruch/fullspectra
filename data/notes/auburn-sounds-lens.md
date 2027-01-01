@@ -34,3 +34,4 @@ For data/listings/auburn-sounds-lens.md. Never shown on the site.
 - 2026-12-31 peer check against Complexer 2: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MC2000: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP oldTimerMB: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Maselec MLA-4: all differentiators re-read, nothing to change (agent loop).

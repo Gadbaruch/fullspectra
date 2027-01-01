@@ -27,7 +27,7 @@ first_release_confidence: high
 last_update: 2026-02
 last_update_note: Version 1.3, 5 Feb 2026 (AudioThing changelog)
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: chiptune
     why: Copies the echo tricks of NES and SNES era games.

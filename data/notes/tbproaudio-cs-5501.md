@@ -14,3 +14,4 @@ For data/listings/tbproaudio-cs-5501.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it a “Channel strip”.
+- 2027-01-01 peer check against S-Quick Strip, KStrip: all differentiators re-read, nothing to change (agent loop).

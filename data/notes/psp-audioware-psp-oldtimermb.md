@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-oldtimermb.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop (listings) from the discovery queue. Filed under effects/dynamics/multiband from the maker’s product page.
+- 2027-01-01 peer check against Maselec MLA-4: all differentiators re-read, nothing to change (agent loop).
