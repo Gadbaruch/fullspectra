@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.0.2, 28 September 2026 (changelog on the product page)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: funky
     why: "Wah and auto-wah that follow your playing."

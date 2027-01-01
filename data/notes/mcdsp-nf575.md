@@ -14,3 +14,4 @@ For data/listings/mcdsp-nf575.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: McDSP describes a filter set for removing noise and lists it under Noise Reduction, which is not a shelf here; its nearest peer, X-Hum, is in the same place.
 - 2026-12-31 peer check against proximity:EQ, entropy:EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP McQ: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).

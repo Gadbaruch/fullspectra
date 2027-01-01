@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2026-10
 last_update_note: v1.3.0, 8 Oct 2026 (GitHub releases)
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: visual
     why: You can draw the curve straight onto the live spectrum.

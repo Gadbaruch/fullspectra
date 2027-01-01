@@ -16,7 +16,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 9.47; the download files are dated late December 2026"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: gritty
     why: "Lowers bit depth and sample rate."

@@ -20,3 +20,4 @@ For data/listings/epica-audio-andes-echo.md. Never shown on the site.
 - 2026-12-31 peer check against Efektor DL3606 Delay: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Stardust 201 Tape Echo: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP 608MD: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against PSP Echo: comparative claims searched by script, nothing to change (agent loop).

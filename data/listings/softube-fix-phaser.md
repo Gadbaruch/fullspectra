@@ -31,7 +31,7 @@ differentiators:
   - text: "A Wide mode turns a mono track into stereo while it phases."
   - text: "An envelope control lets the sound’s own level push the sweep up or down."
   - text: "A strip of lights shows where the phaser’s centres sit on the frequency scale."
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 tags: []
 industry_use: used by notable artists
 risk_label: none

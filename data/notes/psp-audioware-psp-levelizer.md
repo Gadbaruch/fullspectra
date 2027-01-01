@@ -22,3 +22,4 @@ For data/listings/psp-audioware-psp-levelizer.md. Never shown on the site.
 - 2026-12-31 peer check against beatskillz-ramp: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Multiband Sidechain3: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against DE555 Advanced De-Esser: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Silencer: comparative claims searched by script, nothing to change (agent loop).

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "Version 2.4.6, 10 Mar 2026 (Kilohearts changelog)"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: modular
     why: "An empty rack you fill and wire yourself."

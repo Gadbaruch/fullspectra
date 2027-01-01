@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-08"
 last_update_note: "1.0.2, August 2025 (maker’s release notes)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: modular
     why: "Effects and modulators are added as modules."

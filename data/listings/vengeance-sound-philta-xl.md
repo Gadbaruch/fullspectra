@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: "2013-10"
 last_update_note: "Version 1.2.4 fixed a crash on OS X 10.9, which came out in October 2013; later versions up to 1.2.9 are undated in the maker’s changelog"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: aggressive
     why: "Slopes up to 96 dB, distortion and a limiter."

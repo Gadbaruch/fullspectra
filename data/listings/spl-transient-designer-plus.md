@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Shapes attack and sustain regardless of input level, using SPL's Differential Envelope Technology."
   - text: "Latency-free, with a parallel blend and a soft-clip limiter."
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

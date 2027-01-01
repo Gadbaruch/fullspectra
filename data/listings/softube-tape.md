@@ -27,7 +27,7 @@ keywords:
     why: "Models of classic tape machines."
   - k: transparent
     why: "Can be subtle enough to sit on every track."
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 industry_use: none found
 risk_label: none
 reality_confidence: high

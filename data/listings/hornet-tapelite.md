@@ -91,7 +91,7 @@ approved_by:
 - claude
 approved_on: '2026-12-15'
 added: '2026-12-15'
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 industry_use: none found
 ---
 

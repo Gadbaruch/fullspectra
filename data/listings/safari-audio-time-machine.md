@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Version 2.1, the current build on the maker’s site; exact date not shown"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Four settings, one per decade from the 1950s to the 1980s."

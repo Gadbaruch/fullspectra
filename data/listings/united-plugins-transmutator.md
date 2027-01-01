@@ -25,7 +25,7 @@ differentiators:
   - {text: "Its 16 modes split both sounds, for example into tone and noise or attack and tail, and swap the parts at different times."}
   - {text: "An Invert switch changes how each mode behaves, such as which part crosses over first."}
   - {text: "A Dry/Wet slider goes from an ordinary volume crossfade to the full effect of the mode."}
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 industry_use: "used by notable artists"
 url: "https://unitedplugins.com/Transmutator/"
 links:

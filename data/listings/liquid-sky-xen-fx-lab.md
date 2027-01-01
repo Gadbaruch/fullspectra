@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "iPad version 1.0 on 23 Nov 2026; the desktop version was renamed from Zen Delay Virtual with the spring and dub additions in Oct 2026 (CDM)"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: spacey
     why: "Echoes and a spring tank that can feed back into drones."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Launch month; no later dated change found"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: lo-fi
     why: "Flutter, dust, warp and saturation wear the sound down."

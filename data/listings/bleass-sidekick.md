@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2022-09"
 last_update_note: "Version 1.4 on the App Store, 9 September 2022, the month the desktop version came out"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: playful
     why: "Draw a kick pattern and hear the track pump to it."

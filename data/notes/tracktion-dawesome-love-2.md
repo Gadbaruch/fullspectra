@@ -15,3 +15,4 @@ For data/listings/tracktion-dawesome-love-2.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: Sound On Sound calls it a multi-effects plug-in and Tracktion an ambient FX plugin.
+- 2027-01-01 peer check against Kuvert: comparative claims searched by script, nothing to change (agent loop).

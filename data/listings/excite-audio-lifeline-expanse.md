@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2022-08"
 last_update_note: "Update with Apple Silicon support and more presets (Gearnews, Aug 2022); the maker’s page also describes a version 1.1 without a date"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: "lo-fi"
     why: "Small speakers, old recorders and lowered digital resolution."

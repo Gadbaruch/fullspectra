@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: Year = when it was confirmed as still offered (Dec 2026); part of the v7 range, no dated update found for this plug-in
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: transparent
     why: Narrow cuts leave the wanted sound alone.

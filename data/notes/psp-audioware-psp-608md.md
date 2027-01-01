@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-608md.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop (listings) from the discovery queue. Filed under effects/delay from the maker’s product page.
+- 2027-01-01 peer check against PSP Echo: comparative claims searched by script, nothing to change (agent loop).

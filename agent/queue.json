@@ -30408,8 +30408,9 @@
     "https://www.pspaudioware.com/products/psp-lotary2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-lotary2"
   },
   {
    "name": "PSP Echo",
@@ -30420,8 +30421,9 @@
     "https://www.pspaudioware.com/products/psp-echo"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-echo"
   },
   {
    "name": "PSP MasterQ2",
@@ -30432,8 +30434,9 @@
     "https://www.pspaudioware.com/products/psp-masterq2"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "psp-audioware-psp-masterq2"
   },
   {
    "name": "BlueAsh SC-5",
@@ -30444,8 +30447,9 @@
     "https://blackroosteraudio.com/en/products/blueash_sc-5"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-rooster-audio-blueash-sc-5"
   },
   {
    "name": "VEQ-5",
@@ -30456,8 +30460,9 @@
     "https://blackroosteraudio.com/en/products/veq-5"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-rooster-audio-veq-5"
   },
   {
    "name": "VEQ-1P",
@@ -30468,8 +30473,9 @@
     "https://blackroosteraudio.com/en/products/veq-1p"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-rooster-audio-veq-1p"
   },
   {
    "name": "Edelweiss '72",
@@ -30480,8 +30486,9 @@
     "https://blackroosteraudio.com/en/products/edelweiss72"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-rooster-audio-edelweiss72"
   },
   {
    "name": "Magnetite",
@@ -30492,8 +30499,9 @@
     "https://blackroosteraudio.com/en/products/magnetite"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-rooster-audio-magnetite"
   },
   {
    "name": "SquashIt",
@@ -30504,8 +30512,9 @@
     "https://klevgrand.com/products/squashit"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "klevgrand-squashit"
   },
   {
    "name": "Kuvert",
@@ -30516,8 +30525,9 @@
     "https://klevgrand.com/products/kuvert"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "klevgrand-kuvert"
   },
   {
    "name": "DAW Cassette",
@@ -30528,8 +30538,9 @@
     "https://klevgrand.com/products/dawcassette"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "klevgrand-daw-cassette"
   },
   {
    "name": "Silencer",
@@ -30540,8 +30551,9 @@
     "https://blacksaltaudio.com/silencer/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-salt-audio-silencer"
   },
   {
    "name": "CR-1",

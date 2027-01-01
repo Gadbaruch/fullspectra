@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "Version 1.0.2, 6 Jan 2026 (Sinevibes updates page)"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: "experimental"
     why: "Sits between delay, reverb and chorus."

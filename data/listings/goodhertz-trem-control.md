@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Goodhertz 3.15.0, 20 November 2026 (downloads page; one version number for all its plug-ins)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Presets follow records from 1961 to 1995, and one mode copies old amp tremolo."

@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2024-07
 last_update_note: Month of the interface pictures on the maker’s page; no dated changelog found
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: evolving
     why: Every band can keep moving, from slow sweeps to fast chops.

@@ -35,7 +35,7 @@ differentiators:
 - text: Resolution switches between broad smoothing and narrow cuts.
 - text: A Shaping control goes from keeping the original tone balance to changing it on purpose.
 - text: A Difference button plays only what is being removed.
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 tags: []
 industry_use: none found
 risk_label: none

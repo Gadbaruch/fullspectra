@@ -37,3 +37,4 @@ For data/listings/rave-generation-filterbank.md. Never shown on the site.
 - 2026-12-31 peer check against Pivot, DeeQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against AE600, AE400: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against NF575 Noise Filter, SEQ-S: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).

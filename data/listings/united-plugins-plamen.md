@@ -79,7 +79,7 @@ used_by:
   - who: "Lars Deutsch"
     what: "Used it on pizzicato violins and violas for a commercial, in a quote on the maker’s own page."
     source_url: https://unitedplugins.com/Plamen/
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 ---
 
 ## Summary

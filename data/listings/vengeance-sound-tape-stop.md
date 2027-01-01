@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2014-04"
 last_update_note: "No dated updates found; the maker’s page lists version 1.0.5 without a date"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: glitchy
     why: "Slows, stops and wobbles the sound."

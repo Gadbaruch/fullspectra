@@ -15,3 +15,4 @@ For data/listings/psp-audioware-psp-hertzrider2.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop (listings) from the discovery queue. Filed under effects/modulation from the maker’s product page.
+- 2027-01-01 peer check against PSP L’otary2: comparative claims searched by script, nothing to change (agent loop).

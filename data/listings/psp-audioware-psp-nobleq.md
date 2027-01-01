@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "Version 1.8.2 (KVR news, 28 Sep 2023, from search results); KVR lists 1.8.5, date not found"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: warm
     why: "A valve stage rounds off the output."

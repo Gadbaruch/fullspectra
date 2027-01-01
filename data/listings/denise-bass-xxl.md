@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2023-12"
 last_update_note: "Launch month; the current version 1.3 has no date on the downloads page"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: warm
   why: "Thickens the low end with added harmonics."

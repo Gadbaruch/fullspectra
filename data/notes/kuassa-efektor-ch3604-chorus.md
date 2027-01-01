@@ -13,3 +13,4 @@ For data/listings/kuassa-efektor-ch3604-chorus.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/modulation: the maker sells it as a chorus.
 - 2026-12-31 peer check against TAL-Chorus-LX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP HertzRider2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against PSP L’otary2: comparative claims searched by script, nothing to change (agent loop).

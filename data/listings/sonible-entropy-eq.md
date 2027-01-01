@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Year it was confirmed on sale; version 1.0.6 has no date in the changelog"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: detailed
     why: "Changes the noisy part of a sound in one band only."

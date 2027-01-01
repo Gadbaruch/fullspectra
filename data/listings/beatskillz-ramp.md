@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "Version III; the maker’s audio demo video is dated 28 October 2026"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: hands-on
     why: "Drag the points of the volume curve."

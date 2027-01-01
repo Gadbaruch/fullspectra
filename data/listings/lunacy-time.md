@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "No dated update was found; still on sale in December 2026"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: glitchy
     why: "Stops, reverses and reshuffles the sound in time."

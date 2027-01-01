@@ -14,3 +14,4 @@ For data/listings/nugen-audio-seq-s.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/eq-filter: NUGEN calls it a match and morph EQ.
 - 2026-12-31 peer check against proximity:EQ, entropy:EQ: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP McQ: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).

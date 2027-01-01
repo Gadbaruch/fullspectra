@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "1.1 (adds REF mode), offered on the maker’s page on 27 Dec 2026; no release date given"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: automatic
     why: "It keeps analysing the sound and adjusts the EQ by itself."

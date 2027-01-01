@@ -39,3 +39,4 @@ For data/listings/pasta-music-telescope-ranch-infinity-dreams.md. Never shown on
 - 2026-12-31 peer check against Efektor CH3604 Chorus: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-Chorus-LX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP HertzRider2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against PSP L’otary2: comparative claims searched by script, nothing to change (agent loop).

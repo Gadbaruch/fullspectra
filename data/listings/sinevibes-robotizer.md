@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "2.0.0, 26 Nov 2026 (Sinevibes updates page)"
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: glitchy
     why: "Chops the input into stuttering repeats."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "No dated update was found; still on sale in December 2026"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: aggressive
     why: "Made to push attacks forward."

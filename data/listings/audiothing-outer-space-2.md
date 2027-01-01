@@ -117,7 +117,7 @@ used_by:
 - who: "Matthew Sims, engineer and producer"
   what: "Recommends it on AudioThing’s page."
   source_url: "https://www.audiothing.net/effects/outer-space/"
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 ---
 
 ## Summary

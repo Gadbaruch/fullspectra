@@ -36,7 +36,7 @@ first_release_confidence: "high"
 last_update: "2023-02"
 last_update_note: "iPad version 2.0.1, 6 Feb 2023 (App Store); the desktop is at 2.0.2, undated"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: "high-level"
   why: "Each step is a knob or two and a menu of modes."

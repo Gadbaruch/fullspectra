@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Version 1.1, 8 April 2026 (Lese’s blog)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: experimental
     why: "Some distortions have no hardware counterpart."

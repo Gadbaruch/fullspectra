@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2025-02"
 last_update_note: "Version 1.6.2, 26 Feb 2025 (changelog; same version on the App Store)"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: "vintage"
     why: "Built to recreate the sound of old records and samplers."

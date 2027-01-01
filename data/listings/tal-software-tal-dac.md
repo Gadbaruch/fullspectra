@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2023-08"
 last_update_note: "Version 2.0.3, 16 Aug 2023, per the change log on TAL’s page"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: lo-fi
     why: "Lowers sample rate and bit depth."

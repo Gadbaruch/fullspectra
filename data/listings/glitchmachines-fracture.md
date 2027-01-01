@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "Version 1.4.0, dated from its user guide (3 May 2025)"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: glitchy
     why: "Repeats small slices of sound into stutters and robotic noises."

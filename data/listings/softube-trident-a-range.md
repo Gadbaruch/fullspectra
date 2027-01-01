@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Softube’s catalogue-wide version 2.6.49, 15 Dec 2026 (Softube release notes); nothing specific to this one found"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Models the EQ of a 1970s Trident console."

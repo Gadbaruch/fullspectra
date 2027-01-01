@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "1.4.0, 9 Jan 2023 (Cherry Audio version history)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Based on Roland’s Space Echo boxes."

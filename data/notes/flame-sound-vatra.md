@@ -43,3 +43,4 @@ For data/listings/flame-sound-vatra.md. Never shown on the site.
 - 2026-12-31 peer check against Plenum: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Fracture, Quadrant 2, Tape Stop: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dawesome LOVE 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Kuvert: comparative claims searched by script, nothing to change (agent loop).

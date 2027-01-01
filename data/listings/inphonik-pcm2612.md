@@ -26,7 +26,7 @@ first_release_confidence: high
 last_update: "2021-02"
 last_update_note: "Launch month; the later version 1.0.1 has no date in the release notes"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: chiptune
   why: "Copies the sample playback of the Sega Genesis sound chip."

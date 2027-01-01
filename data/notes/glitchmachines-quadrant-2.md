@@ -16,3 +16,4 @@ For data/listings/glitchmachines-quadrant-2.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: the maker calls it a modular effects processor.
 - 2026-12-31 peer check against Dawesome LOVE 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Kuvert: comparative claims searched by script, nothing to change (agent loop).

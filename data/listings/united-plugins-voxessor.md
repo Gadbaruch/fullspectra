@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2021-05"
 last_update_note: "Version 1.2, May 2021 (Rekkerd); no later dated change found"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: high-level
     why: "One dial and an amount replace a chain of plug-ins."

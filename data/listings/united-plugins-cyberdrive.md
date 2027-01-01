@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-09"
 last_update_note: "Version 1.1, which added effects such as pump and glitch (Synth Anatomy)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: aggressive
     why: "A whole category is called Doom."

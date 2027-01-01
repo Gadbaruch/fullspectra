@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: "2026-03"
 last_update_note: "1.2.1, March 2026 (file date of the maker’s demo download; the changelog gives no dates)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: transparent
   why: "Made to correct balance while keeping the original dynamics."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2019-10"
 last_update_note: "1.1.3, October 2019, the last entry in the maker’s release notes; its screenshots show 1.2.43"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: hands-on
     why: "Delay, modulation and effects share one window."

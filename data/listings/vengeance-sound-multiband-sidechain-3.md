@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2009-08"
 last_update_note: "No dated updates found; the maker’s page lists version 3.0.5 without a date"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: visual
     why: "The display draws the volume dip you hear."

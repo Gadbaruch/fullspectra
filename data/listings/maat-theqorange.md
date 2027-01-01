@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2018-12
 last_update_note: Launch month (Gearnews); the maker mentions a version 2 without a date
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: transparent
   why: Linear phase, with no colour added.

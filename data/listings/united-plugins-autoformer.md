@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "Version 5, December 2025 (Rekkerd)"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: automatic
     why: "Rides the level for you by listening ahead."

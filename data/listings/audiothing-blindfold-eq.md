@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-01"
 last_update_note: "Version 1.2, 19 Jan 2023 (changelog on the product page)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: educational
     why: "Trains you to judge an EQ by ear."

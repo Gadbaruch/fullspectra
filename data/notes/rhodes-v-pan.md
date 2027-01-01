@@ -35,3 +35,4 @@ For data/listings/rhodes-v-pan.md. Never shown on the site.
 - 2026-12-31 peer check against beatskillz-funkwolf: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against Trem Control: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-Chorus-LX: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against PSP L’otary2: comparative claims searched by script, nothing to change (agent loop).

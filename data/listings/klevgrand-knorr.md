@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2019-10"
 last_update_note: "iPad version 1.0.0, 15 Oct 2019 (App Store); the desktop version is 1.1.2, undated"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "One XY pad and three strengths."

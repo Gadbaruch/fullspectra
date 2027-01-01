@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-mcq.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop (listings) from the discovery queue. Filed under effects/eq-filter from the maker’s product page.
+- 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).

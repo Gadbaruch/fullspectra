@@ -13,3 +13,4 @@ For data/listings/kuassa-efektor-cp3603-compressor.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/compressors: the maker sells it as a compressor.
 - 2026-12-31 peer check against 4030 Retro Compressor, 6030 Ultimate Compressor, SPC2000, CompressorBank: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP VintageWarmer2, PSP FETpressor, PSP MasterComp, PSP BussPressor: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against BlueAsh SC-5: comparative claims searched by script, nothing to change (agent loop).

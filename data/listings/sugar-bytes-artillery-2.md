@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2008"
 last_update_note: "Year of the first review found; the site lists version 2.3.6 (native AAX for Apple Silicon) without a date"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: live
     why: "Made for firing effects by hand on stage."

@@ -17,7 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "iPad app 2.5.12, 18 Dec 2026 (App Store); the desktop version is at 2.2.9, undated"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: "aggressive"
     why: "Seven distortions and steep, resonant filters."

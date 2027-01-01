@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2021-06
 last_update_note: Launch month (Gearnews, 15 June 2021); no later version date found
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: vintage
   why: Behaves like an old tape echo, wear included.

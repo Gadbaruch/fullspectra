@@ -15,3 +15,4 @@ For data/listings/wave-alchemy-tapewave.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: the maker calls it a cassette tape plug-in; its cassette and ageing focus puts it with the lo-fi tools rather than saturation.
 - 2026-12-31 peer check against TAL-DAC: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against FutzBox: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against DAW Cassette: comparative claims searched by script, nothing to change (agent loop).

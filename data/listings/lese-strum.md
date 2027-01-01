@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Sidechain support for some controls, and fixes (Lese blog, 3 August 2026)"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: experimental
     why: "Goes from plain echoes to strummed and filter-like sounds."

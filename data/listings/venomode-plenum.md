@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "Released 12 October 2026; the current version is 1.0.1"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "Two knobs for each of its six effects."

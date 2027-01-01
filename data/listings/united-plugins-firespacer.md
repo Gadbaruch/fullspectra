@@ -87,7 +87,7 @@ used_by:
   - who: "Zardonic, DJ and producer"
     what: "Quoted as an endorser on United Plugins’ page."
     source_url: https://unitedplugins.com/FireSpacer/
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 ---
 
 ## Summary

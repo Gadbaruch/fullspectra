@@ -14,3 +14,4 @@ For data/listings/vengeance-sound-multiband-sidechain-3.md. Never shown on the s
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/gates-de-essers-shapers: its job is ducking in time with the beat; the other duckers are here.
 - 2026-12-31 peer check against DE555 Advanced De-Esser: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Silencer: comparative claims searched by script, nothing to change (agent loop).
