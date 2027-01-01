@@ -28,7 +28,7 @@ first_release_confidence: high
 last_update: "2023-04"
 last_update_note: "1.1.1, April 2023 (file date of the maker’s CUT demo download; the changelog gives no dates)"
 added: 2026-12-31
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: educational
   why: "REF is made for learning how records are cut."

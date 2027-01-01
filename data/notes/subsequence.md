@@ -13,3 +13,4 @@ For data/listings/subsequence.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Audio & analysis libraries, next to isobar, the closest tool. Live coding was the alternative: patterns can be edited while they play.
+- 2027-01-01 peer check against DaisySP, JSyn, RustySynth and SoundFlow: comparative claims searched, nothing to change (agent loop).

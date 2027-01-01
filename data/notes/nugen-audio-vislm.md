@@ -17,3 +17,4 @@ For data/listings/nugen-audio-vislm.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/metering-analysis: NUGEN calls it a loudness meter.
 - 2026-12-31 peer check against true:balance, true:level: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Prism (Boof2015): comparative claims searched, nothing to change (agent loop).

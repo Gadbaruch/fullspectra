@@ -18,7 +18,7 @@ first_release_confidence: "low"
 last_update: "2026-11"
 last_update_note: "Feed of new patches added, 11 Nov 2026 (GitHub); no numbered releases"
 added: 2026-12-27
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - {"k": "generative", "why": "Many shared patches play on by themselves, with random choices."}
   - {"k": "low-level", "why": "Sounds are built from oscillators, triggers and envelopes in code."}

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Goodhertz 3.15.0, 20 November 2026 (downloads page)"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: visual
     why: "A moving graph shows level against your target."

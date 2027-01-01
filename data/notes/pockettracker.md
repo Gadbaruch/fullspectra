@@ -18,3 +18,4 @@ For data/listings/pockettracker.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Trackers: the maker calls it a music tracker.
 - 2026-12-27 differentiators checked against new peer protrekkr
 - 2026-12-28 peer check against choochootracker: differentiators read, nothing to change (agent loop).
+- 2027-01-01 peer check against BambooTracker: comparative claims searched, nothing to change (agent loop).

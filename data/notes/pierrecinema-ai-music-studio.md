@@ -15,3 +15,4 @@ For data/listings/pierrecinema-ai-music-studio.md. Never shown on the site.
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under New & experimental, next to Ultimate Music Studio: it leads with AI song making. Full DAWs was the alternative.
 - 2026-12-30 peer check against hot-step-cpp: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Blokkily: comparative claims searched, nothing to change (agent loop).

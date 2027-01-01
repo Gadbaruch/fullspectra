@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Screenshots updated to 1.01 on the product page in Dec 2026; no changelog found"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: gritty
     why: "Resonant acid filter with overdrive and a pedal-style distortion."

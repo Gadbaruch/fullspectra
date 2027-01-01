@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2024-05
 last_update_note: Launch month (Gearnews, 14 May 2024); no later version date found
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: Recreates the OSCar, a British synth from 1983.

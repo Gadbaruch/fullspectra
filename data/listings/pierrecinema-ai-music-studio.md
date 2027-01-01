@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.0.215, 28 December 2026 (GitHub); new builds come out almost daily
 added: 2026-12-28
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
 - k: generative
   why: Makes songs, loops and band parts from a description.

@@ -24,6 +24,7 @@ first_release_confidence: medium
 last_update: 2026-04
 last_update_note: Version 5.1.5, 7 April 2026 (maker’s changelog)
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: warm
     why: Modelled on an analogue polysynth from 1982.

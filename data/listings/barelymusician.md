@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v0.8.6, 26 December 2026 (GitHub releases)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: real-time
     why: "Music reacts while a game or app runs."

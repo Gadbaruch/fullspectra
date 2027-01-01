@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2026-09
 last_update_note: Version 0.7.2, 26 September 2026 (GitHub)
 added: 2026-12-28
+peers_checked: 2027-01-01
 keywords:
 - k: generative
   why: Euclidean rhythms, cellular automata, L-systems and Markov chains write the notes.

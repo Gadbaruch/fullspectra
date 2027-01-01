@@ -27,3 +27,4 @@ For data/listings/klystrack.md. Never shown on the site.
 - 2026-12-27 peer check against PocketTracker: comparative claims searched, nothing to change (agent loop).
 - 2026-12-27 differentiators checked against new peer protrekkr
 - 2026-12-28 peer check against choochootracker: differentiators read, nothing to change (agent loop).
+- 2027-01-01 peer check against BambooTracker: comparative claims searched, nothing to change (agent loop).

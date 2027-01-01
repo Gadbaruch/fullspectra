@@ -12,3 +12,4 @@ For data/listings/cherry-audio-surrealistic-mg-1-plus.md. Never shown on the sit
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under analog-style: a model of an analogue synth.
+- 2027-01-01 peer check against JS80P, Synth1X and PRO8: comparative claims searched, nothing to change (agent loop).

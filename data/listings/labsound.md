@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-08"
 last_update_note: "Code changes on 7 Aug 2026 (GitHub); last tagged release v1.2.0, 7 Feb 2023"
 added: 2026-12-27
-peers_checked: 2026-12-28
+peers_checked: 2027-01-01
 keywords:
   - k: low-level
     why: "A C++ engine you build into your own program."

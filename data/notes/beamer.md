@@ -13,3 +13,4 @@ For data/listings/beamer.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under code/plugin-app-frameworks: the README calls it “a Rust framework for building Audio Unit (AU) and VST audio plugins”.
+- 2027-01-01 peer check against NPlug: comparative claims searched, nothing to change (agent loop).

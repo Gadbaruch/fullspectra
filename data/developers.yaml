@@ -9404,3 +9404,114 @@ ear-candy-technologies:
   about: "Effect plug-ins from a team that began as audio engineering students in Mexico City."
   checked: false
   source: https://earcandytech.com/about
+
+alienmind:
+  name: alienmind
+  site: https://www.strdltn.com
+  kind: indie
+  size: solo
+  about: Makes strdltn, a live-coding DAW built on Strudel.
+  checked: false
+  source: https://github.com/alienmind
+
+bambootracker-contributors:
+  name: BambooTracker contributors
+  site: https://bambootracker.github.io/BambooTracker/
+  kind: open-source
+  about: Volunteers around a YM2608 tracker started by Rerrah in Tokyo.
+  checked: false
+  source: https://github.com/BambooTracker/BambooTracker
+
+boof2015:
+  name: Boof2015
+  site: https://astramusic.dev
+  kind: indie
+  size: solo
+  about: Makes the Astra music player and the Prism meters.
+  checked: false
+  source: https://github.com/Boof2015
+
+attila-m-magyar:
+  name: Attila M. Magyar
+  site: https://attilammagyar.github.io/js80p/
+  kind: indie
+  based: Budapest, Hungary
+  size: solo
+  about: Software developer and hobby guitarist; makes the JS80P synth.
+  checked: false
+  source: https://github.com/attilammagyar
+
+yasuyuki-baba:
+  name: Yasuyuki Baba
+  site: https://github.com/yasuyuki-baba
+  kind: indie
+  size: solo
+  about: Makes Synth1X, a synth that plays Synth1 patches.
+  checked: false
+  source: https://github.com/yasuyuki-baba
+
+mtzvfilm:
+  name: mtzvfilm
+  site: https://github.com/mtzvfilm
+  kind: indie
+  size: solo
+  about: Makes PRO8, a model of the Behringer PRO-800.
+  checked: false
+  source: https://github.com/mtzvfilm/PRO8
+
+andrew-k-fader:
+  name: Andrew K. Fader
+  site: https://andrewfader.com
+  kind: indie
+  based: New York, USA
+  size: solo
+  about: Makes Blokkily and a few CLAP synths.
+  checked: false
+  source: https://github.com/andrewfader
+
+electrosmith:
+  name: Electrosmith
+  site: https://daisy.audio
+  kind: company
+  about: Makes Daisy, a board for building pedals and synths, and its sound library.
+  checked: false
+  source: https://daisy.audio
+
+phil-burk:
+  name: Phil Burk
+  site: https://www.softsynth.com/
+  kind: indie
+  based: United States
+  size: solo
+  about: Long-time music software developer, behind JSyn and PortAudio work.
+  checked: false
+  source: https://github.com/philburk
+
+alexandre-mutel:
+  name: Alexandre Mutel
+  site: https://xoofx.github.io
+  kind: indie
+  based: Grenoble, France
+  size: solo
+  about: .NET developer known as xoofx; makes NPlug.
+  checked: false
+  source: https://github.com/xoofx
+
+nobuaki-tanaka:
+  name: Nobuaki Tanaka
+  site: https://github.com/sinshu
+  kind: indie
+  based: Japan
+  size: solo
+  about: Writes SoundFont players as code libraries.
+  checked: false
+  source: https://github.com/sinshu
+
+lsxprime:
+  name: LSXPrime
+  site: https://github.com/LSXPrime
+  kind: indie
+  size: solo
+  about: Ahmed Abdallah’s GitHub name; makes the SoundFlow audio engine.
+  checked: false
+  source: https://github.com/LSXPrime

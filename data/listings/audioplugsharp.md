@@ -28,7 +28,7 @@ keywords:
 - k: educational
   why: Five commented example projects go from a gain knob to a small MIDI synth.
 differentiators:
-- text: The only framework in this category for C# and .NET.
+- text: "For C# and .NET, and builds CLAP plug-ins as well as VST3 from the same project."
 - text: Makes an editor from your plug-in’s parameters if you don’t write one; your own can use UILayout, or WPF on Windows only.
 - text: Its standalone runner loads your plug-in as an app, with ASIO, ALSA or JACK audio and a readout of how busy the plug-in is.
 - text: People who use your plug-in need the .NET 10 runtime installed, and there is no Mac build.
@@ -64,7 +64,7 @@ approved_by:
 - claude
 approved_on: '2026-12-25'
 added: '2026-12-25'
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 ---
 
 ## Summary

@@ -18,3 +18,4 @@ For data/listings/maat-2bc-multicorr.md. Never shown on the site.
 - 2026-12-31 peer check against Sub Ninja: differentiators read, nothing to change (agent loop).
 - 2026-12-31 peer check against Decibel: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TDR SimuLathe: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Prism (Boof2015): comparative claims searched, nothing to change (agent loop).

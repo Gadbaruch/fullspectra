@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "Version 1.0.5, 9 March 2025 (sonible changelog)"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: visual
     why: "Draws your mix as a line over a shaded target zone."

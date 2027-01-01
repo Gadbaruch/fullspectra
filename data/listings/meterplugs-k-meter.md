@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2020"
 last_update_note: "Low confidence: version 1.7.6 has no date; it runs on Apple silicon, so 2020 at the earliest"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: hardware-like
     why: "A wood panel with knobs and switches, like a rack meter."

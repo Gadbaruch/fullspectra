@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "Repository changes on 13 Dec 2026 (GitHub)"
 added: 2026-12-24
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: "live"
     why: "Edits are compiled while the music plays and switched in on the next bar."

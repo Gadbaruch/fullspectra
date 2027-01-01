@@ -29,3 +29,4 @@ For data/listings/aubio.md. Never shown on the site.
 - 2026-12-28 peer check against musicaiz: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against Brickworks: comparative claims searched, nothing to change (agent loop).
 - 2026-12-28 peer check against subsequence: differentiators read, nothing to change (agent loop).
+- 2027-01-01 peer check against DaisySP, JSyn, RustySynth and SoundFlow: comparative claims searched, nothing to change (agent loop).

@@ -13,3 +13,4 @@ For data/listings/choochootracker.md. Never shown on the site.
 
 ## History
 - 2026-12-28 created and published by the agent loop (listings) from the scout queue. Filed under Trackers: the maker calls it a music tracker.
+- 2027-01-01 peer check against BambooTracker: comparative claims searched, nothing to change (agent loop).

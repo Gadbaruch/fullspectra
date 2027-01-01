@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Code last changed 24 Dec 2026 (GitHub); package 0.1.18 is from March 2026"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: live
     why: "Sets change while they play."

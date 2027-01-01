@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Last change on 29 December 2026; v0.2.4 is from July (GitHub)"
 added: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: low-level
     why: "You write the sound processing in Rust."

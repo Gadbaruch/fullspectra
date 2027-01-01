@@ -14,3 +14,4 @@ For data/listings/cherry-audio-rhodes-chroma.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/synths/analog-style: a model of a 1982 analogue polysynth.
 - 2026-12-31 peer check against Surrealistic MG-1 Plus, GX-80, P-10: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against JS80P, Synth1X and PRO8: comparative claims searched, nothing to change (agent loop).

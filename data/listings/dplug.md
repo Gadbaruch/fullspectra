@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "The only framework here for the D programming language."
   - text: "Exports VST3, AU, AAX, CLAP, LV2 and, on Windows, FL Studio's native format."
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "Pitched as lightweight, easy to set up and low maintenance."

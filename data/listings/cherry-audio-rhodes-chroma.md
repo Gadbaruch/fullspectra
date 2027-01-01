@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Renamed Rhodes Chroma in October 2024; no dated update found since"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Recreates a polysynth sold from 1982 to 1984."

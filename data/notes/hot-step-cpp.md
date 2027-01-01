@@ -15,3 +15,4 @@ For data/listings/hot-step-cpp.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under workstations/new-experimental: a finished app that runs several models, so not Code › AI music models.
+- 2027-01-01 peer check against Blokkily: comparative claims searched, nothing to change (agent loop).

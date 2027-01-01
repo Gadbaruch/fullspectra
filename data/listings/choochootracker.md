@@ -23,6 +23,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 1.0.28 beta, 18 December 2026 (GitHub)
 added: 2026-12-28
+peers_checked: 2027-01-01
 keywords:
 - k: hands-on
   why: Built for buttons and joysticks, which can bend sounds as you play.

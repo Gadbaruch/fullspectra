@@ -21,3 +21,4 @@ For data/listings/clap.md. Never shown on the site.
 - 2026-12-25 differentiators checked against the new AudioPlugSharp: still hold (agent loop).
 - 2026-12-30 peer check against barelymusician: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against beamer: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against NPlug: comparative claims searched, nothing to change (agent loop).

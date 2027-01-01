@@ -22,7 +22,7 @@ differentiators:
   - text: "A tracker designed for the Steam Deck’s gamepad, in the line of LSDJ and the Dirtywave M8."
   - text: "16 tracks, three FX lanes per row and 24 synth engines on the open-source Plaits voice."
   - text: "WAV sampling, wavetables and insert effects."
-peers_checked: 2026-12-28
+peers_checked: 2027-01-01
 keywords:
   - k: hands-on
     why: "Played on a gamepad."

@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Written in Rust, and builds VST3 and CLAP on Mac, Windows and Linux."
   - text: "In maintenance mode, with a community fork continuing."
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "Aims to remove 'unnecessary ceremony' with a simple, stateful plugin API."

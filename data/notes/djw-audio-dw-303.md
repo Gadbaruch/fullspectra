@@ -31,3 +31,4 @@ For data/listings/djw-audio-dw-303.md. Never shown on the site.
 - 2026-12-31 peer check against Vacuum Pro, MPowerSynth: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against TAL-U-NO-LX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Rhodes Chroma: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against JS80P, Synth1X and PRO8: comparative claims searched, nothing to change (agent loop).

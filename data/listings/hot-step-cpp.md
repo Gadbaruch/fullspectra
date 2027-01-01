@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v1.7.1, 26 December 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: generative
     why: "Writes songs from a style description and lyrics."

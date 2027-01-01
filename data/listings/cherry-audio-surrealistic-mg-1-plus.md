@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "1.4.0 build 67, 15 Dec 2022 (Cherry Audio version history)"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: vintage
     why: "Recreates a RadioShack synth from the early 1980s."

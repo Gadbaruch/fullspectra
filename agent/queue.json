@@ -34363,7 +34363,8 @@
    "score": 2,
    "status": "queued",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 1 Jan 2027: price unclear. v3.0 (18 Dec 2026) says it is free to download with a one-time Scythe Pro purchase, but the US App Store still charges $4.99 (Pro Unlock shown at $5.99) and plastaq.com says $4.99 once. List when the store and site agree"
   },
   {
    "name": "BambooTracker",
@@ -34374,9 +34375,10 @@
     "https://github.com/BambooTracker/BambooTracker"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "bambootracker"
   },
   {
    "name": "Prism",
@@ -34387,9 +34389,10 @@
     "https://github.com/Boof2015/prism"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "boof2015-prism"
   },
   {
    "name": "strdltn",
@@ -34400,9 +34403,10 @@
     "https://github.com/alienmind/strdltn"
    ],
    "score": 5,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "strdltn"
   },
   {
    "name": "Blokkily",
@@ -34413,9 +34417,10 @@
     "https://github.com/andrewfader/blokkily"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "blokkily"
   },
   {
    "name": "JS80P",
@@ -34426,9 +34431,10 @@
     "https://github.com/attilammagyar/js80p"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "js80p"
   },
   {
    "name": "DaisySP",
@@ -34439,9 +34445,10 @@
     "https://github.com/daisyaudio/DaisySP"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "daisysp"
   },
   {
    "name": "EEGsynth",
@@ -34465,9 +34472,10 @@
     "https://github.com/mtzvfilm/PRO8"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "mtzvfilm-pro8"
   },
   {
    "name": "JSyn",
@@ -34478,9 +34486,10 @@
     "https://github.com/philburk/jsyn"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "jsyn"
   },
   {
    "name": "SoundFlow",
@@ -34491,9 +34500,10 @@
     "https://github.com/LSXPrime/SoundFlow"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "soundflow"
   },
   {
    "name": "Bulka",
@@ -34517,9 +34527,10 @@
     "https://github.com/xoofx/NPlug"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "nplug"
   },
   {
    "name": "Synth1X",
@@ -34530,9 +34541,10 @@
     "https://github.com/yasuyuki-baba/synth1x"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "synth1x"
   },
   {
    "name": "Stratawright",
@@ -34556,9 +34568,10 @@
     "https://github.com/sinshu/rustysynth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "rustysynth"
   },
   {
    "name": "Patch Grid",

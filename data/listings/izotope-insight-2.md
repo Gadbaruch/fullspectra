@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "2.7.0 (6 Nov 2026), from the iZotope release notes; the first Insight dates from 2012"
 added: 2026-12-26
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: "visual"
     why: "Everything it does is a picture of the sound, up to a 3D spectrogram."

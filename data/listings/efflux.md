@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Code updated 16 Dec 2026 (GitHub); the latest numbered version is 3.1.1, May 2025"
 added: 2026-12-17
-peers_checked: 2026-12-28
+peers_checked: 2027-01-01
 keywords:
   - k: chiptune
     why: "Simple oscillators and drawn waveforms, entered in a tracker grid."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Version 1.1.1: Apple silicon support and VST3 (AIR’s product page)"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: warm
     why: "Tube stages colour every part of the signal path."

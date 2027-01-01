@@ -4,7 +4,7 @@ status: approved
 group: genres
 premise: "Square waves, tiny samples and old sound chips. Nearly all of it free."
 how_picked: "Browser tools and trackers for writing within old-hardware limits, an easy way into game soundtracks, and two free crushers to make anything sound 8-bit. Everything here is free, except SunVox on phones."
-updated: 2026-12-30
+updated: 2027-01-01
 sections:
   - heading: In the browser
     picks:
@@ -22,8 +22,8 @@ sections:
         why: "A free tracker that emulates sound chips from classic consoles and computers, within their real limits, and exports for the original hardware."
       - tool: milkytracker
         why: "A free FastTracker II-style tracker with a built-in synth for making samples from scratch. Runs on many older platforms too."
-      - tool: openmpt
-        why: "A free Windows tracker based on ModPlug that edits Impulse, FastTracker and ProTracker modules, and hosts VST plugins."
+      - tool: bambootracker
+        why: "A free tracker for the FM chip in NEC’s PC-88 and PC-98 computers, the sound of old Japanese PC games. Exports VGM and S98 files."
       - tool: famistudio
         why: "A free NES editor with a modern piano roll and every expansion chip."
   - heading: Game soundtracks

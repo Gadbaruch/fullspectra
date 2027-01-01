@@ -31,3 +31,4 @@ For data/listings/renoise.md. Never shown on the site.
 - 2026-12-27 differentiators checked against new peer protrekkr
 - 2026-12-28 peer check against choochootracker: differentiators read, nothing to change (agent loop).
 - 2026-12-29 critic: `modular` replaced by `low-level` (effect chains don’t make a tool modular); repeated reason for `experimental` rewritten; image description corrected (no mixer in the picture); “used by” added from Renoise’s own artists page, only for people whose text says they use it (it also lists Venetian Snares, Richard Devine and others without saying so) (agent loop).
+- 2027-01-01 peer check against BambooTracker: comparative claims searched, nothing to change (agent loop).

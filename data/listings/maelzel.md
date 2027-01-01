@@ -42,7 +42,7 @@ community:
     - {type: "Forum", status: "none-found"}
   channels:
     - {label: "GitHub", url: "https://github.com/gesellkammer/maelzel"}
-peers_checked: 2026-12-28
+peers_checked: 2027-01-01
 tags: []
 industry_use: "none found"
 risk_label: "none"
