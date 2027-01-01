@@ -13,3 +13,4 @@ For data/listings/relab-maselec-mea-2.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the queue; filed under effects/eq-filter: Relab calls it a mastering-grade stereo EQ.
+- 2027-01-02 peer check against RSPhaseShifter, SantaCruzEQ: comparative claims searched by script, nothing to change (agent loop).

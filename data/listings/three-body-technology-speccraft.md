@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "The maker’s page shows version 1.3, which has a zero-latency mode; its release date was not found"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "Finds ringing frequencies and moves its own threshold."

@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A detailed early reflections simulator with room modelling."
   - text: "Sets the source's distance in the room."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Natural acoustic spaces."

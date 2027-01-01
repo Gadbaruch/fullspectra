@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Models the 1176 with Softube, adding a sidechain input and a dry knob for parallel compression."
   - text: "Very fast attack and a punchy, present tone for drums, vocals and limiting."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: none found
 risk_label: none

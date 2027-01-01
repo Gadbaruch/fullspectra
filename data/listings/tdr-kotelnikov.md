@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-03"
 last_update_note: "1.6.7, March 2026 (file date of the maker’s download; the changelog gives no dates)"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Made to reduce dynamics while keeping the tone and punch of the source."

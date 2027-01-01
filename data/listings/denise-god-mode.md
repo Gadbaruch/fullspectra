@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2020"
 last_update_note: "v1.3 on the legacy downloads page; its date isn't given, so this is the release year"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Its Tape drive imitates the smooth saturation of old tape machines."

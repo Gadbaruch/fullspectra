@@ -30,7 +30,7 @@ keywords:
     why: "Pick a model."
   - k: lightweight
     why: "A small plugin."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

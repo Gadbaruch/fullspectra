@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "1.0.6, June 2026 (file date of the maker’s demo download; the changelog gives no dates)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: transparent
   why: "Acts on content above hearing, to prevent distortion rather than add tone."

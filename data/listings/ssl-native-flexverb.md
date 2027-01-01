@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2018-10
 last_update_note: Launch with SSL Native 6.1 (Gearnews, 18 Oct 2018); Apple silicon support came later, date not found
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: detailed
   why: Separate early and late reflections, a six-band EQ and decay by frequency.

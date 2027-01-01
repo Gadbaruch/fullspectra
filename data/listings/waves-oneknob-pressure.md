@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob, from light parallel-style compression to heavy squashing."
   - text: "Aimed at loops and drum buses."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: gritty
     why: "Heavy squashing at the top of the range."

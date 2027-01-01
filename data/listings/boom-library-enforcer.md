@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2022-05"
 last_update_note: "1.2.9, May 2022 (maker’s changelog)"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: aggressive
     why: "Made to add punch and weight."

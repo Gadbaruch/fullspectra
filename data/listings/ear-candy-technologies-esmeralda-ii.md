@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2025-11"
 last_update_note: "No dated update found; this repeats the first-release estimate"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Goes from tight rooms to long halls."

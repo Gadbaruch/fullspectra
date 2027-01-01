@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "Launch month (Sound On Sound, 22 May 2025); no dated changelog found"
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "A black panel with wooden sides, after a 1970s unit."

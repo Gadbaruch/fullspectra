@@ -19,7 +19,7 @@ first_release_confidence: "high"
 last_update: "2026"
 last_update_note: "Version 1.2.0 is current (maker’s version page, no date given)"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - {"k": "visual", "why": "Every track’s spectrum in one coloured graph."}
   - {"k": "lightweight", "why": "Made to sit on every track, with low CPU and memory use."}

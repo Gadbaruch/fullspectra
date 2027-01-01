@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-08"
 last_update_note: "Manual dated 10 Aug 2026; the maker’s GitHub had later uploads, up to 15 Dec 2026, without notes"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - {"k": "aggressive", "why": "Pushed hard, the signal runs through a curve up to 16 times and folds back."}
   - {"k": "gritty", "why": "A germanium-style overdrive sits in front of the shaper."}

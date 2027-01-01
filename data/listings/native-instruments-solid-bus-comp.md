@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "A console-style bus compressor with a dry knob for parallel compression."
   - text: "A sidechain input, aimed at gluing drum groups and whole mixes."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Glue compression for mix buses."

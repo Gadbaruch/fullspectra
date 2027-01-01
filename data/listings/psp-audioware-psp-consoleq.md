@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: 2023-10
 last_update_note: Version 2 (Sound On Sound, 11 Oct 2023)
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: hardware-like
   why: A cream panel with coloured console knobs.

@@ -26,7 +26,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "RX 12.1.0 on 15 Oct 2026 (release notes); RX 12.0.0 came out on 28 Apr 2026"
 added: 2026-12-09
-peers_checked: 2026-12-30
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "You select and repair problems directly in the spectrogram, down to a single squeak or siren."

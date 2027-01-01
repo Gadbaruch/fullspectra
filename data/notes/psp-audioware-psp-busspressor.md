@@ -14,3 +14,4 @@ For data/listings/psp-audioware-psp-busspressor.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop (listings) from the discovery queue. Filed under effects/dynamics/compressors from the maker’s product page.
 - 2027-01-01 peer check against BlueAsh SC-5: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Soul Squash: comparative claims searched by script, nothing to change (agent loop).

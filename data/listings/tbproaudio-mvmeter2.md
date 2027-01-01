@@ -16,6 +16,7 @@ first_release_confidence: low
 last_update: "2026-12"
 last_update_note: "v2.7.4, 22 December 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "Looks and moves like a studio needle meter."

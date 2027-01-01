@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "15+ distortion types, band splitting and nine effects, all blended from one circular XY pad."
   - text: "Built for moving, modulated distortion rather than a static drive."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: gritty
     why: "Multi-stage distortion with 15+ distortion types."

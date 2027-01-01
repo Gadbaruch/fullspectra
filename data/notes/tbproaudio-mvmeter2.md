@@ -12,3 +12,4 @@ For data/listings/tbproaudio-mvmeter2.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it a “Multivariable meter”.
+- 2027-01-02 peer check against 2BusControl, GŌN: comparative claims searched by script, nothing to change (agent loop).

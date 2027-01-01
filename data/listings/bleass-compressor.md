@@ -72,7 +72,7 @@ mentions:
     date: "2022-07"
     note: "Review of a simple compressor with a filtered, external sidechain, suited to pumping effects."
 used_by: []
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

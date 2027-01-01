@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-09"
 last_update_note: "Launch month; no later dated change found"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Clashes glow red and yellow on the spectrum."

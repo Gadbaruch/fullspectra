@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-07"
 last_update_note: "Released July 2024 (Sound On Sound); KVR lists version 1.1.0 with no date"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: realistic
     why: "Sound On Sound found it strongest at believable real spaces, small and large."

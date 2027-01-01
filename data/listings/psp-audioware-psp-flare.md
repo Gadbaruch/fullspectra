@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-05"
 last_update_note: "Launch month (Sound On Sound, 9 May 2024); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Evens out level without sounding squeezed."

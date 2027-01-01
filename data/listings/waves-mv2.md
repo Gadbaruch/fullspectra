@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Two faders: one pushes loud peaks down, the other lifts quiet detail up."
   - text: "A fast way to even out vocals, bass and drums."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Evens out levels in both directions."

@@ -21,7 +21,7 @@ differentiators:
   - text: "Free, and uses IHNY-2's compression algorithm."
   - text: "One XY pad sets compression and dry/wet together; nearly every other control is removed."
   - text: "Made to pump and smash on purpose, not to be subtle."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [funky-design]
 keywords:
   - k: aggressive

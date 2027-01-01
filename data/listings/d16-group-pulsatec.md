@@ -88,7 +88,7 @@ used_by:
 - who: Robert Babicz
   what: Says it went straight into his workflow, in a quote on the maker’s page.
   source_url: https://d16.pl/pulsatec
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

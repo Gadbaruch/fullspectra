@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Version 2, dated by Slate Digital’s product page (Oct 2024); first release is the original Infinity EQ"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Slate describes a clean EQ whose filters add no distortion."

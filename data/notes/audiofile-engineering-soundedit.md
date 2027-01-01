@@ -15,3 +15,4 @@ For data/listings/audiofile-engineering-soundedit.md. Never shown on the site.
 - 2026-12-27 created and published by the agent loop from the queue; filed under Audio editors: the maker calls it "an audio editor you can play".
 - 2026-12-29 peer check against DEBIRD: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Batch Pro 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against MtG: comparative claims searched by script, nothing to change (agent loop).

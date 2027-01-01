@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Version 2.1.5 (a MOTU forum post in search results; the exact day is unclear)"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "Seven filters with wide frequency and width ranges."

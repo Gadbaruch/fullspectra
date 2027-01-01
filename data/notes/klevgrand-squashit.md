@@ -14,3 +14,4 @@ For data/listings/klevgrand-squashit.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Saturation & distortion from the maker’s “Multi-Band Distortion”.
 - 2027-01-01 peer check against CR-1, Oxygen, Sapphire Drive, Tape Vibe: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).

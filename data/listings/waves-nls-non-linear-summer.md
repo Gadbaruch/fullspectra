@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Analogue console summing: one instance per track plus one on the mix bus."
   - text: "Three modelled consoles with over 100 individually modelled channels."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

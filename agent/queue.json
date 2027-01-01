@@ -30785,8 +30785,9 @@
     "https://kilohearts.com/products/faturator"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-faturator"
   },
   {
    "name": "Shaper Table",
@@ -30797,8 +30798,9 @@
     "https://kilohearts.com/products/shaper_table"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "kilohearts-shaper-table"
   },
   {
    "name": "Soul Squash",
@@ -30809,8 +30811,9 @@
     "https://tone-empire.com/shop/soulsquash/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tone-empire-soul-squash"
   },
   {
    "name": "REPLX-1",
@@ -30821,8 +30824,9 @@
     "https://tone-empire.com/shop/replx1/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tone-empire-replx-1"
   },
   {
    "name": "Voltczar",
@@ -30833,8 +30837,9 @@
     "https://tone-empire.com/shop/voltczar/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tone-empire-voltczar"
   },
   {
    "name": "TM700",
@@ -30845,8 +30850,9 @@
     "https://tone-empire.com/shop/tm700/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tone-empire-tm700"
   },
   {
    "name": "APX 351",
@@ -30857,8 +30863,9 @@
     "https://tone-empire.com/shop/apx-351/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "tone-empire-apx-351"
   },
   {
    "name": "SantaCruzEQ",
@@ -30869,8 +30876,9 @@
     "https://www.maat.digital/santacruzeq/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "maat-santacruzeq"
   },
   {
    "name": "GŌN",
@@ -30881,8 +30889,9 @@
     "https://www.maat.digital/gon/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "maat-gon"
   },
   {
    "name": "RSPhaseShifter",
@@ -30893,8 +30902,9 @@
     "https://www.maat.digital/rsphaseshifter/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "maat-rsphaseshifter"
   },
   {
    "name": "MtG",
@@ -30905,8 +30915,9 @@
     "https://www.maat.digital/mtg/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "maat-mtg"
   },
   {
    "name": "2BusControl",
@@ -30917,8 +30928,9 @@
     "https://www.maat.digital/2buscontrol/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "maat-2buscontrol"
   },
   {
    "name": "The Wall",

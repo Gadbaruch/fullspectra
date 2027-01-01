@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Modelled on a one-off NEOLD unit built around rare blue Arcturus vacuum tubes."
   - text: "For vintage tube saturation and lo-fi texture on tracks or whole mixes."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

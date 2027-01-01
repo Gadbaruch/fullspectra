@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-05"
 last_update_note: "Version 2.11, 11 May 2026 (KVR and Rekkerd dates, seen in search results)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Its overload is made to behave like analogue tape."

@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Goodhertz 3.15.0, 20 Nov 2026 (downloads page), added presets for VCME"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Compresses without changing the frequency balance, unlike the original Vulf Compressor."

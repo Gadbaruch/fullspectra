@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Update for current macOS and Windows, with VST3 (Sound On Sound, 10 Nov 2026)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "A console strip with coloured knobs and switches."

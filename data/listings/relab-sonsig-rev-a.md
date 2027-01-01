@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2022-11"
 last_update_note: "Version 1.1.2; installer file dated 28 Nov 2022"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Dense tails with ensemble movement."

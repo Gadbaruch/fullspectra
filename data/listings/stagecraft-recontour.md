@@ -31,7 +31,7 @@ differentiators:
   - text: "Two curves can be stored and morphed between, and automating the morph makes the effect change through a song."
   - text: "A band selector limits it to part of the spectrum, such as only the lows of a kick."
   - text: "Every parameter can be moved by an envelope follower, an ADSR, an LFO or a step sequencer."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: none found
 risk_label: none

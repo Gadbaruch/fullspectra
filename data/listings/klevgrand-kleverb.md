@@ -36,7 +36,7 @@ first_release_confidence: high
 last_update: 2021-09
 last_update_note: iOS 1.1.1, 17 Sep 2021 (App Store); desktop is now at 1.1.3, with no date given
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: Tails up to 25 seconds, with modulation.

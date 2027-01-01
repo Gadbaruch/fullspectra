@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2024-12
 last_update_note: Version 2 (Sound on Sound, 13 Dec 2024)
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: spacey
     why: Modes such as Gigathedral, Shimmer and Freeze.

@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: v0.5.0, 11 December 2026 (GitHub releases); its files are still named beta
 added: &id001 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: visual
   why: Eight scopes and meters you arrange into a rack.

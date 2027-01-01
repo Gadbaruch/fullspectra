@@ -52,7 +52,7 @@ mentions:
   - {"outlet": "Sound On Sound", "title": "Open Compressor: Debut plug-in from Woodstock Audio", "url": "https://www.soundonsound.com/news/open-compressor-debut-plug-woodstock-audio", "date": "2025-10", "note": "Launch news with the feature list."}
   - {"outlet": "Recording Magazine", "title": "Woodstock Audio Debuts with Multipurpose Compressor Plugin", "url": "https://www.recordingmag.com/news/woodstock-audio-debuts-with-multipurpose-compressor-plugin/", "date": "2025-10", "note": "Launch announcement, with the founder on why it was made."}
 used_by: []
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

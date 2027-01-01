@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.2, announced for IBC, September 2026 (Mix)"
 added: 2026-12-23
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "visual"
     why: "Green, yellow and red zones along a scrolling history graph."

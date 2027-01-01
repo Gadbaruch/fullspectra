@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-05"
 last_update_note: "No changelog found; this is the first month it was seen"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "A row of knobs, one per band, after an analog EQ."

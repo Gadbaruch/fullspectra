@@ -29,7 +29,7 @@ differentiators:
   - text: "Five colours on buttons: British, American and German consoles, magnetic tape and a clipper."
   - text: "Carries on after the trial with one saturation type and the amount fixed at 50%, so old projects still open."
   - text: "A high-pass filter up to 500 Hz sits on the panel, for clearing low rumble on the same insert."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: used by notable artists
 risk_label: none

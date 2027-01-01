@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "v5.3.12, 13 November 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Big number panels and tall bars for each channel."

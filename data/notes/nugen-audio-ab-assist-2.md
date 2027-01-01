@@ -15,3 +15,4 @@ For data/listings/nugen-audio-ab-assist-2.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/metering-analysis with the other comparison tools.
 - 2026-12-31 peer check against true:balance, true:level: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Prism (Boof2015): comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against 2BusControl, GŌN: comparative claims searched by script, nothing to change (agent loop).

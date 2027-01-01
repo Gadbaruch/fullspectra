@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "v3.1.5, 20 October 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Draws loudness over time, next to large number panels you can recolour."

@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models 2254-type compressors, with their fixed time constants and transformer sound."
   - text: "Aimed at rich, punchy British console-style compression on buses and tracks."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

@@ -16,6 +16,7 @@ first_release_confidence: medium
 last_update: "2026-10"
 last_update_note: "v2.2.14, 20 October 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "Auto mode keeps the level after your effects matched to the level before."

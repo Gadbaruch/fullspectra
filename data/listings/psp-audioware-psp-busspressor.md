@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-06"
 last_update_note: "Version 2.1.0 (KVR, seen in search results)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "A console-style panel with one meter and stepped-looking knobs."

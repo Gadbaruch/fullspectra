@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2022-02"
 last_update_note: "No changelog found; this is the launch month"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: bright
     why: "Adds only to the top end."

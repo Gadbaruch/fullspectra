@@ -27,7 +27,7 @@ keywords:
 differentiators:
   - text: "Creates new low frequencies an octave below the input, plus extra harmonic bands."
   - text: "Based on a famous analog subharmonic synth."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

@@ -27,7 +27,7 @@ keywords:
     why: "Clip and crush."
   - k: minimal
     why: "One small panel."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

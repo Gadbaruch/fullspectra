@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Licensed from Solid State Logic: the master bus compressor of the SSL 4000 G console."
   - text: "Aimed at gluing mix buses, drum buses and groups."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

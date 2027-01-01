@@ -74,3 +74,4 @@ For data/listings/ik-multimedia-tape-machine-99.md. Never shown on the site.
 - 2026-12-31 peer check against Analog Channel: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Magnetite, SquashIt: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against CR-1, Oxygen, Sapphire Drive, Tape Vibe: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).

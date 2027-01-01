@@ -75,7 +75,7 @@ used_by:
   - who: "Koen Heldens, mixer (Beyoncé, Rihanna credits listed)"
     what: "Praises what it does for thin vocals, in a quote on Black Rooster Audio’s page."
     source_url: https://blackroosteraudio.com/en/products/vpre-73
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

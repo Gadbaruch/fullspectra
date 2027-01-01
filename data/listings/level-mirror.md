@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.0.0 (developer’s site)"
 added: 2026-12-24
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "minimal"
     why: "Two main buttons: match the level, and hear the before."

@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: Version 0.1.2, 9 Nov 2026 (GitHub releases)
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: Works on narrow resonances inside each band.

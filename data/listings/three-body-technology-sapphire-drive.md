@@ -17,6 +17,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: "No changelog found; it was out by early May 2026"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Two of the four types are tape, one adds low-mid weight."

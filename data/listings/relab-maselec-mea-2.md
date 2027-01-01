@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-08"
 last_update_note: "Version 1.2.2; installer files dated 13 Aug 2026"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Made for clean tone shaping, not colour."

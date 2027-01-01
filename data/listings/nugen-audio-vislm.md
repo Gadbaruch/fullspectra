@@ -18,7 +18,7 @@ first_release_confidence: low
 last_update: "2026-10"
 last_update_note: "VisLM 3, launched 27 to 29 Oct 2026 (Sonicstate, Mix)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Draws loudness as a graph along the timeline."

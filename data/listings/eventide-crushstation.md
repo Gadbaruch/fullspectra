@@ -28,7 +28,7 @@ keywords:
     why: "Sag, Grit and octaves push it into brutal territory."
   - k: hardware-like
     why: "The H9 pedal algorithm with its knob layout."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

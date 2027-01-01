@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A recursive algorithmic reverb with 12 types and an advanced early reflection system."
   - text: "265 presets."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Rich reverb tails."

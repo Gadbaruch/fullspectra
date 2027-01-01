@@ -19,3 +19,4 @@ For data/listings/acon-digital-restoration-suite-3.md. Never shown on the site.
 - 2026-12-27 peer check against SoundEdit: differentiators read, nothing to change (agent loop).
 - 2026-12-29 peer check against DEBIRD: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Batch Pro 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against MtG: comparative claims searched by script, nothing to change (agent loop).

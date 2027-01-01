@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2016"
 last_update_note: "Low confidence: version 1.0.7 is current per KVR and has no date; bonedo tested 1.0.3 in February 2016"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: minimal
     why: "One list of tracks with solo buttons, stars and notes."

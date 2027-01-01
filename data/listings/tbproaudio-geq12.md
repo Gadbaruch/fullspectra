@@ -16,7 +16,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "v4.4.21, 1 December 2026 (maker’s page)"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "EQ curve, spectrum, spectrogram and frequency tracker in one view."

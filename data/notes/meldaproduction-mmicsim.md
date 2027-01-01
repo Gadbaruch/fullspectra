@@ -38,3 +38,4 @@ For data/listings/meldaproduction-mmicsim.md. Never shown on the site.
 - 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against SpecCraft, Transi-Q: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against Warmy EP1A, M5133, Maselec MEA-2, Carve EQ, Slice EQ, Disperser, Filter Table: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against RSPhaseShifter, SantaCruzEQ: comparative claims searched by script, nothing to change (agent loop).

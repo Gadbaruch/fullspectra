@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2025-08"
 last_update_note: "No changelog found; this is the month of the launch video"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: aggressive
     why: "Made to crush peaks and add dirt, not to polish."

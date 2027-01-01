@@ -50,7 +50,7 @@ differentiators:
 - text: An envelope follower with attack and release makes the effect respond to how loud the input is.
 - text: Feedback with its own low-pass filter, and high- and low-pass filters around the folding.
 - text: Made with Luca Minelli and Synth Cafè, an Italian synthesizer community.
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: none found
 risk_label: none

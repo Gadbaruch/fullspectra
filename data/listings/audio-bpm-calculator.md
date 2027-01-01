@@ -29,7 +29,7 @@ differentiators:
   - text: "A separate page finds tempo and key together, with the Camelot code DJs use and a second guess for the key."
   - text: "Half and Double buttons correct the reading when the detector counts the wrong pulse."
   - text: "Reads the audio on your own computer: the maker says nothing is uploaded."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: none found
 risk_label: none

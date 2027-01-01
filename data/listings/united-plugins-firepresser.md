@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2020-02
 last_update_note: Launch month (Gearnews); the maker’s page gives no version or date
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: You drag a dot across a coloured pad to blend the compressors.

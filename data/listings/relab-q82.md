@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "Version 2.2.0; installer files dated 24 Jun 2026"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Recreates a 1980s digital room simulator."

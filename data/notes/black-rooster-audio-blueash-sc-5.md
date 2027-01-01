@@ -14,3 +14,4 @@ For data/listings/black-rooster-audio-blueash-sc-5.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Compressors from the maker’s “VCA Compressor”.
+- 2027-01-02 peer check against Soul Squash: comparative claims searched by script, nothing to change (agent loop).

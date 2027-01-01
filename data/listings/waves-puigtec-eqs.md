@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models both the Pultec EQP-1A and MEQ-5 from Jack Joseph Puig's own units."
   - text: "The Pultec low-end boost-and-cut trick."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "staple"
 risk_label: none

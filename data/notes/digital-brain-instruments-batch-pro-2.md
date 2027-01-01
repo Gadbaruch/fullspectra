@@ -14,3 +14,4 @@ For data/listings/digital-brain-instruments-batch-pro-2.md. Never shown on the s
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/audio-editors: it converts and finishes files outside a DAW; sample management was the other option.
+- 2027-01-02 peer check against MtG: comparative claims searched by script, nothing to change (agent loop).

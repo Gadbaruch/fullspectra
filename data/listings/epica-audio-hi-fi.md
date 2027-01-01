@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.1.0, 2 September 2026 (version data in the maker’s page)"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: minimal
     why: "One knob does the work."

@@ -22,7 +22,7 @@ differentiators:
   - text: "Musical controls instead of acoustics jargon: one Space knob, plus a Decay Rate EQ for how long each frequency rings."
   - text: "Handles surround up to Dolby Atmos and imports impulse responses."
   - text: "Also runs as AUv3 on iPad and as CLAP."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "The Clean style and Character control can give a natural, uncoloured decay."

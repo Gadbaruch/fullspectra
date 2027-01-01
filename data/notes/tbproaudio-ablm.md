@@ -15,3 +15,4 @@ For data/listings/tbproaudio-ablm.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because it measures loudness and compares before and after, like AB Assist 2 and Perception AB here.
+- 2027-01-02 peer check against 2BusControl, GŌN: comparative claims searched by script, nothing to change (agent loop).

@@ -28,7 +28,7 @@ keywords:
 differentiators:
   - text: "Twelve plate algorithms named after metals, stretching past what a physical plate can do."
   - text: "Simple interface, hover help, low CPU."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: used by notable artists
 risk_label: none

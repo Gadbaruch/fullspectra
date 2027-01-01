@@ -28,7 +28,7 @@ first_release_confidence: medium
 last_update: 2026-05
 last_update_note: Free LE edition in the press, spring 2026; no dated update found for the full version
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: experimental
     why: Physics-based and spectral engines sit next to the classic filters.

@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2023-11
 last_update_note: Launch month (Synthtopia); no dated changelog found
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: bright
     why: Adds air and high end.

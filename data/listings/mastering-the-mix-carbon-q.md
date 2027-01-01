@@ -2,7 +2,7 @@
 schema_version: 14
 slug: "mastering-the-mix-carbon-q"
 added: 2026-12-15
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: "none found"
 risk_label: "none"

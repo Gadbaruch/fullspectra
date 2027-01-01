@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2022"
 last_update_note: "Desktop 1.2.3 is undated, but a KVR review from September 2022 still names 1.0.3 · iOS 1.2.1 is from March 2017"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: aggressive
     why: "Goes from light saturation to mangled."

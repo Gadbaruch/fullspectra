@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "2.3.1, Surround 1.3.1, 16 December 2026 (maker’s version history)"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: realistic
     why: "Recreates the sound of an actual room from a recording made in it."

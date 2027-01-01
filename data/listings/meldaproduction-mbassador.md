@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: warm
   why: "Adds body and harmonics to the low end."

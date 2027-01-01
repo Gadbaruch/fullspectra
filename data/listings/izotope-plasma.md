@@ -28,7 +28,7 @@ keywords:
     why: "Adds colour without obvious distortion."
   - k: minimal
     why: "One main dial."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

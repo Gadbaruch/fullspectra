@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v2.4.0, 3 December 2026 (maker’s page)"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: minimal
     why: "One main dial does the job."

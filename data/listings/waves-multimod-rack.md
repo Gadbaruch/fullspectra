@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Hosts Waves' distortion plugins in bands, distorting each separately."
   - text: "Modulate the hosted plugins' parameters."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: gritty
     why: "Multiband distortion."

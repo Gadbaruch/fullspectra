@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: 2025-04
 last_update_note: Version 3.0.0 across the whole catalogue, adding VST3, 11 April 2025 (developer’s news page, read for our VLA-FET listing)
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: Models the Teletronix LA-2A, a 1960s tube levelling amplifier.

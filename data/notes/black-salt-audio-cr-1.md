@@ -13,3 +13,4 @@ For data/listings/black-salt-audio-cr-1.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under Saturation & distortion: Plugin Boutique files it under Distortion and the maker sells it as “sonic destruction”.
+- 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).

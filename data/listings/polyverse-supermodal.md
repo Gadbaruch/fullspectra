@@ -28,7 +28,7 @@ keywords:
     why: "Morphing models and cross-modulation."
   - k: glassy
     why: "Bright, ringing resonances."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

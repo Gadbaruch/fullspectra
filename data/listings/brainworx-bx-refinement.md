@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A harshness remover with a single amount control and simple focus settings."
   - text: "Developed with engineer Gebre Waddell."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: "none found"
 risk_label: none

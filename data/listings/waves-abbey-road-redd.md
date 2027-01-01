@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Abbey Road's REDD.17 and REDD.37/.51 valve consoles as channel strips."
   - text: "Silky EQ curves and the consoles' stereo image."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

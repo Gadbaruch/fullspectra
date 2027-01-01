@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Free and tiny: a direct download from Xfer, no account or installer manager."
   - text: "Crushes to 8 bits through a 'bent' waveshaper, with filters before and after."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lo-fi
     why: "Reduces the signal to 8 bits."

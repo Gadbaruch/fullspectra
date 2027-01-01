@@ -12,3 +12,4 @@ For data/listings/tbproaudio-gsat-plus.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it “Saturation”; it grew out of the saturation module in its CS-5501 channel strip.
+- 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).

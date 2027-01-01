@@ -33,7 +33,7 @@ differentiators:
   - text: "Drive has four frequency bands before the model, and a second four-band EQ after it shapes the result."
   - text: "A three-way Harmonics switch (few, some, all) sets how much is added, instead of a list of saturation curves."
   - text: "Runs on iPad too, as an AUv3 plug-in or on its own; the iPad version is sold separately."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: used by notable artists
 risk_label: none

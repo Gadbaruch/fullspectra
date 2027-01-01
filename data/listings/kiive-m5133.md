@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "Version 1.1 with a redesigned interface (KVR news, read in search results)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "Laid out like a two-channel rack EQ."

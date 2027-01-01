@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "v1.3.12, 18 October 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Tube-style saturation with a mode called Warm."

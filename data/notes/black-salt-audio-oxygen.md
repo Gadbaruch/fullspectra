@@ -11,3 +11,4 @@ For data/listings/black-salt-audio-oxygen.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under Saturation & distortion, next to the other exciters: it adds tape-style harmonics to the highs, and Plugin Boutique files it under Exciter.
+- 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).

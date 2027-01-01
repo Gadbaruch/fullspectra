@@ -72,3 +72,4 @@ For data/listings/waves-dbx-160.md. Never shown on the site.
 - 2026-12-31 peer check against 4030 Retro Compressor, 6030 Ultimate Compressor, SPC2000, CompressorBank: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against PSP VintageWarmer2, PSP FETpressor, PSP MasterComp, PSP BussPressor: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against BlueAsh SC-5: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Soul Squash: comparative claims searched by script, nothing to change (agent loop).

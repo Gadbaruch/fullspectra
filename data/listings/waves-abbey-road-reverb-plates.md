@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models the four EMT 140 plates at Abbey Road Studios."
   - text: "Includes the original drive amplifier and damping controls."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "used by notable artists"
 risk_label: none

@@ -101,7 +101,7 @@ mentions:
   date: 2026-05
   note: Launch news, with the regular price.
 used_by: []
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

@@ -18,7 +18,7 @@ first_release_confidence: medium
 last_update: "2023"
 last_update_note: "Release year; no dated changelog found"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Seven models of the classic optical leveller."
