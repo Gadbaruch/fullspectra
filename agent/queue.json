@@ -34597,6 +34597,1393 @@
    "status": "skipped",
    "added": "2027-01-01",
    "reason": "hardware-specific: an editor that only works with the Sequential Prophet X and AS-1 synths (same call as n/vision Editor)"
+  },
+  {
+   "name": "Blue Cat's AcouFiend",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_AcouFiend/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_AcouFiend/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "DIFIX",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/DIFIX/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/DIFIX/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ADC1 Compressor",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/adc1",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/adc1"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "EQ2V",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/EQ2V",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current (old site)",
+   "sources": [
+    "https://www.mellowmuse.com/EQ2V"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ABLM",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/ablm",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/ablm"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "AMY",
+   "developer": "Shorepine",
+   "url": "https://github.com/shorepine/amy",
+   "why": "named in Synthtopia's open-source round-up 2027-01-01; MIT synth library for microcontrollers and computers (Code); README not read yet, check it runs without the hardware",
+   "sources": [
+    "https://www.synthtopia.com/content/2027/01/01/2026-the-year-of-open-source-synthesizers/",
+    "https://github.com/shorepine/amy"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "4020 Retro Equalizer",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/4020-retro/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/4020-retro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Chorus",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Chorus/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Chorus/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "EQ3V",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/EQ3V",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current (old site)",
+   "sources": [
+    "https://www.mellowmuse.com/EQ3V"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Lunchbox Amp",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/lunchbox-amp",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/lunchbox-amp"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Dropkick",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/Dropkick/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/Dropkick/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Arkhive",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-arkhive/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-arkhive/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Twofold",
+   "developer": "Starsky Carr",
+   "url": "https://www.starskycarr.com/patches/p/twofold",
+   "why": "first release covered by Synthtopia 2027-01-01; standalone/plug-in synth that also edits the matching hardware; sold on its own and in the FOLD Bundle (check the list price, the article gives a sale)",
+   "sources": [
+    "https://www.synthtopia.com/content/2027/01/01/starsky-carr-fold-bundle-software-synths/",
+    "https://www.starskycarr.com/patches/p/twofold"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Connector",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Connector/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Connector/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LM1V",
+   "developer": "Mellowmuse",
+   "url": "https://www.mellowmuse.com/LM1V",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current (old site)",
+   "sources": [
+    "https://www.mellowmuse.com/LM1V"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "S-Quick Strip",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/s-quick",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/s-quick"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "FireCharger",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/FireCharger/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/FireCharger/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "AMM",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/amm",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/amm"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "4040 Retro Limiter",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/4040-retro/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/4040-retro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Caliburn",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-caliburn/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-caliburn/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's DP Meter Pro",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_DPeakMeterPro/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_DPeakMeterPro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Warmy EP1A Tube EQ",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/warmy-ep1a-v2",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/warmy-ep1a-v2"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "FirePreamp",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/FirePreamp/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/FirePreamp/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Sixfold",
+   "developer": "Starsky Carr",
+   "url": "https://www.starskycarr.com/patches/p/sixfold",
+   "why": "first release covered by Synthtopia 2027-01-01; standalone/plug-in synth that also edits the matching hardware; sold on its own and in the FOLD Bundle (check the list price, the article gives a sale)",
+   "sources": [
+    "https://www.synthtopia.com/content/2027/01/01/starsky-carr-fold-bundle-software-synths/",
+    "https://www.starskycarr.com/patches/p/sixfold"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "CS-5501",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/cs-5501",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/cs-5501"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Amplifikation Clarent",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-clarent/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-clarent/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Dynamics",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Dynamics/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Dynamics/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Quick AG",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/QuickAG/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/QuickAG/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "XTMax",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/xtmax",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/xtmax"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "6020 Ultimate EQ",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/6020-ultimate/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/6020-ultimate/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "dEQ6",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/deq6",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/deq6"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Threefold",
+   "developer": "Starsky Carr",
+   "url": "https://www.starskycarr.com/patches/p/threefold",
+   "why": "first release covered by Synthtopia 2027-01-01; standalone/plug-in synth that also edits the matching hardware; sold on its own and in the FOLD Bundle (check the list price, the article gives a sale)",
+   "sources": [
+    "https://www.synthtopia.com/content/2027/01/01/starsky-carr-fold-bundle-software-synths/",
+    "https://www.starskycarr.com/patches/p/threefold"
+   ],
+   "score": 6,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Fader Hub",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_FaderHub/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_FaderHub/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Creme",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-creme/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-creme/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "QuickMuse",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/QuickMuse/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/QuickMuse/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "FilkChannel Strip",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/filkchannel",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/filkchannel"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "dpMeter",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/dpmeter",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/dpmeter"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Flanger",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Flanger/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Flanger/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "6034 Ultimate Multi-Band",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/6034-ultimate/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/6034-ultimate/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Lancaster",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-lancaster/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-lancaster/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "QuickVox",
+   "developer": "United Plugins",
+   "url": "https://unitedplugins.com/QuickVox/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://unitedplugins.com/QuickVox/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Distinct Pro",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/distinct-pro",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/distinct-pro"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Free Amp",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_FreeAmp/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_FreeAmp/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "dpMeterXT",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/dpmeterxt",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/dpmeterxt"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Golden58 Tube Preamp",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/golden58",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/golden58"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Lite",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-lite/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-lite/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "6060 Ultimate Module Collection",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/6060-ultimate-module-collection/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/6060-ultimate-module-collection/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "DSEQ",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/dseq",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/dseq"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "V-Comp",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/v-comp",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/v-comp"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation Matchlock",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-matchlock/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-matchlock/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's FreqAnalyst",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_FreqAnalyst/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_FreqAnalyst/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "DynaRide",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/dynaride",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/dynaride"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "EC-300 Echo Collection",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/ec300-echo-collection/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/ec300-echo-collection/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "M5133 Mastering Equalizer",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/m5133",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/m5133"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's FreqAnalyst Multi",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_FreqAnalystMulti/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_FreqAnalystMulti/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Amplifikation One",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-one/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-one/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Euphonia",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/euphonia",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/euphonia"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Tubetizer",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/tubetizer",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/tubetizer"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's FreqAnalyst Pro",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_FreqAnalystPro/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_FreqAnalystPro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "FilterBank",
+   "developer": "McDSP",
+   "url": "https://mcdsp.com/plugin-index/filterbank/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://mcdsp.com/plugin-index/filterbank/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "FinalLoud",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/finalloud",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/finalloud"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Amplifikation VVV",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/amplifikation-vvv/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/amplifikation-vvv/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Gain Suite",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_GainSuite/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_GainSuite/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "KStrip",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/kstrip",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/kstrip"
+   ],
+   "score": 1,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Bass Cruncher Preamp",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-bass-cruncher-preamp/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-bass-cruncher-preamp/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Hot Tuna",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_HotTuna/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_HotTuna/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "GainRider",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/gainrider",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/gainrider"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "VX-Q",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/vxq",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/vxq"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Liny EQ",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_LinyEQ/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_LinyEQ/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "gEQ12",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/geq12",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/geq12"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor Bass Smasher Distortion",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-bass-smasher-distortion/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-bass-smasher-distortion/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Paradox Chorus",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/paradox-chorus",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/paradox-chorus"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's MB-5 Dynamix",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_MB5Dynamix/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_MB5Dynamix/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "GSat+",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/gsatplus",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/gsatplus"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Paradox VC Rotary",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/paradox-vc-rotary",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/paradox-vc-rotary"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Filtrator Modulated Filter",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-filtrator-modulated-filter/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-filtrator-modulated-filter/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's MB-7 Mixer",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_MB7Mixer/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_MB7Mixer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Paradox Stereo Distortion",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/paradox-stereo-distortion",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/paradox-stereo-distortion"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Impress",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/impress",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/impress"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Oscilloscope Multi",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_OscilloscopeMulti/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_OscilloscopeMulti/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor FL3606 Flanger",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-fl3606-flanger/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-fl3606-flanger/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Paradox PlasmaVerb",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/paradox-plasmaverb",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/paradox-plasmaverb"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ISOL8",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/isol8",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/isol8"
+   ],
+   "score": 3,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Phaser",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Phaser/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Phaser/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor FZ3603 Fuzz",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-fz3603-fuzz/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-fz3603-fuzz/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Paradox Mod Filter",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/paradox-mod-filter",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/paradox-mod-filter"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "LAxLimit",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/laxlimit",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/laxlimit"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Plug'n Script",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_PlugNScript/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_PlugNScript/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Grandmaster Distortion",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-grandmaster-distortion/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-grandmaster-distortion/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ASA-6A",
+   "developer": "Kiive Audio",
+   "url": "https://www.kiiveaudio.com/products/asa-6a",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kiiveaudio.com/products/asa-6a"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "mvMeter2",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/mvmeter2",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/mvmeter2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's PolyVibe",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_PolyVibe/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_PolyVibe/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Harmonitron Harmonizer",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-harmonitron-harmonizer/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-harmonitron-harmonizer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Protector",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_Protector/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_Protector/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "SLM2",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/slm2",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/slm2"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor Meloditron Smart Harmony",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-meloditron-smart-harmony/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-meloditron-smart-harmony/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ST1",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/st1",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/st1"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Blue Cat's Re-Head",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_ReHead/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_ReHead/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's Remote Control",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_RemoteControl/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_RemoteControl/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "sTilt",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/stilt",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/stilt"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor Omnivibe Optical Vibe Machine",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-omnivibe-optical-vibe-machine/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-omnivibe-optical-vibe-machine/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's StereoScope Multi",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_StereoScopeMulti/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_StereoScopeMulti/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "TBPAClip",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/tbpaclip",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/tbpaclip"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor PH3605 Phaser",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-ph3605-phaser/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-ph3605-phaser/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Blue Cat's StereoScope Pro",
+   "developer": "Blue Cat Audio",
+   "url": "https://www.bluecataudio.com/Products/Product_StereoScopePro/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.bluecataudio.com/Products/Product_StereoScopePro/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Ringmojo Ring Modulator",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-ringmojo-ring-modulator/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-ringmojo-ring-modulator/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "TBPAMove",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/tbpamove",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/tbpamove"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor Rotarion Rotary Effect",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-rotarion-rotary-effect/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-rotarion-rotary-effect/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "TBPAVolume",
+   "developer": "TBProAudio",
+   "url": "https://www.tbproaudio.de/products/tbpavolume",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.tbproaudio.de/products/tbpavolume"
+   ],
+   "score": 2,
+   "status": "queued",
+   "added": "2027-01-01",
+   "new_maker": true
+  },
+  {
+   "name": "Efektor Silencer",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-silencer/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-silencer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Efektor Whammo Pitch Shifter",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/efektor-whammo-pitch-shifter/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/efektor-whammo-pitch-shifter/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Kratos 2 Maximizer",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/kratos-2-maximizer/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/kratos-2-maximizer/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Pillar Power Amp",
+   "developer": "Kuassa",
+   "url": "https://www.kuassa.com/products/pillar-power-amp/",
+   "why": "gap in a maker's catalogue, official product page opened 1 Jan 2027 (title and price strings only); confirm price, formats and that it is current",
+   "sources": [
+    "https://www.kuassa.com/products/pillar-power-amp/"
+   ],
+   "score": 0,
+   "status": "queued",
+   "added": "2027-01-01"
   }
  ]
 }
