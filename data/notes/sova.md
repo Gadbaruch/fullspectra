@@ -17,3 +17,4 @@ For data/listings/sova.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under code/live-coding: the makers call it a “polyglot live coding sequencer”.
 - 2026-12-30 peer check against stave: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against strdltn: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Bulka: comparative claims searched by script, nothing to change (agent loop).

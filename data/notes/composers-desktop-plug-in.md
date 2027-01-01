@@ -15,3 +15,4 @@ For data/listings/composers-desktop-plug-in.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under workstations/modular-patching: the README describes a “node graph editor/patcher” around the CDP programs.
+- 2027-01-01 peer check against EEGsynth: comparative claims searched by script, nothing to change (agent loop).

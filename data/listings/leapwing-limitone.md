@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2024-09"
 last_update_note: "Launch month (Sound On Sound); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: transparent
     why: "Spreads the work across frequencies to hide the limiting."

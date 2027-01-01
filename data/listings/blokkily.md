@@ -21,6 +21,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: v0.4.3, 14 December 2026 (GitHub releases)
 added: &id001 2027-01-01
+peers_checked: 2027-01-01
 keywords:
 - k: experimental
   why: The maker calls it experimental, and it changes fast.

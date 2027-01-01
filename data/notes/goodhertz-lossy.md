@@ -48,3 +48,4 @@ For data/listings/goodhertz-lossy.md. Never shown on the site.
 - 2026-12-31 peer check against TAL-DAC: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against FutzBox: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against DAW Cassette: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against TeloFi: comparative claims searched by script, nothing to change (agent loop).

@@ -35,3 +35,4 @@ For data/listings/audulus.md. Never shown on the site.
 - 2026-12-30 audit: Pro Module price added from audulus.com/pro-modules; app still free, v4.8.1 (agent loop).
 - 2026-12-30 peer check against MFP (Music For Programmers): comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against composers-desktop-plug-in: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against EEGsynth: comparative claims searched by script, nothing to change (agent loop).

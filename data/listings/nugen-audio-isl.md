@@ -23,6 +23,7 @@ first_release_confidence: low
 last_update: 2017-10
 last_update_note: Dither update shown at AES New York (search results for TV Tech and nugenaudio.com); no dated changelog found
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: transparent
     why: Holds peaks down without adding colour.

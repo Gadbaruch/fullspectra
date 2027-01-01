@@ -16,3 +16,4 @@ For data/listings/sonible-entropy-eq.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under eq-filter: sonible and Plugin Boutique call it an EQ; it could also go with transient shapers.
 - 2026-12-31 peer check against PSP McQ: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against VEQ-1P, VEQ-5, PSP MasterQ2: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against SpecCraft, Transi-Q: comparative claims searched by script, nothing to change (agent loop).

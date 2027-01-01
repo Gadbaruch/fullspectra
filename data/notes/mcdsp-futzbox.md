@@ -12,3 +12,4 @@ For data/listings/mcdsp-futzbox.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/lo-fi-degrade: McDSP describes creating low-fidelity versions of audio. Plugin Boutique files it under Distortion.
 - 2027-01-01 peer check against DAW Cassette: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against TeloFi: comparative claims searched by script, nothing to change (agent loop).

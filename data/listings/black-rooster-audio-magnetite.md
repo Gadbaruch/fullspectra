@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "Version 3.0.0 across the whole catalogue, with VST3 added (maker’s news, 11 April 2025)"
 added: 2027-01-01
+peers_checked: 2027-01-01
 keywords:
   - k: warm
     why: "Rounds off peaks and softens the top end like tape."

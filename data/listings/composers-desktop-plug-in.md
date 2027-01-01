@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "v0.3.0, 28 November 2026 (GitHub releases)"
 added: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: experimental
     why: "Spectral, granular and waveset processes from a long-running composers’ toolkit."

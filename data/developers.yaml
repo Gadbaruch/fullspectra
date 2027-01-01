@@ -9515,3 +9515,28 @@ lsxprime:
   about: Ahmed Abdallah’s GitHub name; makes the SoundFlow audio engine.
   checked: false
   source: https://github.com/LSXPrime
+
+eegsynth:
+  name: EEGsynth
+  site: https://github.com/eegsynth/eegsynth
+  kind: open-source
+  about: "Artists and scientists, registered as an association in France, who make tools for playing music with body signals."
+  checked: false
+  source: https://github.com/eegsynth/eegsynth
+
+nerual-dreming:
+  name: Nerual Dreming
+  site: https://github.com/timoncool
+  kind: indie
+  size: solo
+  about: "Ilya, who founded the ArtGeneration.me image service and makes the Bulka live-coding editor."
+  checked: false
+  source: https://github.com/timoncool/Bulka
+
+goldwaterfung:
+  name: Goldwaterfung
+  site: https://github.com/Goldwaterfung
+  kind: indie
+  about: "Makes Stratawright, a DAW for AI agents."
+  checked: false
+  source: https://github.com/Goldwaterfung

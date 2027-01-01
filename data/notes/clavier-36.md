@@ -32,3 +32,4 @@ For data/listings/clavier-36.md. Never shown on the site.
 - 2026-12-30 peer check against Sova: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against stave: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against strdltn: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Bulka: comparative claims searched by script, nothing to change (agent loop).

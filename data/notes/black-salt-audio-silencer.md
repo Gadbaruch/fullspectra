@@ -13,3 +13,4 @@ For data/listings/black-salt-audio-silencer.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Gates, de-essers & shapers from the maker’s “Drum Gate”.
+- 2027-01-01 peer check against Future DS: comparative claims searched by script, nothing to change (agent loop).

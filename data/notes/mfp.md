@@ -15,3 +15,4 @@ For data/listings/mfp.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under workstations/modular-patching: the maker describes “visually composing computer programs, with an emphasis on music”, inspired by Pure Data and Max.
 - 2026-12-30 peer check against composers-desktop-plug-in: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against EEGsynth: comparative claims searched by script, nothing to change (agent loop).

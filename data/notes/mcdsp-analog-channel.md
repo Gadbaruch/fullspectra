@@ -15,3 +15,4 @@ For data/listings/mcdsp-analog-channel.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: McDSP says it emulates tape machines, tape and channel amplifiers. Plugin Boutique files it under Channel Strip, but it has no compressor or EQ section of its own.
 - 2027-01-01 peer check against Magnetite, SquashIt: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against CR-1, Oxygen, Sapphire Drive, Tape Vibe: comparative claims searched by script, nothing to change (agent loop).

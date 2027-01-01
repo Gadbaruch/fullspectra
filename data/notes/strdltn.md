@@ -15,3 +15,4 @@ For data/listings/strdltn.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Live coding: the README says “Write music as code”. Full DAWs was the other option.
+- 2027-01-01 peer check against Bulka: comparative claims searched by script, nothing to change (agent loop).

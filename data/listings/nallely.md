@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Version 0.6.0, 1 Jul 2026 (GitHub releases)"
 added: 2026-12-24
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: "modular"
     why: "Everything is a module with ports you connect, MIDI synths included."

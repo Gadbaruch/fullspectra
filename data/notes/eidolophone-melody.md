@@ -18,3 +18,4 @@ For data/listings/eidolophone-melody.md. Never shown on the site.
 - 2026-12-28 peer check against pierrecinema-ai-music-studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against hot-step-cpp: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Blokkily: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Stratawright: comparative claims searched by script, nothing to change (agent loop).

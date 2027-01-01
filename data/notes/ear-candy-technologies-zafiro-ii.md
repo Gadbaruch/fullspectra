@@ -15,3 +15,4 @@ For data/listings/ear-candy-technologies-zafiro-ii.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/saturation-distortion: the maker’s page sells it as distortion with an LFO.
 - 2026-12-31 peer check against Analog Channel: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Magnetite, SquashIt: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-01 peer check against CR-1, Oxygen, Sapphire Drive, Tape Vibe: comparative claims searched by script, nothing to change (agent loop).

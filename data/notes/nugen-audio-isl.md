@@ -14,3 +14,4 @@ For data/listings/nugen-audio-isl.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/dynamics/limiters-clippers: NUGEN calls it a True Peak limiter.
+- 2027-01-01 peer check against Clipper: comparative claims searched by script, nothing to change (agent loop).

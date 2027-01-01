@@ -30564,8 +30564,9 @@
     "https://blacksaltaudio.com/cr-1/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-salt-audio-cr-1"
   },
   {
    "name": "BSA Clipper",
@@ -30576,8 +30577,9 @@
     "https://blacksaltaudio.com/clipper/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-salt-audio-clipper"
   },
   {
    "name": "TeloFi",
@@ -30588,8 +30590,9 @@
     "https://blacksaltaudio.com/telofi/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-salt-audio-telofi"
   },
   {
    "name": "Oxygen",
@@ -30600,8 +30603,9 @@
     "https://blacksaltaudio.com/oxygen/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "black-salt-audio-oxygen"
   },
   {
    "name": "SpecCraft",
@@ -30612,8 +30616,9 @@
     "https://www.threebodytech.com/en/products/speccraft"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "three-body-technology-speccraft"
   },
   {
    "name": "Transi-Q",
@@ -30624,8 +30629,9 @@
     "https://www.threebodytech.com/en/products/transiq"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "three-body-technology-transi-q"
   },
   {
    "name": "Sapphire Drive",
@@ -30636,8 +30642,9 @@
     "https://www.threebodytech.com/en/products/sapphiredrive"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "three-body-technology-sapphire-drive"
   },
   {
    "name": "Future DS",
@@ -30648,8 +30655,9 @@
     "https://www.threebodytech.com/en/products/futureds"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "three-body-technology-future-ds"
   },
   {
    "name": "Tape Vibe",
@@ -30660,8 +30668,9 @@
     "https://www.threebodytech.com/en/products/tapevibe"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "three-body-technology-tape-vibe"
   },
   {
    "name": "Maselec MEA-2",
@@ -34459,9 +34468,10 @@
     "https://github.com/eegsynth/eegsynth"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "eegsynth"
   },
   {
    "name": "PRO8",
@@ -34514,9 +34524,10 @@
     "https://github.com/timoncool/Bulka"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "bulka"
   },
   {
    "name": "NPlug",
@@ -34555,9 +34566,10 @@
     "https://github.com/Goldwaterfung/Stratawright"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "stratawright"
   },
   {
    "name": "RustySynth",

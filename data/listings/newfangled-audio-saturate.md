@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2018-07"
 last_update_note: "Release notes list 1.12.1 as the newest version, without dates; this is the launch month"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
 - k: transparent
   why: "Puts back the detail that clipping usually masks."

@@ -13,3 +13,4 @@ For data/listings/blokkily.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under New & experimental: the README calls it “an experimental pattern-based DAW”.
+- 2027-01-01 peer check against Stratawright: comparative claims searched by script, nothing to change (agent loop).

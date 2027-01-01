@@ -34,3 +34,4 @@ For data/listings/psp-audioware-psp-xenon.md. Never shown on the site.
 - 2026-12-30 peer check against LoudBody: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against ML8000, ML4000: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against ISL: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 peer check against Clipper: comparative claims searched by script, nothing to change (agent loop).
