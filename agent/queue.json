@@ -34655,9 +34655,10 @@
     "https://www.tbproaudio.de/products/ablm"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-ablm"
   },
   {
    "name": "AMY",
@@ -34669,9 +34670,10 @@
     "https://github.com/shorepine/amy"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "amy"
   },
   {
    "name": "4020 Retro Equalizer",
@@ -34757,7 +34759,8 @@
    "score": 6,
    "status": "queued",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 1 Jan 2027: the maker sells only in pounds (£50 regular) and listings store dollars or euros; everything else needed is on its page (unsigned installers: risk label). List it when a dollar or euro list price turns up"
   },
   {
    "name": "Blue Cat's Connector",
@@ -34816,9 +34819,10 @@
     "https://www.tbproaudio.de/products/amm"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-amm"
   },
   {
    "name": "4040 Retro Limiter",
@@ -34892,7 +34896,8 @@
    "score": 6,
    "status": "queued",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 1 Jan 2027: the maker sells only in pounds (£50 regular) and listings store dollars or euros; everything else needed is on its page (unsigned installers: risk label). List it when a dollar or euro list price turns up"
   },
   {
    "name": "CS-5501",
@@ -34903,9 +34908,10 @@
     "https://www.tbproaudio.de/products/cs-5501"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-cs-5501"
   },
   {
    "name": "Amplifikation Clarent",
@@ -34976,9 +34982,10 @@
     "https://www.tbproaudio.de/products/deq6"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-deq6"
   },
   {
    "name": "Threefold",
@@ -34992,7 +34999,8 @@
    "score": 6,
    "status": "queued",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "reason": "checked 1 Jan 2027: the maker sells only in pounds (£50 regular) and listings store dollars or euros; everything else needed is on its page (unsigned installers: risk label). List it when a dollar or euro list price turns up"
   },
   {
    "name": "Blue Cat's Fader Hub",
@@ -35051,9 +35059,10 @@
     "https://www.tbproaudio.de/products/dpmeter"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-dpmeter"
   },
   {
    "name": "Blue Cat's Flanger",
@@ -35136,9 +35145,10 @@
     "https://www.tbproaudio.de/products/dpmeterxt"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-dpmeterxt"
   },
   {
    "name": "Golden58 Tube Preamp",
@@ -35185,9 +35195,10 @@
     "https://www.tbproaudio.de/products/dseq"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-dseq"
   },
   {
    "name": "V-Comp",
@@ -35234,9 +35245,10 @@
     "https://www.tbproaudio.de/products/dynaride"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-dynaride"
   },
   {
    "name": "EC-300 Echo Collection",
@@ -35295,9 +35307,10 @@
     "https://www.tbproaudio.de/products/euphonia"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-euphonia"
   },
   {
    "name": "Tubetizer",
@@ -35344,9 +35357,10 @@
     "https://www.tbproaudio.de/products/finalloud"
    ],
    "score": 2,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-finalloud"
   },
   {
    "name": "Amplifikation VVV",
@@ -35613,9 +35627,10 @@
     "https://www.tbproaudio.de/products/isol8"
    ],
    "score": 3,
-   "status": "queued",
+   "status": "listed",
    "added": "2027-01-01",
-   "new_maker": true
+   "new_maker": true,
+   "slug": "tbproaudio-isol8"
   },
   {
    "name": "Blue Cat's Phaser",

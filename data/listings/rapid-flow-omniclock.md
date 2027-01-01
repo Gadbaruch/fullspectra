@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.2, around November 2026 (developer’s site, page undated)"
 added: 2026-12-25
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: "hands-on"
     why: "Two large knobs, Shift and Shuffle, cover most of it."

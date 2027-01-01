@@ -25,3 +25,4 @@ For data/listings/rapid-flow-omniclock.md. Never shown on the site.
 - 2026-12-30 critic: no errors; two limits from the maker’s help pages added. Product page answered 429, so price not re-read (agent loop).
 - 2026-12-30 peer check against PSP auralControl: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Gaffel: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-read against the new tbproaudio-amm; no change.

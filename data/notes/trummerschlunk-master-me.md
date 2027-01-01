@@ -18,3 +18,4 @@ For data/listings/trummerschlunk-master-me.md. Never shown on the site.
 - 2026-12-17 filed under utilities/mastering-assistants from the README: "Automatic audio mastering plugin"
 - 2026-12-17 differentiators compared with the live listings in utilities/mastering-assistants
 - 2026-12-31 peer check against LM-Correct: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-read against the new tbproaudio-finalloud; no change.

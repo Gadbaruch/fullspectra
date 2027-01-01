@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2020"
 last_update_note: "Low confidence: version 1.0.7 has no date; Apple silicon support came with 1.0.4, so 2020 at the earliest"
 added: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "One display with four coloured bands."

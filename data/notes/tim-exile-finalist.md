@@ -17,3 +17,4 @@ For data/listings/tim-exile-finalist.md. Never shown on the site.
 - 2026-12-15 created and published by the agent loop from the discovery queue; filed under Mastering assistants: the closest category for a tool that mixes and masters automatically.
 - 2026-12-17 differentiators re-checked against new shelf peer `trummerschlunk-master-me`: still hold (agent loop).
 - 2026-12-31 peer check against LM-Correct: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-read against the new tbproaudio-finalloud; no change.

@@ -13,3 +13,4 @@ For data/listings/klevgrand-gaffel.md. Never shown on the site.
 
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under utilities/routing: it changes no sound itself, only which band goes where; beside ZL Splitter. EQ & filter was the other option.
+- 2027-01-01 differentiators re-read against the new tbproaudio-amm; no change.

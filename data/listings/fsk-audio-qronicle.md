@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-05"
 last_update_note: "Launch month (Sound On Sound, 14 May 2026); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: minimal
     why: "One text field and one code."

@@ -25,3 +25,4 @@ For data/listings/masterchannel.md. Never shown on the site.
 - 2026-12-22 audit: master.channel read for the first time (site moved from masterchannel.ai). Prices were from Jan 2024; now the monthly and yearly prices of the three plans. Settings updated: engineer, genre and mood, loudness, EQ. Images: the site shows only portraits and studio photos, so still none.
 - 2026-12-26 audit: looked for an interface image again (the maker’s page or three stills from its listed videos); nothing usable, none added.
 - 2026-12-31 peer check against LM-Correct: comparative claims searched, nothing to change (agent loop).
+- 2027-01-01 differentiators re-read against the new tbproaudio-finalloud; no change.

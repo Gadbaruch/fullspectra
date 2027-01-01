@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: "Year it was confirmed on sale; no dated update found"
 added: 2026-12-31
+peers_checked: 2027-01-01
 keywords:
   - k: automatic
     why: "Measures a finished mix and moves it to the target by itself."

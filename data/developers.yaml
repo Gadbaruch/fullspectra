@@ -9540,3 +9540,23 @@ goldwaterfung:
   about: "Makes Stratawright, a DAW for AI agents."
   checked: false
   source: https://github.com/Goldwaterfung
+
+tbproaudio:
+  name: TBProAudio
+  site: https://www.tbproaudio.de/
+  kind: indie
+  about: "Small team making meters, EQs and dynamics plug-ins for mixing and mastering, several of them free."
+  checked: false
+  source: https://www.tbproaudio.de/support/faq
+  platforms_note: "Windows 7 or later, 32- and 64-bit · macOS 10.11 or later, Intel and Apple silicon · also VST2"
+  community:
+    places:
+      - type: Discord
+        status: none-found
+      - type: Subreddit
+        status: none-found
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCr5j9ieBtgfanMExjmWQj7g
+      - label: Instagram
+        url: https://www.instagram.com/tbproaudio/

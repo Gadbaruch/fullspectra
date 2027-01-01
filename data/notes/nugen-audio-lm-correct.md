@@ -16,3 +16,4 @@ For data/listings/nugen-audio-lm-correct.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/mastering-assistants: it corrects a finished mix automatically.
+- 2027-01-01 differentiators re-read against the new tbproaudio-finalloud; no change.

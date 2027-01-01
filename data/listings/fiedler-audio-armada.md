@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "Launch month (Sound On Sound, 16 April 2026); no dated changelog found"
 added: 2026-12-29
-peers_checked: 2026-12-30
+peers_checked: 2027-01-01
 keywords:
   - k: immersive
     why: "Made for Dolby Atmos, Ambisonics and other multichannel mixes."
