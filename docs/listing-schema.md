@@ -318,6 +318,11 @@ What changed (Gad: "fix the wrong subscription price labels"):
 - New shelf `workstations/notation`: editors for sheet music and tablature. Code libraries that draw or parse notation stay in Code.
 - Backfill: done on 27 Dec 2026 for all 146 + 6 listings.
 
+### Research addendum — 2027-01-02 — robots.txt by script; no research remarks (no version bump)
+- Pages are opened with `npm run get -- <url>`, which reads robots.txt first. Blocked pages are neither opened another way nor cited.
+- How a fact was found ("seen in search results") goes in the notes file, never in a field visitors see. `platforms_note` gives the system versions, or says "system requirements not stated". The build warns on listings added from 3 Jan 2027.
+- Backfill: none required. 138 older listings have such remarks and 252 name no system version; fix them when they're next re-checked (judgement).
+
 ## Template for new entries
 ```
 ### vN — YYYY-MM-DD — short title

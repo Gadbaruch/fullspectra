@@ -2,6 +2,11 @@
 
 Newest first. Each entry: what, why, how to undo.
 
+## 2027-01-02 — Two new checks on how listings are researched (by the agent loop, retro)
+- **robots.txt first, by script:** `npm run get -- <url>` refuses pages whose robots.txt keeps Claude's crawlers out and keeps each site's delay. Why: 16 slips logged in the reports of 26 Dec to 2 Jan.
+- **Two build warnings** for listings added from 3 Jan: research remarks in text visitors see ("seen in search results"), and no system versions in the platforms note. Why: 47 and 33 of the week's 969 new listings. Older listings are unchanged.
+- *Undo:* revert this commit; both are in `agent/state/rule-ledger.json`, reviewed on 16 Jan.
+
 ## 2026-12-30 — "Find my next tool" is really four taps; /submit works; maker names lead somewhere (Gad: "let's do fixes")
 - **Nothing had broken:** starts were steady (19 of 123 invited on 14–21 Dec, 16 of 127 on 22–29 Dec). But only 35 of 250 started, 18 got a kit, and 12 of the 17 recorded exits happened on question 1.
 - **The popup opens on the first question.** The "Let's go" screen before it is gone.

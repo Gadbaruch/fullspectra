@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { priceIn, bothCurrencies, SYMBOL, type Currency } from './currency';
 import { CURRENT_SCHEMA, type Place, type Link } from '../content.config';
 import { devSlug, tinyId, TAG_FEEL, THIS_YEAR } from './filter-core';
+import { lintListing } from './listing-lint';
 import { categories, resolvePath, FEELS, type Category, type Shelf, type SubShelf } from './taxonomy';
 
 type Raw = CollectionEntry<'listings'>;
@@ -44,6 +45,7 @@ export async function getListings(): Promise<Listing[]> {
     if (!d.fixture && d.status !== 'rejected' && d.schema_version < CURRENT_SCHEMA) warnings.push(`${e.id}: schema_version ${d.schema_version} < ${CURRENT_SCHEMA} (needs backfill)`);
     const off = d.keywords.map((k) => k.k).filter((k) => !FEELS.includes(k));
     if (!d.fixture && off.length) warnings.push(`${e.id}: keywords not in the Feels list: ${off.join(', ')}`);
+    if (!d.fixture && d.status === 'approved') for (const w of lintListing(d)) warnings.push(`${e.id}: ${w}`);
   }
   // Differentiators go stale when a shelf gains a tool: warn when a peer went live after the last check.
   const live = all.filter((e) => e.data.status === 'approved' && !e.data.fixture);

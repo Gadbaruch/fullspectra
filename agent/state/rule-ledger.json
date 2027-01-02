@@ -1,4 +1,35 @@
 {
   "_note": "Rule changes made by the Retro task (agent/tasks/retro.md §4–5) and their reviews. Each active change is re-checked on review_on against its metric; kept, reverted or adjusted with a reason.",
-  "changes": []
+  "changes": [
+    {
+      "id": "R20270102-1",
+      "date": "2027-01-02",
+      "problem": "Research runs opened pages before reading robots.txt, or ignored its crawl delay.",
+      "evidence": [
+        "16 slip lines in reports/loop/2026-12-26.md to 2027-01-02.md (Rekkerd, MusicTech, Production Expert, Sonicstate, IK, Sound On Sound's 30 s)"
+      ],
+      "change": "New `npm run get` (scripts/agent/get.ts): robots.txt first, site's crawl delay kept, blocked pages refused. Required in skill Step 2 and agent/tasks/listings.md; tests/agent-checks.test.ts.",
+      "expect": "No page opened on a site that keeps Claude's crawlers out.",
+      "metric": "robots/crawl-delay slip lines in reports/loop, last 7 days",
+      "baseline": 16,
+      "review_on": "2027-01-16",
+      "status": "active"
+    },
+    {
+      "id": "R20270102-2",
+      "date": "2027-01-02",
+      "problem": "Research remarks shown to visitors, and platform notes without system versions.",
+      "evidence": [
+        "47 of 969 listings added 26 Dec-2 Jan show a research remark, 33 name no system version (138 and 252 of all 3054)",
+        "agent/state/critic.jsonl: dreamtonics-instrument-x, maat-2bc-multicorr, tbproaudio-dpmeter, waves-flow-motion-fm-synth, auxdemux-*",
+        "reports/loop/2026-12-31.md (For Gad)"
+      ],
+      "change": "Build warnings for listings added from 2027-01-03 (src/lib/listing-lint.ts, used by src/lib/listings.ts); one line in skill Step 2 and the template.",
+      "expect": "New listings have neither.",
+      "metric": "listings added in the last 7 days that lintListing flags (remarks + no system versions)",
+      "baseline": 80,
+      "review_on": "2027-01-16",
+      "status": "active"
+    }
+  ]
 }

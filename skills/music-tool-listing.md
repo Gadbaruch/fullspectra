@@ -45,6 +45,8 @@ Triggered by "backfill", "update old listings", or the user accepting the Step 0
 
 ## Step 2 — Collect facts
 Do the research yourself, roughly 10–20 lookups. Run independent searches in parallel.
+- **Open pages with `npm run get -- <url> …`** (in the repo), not curl: it reads robots.txt before the page and keeps the site's own delay. `BLOCKED` means don't open that page any other way (WebFetch, browser) and don't cite it. For a page that needs a browser, run `get` on its address first.
+- **How you found something is a curator note.** "Seen in search results", "not reachable from this session", "refuses our reader" go in `data/notes/<slug>.md`, never in a field visitors see. The build warns.
 1. **Developer page** (WebFetch): name, developer, what it is, platforms, formats, price model, version, system requirements, release or changelog dates, learning resources (manual, tutorials).
    - **Free edition link (since 8 Dec 2026).** If the price model is free or freemium, open the page you'll use as `url` and check that the free version is visible there (a "Free" price, a free download or sign-up, or a free plan). If the free edition is a separate product with its own page (Player, Lite, Discover, Intro, Play, Free, Nucleus…), make that page the `url` and the first link (label it with the edition name, e.g. `Kontakt Player (free)`), and add the paid page as its own link (`Kontakt (full)`). A FAQ mention or a trial isn't enough. Say in `price_note` where the free edition is and what it needs (account sign-in, a free plan).
 2. **Release history:** search for the original launch date (not the latest version date) and the most recent update. KVR product pages, changelogs, GitHub releases and app store pages help.
@@ -165,7 +167,7 @@ slug: <slug>
 developer: "<Developer, spelled as in developers.yaml>"
 category: <category>/<shelf>[/<sub-shelf>]
 platforms: [macOS, Windows]
-platforms_note: "<OS minimums, other formats, activation>"   # leave out if it's the developer's
+platforms_note: "<OS minimums (or: system requirements not stated), other formats, activation>"   # leave out if it's the developer's
 formats: [VST3, AU, AAX]
 price_usd: <list price>          # or `prices:` rows for editions / platform builds
 price_model: <free | paid | freemium | subscription | donation | open-source>

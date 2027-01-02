@@ -43,6 +43,7 @@ Runs hourly through the day (18 runs); target 12 listings per run (~200 a day; G
   price model, sound), never a quality claim or praise word. No `vs` lists (v14): the check
   date is `peers_checked`, which defaults to `added`. The Summary covers only what it is, how it works and who it's for. The build
   fails on fewer than 2 differentiators or on praise words.
+- Open pages with `npm run get -- <url> …`, never curl: it checks robots.txt first (skill Step 2).
 - Every fact traceable to a page you read this run. Unknown → *Missing / to check*, not a guess.
 - Prices: list prices only (`price_usd`, optional `price_eur`), never sale prices.
 - If you're unsure between two shelves, pick the one a buyer would look in first and note the
