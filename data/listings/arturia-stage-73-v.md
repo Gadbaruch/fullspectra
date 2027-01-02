@@ -21,7 +21,7 @@ added: 2026-12-07
 differentiators:
   - text: "A physically modelled Rhodes Stage 73."
   - text: "An amp and pedal rig built in."
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Mellow tine electric piano."

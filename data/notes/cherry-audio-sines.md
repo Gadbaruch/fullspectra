@@ -13,3 +13,4 @@ For data/listings/cherry-audio-sines.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under fm-additive: sine oscillators that stack or modulate each other.
+- 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).

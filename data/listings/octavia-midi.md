@@ -53,6 +53,7 @@ demos: []
 mentions: []
 community: {"places": [{"type": "Telegram", "status": "official", "url": "https://t.me/+0I30mcOPTSQ0ZGIx"}], "channels": [{"label": "Mastodon", "url": "https://fosstodon.org/@lightingale"}]}
 used_by: []
+peers_checked: 2027-01-02
 ---
 
 ## Summary

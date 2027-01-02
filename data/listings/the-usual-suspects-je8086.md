@@ -92,6 +92,7 @@ mentions:
     note: "Talk by one of the developers on how the chips were worked out."
 community: {"places": [{"type": "Discord", "status": "official", "url": "https://discord.gg/WJ9cxySnsM", "note": "The Usual Suspects' Discord, linked from the product page"}], "channels": []}
 used_by: []
+peers_checked: 2027-01-02
 ---
 
 ## Summary

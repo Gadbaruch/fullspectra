@@ -42,3 +42,4 @@ For data/listings/waves-flow-motion-fm-synth.md. Never shown on the site.
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 critic: the standalone version and system requirements were missing; price, requirements and formats re-read on waves.com; MusicRadar’s review date added.
+- 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).

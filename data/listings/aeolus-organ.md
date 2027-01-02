@@ -72,7 +72,7 @@ community:
     status: official
     url: https://github.com/Archie3d/aeolus_plugin/discussions
 used_by: []
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

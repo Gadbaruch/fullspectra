@@ -41,3 +41,4 @@ For data/listings/acon-digital-verberate-basic.md. Never shown on the site.
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
 - 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLEASS Shimmer: comparative claims searched by script, nothing to change (agent loop).

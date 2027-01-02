@@ -22,7 +22,7 @@ added: 2026-12-07
 differentiators:
   - text: "Compiles Pure Data patches into JavaScript or WebAssembly."
   - text: "Publish Pd pieces online without Pd installed."
-peers_checked: 2026-12-30
+peers_checked: 2027-01-02
 keywords:
   - k: low-level
     why: "Compiles a patch's audio graph into plain, readable JavaScript or WebAssembly."

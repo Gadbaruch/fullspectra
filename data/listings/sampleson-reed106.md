@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2021-06"
 last_update_note: "Launch month; the current version, 1.1.0, is undated"
 added: 2026-12-26
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: "vintage"
     why: "Modelled on a 1970s classroom Wurlitzer."

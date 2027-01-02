@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 1.5.2 on the maker’s page, 2 Jan 2027; launched December 2026, no changelog found"
 added: 2026-12-25
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: "realistic"
     why: "Sampled from one real piano, with its hammer, release and pedal noises."

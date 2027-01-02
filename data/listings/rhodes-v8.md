@@ -110,7 +110,7 @@ used_by:
   - who: "Bill Laurance, keyboardist (Snarky Puppy)"
     what: "Quoted on the Rhodes page about using it for touring and customising."
     source_url: https://rhodesmusic.com/rhodes-v8-plugin/
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

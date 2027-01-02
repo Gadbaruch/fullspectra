@@ -63,6 +63,7 @@ used_by:
   - who: "Mr. Bill, electronic producer"
     what: "Recommends it for giving synthesised drums a live sound, in a quote on the maker’s page."
     source_url: https://www.meldaproduction.com/MDrumEnhancer
+peers_checked: 2027-01-02
 ---
 
 ## Summary

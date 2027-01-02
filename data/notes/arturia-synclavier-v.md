@@ -45,3 +45,4 @@ For data/listings/arturia-synclavier-v.md. Never shown on the site.
 - 2026-12-29 peer check against The Infinity, asd.4op: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).

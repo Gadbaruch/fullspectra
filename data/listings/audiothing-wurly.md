@@ -41,7 +41,7 @@ first_release_confidence: high
 last_update: 2026-05
 last_update_note: Version 1.3, 26 May 2026 (changelog)
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: Models two Wurlitzer electric pianos of the 1960s and 70s.

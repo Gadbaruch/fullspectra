@@ -15,3 +15,4 @@ For data/listings/web-audio-api-rs.md. Never shown on the site.
 ## History
 - 2026-12-30 created and published by the agent loop (listings) from the scout queue. Filed under code/web-audio-libraries: a Web Audio implementation. Could also be in Plug-in & app frameworks.
 - 2026-12-30 peer check against Octavia: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Omnitone: comparative claims searched by script, nothing to change (agent loop).

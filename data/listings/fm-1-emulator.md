@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.6.1, 21 Dec 2026 (GitHub releases)"
 added: 2026-12-26
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "The FM-1’s panel, screen, knobs and keys are on screen and work as on the device."

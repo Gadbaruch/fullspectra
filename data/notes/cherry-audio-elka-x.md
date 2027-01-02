@@ -76,3 +76,4 @@ For data/listings/cherry-audio-elka-x.md. Never shown on the site.
 - 2026-12-31 peer check against Surrealistic MG-1 Plus, GX-80, P-10: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against JS80P, Synth1X and PRO8: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against Osirus, OsTIrus, Vavra, JE8086 and NodalRed2x: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLEASS Alpha: comparative claims searched by script, nothing to change (agent loop).

@@ -31336,8 +31336,9 @@
     "https://github.com/ZL-Audio/ZLLimiter"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "zl-limiter"
   },
   {
    "name": "Generic DAW",
@@ -31655,8 +31656,9 @@
     "https://github.com/GoogleChrome/omnitone"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "omnitone"
   },
   {
    "name": "Atomik Rack",
@@ -31765,8 +31767,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/16476-Notes"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "future-audio-workshop-notes"
   },
   {
    "name": "Mainframe",
@@ -32101,8 +32104,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8407-BLEASS-Alpha-Synthesizer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "bleass-alpha"
   },
   {
    "name": "BLEASS Omega Synth",
@@ -32113,8 +32117,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/8612-BLEASS-Omega-Synth"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "bleass-omega"
   },
   {
    "name": "BLEASS Shimmer",
@@ -32125,8 +32130,9 @@
     "https://www.pluginboutique.com/product/2-Effects/17-Reverb/7534-BLEASS-Shimmer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "bleass-shimmer"
   },
   {
    "name": "BLEASS Motion EQ",
@@ -32137,8 +32143,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/9299-BLEASS-Motion-EQ"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "bleass-motion-eq"
   },
   {
    "name": "Interakt",
@@ -32173,8 +32180,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/11880-Philicorda"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "audiothing-philicorda"
   },
   {
    "name": "Materia",
@@ -32185,8 +32193,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18058-Materia"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "audiothing-materia"
   },
   {
    "name": "Orbita",
@@ -32197,8 +32206,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17790-Orbita"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "audiothing-orbita"
   },
   {
    "name": "Octaves",
@@ -32209,8 +32219,9 @@
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/17151-Octaves"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "audiothing-octaves"
   },
   {
    "name": "Echo Cube",
@@ -32221,8 +32232,9 @@
     "https://www.pluginboutique.com/product/2-Effects/10-Delay/16919-Echo-Cube"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "audiothing-echo-cube"
   },
   {
    "name": "VO-TT",

@@ -23,3 +23,4 @@ For data/listings/venomode-maximal-3.md. Never shown on the site.
 - 2026-12-31 peer check against ISL: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Clipper: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against The Wall: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against ZL Limiter: comparative claims searched by script, nothing to change (agent loop).

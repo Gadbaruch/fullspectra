@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "v1.8.0, 12 November 2026 (GitHub releases)"
 added: 2026-12-30
-peers_checked: 2026-12-30
+peers_checked: 2027-01-02
 keywords:
   - k: low-level
     why: "You connect audio nodes in code."

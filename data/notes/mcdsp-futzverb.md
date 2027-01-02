@@ -64,3 +64,4 @@ For data/listings/mcdsp-futzverb.md. Never shown on the site.
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against MTurboReverb: one claim reworded: “before the reverb, which no other reverb in this category has.” (agent loop).
 - 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLEASS Shimmer: comparative claims searched by script, nothing to change (agent loop).

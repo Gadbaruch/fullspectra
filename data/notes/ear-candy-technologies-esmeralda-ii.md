@@ -19,3 +19,4 @@ For data/listings/ear-candy-technologies-esmeralda-ii.md. Never shown on the sit
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLEASS Shimmer: comparative claims searched by script, nothing to change (agent loop).

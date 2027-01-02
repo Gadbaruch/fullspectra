@@ -14,3 +14,4 @@ For data/listings/the-usual-suspects-digispace.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under effects/delay: the unit is an echo with added reverb; Reverb was the alternative.
+- 2027-01-02 peer check against Echo Cube: comparative claims searched by script, nothing to change (agent loop).

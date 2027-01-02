@@ -15,3 +15,4 @@ For data/listings/mtzvfilm-pro8.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Analog-style: the README calls it an “8-voice analog polysynth plugin”.
 - 2027-01-02 peer check against Osirus, OsTIrus, Vavra, JE8086 and NodalRed2x: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLEASS Alpha: comparative claims searched by script, nothing to change (agent loop).

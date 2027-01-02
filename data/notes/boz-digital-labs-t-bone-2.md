@@ -14,3 +14,4 @@ For data/listings/boz-digital-labs-t-bone-2.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/eq-filter: Boz calls it an EQ.
+- 2027-01-02 peer check against Octaves, BLEASS Motion EQ: comparative claims searched by script, nothing to change (agent loop).

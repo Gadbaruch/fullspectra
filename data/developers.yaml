@@ -764,6 +764,15 @@ google-magenta-team:
   about: Google's open music-research project.
   checked: false
 
+google-chrome-team:
+  name: Google (Chrome team)
+  site: https://github.com/GoogleChrome
+  kind: company
+  size: large
+  about: The team behind the Chrome browser; its web audio group made the Omnitone library.
+  checked: false
+  source: https://opensource.googleblog.com/2016/07/omnitone-spatial-audio-on-web.html
+
 grame-cncm:
   name: GRAME-CNCM
   site: https://www.grame.fr/

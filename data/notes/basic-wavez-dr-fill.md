@@ -15,3 +15,4 @@ For data/listings/basic-wavez-dr-fill.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/drums-percussion/drum-samplers: the maker calls it a drum fill generator with a kit builder for samples.
 - 2027-01-02 peer check against MDrumEnhancer: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Orbita: comparative claims searched by script, nothing to change (agent loop).

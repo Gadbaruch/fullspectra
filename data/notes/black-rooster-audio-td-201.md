@@ -28,3 +28,4 @@ For data/listings/black-rooster-audio-td-201.md. Never shown on the site.
 - 2026-12-31 peer check against PSP 608MD: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against PSP Echo: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against DigiSpace: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Echo Cube: comparative claims searched by script, nothing to change (agent loop).

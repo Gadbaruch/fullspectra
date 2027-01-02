@@ -15,3 +15,4 @@ For data/listings/meldaproduction-mdrumenhancer.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under instruments/drums-percussion/drum-samplers: Melda files it under Drums and calls it an alternative to drum replacing; placed next to InTrigger and Addictive Trigger.
+- 2027-01-02 peer check against Orbita: comparative claims searched by script, nothing to change (agent loop).

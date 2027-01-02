@@ -14,3 +14,4 @@ For data/listings/the-usual-suspects-osirus.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under instruments/synths/analog-style: the Virus is a virtual-analog synth and the maker lists it under Virtual Analog.
+- 2027-01-02 peer check against BLEASS Alpha: comparative claims searched by script, nothing to change (agent loop).

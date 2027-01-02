@@ -84,6 +84,7 @@ mentions:
     note: "Explains how firmware emulators work and what is legal about them."
 community: {"places": [{"type": "Discord", "status": "official", "url": "https://discord.gg/WJ9cxySnsM", "note": "The Usual Suspects' Discord, linked from the product page"}], "channels": []}
 used_by: []
+peers_checked: 2027-01-02
 ---
 
 ## Summary

@@ -37,3 +37,4 @@ For data/listings/decomposer-sitala.md. Never shown on the site.
 - 2026-12-31 peer check against beatfader, Phalanx: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dr. Fill, Shake and Bake: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against MDrumEnhancer: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Orbita: comparative claims searched by script, reworded: AudioThing Orbita also runs on iPhone and iPad, so the “only … iPhone and iPad” claim was removed (agent loop).

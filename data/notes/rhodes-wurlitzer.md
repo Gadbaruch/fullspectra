@@ -12,3 +12,4 @@ For data/listings/rhodes-wurlitzer.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/real-instruments/keys: the maker calls it a faithful recreation of the 200A, sampled from a real one.
+- 2027-01-02 peer check against Philicorda: comparative claims searched by script, nothing to change (agent loop).

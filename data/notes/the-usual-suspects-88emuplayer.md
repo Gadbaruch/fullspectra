@@ -15,3 +15,4 @@ For data/listings/the-usual-suspects-88emuplayer.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under instruments/hybrid: a firmware-based PCM module, next to Jade and JV-1080; Workstations has no fitting shelf for a MIDI player.
+- 2027-01-02 peer check against Notes: comparative claims searched by script, nothing to change (agent loop).

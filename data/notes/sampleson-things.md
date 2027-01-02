@@ -14,3 +14,4 @@ For data/listings/sampleson-things.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under FM & additive: the maker says its sounds use additive, subtractive and FM synthesis. Musical toys was considered, but it is a plug-in meant for tracks.
+- 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).

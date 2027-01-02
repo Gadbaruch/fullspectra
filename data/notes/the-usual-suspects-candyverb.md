@@ -13,3 +13,4 @@ For data/listings/the-usual-suspects-candyverb.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under effects/reverb: the maker calls the unit a classic reverb/chorus; Multi-FX was the alternative.
+- 2027-01-02 peer check against BLEASS Shimmer: comparative claims searched by script, nothing to change (agent loop).

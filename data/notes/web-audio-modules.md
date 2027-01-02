@@ -25,3 +25,4 @@ For data/listings/web-audio-modules.md. Never shown on the site.
 - 2026-12-27 comparative claims checked against new peers in this category (xsound): still hold (agent loop).
 - 2026-12-30 peer check against web-audio-api-rs: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Octavia: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Omnitone: comparative claims searched by script, nothing to change (agent loop).

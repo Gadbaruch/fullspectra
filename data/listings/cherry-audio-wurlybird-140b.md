@@ -36,7 +36,7 @@ tags: []
 industry_use: none found
 risk_label: none
 reality_confidence: high
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 status: approved
 backfill_review: none
 curator: Gad

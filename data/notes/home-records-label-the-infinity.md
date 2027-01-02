@@ -16,3 +16,4 @@ For data/listings/home-records-label-the-infinity.md. Never shown on the site.
 - 2026-12-29 created and published by the agent loop (listings) from the scout queue. Filed under instruments/synths/fm-additive: the maker’s specs describe two layers of up to 4,096 partials each.
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).

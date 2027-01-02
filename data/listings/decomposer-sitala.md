@@ -19,7 +19,7 @@ last_update: "2026-12"
 last_update_note: "v3.0 released 21 Dec 2026 (decomposer.de): velocity layers, round robins, Dirt control, seven acoustic kits, Linux version back"
 added: 2026-12-07
 differentiators:
-  - text: "The only drum sampler in this category with an iPhone and iPad version, as a standalone app and AUv3 plug-in."
+  - text: "Runs on iPhone and iPad as well as on a computer, as a standalone app and AUv3 plug-in."
   - text: "A $25 licence for version 3, with the older version 1 still offered free."
   - text: "Sixteen pads with six knobs each; every sound is analysed so the same knobs adapt to it."
 peers_checked: 2027-01-02

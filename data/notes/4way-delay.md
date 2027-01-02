@@ -27,3 +27,4 @@ For data/listings/4way-delay.md. Never shown on the site.
 - 2027-01-01 peer check against PSP Echo: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
 - 2027-01-02 peer check against DigiSpace: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Echo Cube: comparative claims searched by script, nothing to change (agent loop).

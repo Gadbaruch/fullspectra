@@ -62,3 +62,4 @@ For data/listings/arturia-augmented-woodwinds.md. Never shown on the site.
 - 2026-12-31 peer check against Dawesome Zyklop: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Theia, Horizen: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against 88emuPlayer: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Notes: comparative claims searched by script, nothing to change (agent loop).

@@ -46,3 +46,4 @@ For data/listings/spitfire-audio-bbc-symphony-orchestra-piano.md. Never shown on
 - 2026-12-29 peer check against Frodhes: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Rhodes V8: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Wurlitzer by Rhodes: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Philicorda: comparative claims searched by script, nothing to change (agent loop).

@@ -26,7 +26,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "1.0.2, 29 Dec 2026 (GitHub, App Store)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: realistic
     why: "Models a hammer, tine and pickup, so hard notes bark and soft ones stay warm."
