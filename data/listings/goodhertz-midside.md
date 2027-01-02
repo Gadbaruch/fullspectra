@@ -22,7 +22,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Goodhertz 3.15.0, 20 November 2026 (downloads page; one version number for all its plug-ins)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: transparent
   why: "A Natural mode widens in a way based on how we hear."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-06"
 last_update_note: "Launch month (Sound On Sound, 15 June 2026); no dated changelog found"
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "Moves the fader by itself towards a level you set."

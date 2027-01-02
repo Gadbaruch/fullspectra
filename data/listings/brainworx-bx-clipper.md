@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A dedicated clipper: it cuts peaks at a ceiling instead of compressing, so nothing pumps."
   - text: "Several clipping curves, designed to sit before or after a limiter."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: []
 industry_use: "none found"
 risk_label: none

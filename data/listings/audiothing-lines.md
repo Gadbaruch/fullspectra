@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "Version 1.1, 24 Oct 2024 (changelog; same version on the App Store)"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "experimental"
     why: "Turns telephone-line test gear into an effect and a synth."

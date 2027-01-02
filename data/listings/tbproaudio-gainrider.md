@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v3.0.31, 1 December 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "Moves the level for you, within limits you set."

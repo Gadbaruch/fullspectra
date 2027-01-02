@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "A multiband enhancer and limiter/clipper made with Infected Mushroom."
   - text: "Aimed at pushing electronic tracks loud and bright."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: bright
     why: "Pushes tracks forward."

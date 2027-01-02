@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2014-04"
 last_update_note: "v1.0.3, April 2014, is the last dated update found; the maker’s changelog goes up to 1.0.6, an undated compatibility update"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: glitchy
     why: "Repeats, reverses and shortens slices of the sound."

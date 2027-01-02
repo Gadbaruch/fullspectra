@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v2.0.24, 1 December 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "Moves the level up and down for you."

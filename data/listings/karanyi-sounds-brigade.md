@@ -18,7 +18,7 @@ first_release_confidence: "high"
 last_update: "2026-11"
 last_update_note: "Went on sale on 27 Nov 2026 in the developer’s store; no changelog found"
 added: 2026-12-26
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: "ensemble"
     why: "Turns one voice into a group of up to 24."

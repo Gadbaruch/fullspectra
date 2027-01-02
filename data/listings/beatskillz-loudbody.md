@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "Launch date; KVR lists version 1.0.7, undated"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: high-level
     why: "One knob for loudness, one for character."

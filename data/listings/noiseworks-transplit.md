@@ -22,7 +22,7 @@ first_release_confidence: medium
 last_update: '2023'
 last_update_note: Launch year (the maker’s own videos); no later version date found
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: minimal
   why: One slider and three smaller controls.

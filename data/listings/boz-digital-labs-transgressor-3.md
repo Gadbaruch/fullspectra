@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024"
 last_update_note: "Year of version 3, estimated from the date in its screenshot's address on the maker's site"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hands-on
     why: "Attack and sustain each have their own gain and EQ to shape."
@@ -82,13 +82,6 @@ community:
     status: none-found
   - type: Subreddit
     status: none-found
-  channels:
-  - label: YouTube
-    url: https://www.youtube.com/channel/UCJjznKXiSbkdIf87H8dqtWg
-  - label: Facebook
-    url: https://www.facebook.com/BozDigitalLabs/
-  - label: X
-    url: https://x.com/bozdigitallabs
 used_by: []
 ---
 

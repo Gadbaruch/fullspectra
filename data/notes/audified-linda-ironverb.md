@@ -54,3 +54,4 @@ For data/listings/audified-linda-ironverb.md. Never shown on the site.
 - 2026-12-31 peer check against PSP SpringBox, PSP PianoVerb2: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Q82, Sonsig Rev-A: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).

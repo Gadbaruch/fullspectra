@@ -11,3 +11,4 @@ For data/listings/three-body-technology-future-ds.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under Gates, de-essers & shapers from the maker’s “spectral de-esser”.
+- 2027-01-02 peer check against Gatey Watey 2, Big Beautiful Door 2: comparative claims searched by script, nothing to change (agent loop).

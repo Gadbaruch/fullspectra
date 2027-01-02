@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-03"
 last_update_note: "Launch of version 2; no later version date found"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Samples of 1980s drum machines."

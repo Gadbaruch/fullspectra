@@ -12,3 +12,4 @@ For data/listings/tbproaudio-slm2.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it a “Wideband limiter” and a “loudness maximizer”; maximisers go on this shelf.
+- 2027-01-02 peer check against The Wall: comparative claims searched by script, nothing to change (agent loop).

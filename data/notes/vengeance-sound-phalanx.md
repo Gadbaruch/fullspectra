@@ -13,3 +13,4 @@ For data/listings/vengeance-sound-phalanx.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/drums-percussion/drum-samplers: the maker calls it a drum and one-shot sampler.
 - 2026-12-31 peer check against Dr. Fill, Shake and Bake: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against MDrumEnhancer: comparative claims searched by script, nothing to change (agent loop).

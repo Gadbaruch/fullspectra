@@ -13,3 +13,4 @@ For data/listings/maat-gon.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under utilities/metering-analysis: MAAT lists it as a free stereo goniometer.
+- 2027-01-02 peer check against MAutoAlign, MCompare: comparative claims searched by script, nothing to change (agent loop).

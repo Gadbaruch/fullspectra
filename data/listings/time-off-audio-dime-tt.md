@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "Bug-fix release, 17 Nov 2026 (maker’s changelog)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: modular
     why: "You load your own plug-ins into it."

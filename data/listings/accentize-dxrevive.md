@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "dxRevive 1.2.2, 21 December 2026; Pro 1.3.3, 29 December 2026 (maker’s version history)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "A neural network decides what to remove and what to rebuild."

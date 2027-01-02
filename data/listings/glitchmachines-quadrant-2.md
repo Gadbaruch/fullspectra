@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2025-01"
 last_update_note: "Version 2.0.0, dated from its user guide (26 Jan 2025)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: modular
     why: "You connect modules with virtual patch cables."

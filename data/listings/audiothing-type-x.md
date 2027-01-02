@@ -39,7 +39,7 @@ first_release_confidence: high
 last_update: "2025-06"
 last_update_note: "Version 1.0.1, 14 June 2025 (changelog); the iOS app is at 1.0"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: vintage
   why: "Copies a 1978 hi-fi unit."

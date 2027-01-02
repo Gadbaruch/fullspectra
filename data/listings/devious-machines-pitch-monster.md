@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2024-07"
 last_update_note: "v1.3.14; the date is that of the installer file on Devious Machines' site (24 Jul 2024)"
 added: 2026-12-26
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: experimental
     why: "Formant shifting and grains can turn a voice into something no longer human."

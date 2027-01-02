@@ -98,7 +98,7 @@ used_by:
 - who: Mark Hensley, dialogue mixer
   what: Recommends DeVerberate 3 for taking reverb out of dialogue, in a quote on the maker’s page.
   source_url: https://acondigital.com/products/deverberate/
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

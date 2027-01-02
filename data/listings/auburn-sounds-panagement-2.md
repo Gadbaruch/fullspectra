@@ -24,7 +24,7 @@ differentiators:
   - text: "A binaural distance panner: drag a sound around and closer or further away, with early and late reflections for realism."
   - text: "Sparse algorithmic reverb, width and tilt controls, and an LFO for movement."
   - text: "Full edition adds a binaural delay for polyrhythmic ping-pong echoes."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: immersive
     why: "Binaural placement on headphones."

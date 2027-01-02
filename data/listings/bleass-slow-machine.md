@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "iOS version 1.4.3, 25 Nov 2026 (App Store); no date found for the desktop version"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: hands-on
     why: "The stop effect is a big pad you press."

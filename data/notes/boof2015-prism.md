@@ -14,3 +14,4 @@ For data/listings/boof2015-prism.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Metering & analysis: the README calls it an “audio analyzer and meter rack”.
 - 2027-01-02 peer check against 2BusControl, GŌN: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against MAutoAlign, MCompare: comparative claims searched by script, nothing to change (agent loop).

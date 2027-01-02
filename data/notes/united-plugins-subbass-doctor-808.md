@@ -19,3 +19,4 @@ For data/listings/united-plugins-subbass-doctor-808.md. Never shown on the site.
 - 2027-01-01 peer check against Magnetite, SquashIt: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against CR-1, Oxygen, Sapphire Drive, Tape Vibe: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against Faturator, Shaper Table, APX-351 V3, TM700 V3, Voltczar: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Little Foot 2: comparative claims searched by script, nothing to change (agent loop).

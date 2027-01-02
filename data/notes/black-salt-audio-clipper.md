@@ -13,3 +13,4 @@ For data/listings/black-salt-audio-clipper.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under Limiters & clippers from the maker’s description.
+- 2027-01-02 peer check against The Wall: comparative claims searched by script, nothing to change (agent loop).

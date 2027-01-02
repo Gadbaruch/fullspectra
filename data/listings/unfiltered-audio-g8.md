@@ -24,10 +24,10 @@ keywords:
   - k: transparent
     why: "Also a precise ordinary noise gate."
 differentiators:
-  - text: "The only gate here with MIDI in and out: trigger it from notes, or send its triggers to an instrument."
+  - text: "MIDI goes both ways: trigger the gate from notes, or send its triggers out to an instrument."
   - text: "A cycle mode turns it into a stutter, AM or tremolo effect."
   - text: "Four filtered sidechain inputs."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [experimental]
 industry_use: "none found"
 risk_label: none

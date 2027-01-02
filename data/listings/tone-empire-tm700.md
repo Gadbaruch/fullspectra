@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-02"
 last_update_note: "Version 3, February 2026 (The Beat Community)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Tape saturation and compression soften the peaks."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 3.0.0; the product page was last changed 3 Dec 2026, no dated change log"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "One click writes a new fill."

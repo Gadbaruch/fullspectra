@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "Splits a stereo mix into centre and sides to bring vocals up or down."
   - text: "Simple mid-side control for mixing and mastering."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Mid-side control without colouring."

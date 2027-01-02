@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2025-10
 last_update_note: Version 1.2 (Magnetic Magazine, 29 Oct 2025)
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
 - k: scale-locked
   why: Moves every sound onto the notes of the key you pick.

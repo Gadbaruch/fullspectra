@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "v2.1.19, 20 October 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "Looks like a rack unit, with two needles and metal knobs."

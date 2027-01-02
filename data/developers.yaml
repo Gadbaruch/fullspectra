@@ -6511,6 +6511,14 @@ boz-digital-labs:
   about: "Founded by Boz Millar, a composer and engineer turned plug-in developer; makes mixing effects and a few instruments."
   checked: false
   source: https://www.bozdigitallabs.com/about/
+  community:
+    channels:
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCJjznKXiSbkdIf87H8dqtWg
+      - label: Facebook
+        url: https://www.facebook.com/BozDigitalLabs/
+      - label: X
+        url: https://x.com/bozdigitallabs
 
 united-plugins:
   name: United Plugins

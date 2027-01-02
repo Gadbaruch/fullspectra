@@ -14,3 +14,4 @@ For data/listings/maat-rsphaseshifter.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/eq-filter: MAAT calls it a “phase rotator”; Waves InPhase, the closest tool, is on the same shelf.
+- 2027-01-02 peer check against T-Bone 2: comparative claims searched by script, nothing to change (agent loop).

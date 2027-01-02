@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "Version 1.2.3, 16 September 2026 (vocaloid.com)"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: real-time
     why: "Converts singing as the track plays."

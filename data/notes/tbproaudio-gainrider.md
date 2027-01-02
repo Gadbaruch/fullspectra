@@ -13,3 +13,4 @@ For data/listings/tbproaudio-gainrider.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it “Gain riding”, and this shelf holds level riders such as Waves Vocal Rider and DynaRide.
+- 2027-01-02 peer check against Gatey Watey 2, Big Beautiful Door 2: comparative claims searched by script, nothing to change (agent loop).

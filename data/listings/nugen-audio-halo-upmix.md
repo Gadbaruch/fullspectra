@@ -23,7 +23,7 @@ first_release_confidence: high
 last_update: 2017-10
 last_update_note: Higher-order Ambisonics added to the 3D extension (headline of a TV Tech press release); newer builds exist, but no dated changelog was found
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: immersive
     why: Spreads stereo around and above the listener.

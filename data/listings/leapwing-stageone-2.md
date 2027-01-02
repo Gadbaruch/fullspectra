@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-07"
 last_update_note: "StageOne 2 came out in July 2023 (dates of the files on Leapwing’s page; its launch offer ran to 12 Aug 2023); no later version date found"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "transparent"
     why: "Widens the sides and leaves the centre alone."

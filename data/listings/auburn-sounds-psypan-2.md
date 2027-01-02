@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2026-07"
 last_update_note: "Version 2.0, 31 Jul 2026 (Auburn Sounds blog)"
 added: 2026-12-28
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: immersive
     why: "Binaural modes turn a sound around the listener on headphones."

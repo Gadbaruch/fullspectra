@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "Version 3, November 2026 (The Beat Community)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Soft mode is meant for gentle tube colour."

@@ -13,3 +13,4 @@ For data/listings/yamaha-vocalo-changer.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/pitch-vocal: the maker calls it a singing voice-changing plug-in effect.
+- 2027-01-02 peer check against MTrackAlign: comparative claims searched by script, nothing to change (agent loop).

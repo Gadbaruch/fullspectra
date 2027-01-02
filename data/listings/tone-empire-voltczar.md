@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "No later version found; The Beat Community’s launch post is from November 2026"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Tubes and transformers at low drive."

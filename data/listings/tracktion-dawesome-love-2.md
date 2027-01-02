@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2026-02
 last_update_note: Version 2 launched 28 Feb 2026 (Sound On Sound); the first LOVE came out in June 2023
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: spacey
     why: Made for shimmer, clouds and long reverbs.

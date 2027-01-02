@@ -19,3 +19,4 @@ For data/listings/stagecraft-beat-rebuilder.md. Never shown on the site.
 - 2026-12-30 created and published by the agent loop from the discovery queue; filed under Drum samplers beside the other drum replacers: the maker says it detects drums and layers or replaces them with your samples.
 - 2026-12-31 peer check against beatfader, Phalanx: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dr. Fill, Shake and Bake: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against MDrumEnhancer: comparative claims searched by script, nothing to change (agent loop).

@@ -25,3 +25,4 @@ For data/listings/accentize-chameleon.md. Never shown on the site.
 - 2027-01-01 peer check against Q82, Sonsig Rev-A: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
+- 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/vengeance-sound-tape-stop.md. Never shown on the site.
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under effects/multi-fx: it combines pitch, filter and volume curves with a sequencer; its sibling Glitch Bitch is here too.
 - 2026-12-31 peer check against Dawesome LOVE 2: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Kuvert: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against MRhythmizer: comparative claims searched by script, nothing to change (agent loop).

@@ -32,7 +32,7 @@ keywords:
 differentiators:
   - text: "The only reverb in this category with device simulations (radios, phones, toys, buckets) that can sit before, after or inside the reverb tank."
   - text: "A lo-fi stage with downsampling and bit reduction, plus filter and distortion modes taken from McDSP's FutzBox."
-  - text: "A sub-octave generator blends in signals one or two octaves below the input before the reverb, which no other reverb in this category has."
+  - text: "A sub-octave generator blends in signals one or two octaves below the input before the reverb."
 tags: []
 industry_use: "none found"
 risk_label: none

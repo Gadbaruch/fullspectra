@@ -13,3 +13,4 @@ For data/listings/tone-empire-replx-1.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/reverb: Tone Empire gives its type as “digital reverb, algorithmic”.
+- 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2027"
 last_update_note: "No dated update found; this is the year it was confirmed on sale. Version 1.0.6 is undated"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "You draw every move as a curve."

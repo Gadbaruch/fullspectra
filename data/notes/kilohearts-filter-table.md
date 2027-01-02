@@ -12,3 +12,4 @@ For data/listings/kilohearts-filter-table.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the queue; filed under effects/eq-filter: Kilohearts calls it a wavetable-powered filtering effect.
 - 2027-01-02 peer check against RSPhaseShifter, SantaCruzEQ: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against T-Bone 2: comparative claims searched by script, nothing to change (agent loop).

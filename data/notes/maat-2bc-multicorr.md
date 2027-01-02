@@ -21,3 +21,4 @@ For data/listings/maat-2bc-multicorr.md. Never shown on the site.
 - 2027-01-01 peer check against Prism (Boof2015): comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against 2BusControl, GŌN: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 critic: system requirements and the demo version were missing; added from the maker’s page.
+- 2027-01-02 peer check against MAutoAlign, MCompare: comparative claims searched by script, nothing to change (agent loop).

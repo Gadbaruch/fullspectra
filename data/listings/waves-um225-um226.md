@@ -21,7 +21,7 @@ differentiators:
   - text: "Turns stereo into 5.0 or 5.1, with a plug-in for each: UM225 for the first, UM226 for the second."
   - text: "Eight modes for different material, with Ambience controls for the size of the surround stage and Punch controls that move transients between the front pair and the centre."
   - text: "UM226 adds LoAir, which generates an octave-lower harmonic for the LFE channel, and a steep low-pass filter on that channel."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: immersive
     why: "Spreads a stereo mix around a 5.0 or 5.1 speaker setup."

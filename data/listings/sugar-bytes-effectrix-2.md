@@ -18,7 +18,7 @@ first_release_confidence: high
 last_update: "2023-10"
 last_update_note: "Launch month; version 2.0.4 is newer but undated"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: glitchy
     why: "Loops, stutters, scratches and tape stops on a grid."

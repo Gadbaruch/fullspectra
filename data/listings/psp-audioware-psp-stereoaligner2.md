@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-11"
 last_update_note: "Launch; no dated changelog found"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Corrects timing and phase; it adds no colour or effect."

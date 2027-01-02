@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2024-10"
 last_update_note: "1.1.0, October 2024 (file date of the maker’s installer)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Draws the stereo image as a moving trace."

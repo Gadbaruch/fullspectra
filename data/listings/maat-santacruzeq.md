@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2026-11"
 last_update_note: "3.1.0, November 2026 (file date of the maker’s installer; no version history found)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Takes the curves of old EQs without their noise or distortion."

@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-11"
 last_update_note: "2.3.0, November 2023 (file date of the maker’s installer)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Moves phase and leaves the tone alone."

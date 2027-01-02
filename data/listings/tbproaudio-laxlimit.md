@@ -16,6 +16,7 @@ first_release_confidence: low
 last_update: "2026-11"
 last_update_note: "v5.3.1, 13 November 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "Tone, attack mode, release curve, detector and link are all adjustable."

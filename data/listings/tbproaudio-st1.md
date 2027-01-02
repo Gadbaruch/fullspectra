@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v2.1.10, 1 December 2026 (maker’s page)"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "A scope and a correlation meter show where the sound sits."

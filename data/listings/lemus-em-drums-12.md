@@ -24,7 +24,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: Version 0.1.4, 28 December 2026 (GitHub)
 added: 2026-12-28
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
 - k: vintage
   why: Models the 1985 E-mu SP-12 Turbo.

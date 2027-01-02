@@ -20,7 +20,7 @@ differentiators:
   - text: "Made for buses and grouped tracks rather than single instruments."
   - text: "Tony Maserati's chain from records by Jay-Z, Beyoncé and Black Eyed Peas."
   - text: "Seven group types to start from: live drums, programmed drums, guitars, strings, keys, background vocals and master."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Thick, glued groups."

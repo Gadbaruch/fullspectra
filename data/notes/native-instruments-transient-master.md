@@ -68,3 +68,4 @@ For data/listings/native-instruments-transient-master.md. Never shown on the sit
 - 2026-12-31 peer check against DE555 Advanced De-Esser: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Silencer: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against Future DS: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Gatey Watey 2, Big Beautiful Door 2: comparative claims searched by script, nothing to change (agent loop).

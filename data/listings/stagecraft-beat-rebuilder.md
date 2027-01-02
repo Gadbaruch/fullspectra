@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 9.45; the Mac installer is dated 9 December 2026"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: real-time
     why: "Follows a beat as it plays."

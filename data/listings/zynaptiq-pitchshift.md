@@ -18,6 +18,7 @@ first_release_confidence: high
 last_update: "2025-04"
 last_update_note: "Version 1.2.2, 5 April 2025 (Zynaptiq’s change log)"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "Settings change to match the kind of sound."

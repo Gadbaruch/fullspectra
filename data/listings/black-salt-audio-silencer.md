@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2023-09"
 last_update_note: "No changelog found; this is the launch month"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: minimal
     why: "One large knob and a few small ones."

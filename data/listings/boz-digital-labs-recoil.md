@@ -85,13 +85,6 @@ community:
     status: none-found
   - type: Subreddit
     status: none-found
-  channels:
-  - label: YouTube
-    url: https://www.youtube.com/channel/UCJjznKXiSbkdIf87H8dqtWg
-  - label: Facebook
-    url: https://www.facebook.com/BozDigitalLabs/
-  - label: X
-    url: https://x.com/bozdigitallabs
 used_by: []
 risk_label: none
 reality_confidence: high

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-12"
 last_update_note: "Update news from December 2022 (KVR, in search results); KVR lists version 2.3 without a date"
 added: 2026-12-27
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: automatic
     why: "The Optimizer and Match EQ work out the processing from the audio."

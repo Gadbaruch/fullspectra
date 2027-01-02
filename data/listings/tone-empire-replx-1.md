@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.2; the month is when the maker’s page for it was last edited, as no release date is given"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Dense tails that move gently."

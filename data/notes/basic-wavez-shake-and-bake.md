@@ -12,3 +12,4 @@ For data/listings/basic-wavez-shake-and-bake.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/drums-percussion/drum-samplers: the maker calls it a shaker stack engine; it plays and aligns recorded loops.
+- 2027-01-02 peer check against MDrumEnhancer: comparative claims searched by script, nothing to change (agent loop).

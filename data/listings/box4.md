@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "v0.5.4, 30 December 2026 (GitHub releases)"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "Same knobs, footswitches and presets as the pedals."

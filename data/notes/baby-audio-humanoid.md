@@ -62,3 +62,4 @@ For data/listings/baby-audio-humanoid.md. Never shown on the site.
 - 2026-12-31 audit: re-verified on babyaud.io and the App Store; desktop v1.2.2 added.
 - 2026-12-31 peer check against PITCHSHIFT: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against VOCALO CHANGER PLUGIN: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against MTrackAlign: comparative claims searched by script, nothing to change (agent loop).

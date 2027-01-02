@@ -22,7 +22,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "Version 1.15.5, 8 Nov 2026 (release notes)"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: detailed
   why: "26 bands, each with its own amount."

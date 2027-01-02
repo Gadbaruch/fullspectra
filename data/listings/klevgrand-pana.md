@@ -19,7 +19,7 @@ first_release_confidence: high
 last_update: "2021-12"
 last_update_note: "iPad version 1.0, Dec 2021 (App Store); desktop 1.0.2 is newer but undated on Klevgrand’s site"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: realistic
     why: "Pans with timing and tone differences between the ears, as in natural hearing."

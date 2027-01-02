@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-04"
 last_update_note: "Release month of version 3; the current version is 3.1.0, date not found"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Shows the waveform, the clip curve and loudness side by side."

@@ -87,7 +87,7 @@ mentions:
   date: 2026-09
   note: Launch news with prices.
 used_by: []
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

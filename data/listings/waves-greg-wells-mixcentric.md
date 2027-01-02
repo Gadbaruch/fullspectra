@@ -19,7 +19,7 @@ added: 2026-12-07
 differentiators:
   - text: "One knob for the mix bus: EQ, compression and saturation from producer Greg Wells."
   - text: "A finishing touch rather than a full mastering chain."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Saturation for analogue glue."

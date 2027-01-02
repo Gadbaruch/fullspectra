@@ -21,7 +21,7 @@ first_release_confidence: low
 last_update: 2026-12
 last_update_note: Version 4.2.0, file dated 25 Dec 2026 on the maker’s site
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: loop-based
   why: Made to flip a loop into a new one.

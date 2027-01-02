@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-04"
 last_update_note: "1.5.0, April 2026 (maker’s changelog)"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: modular
     why: "Effects are dragged into a rack in any order."

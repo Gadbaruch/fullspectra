@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 1.1.0; the product page was last changed 28 Dec 2026, no dated change log"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: loop-based
     why: "Stacks up to four recorded loops."

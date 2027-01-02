@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2020-09"
 last_update_note: "1.2.0, September 2020 (file date of the maker’s installer)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: minimal
     why: "Two meters and five buttons."

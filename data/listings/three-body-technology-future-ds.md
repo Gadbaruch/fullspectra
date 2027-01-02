@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2026-06"
 last_update_note: "No changelog found; this is the month of the maker’s guide video"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: transparent
     why: "Cuts only the narrow peaks and leaves the air around them."

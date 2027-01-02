@@ -20,3 +20,4 @@ For data/listings/accentize-dxrevive.md. Never shown on the site.
 - 2026-12-31 peer check against PITCHSHIFT: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against VOCALO CHANGER PLUGIN: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
+- 2027-01-02 peer check against MTrackAlign: comparative claims searched by script, nothing to change (agent loop).
