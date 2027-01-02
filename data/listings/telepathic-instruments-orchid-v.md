@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "On the maker’s shop since 10 Dec 2026; no changelog found"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - {"k": "scale-locked", "why": "Key Mode keeps every chord in the key you pick."}
   - {"k": "hands-on", "why": "Chord type under one hand, notes under the other, from MIDI or computer keys."}

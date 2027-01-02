@@ -20,7 +20,7 @@ added: 2026-12-07
 differentiators:
   - text: "Up to 12 notches you place with Spread and Center."
   - text: "An Ultra mode modulates at audio rate for FM-like tones."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Vintage phaser sweeps."

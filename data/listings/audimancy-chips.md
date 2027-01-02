@@ -27,7 +27,7 @@ keywords:
     why: "A few sliders."
   - k: lightweight
     why: "Small and quick."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

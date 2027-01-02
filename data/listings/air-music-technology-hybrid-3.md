@@ -22,7 +22,7 @@ first_release_confidence: low
 last_update: "2024"
 last_update_note: "3.1.1: Apple Silicon support and VST3 (AIR’s product page)"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: Vintage-style filter modes and saturation give an analogue tone.

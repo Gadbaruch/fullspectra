@@ -30,7 +30,7 @@ differentiators:
   - text: "Free and open source under GPL-3.0."
   - text: "Carries on the OB-Xd project, with Xpander-style filter modes and per-voice drift."
   - text: "Runs on Linux, as CLAP and LV2."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: none found
 risk_label: none

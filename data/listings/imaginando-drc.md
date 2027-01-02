@@ -25,7 +25,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "iOS 2.14.6 (5 Dec 2026): email sign-in, more room on iPhone and arpeggiator fixes (App Store)"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "warm"
     why: "Envelopes modelled on capacitors charging through resistors, a ladder filter and per-voice detune."

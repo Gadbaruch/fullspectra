@@ -14,3 +14,4 @@ For data/listings/psp-audioware-psp-lotary2.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Modulation beside the other rotary speakers.
+- 2027-01-02 peer check against Chor'X and Phasor: comparative claims searched, nothing to change (agent loop).

@@ -24,6 +24,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: v0.2.8, 24 December 2026 (GitHub releases)
 added: &id001 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: vintage
   why: Rebuilds the sound of Synth1, an older freeware synth.

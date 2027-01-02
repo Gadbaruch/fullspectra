@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2023-08"
 last_update_note: "Launch month; the current version, 1.0.4, is undated"
 added: 2026-12-26
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "cinematic"
     why: "Made for soundscapes and scoring."

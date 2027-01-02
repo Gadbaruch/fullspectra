@@ -18,7 +18,7 @@ first_release_confidence: "medium"
 last_update: "2026-01"
 last_update_note: "Version 1.0.0-beta3, 10 Jan 2026 (maker’s blog); the stable version is 0.6.1 from Nov 2023"
 added: 2026-12-27
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - {"k": "evolving", "why": "One instrument changes into another while the note is held."}
   - {"k": "experimental", "why": "Makes in-between sounds, such as half trumpet and half flute."}

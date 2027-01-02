@@ -13,3 +13,4 @@ For data/listings/js80p.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Analog-style: two oscillators with “analog imperfection emulation” (README). FM & additive was the other option.
+- 2027-01-02 peer check against Osirus, OsTIrus, Vavra, JE8086 and NodalRed2x: comparative claims searched, nothing to change (agent loop).

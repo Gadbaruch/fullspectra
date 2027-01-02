@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026"
 last_update_note: "Year = when it was confirmed as still offered (Dec 2026); no dated update found; the page lists support up to macOS 26"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lush
     why: "Ensemble and chorus types modelled on string machines."

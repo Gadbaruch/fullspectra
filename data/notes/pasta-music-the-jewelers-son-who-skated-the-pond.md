@@ -65,3 +65,4 @@ For data/listings/pasta-music-the-jewelers-son-who-skated-the-pond.md. Never sho
 - 2026-12-31 peer check against Dawesome LOVE 2: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Kuvert: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against MRhythmizer: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Triplex and OL-3S: comparative claims searched, nothing to change (agent loop).

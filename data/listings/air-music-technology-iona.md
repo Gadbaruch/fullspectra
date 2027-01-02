@@ -30,7 +30,7 @@ keywords:
     why: "Slider panel laid out like the original, and it runs on MPC hardware."
   - k: lo-fi
     why: "A Lo-Fi bit-crusher sits first in the effects chain."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

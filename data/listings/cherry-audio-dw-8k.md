@@ -16,6 +16,7 @@ first_release_confidence: high
 last_update: "2026-11"
 last_update_note: "1.0.6 build 49, 24 Nov 2026, first release (Cherry Audio version history)"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Recreates a Korg from 1985."

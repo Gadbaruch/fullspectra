@@ -27,7 +27,7 @@ keywords:
     why: "Macros instead of a full synth panel."
   - k: playful
     why: "Phrases from single keys."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 industry_use: none found
 risk_label: none
 reality_confidence: high

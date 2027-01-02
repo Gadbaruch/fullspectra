@@ -14,3 +14,4 @@ For data/listings/relab-sonsig-rev-a.md. Never shown on the site.
 - 2027-01-01 created and published by the agent loop (listings) from the queue; filed under effects/reverb: Relab sells it as a reverb; Sound on Sound reviews it as an algorithmic reverb.
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).

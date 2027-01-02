@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2022-07"
 last_update_note: "1.2.0 on Mac, July 2022 (Apple Silicon); 1.1.1 on Windows"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Tape and bucket-brigade modes beside the clean digital one."

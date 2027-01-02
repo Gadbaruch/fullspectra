@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2023-04"
 last_update_note: "Build 153, 13 Apr 2023 (Cherry Audio version history)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Built on two Yamaha synths of the 1970s."

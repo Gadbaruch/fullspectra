@@ -13,3 +13,4 @@ For data/listings/klevgrand-kuvert.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Multi-FX: the maker calls it an “Envelope Shaper” but describes looping five effects, not shaping transients.
 - 2027-01-02 peer check against MRhythmizer: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Triplex and OL-3S: comparative claims searched, nothing to change (agent loop).

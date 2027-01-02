@@ -13,3 +13,4 @@ For data/listings/psp-audioware-psp-echo.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the discovery queue; filed under Delay from the maker’s “echo processor”.
+- 2027-01-02 peer check against DigiSpace: comparative claims searched, nothing to change (agent loop).

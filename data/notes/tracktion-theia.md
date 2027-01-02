@@ -13,3 +13,4 @@ For data/listings/tracktion-theia.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/hybrid: layered synth presets from Hyperion’s mixed engines; you play them rather than patch them.
+- 2027-01-02 peer check against 88emuPlayer: comparative claims searched, nothing to change (agent loop).

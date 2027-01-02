@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2023-04"
 last_update_note: "Version 2 (Gearnews, 19 Apr 2023); no later version date found"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Models the Lexicon PCM42, an early digital rack delay."

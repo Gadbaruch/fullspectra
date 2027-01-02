@@ -19,6 +19,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "Early and late parts each have their own controls, down to the algorithm."

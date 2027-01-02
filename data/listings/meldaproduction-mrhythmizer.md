@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (MeldaProduction news)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: glitchy
     why: "Repeats, reverses, tape stops and scratches."

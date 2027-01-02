@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: "2023-02"
 last_update_note: "Launch month (UA press release, 14 Feb 2023); no changelog read"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Models a Leslie 147 cabinet from the 1960s."

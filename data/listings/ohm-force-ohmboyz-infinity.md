@@ -17,7 +17,7 @@ first_release_confidence: low
 last_update: "2024"
 last_update_note: "Version 1.1.1 added Apple silicon support, per Amazona’s review of November 2024"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: spacey
     why: "Repeats that can go on for ever."

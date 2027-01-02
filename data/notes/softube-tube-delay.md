@@ -31,3 +31,4 @@ For data/listings/softube-tube-delay.md. Never shown on the site.
 - 2026-12-31 peer check against beatskillz-echorium, epica-audio-andes-echo: comparative claims searched by script, nothing to change (agent loop).
 - 2026-12-31 peer check against ohm-force-ohmboyz-infinity: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against PSP Echo: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against DigiSpace: comparative claims searched, nothing to change (agent loop).

@@ -21,7 +21,7 @@ first_release_confidence: high
 last_update: 2019-12
 last_update_note: Released on Roland Cloud 10 Dec 2019 (Roland press release); later version dates not found
 added: 2026-12-24
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 differentiators:
 - text: Comes with over 900 presets, from orchestral and acoustic sounds to retro game tones and basses.
 - text: Models Roland's 2000 follow-up to the JV-1080 and JV-2080, with 1,083 waveforms to build tones from.

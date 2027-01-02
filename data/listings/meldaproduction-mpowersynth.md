@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-12"
 last_update_note: "Version 18 of the whole MeldaProduction range, 8 December 2026 (the page’s screenshots show 18.00)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: detailed
     why: "Oscillator shapes can be drawn and edited."

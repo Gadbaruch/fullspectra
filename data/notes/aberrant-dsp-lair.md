@@ -28,3 +28,4 @@ For data/listings/aberrant-dsp-lair.md. Never shown on the site.
 - 2027-01-02 peer check against REPLX-1: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 audit: 1.5.0 is dated 30 October 2026 in the maker’s update log, not November; log linked.
 - 2027-01-02 peer check against MTurboReverb: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).

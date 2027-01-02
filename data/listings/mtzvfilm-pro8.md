@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: 2026-12
 last_update_note: v1.0.4, 4 December 2026 (GitHub releases)
 added: &id001 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: warm
   why: Each voice drifts and is tuned slightly differently, as measured on the hardware.

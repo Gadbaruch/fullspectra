@@ -23,3 +23,4 @@ For data/listings/cherry-audio-ensoniq-esq-1.md. Never shown on the site.
 - 2026-12-31 critic: no errors; $69 list and $49 sale still on the maker’s page.
 - 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against DW-8K: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Xenia: comparative claims searched, nothing to change (agent loop).

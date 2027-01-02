@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2027"
 last_update_note: "No dated update found; this is the year it was confirmed on sale. The first release date is the first L’otary’s; version 2’s date was not found"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Based on the Leslie 122 and 147 cabinets."

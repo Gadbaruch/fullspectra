@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2023-06"
 last_update_note: "Version 1.6.3, 28 Jun 2023, per the change log on TAL’s page"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Copies the chorus of an early-1980s synth."

@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-05"
 last_update_note: "v1.5 (changelog on the product page)"
 added: 2026-12-29
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Modelled on amp tremolos and vibe pedals from the 1950s and 60s."

@@ -57,3 +57,4 @@ For data/listings/spitfire-audio-symphonic-motions.md. Never shown on the site.
 - 2026-12-30 peer check against SoniqVX: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Dawesome Zyklop: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Theia, Horizen: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against 88emuPlayer: comparative claims searched, nothing to change (agent loop).

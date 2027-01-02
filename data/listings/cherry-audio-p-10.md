@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2026-01"
 last_update_note: "1.0.11 build 77, 9 Jan 2026 (Cherry Audio version history)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Based on a Sequential Circuits synth from 1980."

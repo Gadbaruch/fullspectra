@@ -13,3 +13,4 @@ For data/listings/cherry-audio-gx-80.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under analog-style: a model of two analogue synths.
 - 2027-01-01 peer check against JS80P, Synth1X and PRO8: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Osirus, OsTIrus, Vavra, JE8086 and NodalRed2x: comparative claims searched, nothing to change (agent loop).

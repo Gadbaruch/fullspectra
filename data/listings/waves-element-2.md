@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "A virtual analogue polysynth designed to stay precise and light on CPU."
   - text: "Step sequencer, arpeggiator and effects built in."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

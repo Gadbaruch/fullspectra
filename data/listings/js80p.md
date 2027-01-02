@@ -21,6 +21,7 @@ first_release_confidence: high
 last_update: 2026-07
 last_update_note: v4.1.1, 5 July 2026 (GitHub releases)
 added: &id001 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: warm
   why: Oscillators, filters and envelopes can drift slightly, like old circuits.

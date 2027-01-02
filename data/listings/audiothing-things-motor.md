@@ -39,7 +39,7 @@ first_release_confidence: high
 last_update: "2025-12"
 last_update_note: "Version 1.2, 3 Dec 2025 (changelog)"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
 - k: experimental
   why: "Modern take on a one-off BBC Radiophonic Workshop machine."

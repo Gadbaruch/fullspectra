@@ -18,6 +18,7 @@ first_release_confidence: medium
 last_update: "2026-02"
 last_update_note: "Plug-in for Pro Tools (AAX) added Feb 2026 (Sound On Sound)"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "The wavetable is a landscape you see."

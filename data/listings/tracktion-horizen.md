@@ -22,6 +22,7 @@ first_release_confidence: low
 last_update: "2026"
 last_update_note: Version 2.7 is the newest on Tracktion’s page; around the turn of 2025/26, exact date not found
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: cinematic
     why: Built by a composer for film and TV work.

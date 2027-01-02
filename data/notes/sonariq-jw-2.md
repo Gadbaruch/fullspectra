@@ -36,3 +36,4 @@ For data/listings/sonariq-jw-2.md. Never shown on the site.
 - 2026-12-30 peer check against Chisper: the Android claim now says “made as an app”, since Chisper opens in a phone browser (agent loop).
 - 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against DW-8K: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Xenia: comparative claims searched, nothing to change (agent loop).

@@ -31097,8 +31097,9 @@
     "https://www.xils-lab.com/store/chorx/"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "xils-lab-chorx"
   },
   {
    "name": "Phasor",
@@ -31109,8 +31110,9 @@
     "https://www.uvi.net/phasor"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "uvi-phasor"
   },
   {
    "name": "BlueGiant",
@@ -31163,8 +31165,9 @@
     "https://theusualsuspects.io/downloads/osirus"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-osirus"
   },
   {
    "name": "OsTIrus",
@@ -31175,8 +31178,9 @@
     "https://theusualsuspects.io/downloads/ostirus"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-ostirus"
   },
   {
    "name": "Vavra",
@@ -31187,8 +31191,9 @@
     "https://theusualsuspects.io/downloads/vavra"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-vavra"
   },
   {
    "name": "Xenia",
@@ -31199,8 +31204,9 @@
     "https://theusualsuspects.io/downloads/xenia"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-xenia"
   },
   {
    "name": "JE8086",
@@ -31211,8 +31217,9 @@
     "https://theusualsuspects.io/downloads/je8086"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-je8086"
   },
   {
    "name": "NodalRed2x",
@@ -31223,8 +31230,9 @@
     "https://theusualsuspects.io/downloads/nodalred2x"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-nodalred2x"
   },
   {
    "name": "88EmuPlayer",
@@ -31235,8 +31243,9 @@
     "https://theusualsuspects.io/downloads/88emuplayer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-88emuplayer"
   },
   {
    "name": "Triplex",
@@ -31247,8 +31256,9 @@
     "https://theusualsuspects.io/downloads/triplex"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-triplex"
   },
   {
    "name": "OL-3S",
@@ -31259,8 +31269,9 @@
     "https://theusualsuspects.io/downloads/ol-3s"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-ol-3s"
   },
   {
    "name": "DigiSpace",
@@ -31271,8 +31282,9 @@
     "https://theusualsuspects.io/downloads/digispace"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-digispace"
   },
   {
    "name": "CandyVerb",
@@ -31283,8 +31295,9 @@
     "https://theusualsuspects.io/downloads/candyverb"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-30"
+   "status": "listed",
+   "added": "2026-12-30",
+   "slug": "the-usual-suspects-candyverb"
   },
   {
    "name": "Firefly Synth 2",

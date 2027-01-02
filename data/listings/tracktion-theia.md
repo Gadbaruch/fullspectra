@@ -22,6 +22,7 @@ first_release_confidence: high
 last_update: "2026"
 last_update_note: Year = when it was confirmed as still offered (Dec 2026); no dated update found
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: cinematic
     why: Pads and soundscapes for film-like music.

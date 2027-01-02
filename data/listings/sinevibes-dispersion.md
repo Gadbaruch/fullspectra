@@ -17,7 +17,7 @@ first_release_confidence: "high"
 last_update: "2024-07"
 last_update_note: "version 2.0.3, 29 Jul 2024 (developer’s updates page)"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: "playful"
     why: "Echoes fall and speed up like a dropped ball."

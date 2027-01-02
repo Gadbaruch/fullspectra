@@ -17,7 +17,7 @@ first_release_confidence: medium
 last_update: "2026-08"
 last_update_note: "Launch month; no version history was found"
 added: 2026-12-31
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Tape wear, springs and plates."

@@ -14,3 +14,4 @@ For data/listings/meldaproduction-mturboreverb.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/reverb: Melda calls it an algorithmic reverb.
+- 2027-01-02 peer check against CandyVerb: comparative claims searched, nothing to change (agent loop).

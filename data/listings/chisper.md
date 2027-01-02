@@ -74,7 +74,7 @@ mentions:
     note: "Short news item with the feature list."
 community: {"places": [], "channels": [{"label": "YouTube", "url": "https://www.youtube.com/@chisper-sound"}, {"label": "Instagram", "url": "https://www.instagram.com/chispersound/"}]}
 used_by: []
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

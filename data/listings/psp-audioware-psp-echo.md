@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2027"
 last_update_note: "No dated update found; this is the year it was confirmed on sale. Version 1.5.0 added VST3 and Apple silicon, undated"
 added: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: warm
     why: "Drive on each channel saturates the repeats like tape."

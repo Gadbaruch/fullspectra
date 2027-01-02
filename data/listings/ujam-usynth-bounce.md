@@ -68,7 +68,7 @@ mentions:
     date: "2026-10"
     note: "Launch news for the synth and its drum counterpart, with prices."
 used_by: []
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 ---
 
 ## Summary

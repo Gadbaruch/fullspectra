@@ -15,3 +15,4 @@ For data/listings/tracktion-horizen.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under instruments/hybrid: combines samplers, synths and loop players.
+- 2027-01-02 peer check against 88emuPlayer: comparative claims searched, nothing to change (agent loop).
