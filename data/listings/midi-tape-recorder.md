@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2026-09"
 last_update_note: "v2.0.2, 20 September 2026 (App Store)"
 added: 2026-12-30
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: linear
     why: "Four tracks along a tape-like timeline."

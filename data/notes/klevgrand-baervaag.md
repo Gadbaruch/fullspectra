@@ -15,3 +15,4 @@ For data/listings/klevgrand-baervaag.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under FM & additive: the maker calls it an FM synthesizer.
 - 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against RYM2612: comparative claims searched by script, nothing to change (agent loop).

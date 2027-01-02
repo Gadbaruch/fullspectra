@@ -20,3 +20,4 @@ For data/listings/tracktion-f-em.md. Never shown on the site.
 - 2026-12-31 peer check against Baervaag, Things, Akoustic: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Sines: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against Materia, BLEASS Omega: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against RYM2612: comparative claims searched by script, nothing to change (agent loop).

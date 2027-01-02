@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2022-07"
 last_update_note: "1.1.8, July 2022, the last entry in the maker’s release notes; its screenshots show a later version"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: hardware-like
     why: "Inspired by analog step sequencers."

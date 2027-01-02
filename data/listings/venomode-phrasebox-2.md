@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2026-10"
 last_update_note: "2.5, 19 October 2026; the current version is 2.5.2"
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: generative
     why: "Can write phrases from your rules and mutate existing ones."

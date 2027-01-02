@@ -14,3 +14,4 @@ For data/listings/boz-digital-labs-pan-knob-2.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/stereo-imaging: Boz calls it a way to pan tracks.
+- 2027-01-02 peer check against WidthShaper 3: comparative claims searched by script, nothing to change (agent loop).

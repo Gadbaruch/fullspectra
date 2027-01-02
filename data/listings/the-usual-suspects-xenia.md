@@ -17,6 +17,7 @@ first_release_confidence: "medium"
 last_update: "2026-12"
 last_update_note: "Version 2.2.32, 24 December 2026 (GitHub releases)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: "vintage"
     why: "Runs the original software of a late-1990s synth."

@@ -15,3 +15,4 @@ For data/listings/bleass-motion-eq.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under effects/eq-filter: the maker calls it an audio equalizer; Modulation was the alternative.
+- 2027-01-02 peer check against Motion Filter, Equalize 3, DeFilter: comparative claims searched by script, nothing to change (agent loop).

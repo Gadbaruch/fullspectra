@@ -38,3 +38,4 @@ For data/listings/offbeat-machines-integrated-amalgamator.md. Never shown on the
 - 2026-12-30 peer check against MIDI Tape Recorder: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against MPE Drift, Forager: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Phrasebox 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLUW, Eternal Arps, Rhythm Box: comparative claims searched by script, nothing to change (agent loop).

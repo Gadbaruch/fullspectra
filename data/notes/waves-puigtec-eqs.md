@@ -88,3 +88,4 @@ For data/listings/waves-puigtec-eqs.md. Never shown on the site.
 - 2027-01-02 peer check against RSPhaseShifter, SantaCruzEQ: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against T-Bone 2: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against Octaves, BLEASS Motion EQ: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against Motion Filter, Equalize 3, DeFilter: comparative claims searched by script, nothing to change (agent loop).

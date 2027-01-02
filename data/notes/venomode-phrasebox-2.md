@@ -13,3 +13,4 @@ For data/listings/venomode-phrasebox-2.md. Never shown on the site.
 
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/midi-tools: the maker calls it a phrase arpeggiator MIDI plug-in.
+- 2027-01-02 peer check against BLUW, Eternal Arps, Rhythm Box: comparative claims searched by script, nothing to change (agent loop).

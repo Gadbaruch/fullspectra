@@ -24,7 +24,7 @@ keywords:
   - k: transparent
     why: "A transparent compression curve."
 differentiators:
-  - text: "The only model of the LA-3A here, the early-70s solid-state sibling of the LA-2A."
+  - text: "Waves’ model of the LA-3A, the early-70s solid-state sibling of the LA-2A."
   - text: "A quicker response and a more transparent curve than an LA-2A, with subtle harmonic distortion."
 peers_checked: 2027-01-02
 tags: [emulation]

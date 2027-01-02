@@ -40,6 +40,7 @@ first_release_confidence: "high"
 last_update: "2026-04"
 last_update_note: "Version 1.0, 13 Apr 2026 (changelog)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: "vintage"
     why: "Models a portable measuring filter from Brüel & Kjær."

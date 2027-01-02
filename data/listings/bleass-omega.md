@@ -36,6 +36,7 @@ first_release_confidence: "high"
 last_update: "2026-09"
 last_update_note: "iOS 1.6, 18 Sep 2026 (App Store); no dated desktop version found"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: "glassy"
     why: "Made for bells, electric pianos and clear pads."

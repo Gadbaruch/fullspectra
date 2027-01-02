@@ -31780,8 +31780,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18308-Mainframe"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "rankin-audio-mainframe"
   },
   {
    "name": "Portatron",
@@ -31822,8 +31823,9 @@
     "https://www.pluginboutique.com/product/2-Effects/30-Distortion/6592-MISHBY"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "freakshow-industries-mishby"
   },
   {
    "name": "RYM2612 Iconic FM Synthesizer",
@@ -31834,8 +31836,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/4-Synth/5635-RYM2612-Iconic-FM-Synthesizer"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "inphonik-rym2612"
   },
   {
    "name": "BLUW",
@@ -31846,8 +31849,9 @@
     "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18640-BLUW"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "beatsurfing-bluw"
   },
   {
    "name": "Eternal Arps",
@@ -31858,8 +31862,9 @@
     "https://www.pluginboutique.com/product/2-Effects/14-MIDI-Arp/13924-Eternal-Arps"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "pitch-innovations-eternal-arps"
   },
   {
    "name": "Rhythm Box",
@@ -31870,8 +31875,9 @@
     "https://www.pluginboutique.com/product/2-Effects/24-Sequencer/12681-Rhythm-Box"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "pitch-innovations-rhythm-box"
   },
   {
    "name": "Dispersion",
@@ -31896,8 +31902,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11333-VLA-3A"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "black-rooster-audio-vla-3a"
   },
   {
    "name": "BlackAsh SC-5",
@@ -31908,8 +31915,9 @@
     "https://www.pluginboutique.com/product/2-Effects/8-Compressor/11335-BlackAsh-SC-5"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "black-rooster-audio-blackash-sc-5"
   },
   {
    "name": "WidthShaper 3",
@@ -31920,8 +31928,9 @@
     "https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/9845-WidthShaper-3"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "cableguys-widthshaper"
   },
   {
    "name": "Motion Filter",
@@ -31932,8 +31941,9 @@
     "https://www.pluginboutique.com/product/2-Effects/19-Filter/12171-Motion-Filter"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "denise-motion-filter"
   },
   {
    "name": "Equalize 3",
@@ -31944,8 +31954,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/1287-Equalize-3"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "acon-digital-equalize-3"
   },
   {
    "name": "DeFilter",
@@ -31956,8 +31967,9 @@
     "https://www.pluginboutique.com/product/2-Effects/16-EQ/1532-DeFilter"
    ],
    "score": 0,
-   "status": "queued",
-   "added": "2026-12-31"
+   "status": "listed",
+   "added": "2026-12-31",
+   "slug": "acon-digital-defilter"
   },
   {
    "name": "Baervaag",

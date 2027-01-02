@@ -15,3 +15,4 @@ For data/listings/the-usual-suspects-xenia.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under instruments/synths/wavetable: the maker calls it a wavetable synth emulator; its site groups it under Virtual Analog.
+- 2027-01-02 peer check against Mainframe: comparative claims searched by script, nothing to change (agent loop).

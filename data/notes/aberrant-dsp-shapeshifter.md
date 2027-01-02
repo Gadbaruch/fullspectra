@@ -28,3 +28,4 @@ For data/listings/aberrant-dsp-shapeshifter.md. Never shown on the site.
 - 2027-01-01 peer check against BlueAsh SC-5: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 peer check against Soul Squash: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
+- 2027-01-02 peer check against VLA-3A, BlackAsh SC-5: comparative claims searched by script, nothing to change (agent loop).

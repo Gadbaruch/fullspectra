@@ -84,7 +84,7 @@ used_by:
   - who: "Matthew Sim"
     what: "Mix engineer; uses it when clients ask for a lo-fi sound, in a quote on the maker’s own page."
     source_url: https://unitedplugins.com/Lofinity/
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 ---
 
 ## Summary

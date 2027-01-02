@@ -13,3 +13,4 @@ For data/listings/tbproaudio-impress.md. Never shown on the site.
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under this shelf because the maker calls it a “Wideband Stereo Compressor”; tools that do several dynamics jobs go with the compressors.
 - 2027-01-02 peer check against Soul Squash: comparative claims searched by script, nothing to change (agent loop).
+- 2027-01-02 peer check against VLA-3A, BlackAsh SC-5: comparative claims searched by script, nothing to change (agent loop).

@@ -14,3 +14,4 @@ For data/listings/cherry-audio-dw-8k.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under wavetable with the other digital-wave hybrids.
 - 2027-01-02 peer check against Xenia: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Mainframe: comparative claims searched by script, nothing to change (agent loop).

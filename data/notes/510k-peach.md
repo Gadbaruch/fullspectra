@@ -22,3 +22,4 @@ For data/listings/510k-peach.md. Never shown on the site.
 - 2026-12-31 peer check against MPE Drift, Forager: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against Phrasebox 2: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 audit: the sale is over, €49 again; VST2 added from the maker’s page.
+- 2027-01-02 peer check against BLUW, Eternal Arps, Rhythm Box: comparative claims searched by script, nothing to change (agent loop).

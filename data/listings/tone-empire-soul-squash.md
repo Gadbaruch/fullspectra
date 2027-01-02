@@ -17,6 +17,7 @@ first_release_confidence: high
 last_update: "2023-08"
 last_update_note: "The launch; no later version or update date found"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: vintage
     why: "Follows a compressor pedal from the soul and funk years."

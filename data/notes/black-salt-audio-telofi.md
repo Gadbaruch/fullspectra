@@ -11,3 +11,4 @@ For data/listings/black-salt-audio-telofi.md. Never shown on the site.
 
 ## History
 - 2027-01-01 created and published by the agent loop (listings) from the scout queue; filed under Lo-fi & degrade: the maker calls it a lo-fi plug-in.
+- 2027-01-02 peer check against MISHBY: comparative claims searched by script, nothing to change (agent loop).

@@ -38,6 +38,7 @@ first_release_confidence: "high"
 last_update: "2026-10"
 last_update_note: "Version 1.0, 12 Oct 2026 (changelog)"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: "detailed"
     why: "Each partial has its own level, pitch, phase and envelope."

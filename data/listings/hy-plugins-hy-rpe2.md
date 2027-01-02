@@ -16,7 +16,7 @@ first_release_confidence: high
 last_update: "2025-03"
 last_update_note: "1.2.9, March 2025 (maker’s release notes)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: visual
     why: "Euclidean patterns turn as coloured rings."

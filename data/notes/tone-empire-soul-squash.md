@@ -14,3 +14,4 @@ For data/listings/tone-empire-soul-squash.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue; filed under effects/dynamics/compressors: Tone Empire gives its type as “solid-state pedal compressor”.
+- 2027-01-02 peer check against VLA-3A, BlackAsh SC-5: comparative claims searched by script, nothing to change (agent loop).

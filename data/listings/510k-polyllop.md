@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2025-10"
 last_update_note: "1.0.2, October 2025 (date of the maker’s manual file)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: evolving
     why: "Lanes of different lengths keep shifting against each other."

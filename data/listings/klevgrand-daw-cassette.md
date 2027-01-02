@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2021-06"
 last_update_note: "iOS 1.2.0 (App Store); desktop is at 1.2.3, undated"
 added: 2027-01-01
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: lo-fi
     why: "Tape, head and motor can each be turned down to bad."

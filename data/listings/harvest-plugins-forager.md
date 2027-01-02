@@ -26,6 +26,7 @@ first_release_confidence: high
 last_update: 2021-09
 last_update_note: Version 1.4.0, 29 Sep 2021 (developer’s changelog); Forager Mini followed in January 2022
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: generative
     why: Fills a grid with random chords from the notes you allow.

@@ -17,6 +17,7 @@ first_release_confidence: medium
 last_update: "2024"
 last_update_note: "Year of version 2, estimated from the date in its screenshot’s address on the maker’s site"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: realistic
     why: "Copies some of the cues your ears use to place a sound."

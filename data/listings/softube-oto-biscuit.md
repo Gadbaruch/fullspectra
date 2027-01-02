@@ -17,7 +17,7 @@ first_release_confidence: high
 last_update: "2018-06"
 last_update_note: "Release of the native version; no later dated change found"
 added: 2026-12-30
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 keywords:
   - k: gritty
     why: "Eight-bit crushing and heavy drive."

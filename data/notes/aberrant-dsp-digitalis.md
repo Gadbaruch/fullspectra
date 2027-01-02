@@ -38,3 +38,4 @@ For data/listings/aberrant-dsp-digitalis.md. Never shown on the site.
 - 2027-01-01 peer check against DAW Cassette: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against TeloFi: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-02 audit: maker’s page re-read; price, platforms, formats and version unchanged.
+- 2027-01-02 peer check against MISHBY: comparative claims searched by script, nothing to change (agent loop).

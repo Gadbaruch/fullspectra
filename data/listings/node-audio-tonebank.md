@@ -19,7 +19,7 @@ first_release_confidence: medium
 last_update: "2026-12"
 last_update_note: "2.1.1 for iPad, 5 December 2026 (App Store)"
 added: 2026-12-29
-peers_checked: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: generative
     why: "It improvises melodies and bass lines inside a loop you set."

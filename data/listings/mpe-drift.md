@@ -31,6 +31,7 @@ first_release_confidence: high
 last_update: 2026-11
 last_update_note: Version 1.2.1, November 2026 (Mac App Store and the maker’s release notes)
 added: 2026-12-31
+peers_checked: 2027-01-02
 keywords:
   - k: evolving
     why: Every held note keeps moving in pitch, pressure, tone and pan.

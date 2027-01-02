@@ -14,3 +14,4 @@ For data/listings/mpe-drift.md. Never shown on the site.
 ## History
 - 2026-12-31 created and published by the agent loop from the discovery queue; filed under utilities/midi-tools: the maker calls it a MIDI effect plug-in.
 - 2026-12-31 peer check against Phrasebox 2: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against BLUW, Eternal Arps, Rhythm Box: comparative claims searched by script, nothing to change (agent loop).

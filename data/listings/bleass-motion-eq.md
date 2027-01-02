@@ -35,6 +35,7 @@ first_release_confidence: "high"
 last_update: "2026-12"
 last_update_note: "iOS 1.2.1, 21 Dec 2026 (App Store); KVR lists desktop version 1.2.0"
 added: 2027-01-02
+peers_checked: 2027-01-02
 keywords:
   - k: "evolving"
     why: "Two LFOs keep the tone moving."

@@ -12,3 +12,4 @@ For data/listings/audiothing-materia.md. Never shown on the site.
 
 ## History
 - 2027-01-02 created and published by the agent loop (listings) from the queue. Filed under instruments/synths/fm-additive: the maker calls it an additive re-synthesizer.
+- 2027-01-02 peer check against RYM2612: comparative claims searched by script, nothing to change (agent loop).

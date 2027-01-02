@@ -26,7 +26,7 @@ keywords:
 differentiators:
   - text: "Models Abbey Road's vinyl cutting and playback chain, from lathe to needle."
   - text: "Wear, crackle and noise of records."
-peers_checked: 2027-01-01
+peers_checked: 2027-01-02
 tags: [emulation]
 industry_use: "none found"
 risk_label: none

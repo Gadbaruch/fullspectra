@@ -25,3 +25,4 @@ For data/listings/full-bucket-whispair.md. Never shown on the site.
 - 2026-12-31 peer check against Dawesome KONTRAST: comparative claims searched, nothing to change (agent loop).
 - 2026-12-31 peer check against DW-8K: comparative claims searched, nothing to change (agent loop).
 - 2027-01-02 peer check against Xenia: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 peer check against Mainframe: comparative claims searched by script, nothing to change (agent loop).
