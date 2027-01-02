@@ -7,7 +7,7 @@ category: "utilities/metering-analysis"
 platforms:
 - "macOS"
 - "Windows"
-platforms_note: "Also VST2 · the standalone version needs a virtual audio cable to hear other apps"
+platforms_note: "macOS 10.9 or later (Intel and Apple silicon) · Windows 7 or later, 32- and 64-bit · also VST2 · the standalone version needs a virtual audio cable to hear other apps"
 formats:
 - "VST3"
 - "AU"
@@ -15,7 +15,7 @@ formats:
 - "Standalone"
 price_usd: 49
 price_model: "paid"
-price_note: "$49 on MAAT’s page, 30 Dec 2026"
+price_note: "$49 on MAAT’s page, 2 Jan 2027 · one-time purchase · demo version available"
 difficulty: "intermediate"
 difficulty_reason: "Easy to read, but you need to know what correlation means to act on it."
 first_release: "2019-05"

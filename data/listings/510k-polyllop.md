@@ -9,7 +9,7 @@ platforms_note: "macOS 10.14+ · Windows 10+ · AU on Mac only · needs an inter
 formats: [VST3, AU, AAX]
 price_eur: 59
 price_model: paid
-price_note: "€59 list price on the maker’s page, on sale at €39 on 29 Dec 2026 · demo with limited features"
+price_note: "€59 on the maker’s page, 2 Jan 2027 · demo with limited features"
 difficulty: intermediate
 difficulty_reason: "Four voices, each with several lanes of different lengths, take some planning."
 first_release: "2025-05"

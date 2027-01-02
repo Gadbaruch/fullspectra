@@ -5,6 +5,7 @@ slug: tbproaudio-dpmeter
 developer: "TBProAudio"
 category: utilities/metering-analysis
 platforms: [macOS, Windows]
+platforms_note: "macOS 64-bit, Intel and Apple silicon · Windows 32- and 64-bit · also VST2"
 formats: [VST3, AU, AAX, CLAP]
 price_usd: 0
 price_model: free

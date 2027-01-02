@@ -5,11 +5,11 @@ slug: 510k-peach
 developer: "510k"
 category: utilities/midi-tools
 platforms: [macOS, Windows]
-platforms_note: "macOS 10.14+ · Windows 10+ · AU on Mac only · in Pro Tools it runs as a MIDI effect"
+platforms_note: "macOS 10.14+ · Windows 10+ · also VST2 · AU on Mac only · in Pro Tools it runs as a MIDI effect"
 formats: [VST3, AU, AAX]
 price_eur: 49
 price_model: paid
-price_note: "€49 list price including VAT on the maker’s page, on sale at €39 on 29 Dec 2026 · demo available"
+price_note: "€49 including VAT on the maker’s page, 2 Jan 2027 · demo available"
 difficulty: intermediate
 difficulty_reason: "Playable at once; lanes of different lengths take some thought."
 first_release: "2025-09"

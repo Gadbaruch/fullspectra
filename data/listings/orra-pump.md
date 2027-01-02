@@ -11,7 +11,7 @@ prices:
   - { label: "Orra Pump (free)", usd: 0, note: "pay what you can" }
   - { label: "Orra Pump Pro", usd: 19 }
 price_model: freemium
-price_note: "Orra Pump is free or pay what you can on its own page. Orra Pump Pro is a separate plug-in with a 14-day trial; $19 is its regular price, on sale on 27 Dec 2026."
+price_note: "Orra Pump is free or pay what you can on its own page. Orra Pump Pro is a separate plug-in with a 14-day trial; $19 is its regular price, on sale at $9.50 on 2 Jan 2027."
 difficulty: beginner
 difficulty_reason: "One curve, one target and a preset browser with 77 shapes; the Pro version’s layers take longer."
 first_release: "2026-06"

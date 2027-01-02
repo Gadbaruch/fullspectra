@@ -5,10 +5,11 @@ slug: waves-flow-motion-fm-synth
 developer: Waves
 category: instruments/synths/fm-additive
 platforms: [macOS, Windows]
-formats: [VST3, AU, AAX]
+platforms_note: "macOS 14 or later, Intel and Apple silicon · Windows 10 (64-bit) or 11 · 16 GB RAM"
+formats: [VST3, AU, AAX, Standalone]
 price_usd: 99
 price_model: paid
-price_note: "List price $99 on waves.com (7 Dec 2026). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
+price_note: "List price $99 on waves.com (2 Jan 2027). Waves sells most plugins well below list for much of the year; also included in Waves' Essential/Ultimate subscriptions (7-day free trial) and in many bundles. Waves shows US-dollar prices only; no official euro price."
 difficulty: intermediate
 difficulty_reason: "FM is notoriously tricky; Flow Motion's graphic interface and step snapshot sequencer make it friendlier, but deep patching still takes understanding."
 first_release: "2018"
@@ -78,6 +79,7 @@ mentions:
   - outlet: "MusicRadar"
     title: "Waves Flow Motion review"
     url: https://www.musicradar.com/reviews/waves-flow-motion
+    date: "2019-02"
     note: "Review covering the Flow (oscillators) and Motion (processing) pages."
 used_by: []
 ---

@@ -20,8 +20,8 @@ difficulty: intermediate
 difficulty_reason: Unusual names and symbols; you learn it by trying things.
 first_release: 2024-05
 first_release_confidence: high
-last_update: 2026-11
-last_update_note: Version 1.5, a free update with Linux support (Synth Anatomy, Nov 2026)
+last_update: 2026-10
+last_update_note: Version 1.5.0, 30 October 2026, a free update with Linux support (maker’s update log)
 added: 2026-12-29
 peers_checked: 2027-01-02
 keywords:
@@ -54,6 +54,8 @@ stores:
 links:
   - label: Developer
     url: https://aberrantdsp.com/plugins/lair/
+  - label: Update log
+    url: https://aberrantdsp.com/updates/
   - label: Manual (PDF)
     url: https://aberrantdsp.com/wp-content/uploads/2026/10/Lair-User-Manual.pdf
 images:

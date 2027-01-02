@@ -126,3 +126,11 @@
 {"date":"2026-12-31","slug":"lese-hikari","errors":[],"gap":"Can I repeat a result if the anomalies are random? (presets store the seed; not on the page)"}
 {"date":"2026-12-31","slug":"dreamtonics-instrument-x","errors":[{"kind":"other","what":"research remarks (“not reachable from this session”) in notes visitors see","fixed":true,"rule":"none"}],"gap":"Can I play it live from a keyboard?"}
 {"date":"2026-12-31","slug":"beatsurfing-low","errors":[],"gap":"Can I try it first? (no trial; 14-day refund, stated)"}
+{"date":"2027-01-02","slug":"sonible-true-level","errors":[],"gap":"Do I need it if my limiter already shows loudness?"}
+{"date":"2027-01-02","slug":"maat-2bc-multicorr","errors":[{"kind":"platforms","what":"system requirements and demo version missing though the maker’s page lists them","fixed":true,"rule":"skill Step 2 (facts)"}],"gap":"How does it differ from MAAT’s free 2BusControl?"}
+{"date":"2027-01-02","slug":"eventide-spring","errors":[],"gap":"Is it also part of an Eventide bundle or subscription?"}
+{"date":"2027-01-02","slug":"tbproaudio-dpmeter","errors":[{"kind":"platforms","what":"no platform details (bit depth, chips, VST2)","fixed":true,"rule":"skill Step 2 (facts)"}],"gap":"How does it differ from dpMeterXT?"}
+{"date":"2027-01-02","slug":"softube-american-class-a","errors":[],"gap":"Which console is it modelled on? (the maker names none)"}
+{"date":"2027-01-02","slug":"orra-pump","errors":[],"gap":""}
+{"date":"2027-01-02","slug":"trackcrafter","errors":[{"kind":"facts","what":"summary said it records audio; it has no audio input recording","fixed":true,"rule":"skill Step 2 (facts)"},{"kind":"image","what":"pictures showed the interface before its redesign","fixed":true,"rule":"none"},{"kind":"facts","what":"last update given as October; 0.9.3 came out 29 December","fixed":true,"rule":"skill Step 2 (facts)"}],"gap":"Can I move a song to another DAW? (only as a WAV or MP3 mix)"}
+{"date":"2027-01-02","slug":"waves-flow-motion-fm-synth","errors":[{"kind":"formats","what":"standalone version and system requirements missing","fixed":true,"rule":"skill Step 2 (facts)"}],"gap":"How many voices can it play? (32, per MusicRadar; not on the page)"}

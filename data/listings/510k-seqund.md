@@ -9,7 +9,7 @@ platforms_note: "macOS 10.14+ · Windows 10+ · also VST2 · AU on Mac only · n
 formats: [VST3, AU, AAX]
 price_eur: 59
 price_model: paid
-price_note: "€59 list price on the maker’s page, on sale at €39 on 29 Dec 2026 · demo with limited features · a smaller edition, SEQUND Lite, is sold separately (€29 list)"
+price_note: "€59 on the maker’s page, 2 Jan 2027 · demo with limited features · a smaller edition, SEQUND Lite, is sold separately (€29)"
 difficulty: intermediate
 difficulty_reason: "One melody is quick; 13 lanes with separate lengths take practice."
 first_release: "2022-10"

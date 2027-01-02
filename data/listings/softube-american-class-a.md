@@ -5,7 +5,7 @@ slug: "softube-american-class-a"
 developer: "Softube"
 category: "effects/channel-strips"
 platforms: ["macOS", "Windows"]
-platforms_note: "macOS 15 or later · Windows 10 (64-bit) or 11 · Softube and iLok accounts, no physical iLok needed"
+platforms_note: "macOS 15 or later · Windows 10 (64-bit) or 11 · also VST2 · Softube and iLok accounts, no physical iLok needed"
 formats: ["VST3", "AU", "AAX"]
 price_usd: 199
 price_eur: 199

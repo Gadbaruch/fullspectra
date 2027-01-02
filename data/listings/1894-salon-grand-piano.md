@@ -15,7 +15,7 @@ difficulty_reason: "Load it and play; three main knobs, with EQ and pedal noise 
 first_release: "2026-12"
 first_release_confidence: medium
 last_update: "2026-12"
-last_update_note: "December 2026 (press coverage); no changelog found"
+last_update_note: "Version 1.5.2 on the maker’s page, 2 Jan 2027; launched December 2026, no changelog found"
 added: 2026-12-25
 peers_checked: 2026-12-31
 keywords:

@@ -8,7 +8,6 @@ For data/listings/trackcrafter.md. Never shown on the site.
 ## Missing / to check
 - Shelf: the developer describes "one music-making workspace" that takes "an idea through to a finished track" (instruments, recording, sampling, mixing, arrangement), so Full DAWs. Alternative: Grooveboxes (pads and patterns lead the interface) or New & experimental.
 - No developer website found (Steam lists none; searches for "TrackCrafter" "Face One" find only Steam). `url` is the Steam page.
-- Plug-in hosting not mentioned on Steam; check the app.
 - Demos: Steam hosts an "Announcement Trailer", but no YouTube copy was found.
 - Discord invite URL not found; the button is inside the app.
 - Reddit, Equipboard and outlet search returned nothing. Used by: none found; not expected.
@@ -30,3 +29,4 @@ For data/listings/trackcrafter.md. Never shown on the site.
 - 2026-12-29 peer check against ATUM Studio: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against openstudio, gsequencer, atomik-rack: comparative claims searched, nothing to change (agent loop).
 - 2026-12-30 peer check against Generic DAW, Dōri: comparative claims searched, nothing to change (agent loop).
+- 2027-01-02 critic: the summary said it records audio, but Steam states it has no microphone or audio input recording; corrected, with no plug-in loading, 4/4 only and MP3 export. Version 0.9.3 (29 Dec) from Steam’s update feed. Pictures replaced: the app was redesigned. Kept in Full DAWs: it has an arrangement timeline, piano roll and mixer; the maker calls it "a focused beat and song maker, not a full recording studio".

@@ -23,3 +23,4 @@ For data/listings/softube-american-class-a.md. Never shown on the site.
 - 2026-12-31 peer check against Channel G, 6050 Ultimate Channel Strip: comparative claims searched, nothing to change (agent loop).
 - 2027-01-01 peer check against Edelweiss`72: comparative claims searched by script, nothing to change (agent loop).
 - 2027-01-01 peer check against S-Quick Strip, KStrip: all differentiators re-read, nothing to change (agent loop).
+- 2027-01-02 critic: no errors; VST2 added from the system requirements.
